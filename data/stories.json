@@ -1,5 +1,1506 @@
 [
  {
+  "id": "st7877da4a3a",
+  "createdAt": "2026-12-12T11:29:21.987Z",
+  "firstPublished": "2026-12-12T11:24:33.000Z",
+  "articles": [
+   {
+    "id": "01fed06030c7",
+    "url": "https://ib3.org/el-consell-de-mallorca-rep-1-200-avisos-de-lloguer-turistic-illegal-pel-web-de-denuncies",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Consell de Mallorca rep 1.200 avisos de lloguer turístic il·legal pel web de denúncies",
+    "published": "2026-12-12T11:24:33.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T11:24:33.000Z"
+ },
+ {
+  "id": "st27dc412cd6",
+  "createdAt": "2026-12-12T11:29:21.987Z",
+  "firstPublished": "2026-12-12T11:18:18.000Z",
+  "articles": [
+   {
+    "id": "26c0cc2b7c78",
+    "url": "https://ib3.org/el-govern-preveu-cobrir-mes-de-1-250-places-de-funcionaris-fins-al-2028",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Govern preveu cobrir més de 1.250 places de funcionaris fins al 2028",
+    "published": "2026-12-12T11:18:18.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T11:18:18.000Z"
+ },
+ {
+  "id": "sta36ba2da25",
+  "createdAt": "2026-12-12T11:29:21.987Z",
+  "firstPublished": "2026-12-12T10:31:56.000Z",
+  "articles": [
+   {
+    "id": "248b2a5cc085",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768587/mateu-orfila-completa-equipo-oftalmologia-incorporacion-dos-nuevas-facultativas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El 'Mateu Orfila' completa el equipo de Oftalmología con la incorporación de dos nuevas facultativas",
+    "published": "2026-12-12T10:31:56.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T10:31:56.000Z"
+ },
+ {
+  "id": "ste88c3695d9",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T09:55:37.000Z",
+  "articles": [
+   {
+    "id": "920a757794e8",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/12/424813/museu-mallorca-acull-exposicio-tresors-arqueologics-per-celebrar-seu-65e-aniversari.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "El Museu de Mallorca acull l’exposició ‘Tresors arqueològics’ per a celebrar el seu 65è aniversari",
+    "published": "2026-12-12T09:55:37.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:55:37.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-12T11:36:53.271Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Museu de Mallorca inaugura la exposición “Tresors arqueològics” por su 65.º aniversario",
+   "summary": "El Museu de Mallorca abre la muestra “Tresors arqueològics” para conmemorar su 65 aniversario, con piezas que recogen más de medio siglo de historia local.",
+   "body": [
+    "El Museu de Mallorca ha puesto en marcha la exposición temporal “Tresors arqueològics”, una muestra que reúne objetos arqueológicos que abarcan más de cincuenta años de investigación y conservación en la isla. La iniciativa forma parte de las celebraciones del 65.º aniversario del museo, una institución que lleva más de seis décadas al servicio del patrimonio cultural mallorquín.",
+    "Según el Consell de Mallorca, la exposición busca acercar al público a la riqueza del patrimonio arqueológico de la isla, ofreciendo visitas guiadas y actividades didácticas para todos los públicos. La muestra permanecerá abierta durante varias semanas, aunque la fecha exacta de cierre no se ha especificado en la información disponible."
+   ]
+  },
+  "ca": {
+   "title": "El Museu de Mallorca inaugura l'exposició “Tresors arqueològics” per al seu 65è aniversari",
+   "summary": "El Museu de Mallorca obre la mostra “Tresors arqueològics” per commemorar el seu 65è aniversari, amb peces que recullen més de mig segle d'història local.",
+   "body": [
+    "El Museu de Mallorca ha posat en marxa l'exposició temporal “Tresors arqueològics”, una mostra que reuneix objectes arqueològics que abasten més de cinquanta anys d'investigació i conservació a l'illa. La iniciativa forma part de les celebracions del 65è aniversari del museu, una institució que porta més de sis dècades al servei del patrimoni cultural mallorquí.",
+    "Segons el Consell de Mallorca, l'exposició pretén acostar el públic a la riquesa del patrimoni arqueològic de l'illa, oferint visites guiades i activitats didàctiques per a tots els públics. La mostra romandrà oberta durant diverses setmanes, encara que la data exacta de tancament no s'ha especificat en la informació disponible."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Museu de Mallorca inaugura la exposición “Tresors arqueològics” para celebrar su 65.º aniversario",
+    "ca": "El Museu de Mallorca inaugura l'exposició “Tresors arqueològics” per celebrar el seu 65è aniversari",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "La exposición reúne objetos arqueológicos de más de medio siglo de historia local",
+    "ca": "La mostra reuneix objectes arqueològics de més d’un mig segle d’història local",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:36:53.271Z",
+  "slug": "el-museu-de-mallorca-inaugura-la-exposicion-tresors-arqueologics-por-695d9",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/266969.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/12/424813/museu-mallorca-acull-exposicio-tresors-arqueologics-per-celebrar-seu-65e-aniversari.html"
+  }
+ },
+ {
+  "id": "st44736c2624",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T09:45:00.000Z",
+  "articles": [
+   {
+    "id": "45a77dc4cc17",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/12/12/424809/santanyi-acull-cloenda-any-blai-bonet-amb-presentacio-versio-especial-amor-set.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Santanyí acull la cloenda de l'Any Blai Bonet amb la presentació d’una versió especial de ‘L'amor, la set’",
+    "published": "2026-12-12T09:45:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:45:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-12T11:39:03.021Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Santanyí celebra la clausura del Any Blai Bonet con versión especial de ‘L'amor, la set’",
+   "summary": "El Ayuntamiento de Santanyí ha organizado este viernes la clausura del Any Blai Bonet con la presentación de una versión especial de la obra ‘L'amor, la set’.",
+   "body": [
+    "El Ayuntamiento de Santanyí ha celebrado este viernes la clausura del Any Blai Bonet, un programa cultural que se ha desarrollado durante el año en la localidad. La jornada ha contado con la presentación de una versión especial de la obra ‘L'amor, la set’, que ha sido el punto culminante del evento.",
+    "Según la información de dBalears, la iniciativa forma parte del calendario cultural de la entidad y ha reunido a los vecinos y visitantes en un ambiente festivo, destacando la importancia de la cultura local en la vida de la comunidad."
+   ]
+  },
+  "ca": {
+   "title": "Santanyí celebra la cloenda de l'Any Blai Bonet amb una versió especial de ‘L'amor, la set’",
+   "summary": "L'Ajuntament de Santanyí ha organitzat aquest divendres la cloenda de l'Any Blai Bonet amb la presentació d'una versió especial de l'obra ‘L'amor, la set’.",
+   "body": [
+    "L'Ajuntament de Santanyí ha celebrat aquest divendres la cloenda de l'Any Blai Bonet, un programa cultural que s'ha desenvolupat al llarg de l'any al municipi. La jornada ha inclòs la presentació d'una versió especial de l'obra ‘L'amor, la set’, que ha estat el punt culminant de l'esdeveniment.",
+    "Segons dBalears, la iniciativa forma part del calendari cultural de l'entitat i ha reunit veïns i visitants en un ambient festiu, subratllant la importància de la cultura local en la vida de la comunitat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Clausura del Any Blai Bonet con versión especial de ‘L'amor, la set’",
+    "ca": "Cloenda de l'Any Blai Bonet amb versió especial de ‘L'amor, la set’",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:39:03.021Z",
+  "slug": "santanyi-celebra-la-clausura-del-any-blai-bonet-con-version-especial-c2624",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/266965.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/cultura/2026/12/12/424809/santanyi-acull-cloenda-any-blai-bonet-amb-presentacio-versio-especial-amor-set.html"
+  }
+ },
+ {
+  "id": "st59ab98230b",
+  "createdAt": "2026-12-12T11:29:21.987Z",
+  "firstPublished": "2026-12-12T09:31:52.000Z",
+  "articles": [
+   {
+    "id": "8829c6e5e795",
+    "url": "https://www.diariodeibiza.es/formentera/2026/12/12/formentera-ultimo-refugio-tecnicas-ancestrales-137417921.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Formentera, último refugio de dos técnicas ancestrales de pesca de sepia que el Govern quiere preservar",
+    "published": "2026-12-12T10:56:24.000Z"
+   },
+   {
+    "id": "30c66d1bf3c6",
+    "url": "https://www.periodicodeibiza.es/pitiusas/formentera/2026/12/12/2768555/formentera-unica-isla-utilizan-estas-tecnicas-ancestrales-para-pescar-sepia.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Formentera es la única isla en la que se utilizan estas técnicas ancestrales para pescar sepia",
+    "published": "2026-12-12T09:31:52.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T10:56:24.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:32:16.435Z",
+  "islands": [
+   "formentera",
+   "baleares"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El Govern tramita una orden para regular dos artes tradicionales de pesca de sepia conservados en Formentera",
+   "summary": "La Conselleria de Agricultura, Pesca y Medio Natural prepara una normativa para preservar la pesca de la sepia mediante 'barqueta' y 'femella'. Formentera es la única isla donde aún perduran estas modalidades ancestrales.",
+   "body": [
+    "La Conselleria de Agricultura, Pesca y Medio Natural, a través de la Dirección General de Pesca, tramita una orden destinada a regular dos técnicas tradicionales para la captura de sepia: la 'barqueta' y la 'hembra' o 'femella'.",
+    "Estos métodos ancestrales aprovechan las pautas de conducta de la especie durante su periodo de desove. Aunque se han transmitido durante generaciones, actualmente Formentera es la única isla de la comunidad autónoma donde se mantiene su práctica, hallándose ambas en riesgo de desaparecer."
+   ]
+  },
+  "ca": {
+   "title": "El Govern tramita una ordre per regular dues arts tradicionals de pesca de sípia conservades a Formentera",
+   "summary": "La Conselleria d'Agricultura, Pesca i Medi Natural prepara una normativa per preservar la pesca de la sípia mitjançant la barqueta i la femella. Formentera és l'única illa on encara perviuen aquestes modalitats ancestrals.",
+   "body": [
+    "La Conselleria d'Agricultura, Pesca i Medi Natural, mitjançant la Direcció General de Pesca, tramita una ordre destinada a regular dues tècniques tradicionals per a la captura de sípia: la barqueta i la femella.",
+    "Aquests mètodes ancestrals aprofiten el comportament de l'espècie durant l'època de fresa. Tot i haver perviscut al llarg de generacions, actualment Formentera és l'única illa de l'arxipèlag on es manté la seva pràctica, trobant-se ambdues en risc de desaparèixer."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Conselleria de Agricultura, Pesca y Medio Natural tramita una orden para regular la pesca de sepia con 'barqueta' y 'hembra' ('femella').",
+    "ca": "La Conselleria d'Agricultura, Pesca i Medi Natural tramita una ordre per regular la pesca de sípia amb barqueta i femella.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Formentera es la única isla del archipiélago donde todavía se practican estas dos técnicas ancestrales.",
+    "ca": "Formentera és l'única illa de l'arxipèlag on encara es practiquen aquestes dues tècniques ancestrals.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Ambos métodos tradicionales aprovechan el comportamiento de la sepia durante el desove y están en riesgo de desaparecer.",
+    "ca": "Ambdós mètodes tradicionals aprofiten el comportament de la sípia durant la fresa i es troben en risc de desaparèixer.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:32:16.435Z",
+  "slug": "el-govern-tramita-una-orden-para-regular-dos-artes-tradicionales-de-8230b",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/27143c1b-7287-460a-8628-8128f49f64b0_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/formentera/2026/12/12/formentera-ultimo-refugio-tecnicas-ancestrales-137417921.html"
+  }
+ },
+ {
+  "id": "stb1e2c1b46d",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T09:13:13.000Z",
+  "articles": [
+   {
+    "id": "88b82a9c4e22",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/euros-mantener-190-paneles-informativos-paradas-buses-ibiza-137416141.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Casi 664.000 euros para mantener los 190 paneles informativos de las paradas de autobús de Ibiza",
+    "published": "2026-12-12T09:42:38.000Z"
+   },
+   {
+    "id": "595a6ccec92b",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/12/2768547/licitado-mantenimiento-190-totems-informativos-paradas-autobus-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Licitado el mantenimiento de 190 tótems informativos en paradas de autobús en Ibiza",
+    "published": "2026-12-12T09:13:13.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:42:38.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:33:42.428Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El Consell de Ibiza licita por 664.000 euros el mantenimiento de 190 tótems de autobús",
+   "summary": "La institución insular inicia el concurso para conservar las pantallas informativas de las paradas con un contrato de tres años prorrogable a dos más.",
+   "body": [
+    "El Consell Insular de Ibiza ha sacado a licitación el servicio de conservación y mantenimiento de los 190 tótems informativos instalados en las paradas de autobús de la isla. El presupuesto del contrato asciende a 663.946 euros, según ha detallado Diario de Ibiza, y contempla un periodo inicial de tres años con opción a dos más de prórroga.",
+    "Estos dispositivos ofrecen información visual y sonora sobre las líneas, horarios, tiempos de espera estimados y avisos del transporte público. Por otra parte, la institución insular permanece a la espera de que Red.es aclare cuándo arreglará las pantallas estropeadas que aún se encuentran bajo la garantía del proyecto Smart Island."
+   ]
+  },
+  "ca": {
+   "title": "El Consell d'Eivissa licita per 664.000 euros el manteniment de 190 tòtems d'autobús",
+   "summary": "La institució insular inicia el concurs per conservar les pantalles informatives de les parades amb un contracte de tres anys prorrogable a dos més.",
+   "body": [
+    "El Consell Insular d'Eivissa ha tret a licitació el servei de conservació i manteniment dels 190 tòtems informatius instal·lats a les parades d'autobús de l'illa. El pressupost del contracte puja a 663.946 euros, segons ha detallat Diario de Ibiza, i preveu un període inicial de tres anys amb opció a dos més de pròrroga.",
+    "Aquests dispositius ofereixen informació visual i sonora sobre les línies, horaris, temps d'espera estimats i avisos del transport públic. D'altra banda, la institució insular continua a l'espera que Red.es aclareixi quan arreglarà les pantalles avariades que encara es troben sota la garantia del projecte Smart Island."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se licita el mantenimiento de 190 tótems informativos en paradas de autobús de Ibiza.",
+    "ca": "Es licita el manteniment de 190 tòtems informatius a parades d'autobús d'Eivissa.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "El importe de licitación es de 663.946 euros para tres años prorrogables a dos más.",
+    "ca": "L'import de licitació és de 663.946 euros per a tres anys prorrogables a dos més.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Los dispositivos emiten información visual y acústica sobre líneas y horarios.",
+    "ca": "Els dispositius emeten informació visual i acústica sobre línies i horaris.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:33:42.428Z",
+  "slug": "el-consell-de-ibiza-licita-por-664-000-euros-el-mantenimiento-de-190-1b46d",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4e740a78-81eb-435d-98c8-4f886775e920_16-9-aspect-ratio_default_0_x799y355.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/12/euros-mantener-190-paneles-informativos-paradas-buses-ibiza-137416141.html"
+  }
+ },
+ {
+  "id": "st807c087af1",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T08:42:00.000Z",
+  "articles": [
+   {
+    "id": "caf7641e199f",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/12/2768387/puigpunyent-viste-gala-mercadet-nadal.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Puigpunyent se viste de gala en el Mercadet de Nadal",
+    "published": "2026-12-12T08:42:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T08:42:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-12T11:39:05.801Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Puigpunyent celebra el Mercadet de Nadal este domingo en la Plaça del Ajuntament",
+   "summary": "El municipio de Puigpunyent acogerá este domingo 13 de diciembre un mercado navideño en la plaza del Ayuntamiento.",
+   "body": [
+    "La localidad de Puigpunyent abrirá sus puertas al espíritu navideño con la celebración del Mercadet de Nadal, un evento que tendrá lugar este domingo 13 de diciembre. La iniciativa busca poner de manifiesto la implicación de los vecinos y de los distintos colectivos del municipio en la organización de las fiestas de estas fechas.",
+    "El mercado se instalará en la Plaça del Ajuntament y estará abierto al público desde las 10:00 hasta las 14:00 horas. Durante estas cuatro horas, los asistentes podrán pasear, conocer el municipio y realizar las compras típicas de la temporada navideña, según informa Última Hora."
+   ]
+  },
+  "ca": {
+   "title": "Puigpunyent celebra el Mercadet de Nadal aquest diumenge a la Plaça de l'Ajuntament",
+   "summary": "El municipi de Puigpunyent acollirà aquest diumenge 13 de desembre un mercat de Nadal a la plaça de l'Ajuntament.",
+   "body": [
+    "La localitat de Puigpunyent obrirà les portes a l'esperit nadalenc amb la celebració del Mercadet de Nadal, un esdeveniment que tindrà lloc aquest diumenge 13 de desembre. La iniciativa vol posar de manifest la implicació dels veïns i dels diferents col·lectius del municipi en l'organització de les festes d'aquestes dates.",
+    "El mercat s'instal·larà a la Plaça de l'Ajuntament i estarà obert al públic de les 10:00 a les 14:00 hores. Durant aquestes quatre hores, els assistents podran passejar, conèixer el municipi i fer les compres típiques de la temporada de Nadal, segons informa Última Hora."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El evento se celebrará el domingo 13 de diciembre.",
+    "ca": "L'esdeveniment se celebrarà el diumenge 13 de desembre.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El lugar de celebración es la Plaça del Ajuntament de Puigpunyent.",
+    "ca": "El lloc de celebració és la Plaça de l'Ajuntament de Puigpunyent.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El horario del mercado es de 10:00 a 14:00 horas.",
+    "ca": "L'horari del mercat és de les 10:00 a les 14:00 hores.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:39:05.801Z",
+  "slug": "puigpunyent-celebra-el-mercadet-de-nadal-este-domingo-en-la-placa-del-87af1",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4886805.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/12/2768387/puigpunyent-viste-gala-mercadet-nadal.html"
+  }
+ },
+ {
+  "id": "stbe5bbd7c54",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T08:33:46.000Z",
+  "articles": [
+   {
+    "id": "0fda641ea43e",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768539/arrestan-menor-por-romper-puerta-discoteca-del-passeig-maritim-morder-agente.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Arrestan a una menor por romper la puerta de una discoteca del Passeig Marítim y morder a un agente",
+    "published": "2026-12-12T09:15:00.000Z"
+   },
+   {
+    "id": "f75e3951788f",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/12/detenida-menor-morder-policia-causar-137415488.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Detenida una menor por morder a un policía tras causar destrozos en una discoteca en Palma",
+    "published": "2026-12-12T08:47:07.000Z"
+   },
+   {
+    "id": "68e8b2bf0423",
+    "url": "https://www.mallorcadiario.com/una-menor-destroza-a-patadas-la-puerta-de-una-discoteca-de-palma-y-agrede-a-varios-policias",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Una menor destroza a patadas la puerta de una discoteca de Palma y agrede a varios policías",
+    "published": "2026-12-12T08:33:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:15:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:31:17.116Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Policía Nacional detiene a una menor por destrozar el acceso de una discoteca y morder a un agente en Palma",
+   "summary": "Una joven menor de edad ha sido arrestada en Palma tras romper la puerta de un local de ocio nocturno y agredir a varios agentes policiales.",
+   "body": [
+    "La Policía Nacional ha arrestado en Palma a una menor acusada de delitos de daños, lesiones, atentado a agente de la autoridad, resistencia y desobediencia. Los hechos ocurrieron durante la noche del pasado martes en una discoteca ubicada en el Paseo Marítimo.",
+    "La joven rompió a patadas la puerta del establecimiento y agredió a varios agentes de policía, llegando a morder a uno de ellos. Según recoge Diario de Mallorca, la chica había sido expulsada previamente del local junto a otro joven por robar bolsos."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional deté una menor per destrossar l'accés d'una discoteca i mossegar un agent a Palma",
+   "summary": "Una jove menor d'edat ha estat arrestada a Palma després de trencar la porta d'un local d'oci nocturn i agredir diversos agents policials.",
+   "body": [
+    "La Policia Nacional ha arrestat a Palma una menor acusada de delictes de danys, lesions, atemptat contra agent de l'autoritat, resistència i desobediència. Els fets van tenir lloc durant la nit de dimarts passat en una discoteca situada al passeig Marítim.",
+    "La jove va trencar a cops de peu la porta de l'establiment i va agredir diversos agents de policia, i fins i tot en va mossegar un. Segons recull Diario de Mallorca, la noia havia estat expulsada prèviament del local juntament amb un altre jove per haver robat bosses de mà."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Policía Nacional detuvo a una menor en un local del Paseo Marítimo de Palma acusada de daños, lesiones, atentado a la autoridad, resistencia y desobediencia.",
+    "ca": "La Policia Nacional va detenir una menor en un local del passeig Marítim de Palma acusada de danys, lesions, atemptat contra l'autoritat, resistència i desobediència.",
+    "sources": [
+     "mallorcadiario",
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La joven rompió a patadas la puerta de la discoteca y mordió a un agente.",
+    "ca": "La jove va trencar a cops de peu la porta de la discoteca i va mossegar un agent.",
+    "sources": [
+     "mallorcadiario",
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Los hechos sucedieron la noche del pasado martes.",
+    "ca": "Els fets van tenir lloc la nit de dimarts passat.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La menor había sido expulsada previamente del local por robar bolsos junto a otro joven.",
+    "ca": "La menor havia estat expulsada prèviament del local per robar bosses de mà amb un altre jove.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:31:17.116Z",
+  "slug": "la-policia-nacional-detiene-a-una-menor-por-destrozar-el-acceso-de-d7c54",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2b5c8ad8-dccc-4371-89e6-1829fd5f30f5_16-9-aspect-ratio_default_0_x540y245.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/12/detenida-menor-morder-policia-causar-137415488.html"
+  }
+ },
+ {
+  "id": "st4a4d90a1f0",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T08:17:58.000Z",
+  "articles": [
+   {
+    "id": "3f16c14555fc",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768533/mujer-reconoce-vestidos-robados-amiga-mercadillo-palma-reserva-para-poder-avisar-policia.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Una mujer reconoce los vestidos robados a su amiga en un mercadillo de Palma y los reserva para poder avisar a la Policía",
+    "published": "2026-12-12T08:47:00.000Z"
+   },
+   {
+    "id": "794a54ac314a",
+    "url": "https://www.mallorcadiario.com/localiza-en-un-mercadillo-de-palma-tres-vestidos-que-le-habian-robado",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Localiza en un mercadillo de Palma tres vestidos que le habían robado",
+    "published": "2026-12-12T08:17:58.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T08:47:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:34:23.764Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Policía investiga la venta en un rastro de Palma de tres vestidos robados",
+   "summary": "La Policía Local de Palma investiga a dos vendedores tras hallarse en el mercadillo de Son Fusteret tres prendas sustraídas de un coche. Una mujer identificó los vestidos de su amiga y dejó una señal para retenerlos mientras alertaba a los agentes.",
+   "body": [
+    "La Policía Local de Palma ha abierto una investigación a dos vendedores ambulantes en el mercadillo de Son Fusteret después de que se localizaran a la venta tres vestidos que habían sido sustraídos previamente del interior de un vehículo.",
+    "Según ha informado Última Hora, el hallazgo se produjo cuando una amiga de la propietaria legítima de las prendas reconoció los vestidos expuestos en el rastro. Para evitar que otra persona los comprara, la mujer abonó 20 euros en concepto de reserva, lo que le permitió disponer de margen para avisar a su amiga y alertar a los cuerpos policiales."
+   ]
+  },
+  "ca": {
+   "title": "La Policia investiga la venda en un encants de Palma de tres vestits robats",
+   "summary": "La Policia Local de Palma investiga dos venedors després de trobar al mercadet de Son Fusteret tres peces sostretes d'un cotxe. Una dona va reconèixer els vestits de la seva amiga i va donar una paga i senyal per retenir-los mentre avisava els agents.",
+   "body": [
+    "La Policia Local de Palma ha obert una investigació a dos venedors ambulants al mercadet de Son Fusteret després que s'hagin localitzat a la venda tres vestits que havien estat sostrets prèviament de l'interior d'un vehicle.",
+    "Segons ha informat Última Hora, la troballa es va produir quan una amiga de la propietària legítima de la roba va reconèixer els vestits exposats als encants. Per evitar que una altra persona els compràs, la dona va pagar una reserva de 20 euros, cosa que li va permetre disposar de marge per avisar la seva amiga i alertar els cossos policials."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Policía Local de Palma investiga a dos vendedores de Son Fusteret por tres vestidos robados del interior de un coche.",
+    "ca": "La Policia Local de Palma investiga dos venedors de Son Fusteret per tres vestits robats de l'interior d'un cotxe.",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Una amiga de la propietaria reservó las prendas por 20 euros para ganar tiempo y avisar a los agentes.",
+    "ca": "Una amiga de la propietària va reservar la roba per 20 euros per guanyar temps i avisar els agents.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:34:23.764Z",
+  "slug": "la-policia-investiga-la-venta-en-un-rastro-de-palma-de-tres-vestidos-0a1f0",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4886811.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768533/mujer-reconoce-vestidos-robados-amiga-mercadillo-palma-reserva-para-poder-avisar-policia.html"
+  }
+ },
+ {
+  "id": "st7dedddce37",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T08:00:00.000Z",
+  "articles": [
+   {
+    "id": "baf94929e7d8",
+    "url": "https://www.diariodemallorca.es/mallorca-delicia/2026/12/12/vorera-huerto-mar-mesa-sabor-137102897.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Vorera, del huerto y del mar a la mesa con todo el sabor de Mallorca",
+    "published": "2026-12-12T08:00:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T08:00:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:39:42.905Z",
+  "hidden": true
+ },
+ {
+  "id": "st6b3343ede2",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T07:58:00.000Z",
+  "articles": [
+   {
+    "id": "94d182116a80",
+    "url": "https://www.elmundo.es/baleares/2026/12/12/6b1d174fe9cf4a90118b459f.html",
+    "sourceId": "elmundobaleares",
+    "lang": "es",
+    "title": "Detienen a una mujer en Palma por dejar sola a su hija de seis años varias horas para tomarse una cerveza",
+    "published": "2026-12-12T09:45:24.000Z"
+   },
+   {
+    "id": "48c7be32497e",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/12/2768569/abandona-hija-seis-anos-durante-varias-horas-para-tomarse-cerveza-acaba-detenida.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Abandona a su hija de seis años durante varias horas para tomarse una cerveza y acaba detenida",
+    "published": "2026-12-12T09:36:41.000Z"
+   },
+   {
+    "id": "19ec0d73ff06",
+    "url": "https://www.europapress.es/illes-balears/noticia-detienen-mujer-palma-dejar-sola-hija-seis-anos-varias-horas-tomarse-cerveza-20261212102946.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detienen a una mujer en Palma por dejar sola a su hija de seis años varias horas para tomarse una cerveza",
+    "published": "2026-12-12T09:29:46.000Z"
+   },
+   {
+    "id": "f013447ea81e",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/12/detenida-mujer-palma-hija-seis-137415282.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Detenida una mujer en Palma por dejar a su hija de seis años sola en casa de madrugada para ir \"a tomar una cerveza\"",
+    "published": "2026-12-12T08:37:33.000Z"
+   },
+   {
+    "id": "e492764f0146",
+    "url": "https://www.mallorcadiario.com/detenida-en-palma-por-dejar-sola-en-casa-a-su-hija-de-seis-anos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Detenida en Palma por dejar sola en casa a su hija de seis años",
+    "published": "2026-12-12T08:00:43.000Z"
+   },
+   {
+    "id": "96a0c2763a11",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768525/deja-hija-seis-anos-sola-casa-madrugada-dice-policia-bajo-tirar-basura-beberse-cerveza.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Detenida en es Fortí por dejar sola de madrugada a su hija de seis años para «tirar la basura y beber una cerveza»",
+    "published": "2026-12-12T07:58:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:45:24.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-12T11:30:01.318Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Detenida en Palma por dejar sola a su hija de seis años para beber una cerveza",
+   "summary": "La Policía Nacional ha detenido a una mujer en el barrio de es Fortí por un presunto delito de abandono de menor.",
+   "body": [
+    "Los hechos ocurrieron en la madrugada del jueves 10 de diciembre, cuando la madre dejó sola a su hija de seis años durante varias horas. Según Última Hora, la mujer, de unos 40 años y originaria de Europa del Este, salió de la vivienda para «tirar la basura y beber una cerveza». Diario de Mallorca y Europa Press Baleares recogen que el motivo principal era ir a tomar una cerveza.",
+    "La menor se despertó y comenzó a llorar asustada. Su llanto alertó a una vecina, quien llamó al 091 para informar a los agentes, según detalla El Mundo Baleares. Una patrulla se desplazó hasta la vivienda en es Fortí tras recibir la llamada.",
+    "La sospechosa ha sido detenida por un presunto delito de abandono de menor. Las fuentes coinciden en que la niña permaneció sola durante varias horas hasta la llegada de la policía."
+   ]
+  },
+  "ca": {
+   "title": "Detinguda a Palma per deixar sola la seva filla de sis anys per beure una cervesa",
+   "summary": "La Policia Nacional ha detingut una dona al barri de s'Fortí per un presumpte delicte d'abandonament de menor.",
+   "body": [
+    "Els fets van tenir lloc a la matinada del dijous 10 de desembre, quan la mare va deixar sola la seva filla de sis anys durant diverses hores. Segons Última Hora, la dona, d'uns 40 anys i originària d'Europa de l'Est, va sortir de l'habitatge per «tirar la brossa i beure una cervesa». El Diari de Mallorca i Europa Press Baleares recullen que el motiu principal era anar a prendre una cervesa.",
+    "La menor es va despertar i va començar a plorar espantada. El seu plor va alertar una veïna, qui va trucar al 091 per informar els agents, segons detalla El Mundo Baleares. Una patrulla es va desplaçar fins a l'habitatge de s'Fortí després de rebre la trucada.",
+    "La sospitosa ha estat detinguda per un presumpte delicte d'abandonament de menor. Les fonts coincideixen que la nena va romandre sola durant diverses hores fins a l'arribada de la policia."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La detenida es una mujer de unos 40 años, originaria de Europa del Este.",
+    "ca": "La detinguda és una dona d'uns 40 anys, originària d'Europa de l'Est.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La menor tenía seis años y fue dejada sola durante varias horas en la madrugada del 10 de diciembre.",
+    "ca": "La menor tenia sis anys i va ser deixada sola durant diverses hores a la matinada del 10 de desembre.",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario",
+     "diariodemallorca",
+     "europapress",
+     "elmundobaleares",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Una vecina alertó a la Policía Nacional al oír los llantos de la niña.",
+    "ca": "Una veïna va alertar la Policia Nacional en sentir els plors de la nena.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca",
+     "elmundobaleares"
+    ]
+   },
+   {
+    "es": "La mujer fue detenida por un presunto delito de abandono de menor.",
+    "ca": "La dona va ser detinguda per un presumpte delicte d'abandonament de menor.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:30:01.318Z",
+  "slug": "detenida-en-palma-por-dejar-sola-a-su-hija-de-seis-anos-para-beber-3ede2",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9e03af74-141d-41cd-8dea-d06aaf91b219_16-9-aspect-ratio_default_0_x540y268.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/12/detenida-mujer-palma-hija-seis-137415282.html"
+  }
+ },
+ {
+  "id": "stbb74db0fb1",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T07:43:31.000Z",
+  "articles": [
+   {
+    "id": "f513b9ce0a9a",
+    "url": "https://www.noudiari.es/local-ibiza/20-anos-de-picudo-rojo-en-ibiza-miles-de-palmeras-arrasadas-y-278-000-escarabajos-atrapados/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "20 años de picudo rojo en Ibiza: miles de palmeras arrasadas y 278.000 escarabajos atrapados",
+    "published": "2026-12-12T07:43:31.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T07:43:31.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-12T11:39:45.041Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Ibiza conmemora 20 años de la llegada del picudo rojo con 278.000 ejemplares capturados",
+   "summary": "El escarabajo Rhynchophorus ferrugineus llegó a la isla en 2007 y ha provocado la pérdida de miles de palmeras.",
+   "body": [
+    "El entorno del aeropuerto de Sant Josep fue el lugar donde se detectaron los primeros siete ejemplares de picudo rojo en noviembre de 2007. Este insecto, originario del sudeste asiático, había llegado a España en 1995 y se alimenta del interior de las palmeras, afectando especialmente a la variedad canaria.",
+    "Según Noudiari, en estos veinte años la plaga ha arrasado miles de palmeras en la isla. Como medida de control, se han atrapado un total de 278.000 escarabajos desde la aparición de la plaga."
+   ]
+  },
+  "ca": {
+   "title": "Eivissa commemora 20 anys de l'arribada del picut vermell amb 278.000 exemplars capturats",
+   "summary": "L'escarabat Rhynchophorus ferrugineus va arribar a l'illa el 2007 i ha provocat la pèrdua de milers de palmeres.",
+   "body": [
+    "L'entorn de l'aeroport de Sant Josep va ser el lloc on es van detectar els primers set exemplars de picut vermell el novembre de 2007. Aquest insecte, originari del sud-est asiàtic, havia arribat a Espanya el 1995 i s'alimenta de l'interior de les palmeres, afectant especialment la varietat canària.",
+    "Segons Noudiari, en aquests vint anys la plaga ha arrasat milers de palmeres a l'illa. Com a mesura de control, s'han atrapat un total de 278.000 escarabats des de l'aparició de la plaga."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los primeros 7 ejemplares se detectaron en noviembre de 2007 en el entorno del aeropuerto de Sant Josep.",
+    "ca": "Els primers 7 exemplars es van detectar el novembre de 2007 a l'entorn de l'aeroport de Sant Josep.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Se han atrapado 278.000 escarabajos en 20 años.",
+    "ca": "S'han atrapat 278.000 escarabats en 20 anys.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La plaga ha arrasado miles de palmeras.",
+    "ca": "La plaga ha arrasat milers de palmeres.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:39:45.041Z",
+  "slug": "ibiza-conmemora-20-anos-de-la-llegada-del-picudo-rojo-con-278-000-b0fb1",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2022/05/Picudo-1024x768.jpg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/local-ibiza/20-anos-de-picudo-rojo-en-ibiza-miles-de-palmeras-arrasadas-y-278-000-escarabajos-atrapados/"
+  }
+ },
+ {
+  "id": "stc5e3918e08",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T07:35:00.000Z",
+  "articles": [
+   {
+    "id": "cb136b2402cf",
+    "url": "https://www.periodicodeibiza.es/noticias/nacional/2026/12/12/2768527/profugo-puigdemont-embarca-rumbo-espana-tras-nueve-anos-huido.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El prófugo Puigdemont aterriza en España tras nueve años huido",
+    "published": "2026-12-12T07:35:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T07:35:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:40:23.542Z",
+  "hidden": true
+ },
+ {
+  "id": "st5da9edfb37",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T07:30:00.000Z",
+  "articles": [
+   {
+    "id": "5cd4f5dc5df3",
+    "url": "https://www.noudiari.es/local-ibiza/entre-todos-mil-palmeras-el-sueno-del-fundador-de-pacha-para-embellecer-ibiza-que-nunca-llego-a-florecer/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "‘Entre todos, mil palmeras’: el sueño del fundador de Pachá para embellecer Ibiza que nunca llegó a florecer",
+    "published": "2026-12-12T07:30:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T07:30:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:41:04.067Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El proyecto del fundador de Pachá para plantar mil palmeras en Ibiza",
+   "summary": "Una iniciativa impulsada en su momento por el fundador de Pachá buscaba embellecer la isla de Ibiza mediante la plantación comunitaria de un millar de ejemplares. Diversas placas recordaban a las entidades y ciudadanos que colaboraron en la avenida de la Paz.",
+   "body": [
+    "Durante un tiempo, la avenida de la Paz de Ibiza, frente a las dependencias de la comisaría de la Policía Nacional, albergó pequeñas placas identificativas situadas junto a varias palmeras, según informa Noudiari.",
+    "Estas inscripciones recogían los nombres de particulares y empresas que participaron en una campaña privada promovida por el fundador de la discoteca Pachá para plantar mil palmeras, un proyecto concebido para mejorar el paisaje insular pero que no llegó a completarse."
+   ]
+  },
+  "ca": {
+   "title": "El projecte del fundador de Pachá per plantar mil palmeres a Eivissa",
+   "summary": "Una iniciativa impulsada al seu moment pel fundador de Pachá pretenia embellir l'illa d'Eivissa amb la plantació comunitària d'un miler d'exemplars. Diverses plaques recordaven les entitats i ciutadans que hi van col·laborar a l'avinguda de la Pau.",
+   "body": [
+    "Durant un temps, l'avinguda de la Pau d'Eivissa, davant les dependències de la comissaria de la Policia Nacional, va acollir petites plaques identificatives situades al costat de diverses palmeres, segons informa Noudiari.",
+    "Aquestes inscripcions recollien els noms de particulars i empreses que van participar en una campanya privada promoguda pel fundador de la discoteca Pachá per plantar mil palmeres, un projecte concebut per millorar el paisatge insular però que no es va arribar a completar."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La iniciativa 'Entre todos, mil palmeras' fue impulsada por el fundador de Pachá para embellecer la isla.",
+    "ca": "La iniciativa 'Entre todos, mil palmeras' va ser impulsada pel fundador de Pachá per embellir l'illa.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "En la avenida de la Paz se instalaron placas con nombres de empresas y particulares que aportaron ejemplares.",
+    "ca": "A l'avinguda de la Pau es van instal·lar plaques amb noms d'empreses i particulars que van aportar exemplars.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:41:04.067Z",
+  "slug": "el-proyecto-del-fundador-de-pacha-para-plantar-mil-palmeras-en-ibiza-dfb37",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/12/IMG-7285-1024x768.jpeg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/local-ibiza/entre-todos-mil-palmeras-el-sueno-del-fundador-de-pacha-para-embellecer-ibiza-que-nunca-llego-a-florecer/"
+  }
+ },
+ {
+  "id": "stafb27cc63d",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T06:30:50.000Z",
+  "articles": [
+   {
+    "id": "b5b114d205f8",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/12/12/penasco-zapato-municipal-137409290.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un peñasco en el zapato municipal",
+    "published": "2026-12-12T06:30:50.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T06:30:50.000Z"
+ },
+ {
+  "id": "st1cccbb4268",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:55:00.000Z",
+  "articles": [
+   {
+    "id": "2a2fea003e94",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/12/12/santa-eugenia-celebra-fira-artesana-137388268.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Santa Eugènia celebra la seva Fira Artesana amb protagonisme del talent local",
+    "published": "2026-12-12T05:55:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:55:00.000Z"
+ },
+ {
+  "id": "st12ad6b1a4b",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:01:44.000Z",
+  "articles": [
+   {
+    "id": "46019e9d92fe",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/12/condenado-estafar-hombre-compra-casa-137397980.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Condenado por estafar a un hombre con la compra de su casa en Llucmajor",
+    "published": "2026-12-12T05:01:44.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:01:44.000Z"
+ },
+ {
+  "id": "std0832fd718",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:01:42.000Z",
+  "articles": [
+   {
+    "id": "7345121b8e1f",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/12/segunda-residencia-universitaria-uib-sigue-137410676.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La segunda residencia universitaria de la UIB sigue sin ubicación mientras la lista de espera de estudiantes crece un 71%",
+    "published": "2026-12-12T05:01:42.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:01:42.000Z"
+ },
+ {
+  "id": "st9456637231",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:56.000Z",
+  "articles": [
+   {
+    "id": "59b9618f5d28",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/llama-atencion-nuevo-capitulo-folletin-137409373.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Llama la atención: Nuevo capítulo en el folletín sobre el proyecto de demolición y construcción del Mercat Nou de Ibiza, que tiene soliviantado a parte del vecindario de la zona",
+    "published": "2026-12-12T05:00:56.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:56.000Z"
+ },
+ {
+  "id": "st42c1d71805",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:48.000Z",
+  "articles": [
+   {
+    "id": "e89d7e64c4c3",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/12/informe-fenix-sis-mesos-despres-137289738.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Informe Fènix, sis mesos després: la bomba demogràfica continua activada",
+    "published": "2026-12-12T05:00:48.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:48.000Z"
+ },
+ {
+  "id": "st43c297c506",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:47.000Z",
+  "articles": [
+   {
+    "id": "39abddcee39e",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/ses-salines-consell-preve-regular-137404265.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Ses Salines: el Consell no prevé regular el tráfico antes de 2028 y el Govern dice que ha invertido 2 millones de euros",
+    "published": "2026-12-12T05:00:47.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:47.000Z"
+ },
+ {
+  "id": "stcde8655a21",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:36.000Z",
+  "articles": [
+   {
+    "id": "f0d56432e9b2",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/desahucio-menores-ibiza-137401819.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "«Nos han destrozado la vida»: una familia con tres hijas menores pierde su hogar tras 22 años en Ibiza",
+    "published": "2026-12-12T05:00:36.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:36.000Z"
+ },
+ {
+  "id": "st0241d42191",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:34.000Z",
+  "articles": [
+   {
+    "id": "22cee29edbdc",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/12/12/soller-celebra-limitacion-vehiculos-isla-137399573.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Sóller celebra la limitación de vehículos en la isla y confía que reduzca los atascos en la carretera",
+    "published": "2026-12-12T05:00:34.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:34.000Z"
+ },
+ {
+  "id": "st41ceb1e971",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:29.000Z",
+  "articles": [
+   {
+    "id": "75578bfe617a",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/hay-limite-vigente-cruceros-ibiza-137387937.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "No hay ningún límite vigente para los cruceros en Ibiza: lo confirma la Autoridad Portuaria",
+    "published": "2026-12-12T05:00:29.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:29.000Z"
+ },
+ {
+  "id": "st7c90ca2258",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:28.000Z",
+  "articles": [
+   {
+    "id": "16f2a79d1389",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/ibiza-conservatorio-calefaccion-musica-danza-137388675.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Radiadores, ropa térmica y duchas sin agua caliente en el Conservatorio de Ibiza: \"Es una auténtica nevera\"",
+    "published": "2026-12-12T05:00:28.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:28.000Z"
+ },
+ {
+  "id": "stfeb1fcc215",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T05:00:26.000Z",
+  "articles": [
+   {
+    "id": "11a3d0db71c1",
+    "url": "https://www.diariodeibiza.es/opinion/2026/12/12/marta-torres-molina-platja-bossa-paseo-terror-ibiza-137385391.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Platja d’en Bossa: el paseo del terror",
+    "published": "2026-12-12T05:00:26.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T05:00:26.000Z"
+ },
+ {
+  "id": "ste61ea22466",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T04:59:14.000Z",
+  "articles": [
+   {
+    "id": "792cff0922f4",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/12/condenan-autoescuela-palma-accidente-alumno-137401991.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Condenan a una autoescuela de Palma por el accidente de un alumno que perdió un testículo",
+    "published": "2026-12-12T04:59:14.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T04:59:14.000Z"
+ },
+ {
+  "id": "st7b71154abf",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "e0f7ba8a5f33",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/12/2768513/decision-personal-nuevo-tiempo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Una decisión personal y un nuevo tiempo",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "stf4879276a0",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "5c6940dac658",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768477/hombre-cabeza-abajo-coche.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El hombre cabeza abajo en su coche",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "st086767985b",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "b9ef58af7939",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/12/2768435/hermanos-florit-aceleran-expansion-empresarial-dos-grandes-compras-menos-mes.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los hermanos Florit aceleran su expansión empresarial con dos grandes compras en menos de un mes",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "sta6c593ca90",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "ba250bdc2dbf",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/12/2768353/plan-choque-capdepera-millones-para-asfaltar-vias.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Plan de choque en Capdepera: 1,5 millones para asfaltar 14 vías",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "st04240cd2d2",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "06d114d7b94c",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2768337/fugitivo-italiano-detenido-palma-regentaba-tienda-ropa-llevaba-cuatro-anos-isla-1.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El fugitivo italiano detenido en Palma regentaba una tienda de ropa y llevaba cuatro años en la Isla",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "st4e7fef7094",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "983625a55110",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/12/2767949/detenida-mujer-palma-por-golpear-marido-amante-tras-pillarlos-juntos-hotel.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Detenida una mujer en Palma por golpear a su marido y a la amante tras pillarlos juntos en un hotel",
+    "published": "2026-12-12T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
+ },
+ {
+  "id": "st22a9862081",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "56421c03743e",
+    "url": "https://www.menorca.info/opinion/editorial/2026/12/12/2768459/incomprensible-retraso-ampliacion-del-suelo-industrial-ciutadella.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Incomprensible retraso en la ampliación del suelo industrial de Ciutadella",
+    "published": "2026-12-12T02:59:01.000Z"
+   },
+   {
+    "id": "c03fe9f395ea",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768241/enesimo-retraso-para-ampliacion-del-poligono-ciutadella-exaspera-empresas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El enésimo retraso para afrontar la ampliación del polígono de Ciutadella exaspera a las empresas",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st7996213f82",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "441ebe024518",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/12/2768443/gemma-triay-intervenida-proxima-semana-tras-romperse-tendon-aquiles.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Gemma Triay, intervenida la próxima semana tras romperse el tendón de Aquiles",
+    "published": "2026-12-12T02:59:01.000Z"
+   },
+   {
+    "id": "745e865bdcab",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/12/2768437/doctor-prieto-sobre-lesion-gemma-triay-debe-ser-optimista-pero-toca-mucha-prudencia.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Doctor Prieto, sobre la lesión de Gemma Triay: «Debe ser optimista pero toca mucha prudencia»",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "stc052972faa",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "4df44e0542c1",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/12/2768423/centre-creacio-casa-artistes-far-cultural-menorca-convoca-tres-residencias-artisticas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Centre de Creació Casa d’Artistes de Far Cultural de Menorca convoca tres residencias artísticas",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st803738bfcf",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "c7e7e4dc314c",
+    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/12/2768417/pueri-cantores-cantan-hoy-ante-leon-xiv-roma.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Los Pueri Cantores cantan hoy ante León XIV en Roma",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st61d67eca17",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "c688f8c3f37a",
+    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/12/2768413/cuando-foto-mas-clic.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cuando la foto es más que un clic: «Menorca es un paraíso para los ornitólogos»",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "stbd12d5fac9",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "2f6f75af002e",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/12/12/2768407/radiografia-delincuencia-menorca-aumenta-trafico-drogas-tentativas-homicidio.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Radiografía de la delincuencia en Menorca: aumenta el tráfico de drogas y las tentativas de homicidio",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st8513862624",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "53a9ecef92de",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768389/moratoria-piscinas-mao-apunta-prorroga.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Primer año de moratoria de piscinas en Maó y sin noticias de la nueva ordenanza: habrá que prorrogarla",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "stfdbcd00f8e",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "a77a67cd60b4",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768377/ultimatum-mao-veolia-vence-dos-semanas-desnitrificadora-aun-funcionar.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El ultimátum de Maó a Veolia vence en dos semanas con la desnitrificadora aún sin funcionar",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "std0f5a8ac22",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "44ca6ce9dce4",
+    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/12/2768345/toda-actividad-social-deportiva-del-club-nautic-ciutadella-revista.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Toda la actividad social y deportiva del Club Nàutic Ciutadella, en una revista",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "stda8fc900c5",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "d0f06568421a",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768319/alaior-destaca-inversion-millon-para-ampliar-parking-teulera-avanzan-obras.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Alaior destaca la inversión de un millón para ampliar el parking de Sa Teulera: avanzan las obras",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "stc505e97086",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "cee46397d284",
+    "url": "https://www.menorca.info/actualidad/sociedad/2026/12/12/2768317/carme-riera-vicedirectora-rae-emilia-pardo-bazan-estara-aplaudiendo-desde-cielo.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Carme Riera, vicedirectora de la RAE: «Emilia Pardo Bazán estará aplaudiendo desde el cielo»",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st8591f91ceb",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "0bc6e696e064",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/12/2768289/club-natacio-mao-conquista-del-balear-eivissa.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Club Natació Maó, a la conquista del Balear de Eivissa",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "sta4218cf87f",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ca90c76d33e4",
+    "url": "https://www.menorca.info/deportes/futbol/2026/12/12/2768277/tercera-recupera-derbi.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Tercera recupera el derbi",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st51f1301ce3",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ec18a8bbe1e0",
+    "url": "https://www.menorca.info/menorca/local/2026/12/12/2768267/crisis-del-turno-noche-ciutadella-trabaja-cambio-organizacion-policia-local.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Crisis del turno de noche: Ciutadella trabaja en un cambio de organización de la Policía Local",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st0397fb2457",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ec397dda78ea",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/12/2768261/sanidad-privada-asumio-2024-casi-mitad-urgencias-balears.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La sanidad privada asumió en 2024 casi la mitad de las consultas en Baleares",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
+  "id": "st74d11b986f",
+  "createdAt": "2026-12-12T11:29:21.988Z",
+  "firstPublished": "2026-12-12T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "9b3d538da439",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/12/2768253/ventana-pasado-cristiano-ciutadella.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Los mosaicos del Carrer del Socors que hablan del pasado cristiano de Menorca",
+    "published": "2026-12-12T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z"
+ },
+ {
   "id": "st961bc9d3d6",
   "createdAt": "2026-12-11T21:21:57.799Z",
   "firstPublished": "2026-12-11T21:07:18.000Z",
@@ -28,10 +1529,76 @@
     "lang": "es",
     "title": "Mireia Parau, la mejor deportista de Santa Eulària",
     "published": "2026-12-11T21:07:00.000Z"
+   },
+   {
+    "id": "844f0ff542ed",
+    "url": "https://www.noudiari.es/deportes-ibiza/mireia-parau-mejor-deportista-de-santa-eularia/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Mireia Parau, mejor deportista de Santa Eulària",
+    "published": "2026-12-12T08:04:20.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-11T21:07:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T08:04:20.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:35:11.996Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Mireia Parau es distinguida como la mejor deportista de Santa Eulària en los Premios Feim Esport",
+   "summary": "El municipio de Santa Eulària celebró este viernes una nueva edición de la gala deportiva en el Palau de Congressos d'Eivissa. La deportista Mireia Parau fue la principal galardonada del evento.",
+   "body": [
+    "El deporte de Santa Eulària se dio cita este viernes en el Palau de Congressos d’Eivissa con motivo de una nueva edición de los Premios Feim Esport. Durante el acto, el Ayuntamiento premió la dedicación, los resultados y el esfuerzo de quienes forman parte y promueven la actividad deportiva en el municipio.",
+    "En esta convocatoria, Mireia Parau fue reconocida como la mejor deportista de Santa Eulària, situándose como la figura más destacada de la ceremonia institucional."
+   ]
+  },
+  "ca": {
+   "title": "Mireia Parau és distingida com la millor esportista de Santa Eulària als Premis Feim Esport",
+   "summary": "El municipi de Santa Eulària va celebrar aquest divendres una nova edició de la gala esportiva al Palau de Congressos d'Eivissa. L'esportista Mireia Parau va ser la principal guardonada de l'esdeveniment.",
+   "body": [
+    "L'esport de Santa Eulària es va reunir aquest divendres al Palau de Congressos d’Eivissa amb motiu d'una nova edició dels Premis Feim Esport. Durant l'acte, l'Ajuntament va reconèixer la dedicació, els resultats i l'esforç de les persones que formen part i fomenten l'activitat esportiva al municipi.",
+    "En aquesta trobada, Mireia Parau va ser guardonada com la millor esportista de Santa Eulària, i es va situar com la protagonista principal de la cerimònia institucional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Mireia Parau fue distinguida como la mejor deportista de Santa Eulària.",
+    "ca": "Mireia Parau va ser distingida com la millor esportista de Santa Eulària.",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La gala de los Premios Feim Esport tuvo lugar en el Palau de Congressos d'Eivissa.",
+    "ca": "La gala dels Premis Feim Esport va tenir lloc al Palau de Congressos d'Eivissa.",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El evento fue organizado por el Consistorio para reconocer a quienes contribuyen al deporte local.",
+    "ca": "L'esdeveniment va ser organitzat pel Consistori per reconèixer els qui contribueixen a l'esport local.",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:35:11.996Z",
+  "slug": "mireia-parau-es-distinguida-como-la-mejor-deportista-de-santa-eularia-a85dc",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4886559.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/11/2768451/mireia-parau-mejor-deportista-santa-eularia.html"
+  }
  },
  {
   "id": "st73dc21b87e",
@@ -164,7 +1731,10 @@
    "url": "https://static1.ara.cat/clip/f8bcdb6c-da1b-4bd7-ad46-012da8e717fd_16-9-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/treballador-queda-ferit-greu-caure-arqueta-cinc-metres-l-aranjassa_1_5940297.html"
-  }
+  },
+  "distinctFrom": [
+   "st62f31df34c"
+  ]
  },
  {
   "id": "st182e07f0b7",
@@ -395,67 +1965,85 @@
     "lang": "es",
     "title": "Valtònyc regresa a los escenarios por los treinta años del ‘Diari de Balears’",
     "published": "2026-12-11T19:49:00.000Z"
+   },
+   {
+    "id": "0e4c327b003e",
+    "url": "https://www.arabalears.cat/politica/retorn-valtonyc-mallorca-musica-jazz-rap-combatiu-inca_1_5940627.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El retorn de Valtònyc a Mallorca: jazz i rap combatiu a Inca",
+    "published": "2026-12-12T10:21:16.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-11T19:49:00.000Z",
+  "lastArticleAt": "2026-12-12T10:21:16.000Z",
   "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-11T21:28:41.761Z",
+  "writtenAt": "2026-12-12T11:32:18.789Z",
   "islands": [
    "mallorca"
   ],
   "topic": "cultura",
   "es": {
-   "title": "Valtònyc actúa en Inca para celebrar el 30 aniversario del Diari de Balears",
-   "summary": "El claustro de Sant Domingo ha acogido un concierto organizado por el medio de comunicación, Ona Mediterrània y L’Estel.",
+   "title": "Valtònyc regresa a los escenarios en Inca con su proyecto Jazztònycs",
+   "summary": "El rapero mallorquín ha actuado este viernes en el Claustre de Sant Domingo, nueve años después de su última visita a la isla.",
    "body": [
-    "El claustro de Sant Domingo, situado en Inca, ha sido el escenario este viernes del concierto con el que se ha conmemorado el trigésimo aniversario del Diari de Balears. Esta publicación, reconocida como el primer diario de Mallorca escrito en catalán, continúa su actividad a través de su edición digital, dBalears.",
-    "El evento ha sido organizado conjuntamente por el propio medio, Ona Mediterrània y L’Estel. Forma parte de la programación de actos diseñada para celebrar las tres décadas transcurridas desde la publicación del primer número, que vio la luz el 1 de mayo de 1996."
+    "Valtònyc ha vuelto a actuar en Mallorca tras nueve años de ausencia, presentando este viernes 11 de diciembre su proyecto Jazztònycs. El concierto se ha celebrado en el Claustre de Sant Domingo de Inca, según informa Ara Balears.",
+    "Según Última Hora, el evento forma parte de la programación para conmemorar el 30 aniversario del Diari de Balears, el primer diario de Mallorca escrito en catalán, cuyo primer número se publicó el 1 de mayo de 1996. La organización del acto ha corrido a cargo del propio medio, junto a Ona Mediterrània y L’Estel.",
+    "Ara Balears sitúa la actuación en el marco del Festival Reacciona, destacando la fusión de jazz y rap combativo que caracteriza a la formación. El regreso del artista a la isla marca un hito tras su última aparición pública en el archipiélago."
    ]
   },
   "ca": {
-   "title": "Valtònyc actua a Inca per celebrar el 30è aniversari del Diari de Balears",
-   "summary": "El claustre de Sant Domingo ha acollit un concert organitzat pel mitjà de comunicació, Ona Mediterrània i L’Estel.",
+   "title": "Valtònyc torna als escenaris a Inca amb el seu projecte Jazztònycs",
+   "summary": "El raper mallorquí ha actuat aquest divendres al Claustre de Sant Domingo, nou anys després de la seva darrera visita a l'illa.",
    "body": [
-    "El claustre de Sant Domingo, situat a Inca, ha estat l'escenari aquest divendres del concert amb què s'ha commemorat el trigèsim aniversari del Diari de Balears. Aquesta publicació, reconeguda com el primer diari de Mallorca escrit en català, continua la seva activitat a través de la seva edició digital, dBalears.",
-    "L'esdeveniment ha estat organitzat conjuntament pel propi mitjà, Ona Mediterrània i L’Estel. Forma part de la programació d'actes dissenyada per celebrar les tres dècades transcorregudes des de la publicació del primer número, que va veure la llum el 1 de maig de 1996."
+    "Valtònyc ha tornat a actuar a Mallorca després de nou anys d'absència, presentant aquest divendres 11 de desembre el seu projecte Jazztònycs. El concert s'ha celebrat al Claustre de Sant Domingo d'Inca, segons informa Ara Balears.",
+    "Segons Última Hora, l'esdeveniment forma part de la programació per commemorar el 30 aniversari del Diari de Balears, el primer diari de Mallorca escrit en català, el primer número del qual es va publicar el 1 de maig de 1996. L'organització de l'acte ha estat a càrrec del propi mitjà, juntament amb Ona Mediterrània i L’Estel.",
+    "Ara Balears situa l'actuació en el marc del Festival Reacciona, destacant la fusió de jazz i rap combatiu que caracteritza la formació. El retorn de l'artista a la illa marca un fita després de la seva darrera aparició pública a l'arxipèlag."
    ]
   },
   "facts": [
    {
-    "es": "El concierto tuvo lugar el viernes en el claustro de Sant Domingo, en Inca.",
-    "ca": "El concert va tenir lloc el divendres al claustre de Sant Domingo, a Inca.",
+    "es": "Valtònyc actuó el 11 de diciembre de 2026 en el Claustre de Sant Domingo de Inca.",
+    "ca": "Valtònyc va actuar el 11 de desembre de 2026 al Claustre de Sant Domingo d'Inca.",
+    "sources": [
+     "ultimahora",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Es su primer concierto en Mallorca en nueve años.",
+    "ca": "És el seu primer concert a Mallorca en nou anys.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El concierto forma parte de la celebración del 30 aniversario del Diari de Balears.",
+    "ca": "El concert forma part de la celebració del 30 aniversari del Diari de Balears.",
     "sources": [
      "ultimahora"
     ]
    },
    {
-    "es": "El acto conmemora el 30 aniversario del Diari de Balears, primer diario de Mallorca en catalán.",
-    "ca": "L'acte commemora el 30è aniversari del Diari de Balears, primer diari de Mallorca en català.",
+    "es": "El evento está organizado por Diari de Balears, Ona Mediterrània y L’Estel.",
+    "ca": "L'esdeveniment està organitzat per Diari de Balears, Ona Mediterrània i L’Estel.",
     "sources": [
      "ultimahora"
     ]
    },
    {
-    "es": "El primer número se publicó el 1 de mayo de 1996.",
-    "ca": "El primer número es va publicar el 1 de maig de 1996.",
+    "es": "La actuación se enmarca dentro del Festival Reacciona.",
+    "ca": "L'actuació s'emmarca dins del Festival Reacciona.",
     "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Los organizadores son el Diari de Balears, Ona Mediterrània y L’Estel.",
-    "ca": "Els organitzadors són el Diari de Balears, Ona Mediterrània i L’Estel.",
-    "sources": [
-     "ultimahora"
+     "arabalears"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-11T21:28:41.761Z",
+  "updatedAt": "2026-12-12T11:32:18.789Z",
   "slug": "valtonyc-actua-en-inca-para-celebrar-el-30-aniversario-del-diari-de-755b3",
-  "status": "single",
+  "status": "verified",
   "image": {
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4886455.webp",
    "sourceId": "ultimahora",
@@ -685,7 +2273,9 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/e3471bcb-1dfa-4084-b030-ddc41c24ca12_16-9-aspect-ratio_default_0_x540y202.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/cronica-uib/2026/12/11/facultat-turisme-premia-els-millors-137408826.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "stb5509c09d6"
  },
  {
   "id": "stf425d02406",
@@ -976,7 +2566,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/122ead24-3ebf-400b-987a-2771d9043906_16-9-aspect-ratio_default_0_x1000y444.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/11/colectivo-migrante-ibiza-elecciones-municipales-137408085.html"
-  }
+  },
+  "distinctFrom": [
+   "st58ecdf0cb4"
+  ]
  },
  {
   "id": "st814c9ac74e",
@@ -1041,7 +2634,10 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4886341.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/11/2768397/horario-donde-ver-mallorca-burgos.html"
-  }
+  },
+  "distinctFrom": [
+   "st5d0055e5bd"
+  ]
  },
  {
   "id": "stc51e2a3ab5",
@@ -1072,10 +2668,18 @@
     "lang": "es",
     "title": "La policía blinda Son Banya para evitar que los narcotraficantes construyan casetas ilegales",
     "published": "2026-12-11T18:20:00.000Z"
+   },
+   {
+    "id": "ce1596d6fd15",
+    "url": "https://www.ultimahora.es/opinion/editorial/2026/12/12/2768517/ano-acaba-poblado-son-banya-como-comenzo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El año acaba en el poblado de Son Banya como comenzó",
+    "published": "2026-12-12T03:48:01.000Z"
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-11T18:20:00.000Z"
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
  },
  {
   "id": "st60e7fe709f",
@@ -1193,10 +2797,94 @@
     "lang": "es",
     "title": "El Ayuntamiento de Ibiza declara nula la licencia para reformar y ampliar el Hotel Corso por superar la ocupación permitida",
     "published": "2026-12-11T18:08:00.000Z"
+   },
+   {
+    "id": "f0e73fc28a2a",
+    "url": "https://www.arabalears.cat/societat/declaren-nul-litat-llicencia-l-ampliacio-d-hotel-eivissa_1_5940595.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Declaren la nul·litat de la llicència per a l’ampliació d’un hotel a Eivissa",
+    "published": "2026-12-12T09:35:32.000Z"
+   },
+   {
+    "id": "85cdfab606d9",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/12/doble-reves-traslado-lio-ibiza-137415874.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Doble revés al traslado de Lío en Ibiza: el Ayuntamiento anula la licencia de obras del Corso y el Consell da de baja la sala de fiestas",
+    "published": "2026-12-12T09:30:42.000Z"
+   },
+   {
+    "id": "a4e09bf56a54",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-ayuntamiento-de-ibiza-declara-nula-la-licencia-para-reformar-y-ampliar-el-hotel-corso/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Ayuntamiento de Ibiza declara nula la licencia para reformar y ampliar el Hotel Corso",
+    "published": "2026-12-12T09:10:58.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-11T18:08:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:35:32.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:30:46.213Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El Ayuntamiento de Ibiza anula la licencia de reforma y ampliación del Hotel Corso",
+   "summary": "El consistorio ha declarado la nulidad de pleno derecho del permiso otorgado a Turismo Balear SA al constatar que el proyecto sobrepasaba los límites de ocupación. Por su parte, el Consell Insular ha dado de baja la sala de fiestas del establecimiento.",
+   "body": [
+    "El Ayuntamiento de Ibiza ha resuelto declarar la nulidad de pleno derecho de la licencia urbanística concedida a la empresa Turismo Balear SA para la reforma y ampliación del Hotel Corso, ubicado en s'Illa Plana. La resolución municipal, adoptada tras estimar un recurso de reposición, deja sin efecto la autorización previa al acreditarse que las obras proyectadas excedían los límites máximos de ocupación fijados por la normativa. Según publica Ara Balears, los informes técnicos constataron la vulneración del artículo 7.5 de la Ley 2/2020.",
+    "Paralelamente, según informa Diario de Ibiza, el Consell de Ibiza ha cancelado la inscripción de la sala de fiestas vinculada al proyecto de traslado de Lío en el Registro Insular de Empresas, Actividades y Establecimientos Turísticos, al comprobarse que no dispone de la habilitación municipal preceptiva para operar."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament d'Eivissa anul·la la llicència de reforma i ampliació de l'Hotel Corso",
+   "summary": "El consistori ha declarat la nul·litat de ple dret del permís concedit a Turismo Balear SA en comprovar que el projecte superava els límits d'ocupació. D'altra banda, el Consell Insular ha donat de baixa la sala de festes de l'establiment.",
+   "body": [
+    "L'Ajuntament d'Eivissa ha resolt declarar la nul·litat de ple dret de la llicència urbanística atorgada a l'empresa Turismo Balear SA per a la reforma i ampliació de l'Hotel Corso, situat a s'Illa Plana. La decisió municipal, presa després d'estimar un recurs de reposició, deixa sense efecte l'autorització en acreditar-se que les obres projectades sobrepassaven els límits màxims d'ocupació establerts per la normativa urbanística. Segons recull l'Ara Balears, els informes tècnics van confirmar la vulneració de l'article 7.5 de la Llei 2/2020.",
+    "De manera paral·lela, segons informa Diario de Ibiza, el Consell d'Eivissa ha cancel·lat la inscripció de la sala de festes vinculada al trasllat de Lío al Registre Insular d'Empreses, Activitats i Establiments Turístics, atès que no disposa de l'habilitació municipal necessària per dur a terme aquesta activitat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Ayuntamiento de Ibiza declara nula de pleno derecho la licencia urbanística de reforma y ampliación del Hotel Corso concedida a Turismo Balear SA.",
+    "ca": "L'Ajuntament d'Eivissa declara nul·la de ple dret la llicència urbanística de reforma i ampliació de l'Hotel Corso concedida a Turismo Balear SA.",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari",
+     "diariodeibiza",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La anulación se produce por superar los límites máximos de ocupación permitidos, tras estimar un recurso de reposición.",
+    "ca": "L'anul·lació es produeix per haver superat els límits màxims d'ocupació permesos, després d'estimar un recurs de reposició.",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El Consell de Ibiza cancela la inscripción de la sala de fiestas del establecimiento en el registro insular de empresas turísticas por falta de habilitación municipal.",
+    "ca": "El Consell d'Eivissa cancel·la la inscripció de la sala de festes de l'establiment al registre insular d'empreses turístiques per manca d'habilitació municipal.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:30:46.213Z",
+  "slug": "el-ayuntamiento-de-ibiza-anula-la-licencia-de-reforma-y-ampliacion-2e37c",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/537cdb51-e5ca-47ee-9db5-51877d62bc50_16-9-aspect-ratio_default_0_x500y222.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/12/doble-reves-traslado-lio-ibiza-137415874.html"
+  }
  },
  {
   "id": "stf394ff76fa",
@@ -1278,10 +2966,66 @@
     "lang": "es",
     "title": "Militares patrullarán por varios pueblos de Mallorca del 14 al 18 de diciembre",
     "published": "2026-12-11T17:56:58.000Z"
+   },
+   {
+    "id": "b4cade07b80d",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/12/despliega-ejercito-municipios-mallorca-objetivos-dvl-137416736.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "¿Por qué se despliega el Ejército por los municipios de Mallorca? Estos son sus objetivos y los pueblos en los que verás a los militares",
+    "published": "2026-12-12T10:07:08.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-11T17:56:58.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T10:07:08.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:36:42.837Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Efectivos militares patrullarán por diversos municipios de Mallorca del 14 al 18 de diciembre",
+   "summary": "Miembros del regimiento Palma 47 realizarán patrullas por varias localidades de Mallorca a mediados de diciembre.",
+   "body": [
+    "Efectivos del Ejército tienen previsto recorrer diversos términos municipales de Mallorca entre el 14 y el 18 de diciembre en labores de patrulla.",
+    "En concreto, los recorridos estarán a cargo del personal perteneciente a la primera compañía del batallón Filipinas, integrado en el regimiento de infantería Palma 47."
+   ]
+  },
+  "ca": {
+   "title": "Efectius militars patrullaran per diversos municipis de Mallorca del 14 al 18 de desembre",
+   "summary": "Membres del regiment Palma 47 duran a terme patrulles per diferents localitats de Mallorca a mitjan desembre.",
+   "body": [
+    "Efectius de l'Exèrcit tenen previst recórrer diversos termes municipals de Mallorca entre el 14 i el 18 de desembre en tasques de patrulla.",
+    "En concret, els recorreguts aniran a càrrec del personal que forma part de la primera companyia del batalló Filipines, integrat en el regiment Palma 47."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Militares de la 1ª compañía del batallón Filipinas del regimiento Palma 47 patrullarán por Mallorca",
+    "ca": "Militars de la 1a companyia del batalló Filipines del regiment Palma 47 patrullaran per Mallorca",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las patrullas se llevarán a cabo entre el 14 y el 18 de diciembre",
+    "ca": "Les patrulles es duran a terme entre el 14 i el 18 de desembre",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:36:42.837Z",
+  "slug": "efectivos-militares-patrullaran-por-diversos-municipios-de-mallorca-e3557",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9ae0cfe5-6dd7-4927-9923-945254e52a8d_16-9-aspect-ratio_default_1543402.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/11/militares-patrullaran-pueblos-mallorca-14-137406941.html"
+  }
  },
  {
   "id": "stc6b8c9dd77",
@@ -1444,10 +3188,77 @@
     "lang": "ca",
     "title": "L’Avarca de Menorca, a coronar la volta perfecta contra el Santa Cruz Cuesta Piedra",
     "published": "2026-12-11T17:40:02.000Z"
+   },
+   {
+    "id": "34ebd3f07cd8",
+    "url": "https://www.menorca.info/deportes/voleibol/2026/12/12/2768285/avarca-cerrar-inicio-inmaculado.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Avarca, a cerrar un inicio inmaculado",
+    "published": "2026-12-12T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-11T17:40:02.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T02:59:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:35:49.635Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Avarca de Menorca busca cerrar una primera vuelta invicto ante el Santa Cruz Cuesta Piedra",
+   "summary": "El equipo ciutadellenc visita la pista tinerfeña con el objetivo de finalizar invicto la primera mitad de la Superliga femenina. El encuentro se disputa este sábado a las 18:00 horas.",
+   "body": [
+    "El Avarca de Menorca se desplaza hasta Tenerife para medirse al Santa Cruz Cuesta Piedra este sábado a las 18:00 horas, en el encuentro que pondrá el cierre a la primera vuelta de la competición regular.",
+    "El conjunto de Ciutadella aspira a culminar el tramo inicial de la temporada como líder imbatido. De lograr el triunfo ante el cuadro canario, el equipo completaría por primera vez en sus 21 años de trayectoria en la Superliga femenina una vuelta entera sin perder ningún partido.",
+    "En las filas del conjunto tinerfeño militan las jugadoras mallorquinas Natalia Binimelis y Aina Nadal, según recoge IB3 Notícies."
+   ]
+  },
+  "ca": {
+   "title": "L'Avarca de Menorca cerca tancar una primera volta invicte davant el Santa Cruz Cuesta Piedra",
+   "summary": "L'equip ciutadellenc visita la pista de Tenerife amb l'objectiu d'acabar invicte la primera meitat de la Superlliga femenina. El partit es disputa aquest dissabte a les 18.00 hores.",
+   "body": [
+    "L'Avarca de Menorca s'ha desplaçat a Tenerife per enfrontar-se al Santa Cruz Cuesta Piedra aquest dissabte a les 18.00 hores, en el matx que tancarà la primera volta de la competició regular.",
+    "El conjunt de Ciutadella aspira a rubricar el tram inicial del campionat com a líder imbatut. Si aconsegueix la victòria davant el bloc canari, l'equip completaria per primera vegada en els seus 21 anys de trajectòria a la Superlliga femenina una volta sencera sense cedir cap partit.",
+    "A les files del conjunt de Tenerife hi juguen les mallorquines Natalia Binimelis i Aina Nadal, segons informa IB3 Notícies."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Avarca de Menorca visita la pista del Santa Cruz Cuesta Piedra este sábado a las 18:00 horas.",
+    "ca": "L'Avarca de Menorca visita la pista del Santa Cruz Cuesta Piedra aquest dissabte a les 18.00 hores.",
+    "sources": [
+     "ib3",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Una victoria permitiría al Avarca cerrar la primera vuelta imbatido, un hito inédito en sus 21 años en la Superliga.",
+    "ca": "Una victòria permetria a l'Avarca tancar la primera volta imbatut, una fita inèdita en els seus 21 anys a la Superlliga.",
+    "sources": [
+     "ib3",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "En el Santa Cruz Cuesta Piedra juegan las mallorquinas Natalia Binimelis y Aina Nadal.",
+    "ca": "Al Santa Cruz Cuesta Piedra hi juguen les mallorquines Natalia Binimelis i Aina Nadal.",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:35:49.635Z",
+  "slug": "el-avarca-de-menorca-busca-cerrar-una-primera-vuelta-invicto-ante-el-dc073",
+  "status": "verified",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4886217.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/voleibol/2026/12/12/2768285/avarca-cerrar-inicio-inmaculado.html"
+  }
  },
  {
   "id": "st2191217f46",
@@ -1529,10 +3340,75 @@
     "lang": "es",
     "title": "Plataforma per la Llengua presentarà un decàleg per impulsar el català a l’ensenyament d’Eivissa",
     "published": "2026-12-11T17:17:45.000Z"
+   },
+   {
+    "id": "5b7ce4f9e802",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/12/424811/nou-decaleg-per-impulsar-catala-ensenyament-eivissa-fomentar-social.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Un nou decàleg per impulsar el català a l'ensenyament d’Eivissa i fomentar-ne l’ús social",
+    "published": "2026-12-12T09:51:20.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-11T17:17:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T09:51:20.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:33:00.576Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "Plataforma per la Llengua presentará un decálogo para fomentar el catalán en la educación de Ibiza",
+   "summary": "La entidad dará a conocer un manifiesto y una guía de buenas prácticas lingüísticas el próximo 17 de diciembre. La iniciativa busca garantizar y reforzar la presencia de la lengua en el ámbito escolar insular.",
+   "body": [
+    "Plataforma per la Llengua presentará el próximo jueves 17 de diciembre un manifiesto sobre la situación del catalán en la enseñanza de Ibiza, acompañado de un decálogo de buenas prácticas lingüísticas.",
+    "El acto tendrá lugar a las 17.30 horas, según Noudiari, y persigue el objetivo de impulsar la presencia de la lengua catalana en el entorno educativo y fomentar su uso social en la isla."
+   ]
+  },
+  "ca": {
+   "title": "Plataforma per la Llengua presentarà un decàleg per impulsar el català a l'ensenyament d'Eivissa",
+   "summary": "L'entitat donarà a conèixer un manifest i una guia de bones pràctiques lingüístiques el pròxim 17 de desembre. La iniciativa cerca garantir i reforçar la presència de la llengua a l'àmbit escolar insular.",
+   "body": [
+    "Plataforma per la Llengua presentarà el pròxim dijous 17 de desembre un manifest sobre la situació del català a l'ensenyament a Eivissa, acompanyat d'un decàleg de bones pràctiques lingüístiques.",
+    "L'acte es durà a terme a les 17.30 hores, segons ha informat Noudiari, i té com a objectiu impulsar la presència de la llengua catalana en l'àmbit educatiu i fomentar-ne l'ús social a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Plataforma per la Llengua presentará un manifiesto y un decálogo de buenas prácticas lingüísticas el 17 de diciembre.",
+    "ca": "Plataforma per la Llengua presentarà un manifest i un decàleg de bones pràctiques lingüístiques el 17 de desembre.",
+    "sources": [
+     "noudiari",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "La iniciativa tiene como finalidad impulsar el catalán en la enseñanza y fomentar su uso social en Ibiza.",
+    "ca": "La iniciativa té com a finalitat impulsar el català a l'ensenyament i fomentar-ne l'ús social a Eivissa.",
+    "sources": [
+     "noudiari",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "El acto está programado para las 17.30 horas, según Noudiari.",
+    "ca": "L'acte està programat per a les 17.30 hores, segons Noudiari.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:33:00.576Z",
+  "slug": "plataforma-per-la-llengua-presentara-un-decalogo-para-fomentar-el-770ae",
+  "status": "verified",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/266967.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/12/424811/nou-decaleg-per-impulsar-catala-ensenyament-eivissa-fomentar-social.html"
+  }
  },
  {
   "id": "st19e1070a0c",
@@ -1594,10 +3470,18 @@
     "lang": "es",
     "title": "Unanimidad en el PSIB: la Ejecutiva aprueba el nombramiento de Amanda Fernández como candidata sin votos en contra",
     "published": "2026-12-11T17:13:00.000Z"
+   },
+   {
+    "id": "793727f12514",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/12/2768511/psib-avala-amanda-fernandez-mas-tiempo-para-elegir-candidato-consell.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El PSIB avala a Amanda Fernández y se da más tiempo para elegir al candidato al Consell",
+    "published": "2026-12-12T03:48:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-11T19:15:22.000Z",
+  "lastArticleAt": "2026-12-12T03:48:01.000Z",
   "model": "gemini/gemini-flash-latest",
   "writtenAt": "2026-12-11T21:22:50.078Z",
   "islands": [
@@ -1664,7 +3548,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/50501ca4-6a21-4253-9923-1447eb66b2d2_16-9-aspect-ratio_default_0_x1000y440.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/11/amanda-fernandez-recoge-testigo-rosario-137406738.html"
-  }
+  },
+  "distinctFrom": [
+   "stacd4d4e794"
+  ]
  },
  {
   "id": "st995bf4f5bd",
@@ -2670,10 +4557,18 @@
     "lang": "es",
     "title": "Pedro Marques, nuevo director deportivo del Mallorca",
     "published": "2026-12-11T15:11:00.000Z"
+   },
+   {
+    "id": "c9fa435d607c",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/12/2768439/pedro-marques-apuesta-riesgo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Pedro Marques, una apuesta de riesgo",
+    "published": "2026-12-12T03:48:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-11T17:07:00.000Z",
+  "lastArticleAt": "2026-12-12T03:48:01.000Z",
   "model": "groq/qwen/qwen3.8-27b",
   "writtenAt": "2026-12-11T21:25:58.308Z",
   "islands": [
@@ -2794,46 +4689,52 @@
     "lang": "es",
     "title": "Doce estudiantes de Turismo de la UIB, premiados por sus méritos académicos y profesionales: “Es la recompensa de todo el esfuerzo”",
     "published": "2026-12-11T14:58:29.000Z"
+   },
+   {
+    "id": "5ee8301c3fcf",
+    "url": "https://www.diariodemallorca.es/cronica-uib/2026/12/11/facultat-turisme-premia-els-millors-137408826.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La Facultat de Turisme premia els millors alumnes del curs 2025-26",
+    "published": "2026-12-11T19:09:55.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-11T15:36:21.000Z",
+  "lastArticleAt": "2026-12-11T19:09:55.000Z",
   "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-11T21:26:48.246Z",
+  "writtenAt": "2026-12-12T11:35:51.716Z",
   "islands": [
-   "baleares"
+   "mallorca"
   ],
   "topic": "educacion",
   "es": {
    "title": "La UIB premia a doce estudiantes de Turismo por su rendimiento académico",
-   "summary": "La Facultad de Turismo de la Universitat de les Illes Balears ha entregado distinciones a doce alumnos por su excelencia académica y profesional durante el curso 2025-2026.",
+   "summary": "La Facultad de Turismo de la Universitat de les Illes Balears ha entregado premios a doce alumnos por su excelencia académica y profesional durante el curso 2025-2026.",
    "body": [
-    "La Facultad de Turismo de la Universitat de les Illes Balears (UIB) ha reconocido este viernes a doce estudiantes por su rendimiento académico, creatividad y esfuerzo. El acto de entrega de premios se ha celebrado en el edificio Arxiduc Lluís Salvador del campus universitario.",
-    "En la ceremonia han estado presentes el rector de la UIB, Jaume Carot; el conseller de Educación y Universidades, Antoni Vera; y el decano de la Facultad de Turismo, Bartolomé Deyà, junto a representantes de las empresas colaboradoras.",
-    "Según Ara Balears, las distinciones han incluido premios de excelencia y ayudas de movilidad internacional. Los galardones han distinguido a los alumnos con mejores expedientes, trabajos de fin de grado y resultados en diversas asignaturas, así como a quienes han destacado en prácticas o actividades vinculadas a la movilidad internacional."
+    "La Facultad de Turismo de la Universitat de les Illes Balears (UIB) ha reconocido este viernes a doce estudiantes por su rendimiento académico, creatividad y esfuerzo. El acto se ha celebrado en el edificio Arxiduc Lluís Salvador del campus universitario y ha contado con la presencia del rector de la UIB, Jaume Carot; el conseller de Educación y Universidades, Antoni Vera; y el decano de la facultad, Bartolomé Deyà, además de representantes de empresas colaboradoras.",
+    "Según Ara Balears, los galardones han distinguido a los alumnos con los mejores expedientes, trabajos de fin de grado y resultados en diversas asignaturas. Asimismo, se ha premiado a estudiantes que han destacado durante las prácticas o en actividades vinculadas a la movilidad internacional, incluyendo la concesión de ayudas para este fin."
    ]
   },
   "ca": {
    "title": "La UIB premia dotze estudiants de Turisme pel seu rendiment acadèmic",
-   "summary": "La Facultat de Turisme de la Universitat de les Illes Balears ha entregat distincions a dotze alumnes per la seva excel·lència acadèmica i professional durant el curs 2025-2026.",
+   "summary": "La Facultat de Turisme de la UIB ha entregat premis a dotze alumnes per la seva excel·lència acadèmica i professional durant el curs 2025-2026.",
    "body": [
-    "La Facultat de Turisme de la Universitat de les Illes Balears (UIB) ha reconegut aquest divendres dotze estudiants pel seu rendiment acadèmic, creativitat i esforç. L'acte de lliurament de premis s'ha celebrat a l'edifici Arxiduc Lluís Salvador del campus universitari.",
-    "A la cerimònia hi han estat presents el rector de la UIB, Jaume Carot; el conseller d'Educació i Universitats, Antoni Vera; i el degà de la Facultat de Turisme, Bartolomé Deyà, acompanyats de representants de les empreses col·laboradores.",
-    "Segons Ara Balears, les distincions han inclòs premis d'excel·lència i ajudes de mobilitat internacional. Els guardons han distingit els alumnes amb els millors expedients, treballs de fi de grau i resultats en diverses assignatures, així com els que han destacat en pràctiques o activitats vinculades a la mobilitat internacional."
+    "La Facultat de Turisme de la Universitat de les Illes Balears (UIB) ha reconegut aquest divendres dotze estudiants pel seu rendiment acadèmic, creativitat i esforç. L'acte s'ha celebrat a l'edifici Arxiduc Lluís Salvador del campus universitari i hi han assistit el rector de la UIB, Jaume Carot; el conseller d'Educació i Universitats, Antoni Vera; i el degà de la facultat, Bartolomé Deyà, a més de representants d'empreses col·laboradores.",
+    "Segons Ara Balears, els guardons han distingit els alumnes amb els millors expedients, treballs de fi de grau i resultats en diverses assignatures. També s'ha premiat estudiants que han destacat durant les pràctiques o en activitats vinculades a la mobilitat internacional, incloent-hi la concessió d'ajuts per a aquest fi."
    ]
   },
   "facts": [
    {
-    "es": "Doce estudiantes de Turismo de la UIB han sido premiados.",
-    "ca": "Dotze estudiants de Turisme de la UIB han estat premiats.",
+    "es": "Doce estudiantes de la Facultad de Turismo de la UIB han sido premiados.",
+    "ca": "Dotze estudiants de la Facultat de Turisme de la UIB han estat premiats.",
     "sources": [
      "diariodemallorca",
      "arabalears"
     ]
    },
    {
-    "es": "El acto se celebró el viernes 11 de diciembre de 2026 en el edificio Arxiduc Lluís Salvador.",
-    "ca": "L'acte es va celebrar el divendres 11 de desembre de 2026 a l'edifici Arxiduc Lluís Salvador.",
+    "es": "El acto se celebró el viernes en el edificio Arxiduc Lluís Salvador.",
+    "ca": "L'acte es va celebrar el divendres a l'edifici Arxiduc Lluís Salvador.",
     "sources": [
      "diariodemallorca",
      "arabalears"
@@ -2847,8 +4748,8 @@
     ]
    },
    {
-    "es": "Se entregaron premios de excelencia y ayudas de movilidad internacional.",
-    "ca": "Es van lliurar premis d'excel·lència i ajudes de mobilitat internacional.",
+    "es": "Se entregaron premios por excelencia académica y ayudas de movilidad internacional.",
+    "ca": "Es van lliurar premis d'excel·lència acadèmica i ajuts de mobilitat internacional.",
     "sources": [
      "arabalears"
     ]
@@ -2856,7 +4757,7 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-11T21:26:48.246Z",
+  "updatedAt": "2026-12-12T11:35:51.716Z",
   "slug": "la-uib-premia-a-doce-estudiantes-de-turismo-por-su-rendimiento-c09d6",
   "status": "verified",
   "image": {
@@ -3157,10 +5058,18 @@
     "lang": "es",
     "title": "Can Escarrer, joya de la arquitectura palmesana, en venta por 14,9 millones de euros",
     "published": "2026-12-11T03:48:01.000Z"
+   },
+   {
+    "id": "d444f7ae398d",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/12/2768013/can-escarrer-joya-arquitectonica-gaspar-bennazar-manos-sociedad-inmobiliaria-alemana.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Can Escarrer, joya arquitectónica de Gaspar Bennazar, en manos de una sociedad inmobiliaria alemana",
+    "published": "2026-12-12T03:48:01.000Z"
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-11T03:48:01.000Z"
+  "lastArticleAt": "2026-12-12T03:48:01.000Z"
  },
  {
   "id": "st04f95729eb",
@@ -3972,10 +5881,18 @@
     "lang": "ca",
     "title": "El Talis Menorca recupera McFadden per rebre l’Ourense",
     "published": "2026-12-11T17:49:34.000Z"
+   },
+   {
+    "id": "8fdb20e24040",
+    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/12/2768297/test-palabras-mayores-casa-para-talis-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Test de palabras mayores en casa para el Talis Menorca",
+    "published": "2026-12-12T02:59:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-11T17:49:34.000Z",
+  "lastArticleAt": "2026-12-12T02:59:01.000Z",
   "model": "gemini/gemini-flash-latest",
   "writtenAt": "2026-12-11T21:25:16.915Z",
   "islands": [
@@ -9202,10 +11119,76 @@
     "lang": "ca",
     "title": "L’OCB celebra aquest dissabte la quarantena edició dels Premis 31 de Desembre",
     "published": "2026-12-09T14:05:04.000Z"
+   },
+   {
+    "id": "31ab00047cce",
+    "url": "https://www.arabalears.cat/opinio/quaranta-anys-dels-premis-31-desembre-antoni-llabres-fuster_129_5937767.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Quaranta anys dels premis 31 de Desembre",
+    "published": "2026-12-12T07:00:32.000Z"
+   },
+   {
+    "id": "c66d17405365",
+    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/12/2768347/quaranta-anys-dels-premis-desembre.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Quaranta anys dels Premis 31 de Desembre",
+    "published": "2026-12-12T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T14:05:04.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-12T07:00:32.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-12T11:31:39.096Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La Obra Cultural Balear celebra la cuadragésima edición de los Premis 31 de Desembre",
+   "summary": "La Obra Cultural Balear conmemora cuatro décadas de los galardones dedicados a reconocer la labor en favor de la cultura y la lengua catalanas. Entre los premiados de este año figura el poeta Biel Mesquida.",
+   "body": [
+    "La Obra Cultural Balear (OCB) alcanza este año la cuadragésima edición de los Premis 31 de Desembre, unos galardones que distinguen a personas e instituciones comprometidas con la promoción y el enriquecimiento de la lengua y la cultura catalanas.",
+    "Según informó IB3 Notícies, la ceremonia se celebra este sábado y entre los galardonados figura el poeta Biel Mesquida, quien además inaugura una nueva categoría de premio. Las distinciones nacieron en un contexto en el que apenas existían reconocimientos institucionales similares, visibilizando la trayectoria cívica y cultural en las islas."
+   ]
+  },
+  "ca": {
+   "title": "L'Obra Cultural Balear celebra la quarantena edició dels Premis 31 de Desembre",
+   "summary": "L'Obra Cultural Balear commemora quatre dècades d'uns guardons dedicats a reconèixer la tasca a favor de la cultura i la llengua catalanes. Entre els distingits d'enguany figura el poeta Biel Mesquida.",
+   "body": [
+    "L'Obra Cultural Balear (OCB) assoleix enguany la quarantena edició dels Premis 31 de Desembre, unes distincions creades per homenatjar persones i institucions que treballen per la promoció i l'enriquiment de la llengua i la cultura catalanes.",
+    "Segons va informar IB3 Notícies, l'entrega té lloc aquest dissabte i compta entre els guardonats amb el poeta Biel Mesquida, que a més estrena una nova categoria de premi. Aquests guardons van néixer quan no hi havia reconeixements institucionals d'aquest tipus, fent visible l'acció cultural i cívica a les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los Premis 31 de Desembre de la Obra Cultural Balear alcanzan su cuadragésima edición.",
+    "ca": "Els Premis 31 de Desembre de l'Obra Cultural Balear arriben a la seva quarantena edició.",
+    "sources": [
+     "ib3",
+     "ultimahora",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El poeta Biel Mesquida figura entre los galardonados y estrena un nuevo premio, según IB3.",
+    "ca": "El poeta Biel Mesquida és un dels guardonats i estrena un nou guardó, segons IB3.",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-12T11:31:39.096Z",
+  "slug": "la-obra-cultural-balear-celebra-la-cuadragesima-edicion-de-los-premis-421e5",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/autor/social/antoni-llabres/11771.jpg",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/opinion/tribuna/2026/12/12/2768347/quaranta-anys-dels-premis-desembre.html"
+  }
  },
  {
   "id": "st20d7632476",
@@ -9729,58 +11712,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/09/pedro-bestard-vox-salida-juzgados-137318346.html"
   }
- },
- {
-  "id": "stf943c4d3b2",
-  "createdAt": "2026-12-09T07:06:31.036Z",
-  "firstPublished": "2026-12-09T06:17:51.000Z",
-  "articles": [
-   {
-    "id": "3b6fdc6325c5",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/09/bruselas-facilitara-compraventa-startups-innovadoras-137300446.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Bruselas facilitará la compraventa de 'startups' innovadoras que no creen problemas de competencia",
-    "published": "2026-12-09T06:17:51.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T06:17:51.000Z"
- },
- {
-  "id": "sta4f2071294",
-  "createdAt": "2026-12-09T07:06:31.036Z",
-  "firstPublished": "2026-12-09T06:17:14.000Z",
-  "articles": [
-   {
-    "id": "6d4288088033",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/09/orange-defensa-armada-red-5g-telecomunicaciones-137300391.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Orange se refuerza en defensa y despliega para la Armada una 'burbuja 5G' para blindar sus comunicaciones en situaciones extremas",
-    "published": "2026-12-09T06:17:14.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T06:17:14.000Z"
- },
- {
-  "id": "sta672742801",
-  "createdAt": "2026-12-09T07:06:31.036Z",
-  "firstPublished": "2026-12-09T05:01:26.000Z",
-  "articles": [
-   {
-    "id": "7a2fae04e725",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/09/navidad-solidaria-vara-rey-137294640.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Navidad solidaria en Vara de Rey",
-    "published": "2026-12-09T05:01:26.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T05:01:26.000Z",
-  "writeErrors": 1
  },
  {
   "id": "st523e0c1c98",
@@ -10354,24 +12285,6 @@
   ]
  },
  {
-  "id": "stceb99f5fa2",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T05:01:07.000Z",
-  "articles": [
-   {
-    "id": "845f17ba220a",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/09/matanzas-arrancan-retraso-mallorca-frio-137283650.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Las matanzas arrancan con retraso en Mallorca: por qué el frío es clave para elaborar una buena sobrasada",
-    "published": "2026-12-09T05:01:07.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T05:01:07.000Z",
-  "writeErrors": 1
- },
- {
   "id": "st5f7accc4f2",
   "createdAt": "2026-12-09T07:06:31.037Z",
   "firstPublished": "2026-12-09T05:01:06.000Z",
@@ -10667,24 +12580,6 @@
   }
  },
  {
-  "id": "st0a6bebc00d",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T05:01:00.000Z",
-  "articles": [
-   {
-    "id": "01019a7719cf",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/09/44-postes-informativos-autobuses-ibiza-137267438.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "El 44% de los postes informativos de los autobuses de Ibiza tiene alguna de sus dos pantallas averiadas",
-    "published": "2026-12-09T05:01:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T05:01:00.000Z",
-  "writeErrors": 1
- },
- {
   "id": "stf81311b49c",
   "createdAt": "2026-12-09T07:06:31.037Z",
   "firstPublished": "2026-12-09T05:00:59.000Z",
@@ -10897,948 +12792,6 @@
   }
  },
  {
-  "id": "stc32726cd40",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "ca3a8155292b",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2766115/sale-venta-palma-exclusivo-coche-barbie-por-casi-9000-euros-abstenerse-curiosos-esto-serio.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Sale a la venta en Palma el exclusivo coche de la Barbie por casi 9.000 euros: «Abstenerse curiosos, esto va en serio»",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st5a9ed60665",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "b5af20f5c2fe",
-    "url": "https://www.ultimahora.es/deportes/futbol/2026/12/09/2766053/exito-penya-arrabal.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El éxito de la Penya Arrabal",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st778d8279ab",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "63f56605288e",
-    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/09/2766049/andorra-mide-rehabilitacion-del-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Andorra mide la rehabilitación del Mallorca",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st900495edc1",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "e259627503a2",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766041/organizacion-criminal-delictiva.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Organización criminal o delictiva",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st3356ea6588",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "bb9099d718fc",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766039/balears-identitat-pendent.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Balears, la identitat pendent?",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st7099ebdeca",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "c05edc918c21",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766037/otra-espana.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Otra España",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st5af3ccaa7d",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "59f5f81c309d",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/09/2766031/joven-flautista-evelyn-serra-gana-certamen-internacional.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La joven flautista Evelyn Serra gana un certamen internacional",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st612a1fa4b9",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "19cbe7248f43",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766025/canto-dientes.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Un canto en los dientes",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st5b98533563",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "ffb1a72da30a",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766023/ultraderecha-4.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Ultraderecha",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st69d2531189",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "074d74bed7da",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766021/palabras-2.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Palabras",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st034cec3053",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "8c37b0981d36",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766019/funambulisme-pervers.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Funambulisme pervers",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st229875e2a2",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "3b76a9ec4558",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/09/2766013/coincidencia.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La coincidencia",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st9db0c107ad",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "ed299ec3de1c",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/09/2765943/condenadas-dos-mujeres-por-atraco-punta-cuchillo-salon-juegos-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Condenadas dos mujeres por un atraco a punta de cuchillo en un salón de juegos de Palma",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "ste2584eb8f3",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "eb5763cdc8ac",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/09/2765935/detenido-hombre-por-agresion-sexual-amenazas-muerte-empleada-panaderia-sineu.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Detenido un hombre por agresión sexual y amenazas de muerte a una empleada en una panadería de Sineu",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stdcaa875557",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "d4153d7854e8",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/09/2765923/verano-aguas-calidas-pone-bajo-lupa-corales-pollenca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Un verano de aguas cálidas pone bajo la lupa a los corales de Pollença",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stde029dd81d",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "4cdffe9138c4",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/09/2765921/proyectan-tres-nuevas-plantas-baterias-una-inversion-millones.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Proyectan tres nuevas plantas de baterías con una inversión de 25 millones",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st40fba9f4cd",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "07be1e21b2d9",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/09/2765919/finca-canons-cedida-por-anos-pueblo-arta-2019-esta-cerrada.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La finca de es Canons, cedida por 30 años al pueblo de Artà en 2019, está cerrada",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "steb48b1366d",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "af4bc2a40e3b",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/09/2765917/expedicion-para-sanar-vidas.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Expedición para sanar vidas",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st3454ebe7e4",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "5e21d6df0620",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/09/2765913/diciembre-hizo-anos-llegamos-isla-como-refugiados.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "«El 3 de diciembre hizo 34 años que llegamos a la isla como refugiados»",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stfa7b725a4e",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "27d7053976d8",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/09/2765687/ajuntament-palma-elabora-censo-localiza-hasta-asentamientos.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Ajuntament de Palma elabora un censo en el que localiza hasta 80 asentamientos",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st2f5e55085a",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "27b93cc0c9bf",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765647/gabriel-mayol-consenso-sobre-diada-mallorca-imposible-corto-plazo-por-polarizacion-identitaria.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Gabriel Mayol: «El consenso sobre la Diada de Mallorca es imposible a corto plazo por la polarización identitaria»",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stbbced48561",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "c7de1d2469fc",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765581/puerto-palma-avanza-reordenacion-terminales-balearia-trasmed-gnv.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El puerto de Palma avanza en la reordenación de las terminales de Baleària, Trasmed y GNV",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st8444d5745c",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "00962b7d82eb",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765579/consell-destinara-millones-atender-personas-hogar-adicciones-activas.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Consell destinará 3,1 millones a atender a personas sin hogar con adicciones activas",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st12d15ad45e",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "e1998334e144",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765559/baleares-facilitara-construccion-centros-socioasistenciales-privados-suelo-rustico.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Baleares facilitará la construcción de centros socioasistenciales privados en suelo rústico",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st30acccf9de",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "282c32316db4",
-    "url": "https://www.ultimahora.es/xaloc/gastronomia/2026/12/09/2765545/escalope-dos-kilos-desafia-mas-hambrientos-mallorca-euros-consigues-acabartelo.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El escalope de dos kilos que desafía a los más hambrientos en Mallorca: 50 euros si consigues acabártelo",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st3889459944",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "7df6f29ad135",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/09/2765513/traspasa-historico-restaurante-canteiros-trozo-galicia-can-pastilla.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Se traspasa el histórico restaurante Os Canteiros, un trozo de Galicia en Can Pastilla",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st77d0083245",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "d03d80cd6bd3",
-    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/09/2765377/puentes-2027-mallorca-permitiran-tener-mas-vacaciones-gastando-menos-dias-libres.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Los puentes de 2027 en Mallorca que te permitirán tener más vacaciones gastando menos días libres",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stb99dec3638",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "f24b3b0a9985",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765225/ruegos-mare-deu-carino-chinos-persas-memoria-escondida-cubiertas-del-santuari-lluc.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "De ruegos a la mare de déu al cariño de chinos y persas: memoria escondida en las cubiertas del Santuari de Lluc",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st9bb6a18973",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "838ad1aee34d",
-    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/09/2763973/navidad-piscina-las-fiestas-acuaticas-gratuitas-son-moix-son-hugo-dias-como-inscribirse.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Navidad en la piscina con las fiestas acuáticas gratuitas en Son Moix y Son Hugo: días y cómo inscribirse",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "sta78ed65a57",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "1d4c75ed6891",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2758503/agroturismo-familia-monjo-sigue-abierto-tres-expedientes-pendientes.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El agroturismo de la familia Monjo sigue abierto con tres expedientes pendientes",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stf7adb950a8",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "8955c2b01faa",
-    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/09/2741705/peluqueria-mar-curioso-caso-elena-garcia-trata-vivir-disfrutar-vida.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "De la peluquería al mar, el curioso caso de Elena García: «Se trata de vivir y disfrutar de la vida»",
-    "published": "2026-12-09T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "stcc4f7dd4c3",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "ce16da040c09",
-    "url": "https://www.ultimahora.es/opinion/editorial/2026/12/09/2766097/mas-funcionarios-para-mayor-agilidad-eficacia.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Más funcionarios para una mayor agilidad y eficacia",
-    "published": "2026-12-09T03:48:01.000Z"
-   },
-   {
-    "id": "31305ec978ed",
-    "url": "https://www.menorca.info/opinion/editorial/2026/12/09/2766113/mas-funcionarios-para-lograr-mayor-agilidad-eficacia.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Más funcionarios para lograr una mayor agilidad y eficacia",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T03:48:01.000Z"
- },
- {
-  "id": "st47455764e8",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "749dc62b5376",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/09/2765317/auge-del-bizum-llega-hacienda-baleares-refuerza-sistema-pago-impuestos-movil.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El auge del Bizum llega a Hacienda: Baleares refuerza el sistema de pago de impuestos con el móvil",
-    "published": "2026-12-09T02:59:01.000Z"
-   },
-   {
-    "id": "481c556c6ff4",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/09/2765317/auge-del-bizum-llega-hacienda-baleares-refuerza-sistema-pago-impuestos-movil.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El auge del Bizum llega a Hacienda: Baleares refuerza el sistema de pago de impuestos con el móvil",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "stbd916c9090",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "f09ed6fc5e7d",
-    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/09/2766107/salle-mao-presenta-147-jugadores-para-nueva-temporada.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El CB La Salle Maó presenta sus 147 jugadores para la nueva temporada",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "stdddf18e4d7",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "1edc371ccd53",
-    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/09/2766101/maria-gornes-sexta-mejor-sub21-copa-espana.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Maria Gornés, sexta mejor sub21 en la Copa de España",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st66d65d6113",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "2c3c0d95f5ec",
-    "url": "https://www.menorca.info/menorca/local/2026/12/09/2766099/margalida-comas-protagonista-presentacion-del-calendario-del-stei.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Margalida Comas, protagonista de la presentación del calendario del STEI",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "steb31821c44",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "baf9c4e2a85b",
-    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/09/2766079/juan-chacon-dejara-tintina-castell-menos-mes-despues-llegada.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Juan Chacón dejará el Sa Tintina CB Es Castell menos de un mes después de su llegada",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "stc70bbad0de",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "62d9b28337f8",
-    "url": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/09/2766055/los-bomberos-voluntarios-caacupe-region-cordillera-paraguay-hayan-incorporado.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Que los bomberos voluntarios de Caacupé, en Paraguay, hayan recibido de Menorca…",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "std4199b8b9b",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "9aa000549ef9",
-    "url": "https://www.menorca.info/menorca/cultura/2026/12/09/2766033/nou-toms-mes-18000-expressions-dites-refranys-populars-menorca.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Nou toms i més de 18.000 expressions, dites i refranys populars de Menorca",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st38a501c7b1",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "15e84b85e66d",
-    "url": "https://www.menorca.info/menorca/local/2026/12/09/2765985/salarios-elevan-millones-euros-presupuesto-servicios-sociales.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Los salarios elevan a 5 millones de euros el presupuesto de los Servicios Sociales de Ciutadella",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st6fe1186651",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "a204f6a40342",
-    "url": "https://www.menorca.info/menorca/local/2026/12/09/2765981/ciutadella-sigue-respuesta-del-govern-para-construir-segundo-geriatrico-son-blanc.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ciutadella sigue sin respuesta del Govern para construir un segundo geriátrico en Son Blanc",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st355de37617",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "51567476d56a",
-    "url": "https://www.menorca.info/menorca/local/2026/12/09/2765977/ciutadella-avanza-reforma-del-geriatrico-pero-habra-obras-los-fondos-del-govern.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ciutadella avanza con la reforma del geriátrico pero no habrá obras sin los fondos del Govern",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "std4c5421d4b",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "221d68564e15",
-    "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/09/2765959/acabo-musiquita.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Se acabó la musiquita",
-    "published": "2026-12-09T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st4c981d0f16",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "45de98545241",
-    "url": "https://www.menorca.info/menorca/local/2026/12/09/2766095/obispos-menorca-eivissa-terna-para-relevar-taltavull.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Los obispos de Menorca y Eivissa, en la terna para relevar a Sebastià Taltavull en Mallorca",
-    "published": "2026-12-09T02:59:01.000Z"
-   },
-   {
-    "id": "f0847e1c7451",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/09/2766075/obispos-menorca-ibiza-terna-para-relevar-sebastia-taltavull-mallorca.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los obispos de Menorca e Ibiza, en la terna para relevar a Sebastià Taltavull en Mallorca",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:59:01.000Z"
- },
- {
-  "id": "st2ceb836e94",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "daeffd9771c3",
-    "url": "https://www.periodicodeibiza.es/opinion/gritos-susurros/2026/12/09/2766093/presidente-del-tsjib-desmarca-del-apoyo-jueza-badajoz.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El presidente del TSJIB se desmarca del apoyo a la jueza de Badajoz",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "st1ed43e334f",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "961b66f639e4",
-    "url": "https://www.periodicodeibiza.es/opinion/mirador/2026/12/09/2766089/camaras-puntos-recogida-basuras.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Cámaras en los puntos de recogida de basuras",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "st5fe2ddff70",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "3ab3c82623e3",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/09/2766081/otra-ibiza-conquista-turistas-jovenes-durante-puente-diciembre.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La otra Ibiza que conquista a turistas jóvenes durante el puente de diciembre",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "st119c51d9fc",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "9547cab19229",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/09/2765975/camara-comercio-ibiza-pide-pacto-fiscal-para-baleares-frente-desventajas-insularidad.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La Cámara de Comercio de Ibiza pide un pacto fiscal para Baleares frente a las desventajas de la insularidad",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "st747179391f",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "54ff40488cd5",
-    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/09/2765973/club-billar-eivissa-ilusions-pool-arrasa-campeonato-baleares-por-parejas.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El Club Billar Eivissa-Ilusions Pool arrasa en el Campeonato de Baleares por parejas",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "st846c59f33c",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "df4baf853f89",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/09/2765903/juan-carlos-rodriguez-tur-cantar-casa-algo-nos-hace-especialmente-ilusion.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Juan Carlos Rodríguez Tur: «Cantar en casa es algo que nos hace especialmente ilusión»",
-    "published": "2026-12-09T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:01.000Z"
- },
- {
-  "id": "stdfc19e9b7a",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-09T02:58:00.000Z",
-  "articles": [
-   {
-    "id": "3162bade9757",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/09/2765905/pague-1800-euros-por-alquiler-piso-ibiza-nunca-recibi-llaves.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "«Pagué 1.800 euros por el alquiler de un piso en Ibiza y nunca recibí las llaves»",
-    "published": "2026-12-09T02:58:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-09T02:58:00.000Z"
- },
- {
-  "id": "stac5698dee8",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-08T22:46:40.000Z",
-  "articles": [
-   {
-    "id": "e49a18c583b5",
-    "url": "https://www.diariodeibiza.es/sucesos/2026/12/08/jose-vicente-riba-hombre-ayudo-evitar-agresion-sexual-chica-valencia-137298379.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "José Vicente Riba: el hombre que dio la cara para defender a una chica de una agresión sexual",
-    "published": "2026-12-08T22:46:40.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T22:46:40.000Z"
- },
- {
-  "id": "st85df563059",
-  "createdAt": "2026-12-09T07:06:31.037Z",
-  "firstPublished": "2026-12-08T22:30:00.000Z",
-  "articles": [
-   {
-    "id": "e72b46a0f41b",
-    "url": "https://www.dbalears.cat/balears/habitatge/2026/12/08/424731/mes-per-mallorca-proposa-duplicar-impost-turisme-sostenible-dedicar-habitatge.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "MÉS per Mallorca proposa duplicar l'Impost de Turisme Sostenible i dedicar-ho a habitatge",
-    "published": "2026-12-08T22:30:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T22:30:00.000Z"
- },
- {
-  "id": "st6836f22db9",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T20:57:00.000Z",
-  "articles": [
-   {
-    "id": "dea1a693ae82",
-    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/08/2766117/diez-denunciados-por-surtido-drogas-local-ocio-licencia-ibiza-seguia-abierto-nueve-manana.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Diez denunciados con un surtido de drogas en un local de ocio sin licencia de Ibiza que seguía abierto a las nueve de la mañana",
-    "published": "2026-12-08T20:57:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T20:57:00.000Z"
- },
- {
   "id": "ste8ee8ca53a",
   "createdAt": "2026-12-08T22:20:04.170Z",
   "firstPublished": "2026-12-08T20:50:00.000Z",
@@ -11938,278 +12891,6 @@
   },
   "hidden": true,
   "mergedInto": "stdb72221971"
- },
- {
-  "id": "st29d054d733",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T20:31:28.000Z",
-  "articles": [
-   {
-    "id": "a58af022cb3f",
-    "url": "https://www.menorca.info/menorca/local/2026/12/08/2766065/migjorn-traslada-club-jubilados-inicia-ambiciosa-reforma-del-local.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Es Migjorn traslada el club de jubilados e inicia la ambiciosa reforma del local",
-    "published": "2026-12-08T20:31:28.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T20:31:28.000Z"
- },
- {
-  "id": "st0104b3920c",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T20:15:42.000Z",
-  "articles": [
-   {
-    "id": "b6153b7c3a3a",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/08/2766091/diez-montajes-navidenos-sant-francesc.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Diez montajes navideños en Sant Francesc",
-    "published": "2026-12-08T20:15:42.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T20:15:42.000Z"
- },
- {
-  "id": "st7683318796",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T19:15:49.000Z",
-  "articles": [
-   {
-    "id": "0a954c7f6908",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/08/casetas-mercado-navidad-ibiza-vara-de-rey-137289322.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Las historias que esconden las 21 casetas del mercado navideño de Ibiza: \"Los niños vuelven al mundo real con el belén\"",
-    "published": "2026-12-08T19:15:49.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T19:15:49.000Z"
- },
- {
-  "id": "st65cf9a621e",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T19:15:00.000Z",
-  "articles": [
-   {
-    "id": "17f67187c63a",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/08/2766067/consell-mallorca-lleva-cant-sibil-milan-como-expresion-identidad-cultural-raices-mediterraneas.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Consell de Mallorca lleva el Cant de la Sibil·la a Milán como expresión de su identidad cultural y de sus raíces mediterráneas",
-    "published": "2026-12-08T19:15:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T19:15:00.000Z"
- },
- {
-  "id": "st3cdcd4edf0",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T17:49:00.000Z",
-  "articles": [
-   {
-    "id": "e829bb670013",
-    "url": "https://www.menorca.info/menorca/local/2026/12/08/2766027/diocesis-celebra-festividad-inmaculada.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La Diócesis de Menorca celebra la festividad de la Inmaculada",
-    "published": "2026-12-08T17:49:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T17:49:00.000Z"
- },
- {
-  "id": "stb21fcac766",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T17:39:41.000Z",
-  "articles": [
-   {
-    "id": "896870ff6de6",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/08/mago-ibiza-sean-christopher-sorprende-dvl-137292038.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "El mago de Ibiza Sean Christopher sorprende a David Beckham con su magia en Dubái",
-    "published": "2026-12-08T17:39:41.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T17:39:41.000Z"
- },
- {
-  "id": "st0db5aa7861",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T17:36:00.000Z",
-  "articles": [
-   {
-    "id": "a8ec84d4cb45",
-    "url": "https://www.dbalears.cat/balears/balears/2026/12/08/424725/torna-son-dureta.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Torna Son Dureta",
-    "published": "2026-12-08T17:36:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T17:36:00.000Z"
- },
- {
-  "id": "st272a9c45fd",
-  "createdAt": "2026-12-08T22:20:04.170Z",
-  "firstPublished": "2026-12-08T16:57:13.000Z",
-  "articles": [
-   {
-    "id": "5e93e4a2759c",
-    "url": "https://www.mallorcadiario.com/policia-busca-agresor-apunalamiento-joven-nou-llevant-palma",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Homicidios busca entre los conocidos del apuñalado en Nou Llevant al agresor",
-    "published": "2026-12-08T16:57:13.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:57:13.000Z"
- },
- {
-  "id": "st65edc5d320",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:51:00.000Z",
-  "articles": [
-   {
-    "id": "e089ae432462",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/08/2765983/ibiza-despide-puente-entre-gastronomia-musica-directo-compras-navidenas.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Ibiza despide el puente entre gastronomía, música en directo y compras navideñas",
-    "published": "2026-12-08T16:51:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:51:00.000Z"
- },
- {
-  "id": "sta535fa05b0",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:41:53.000Z",
-  "articles": [
-   {
-    "id": "0b975f7b1857",
-    "url": "https://www.arabalears.cat/societat/balears-84-079-piscines-15-habitants_1_5932550.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Les Balears de les 84.079 piscines: una per cada 15 habitants",
-    "published": "2026-12-08T16:41:53.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:41:53.000Z"
- },
- {
-  "id": "ste9a235b082",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:26:52.000Z",
-  "articles": [
-   {
-    "id": "0e9d4533ea2a",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/08/70-antiguos-blavets-lluc-reencuentran-137290456.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Más de 70 antiguos blavets de Lluc se reencuentran en una comida navideña en Muro",
-    "published": "2026-12-08T16:26:52.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:26:52.000Z"
- },
- {
-  "id": "sta867bb942a",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:22:00.000Z",
-  "articles": [
-   {
-    "id": "e86bd810d0e7",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/08/2765927/multitudinaria-celebracion-ibiza-virgen-nombre-guarani.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Multitudinaria celebración en Ibiza de la Virgen con nombre guaraní",
-    "published": "2026-12-08T16:22:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:22:00.000Z"
- },
- {
-  "id": "st81e5a68f1b",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:17:40.000Z",
-  "articles": [
-   {
-    "id": "717da09d955b",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/08/psoe-denuncia-centro-salud-llucmajor-137290041.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El PSOE denuncia el estado del centro de salud de Llucmajor que lleva 2 meses sin ascensor",
-    "published": "2026-12-08T16:17:40.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:17:40.000Z"
- },
- {
-  "id": "st493fa0aa78",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:03:00.000Z",
-  "articles": [
-   {
-    "id": "ff2ab5c00e7f",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/08/2765947/miquel-adrover-perro-doc-campeones-balears-concurs-pastor-felanitx.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Miquel Adrover y su perro 'Doc': campeones de Balears en el Concurs de Cans Pastors de Felanitx",
-    "published": "2026-12-08T16:03:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:03:00.000Z"
- },
- {
-  "id": "stfc5ba6de3c",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T16:00:49.000Z",
-  "articles": [
-   {
-    "id": "a7719f48db7d",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/08/comerciantes-ensanche-ibiza-denuncian-iluminacion-navidena-137282179.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Los comerciantes del ensanche de Vila, sin iluminación navideña: \"El alcalde de Ibiza nos ignora\"",
-    "published": "2026-12-08T16:00:49.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T16:00:49.000Z"
- },
- {
-  "id": "st3b32931f8d",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T15:57:00.000Z",
-  "articles": [
-   {
-    "id": "6e39fc0ee878",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/08/2765951/tras-colgar-cartel-entradas-agotadas-flamenco-fin-regresa-teatro-pereyra-una-segunda-edicion.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Tras colgar el cartel de entradas agotadas, 'Flamenco Sin Fin' regresa al Teatro Pereyra con una segunda edición",
-    "published": "2026-12-08T15:57:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T15:57:00.000Z"
  },
  {
   "id": "st01bc8ed4bf",
@@ -12386,23 +13067,6 @@
   ]
  },
  {
-  "id": "st9787a99b4e",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T15:34:29.000Z",
-  "articles": [
-   {
-    "id": "c56b5b586075",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/12/08/424721/marta-pontnou-parlara-llucmajor-sobre-consum-moda-pressio-estetica.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Marta Pontnou parlarà a Llucmajor sobre consum de moda i pressió estètica",
-    "published": "2026-12-08T15:34:29.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T15:34:29.000Z"
- },
- {
   "id": "ste7139456f4",
   "createdAt": "2026-12-08T22:20:04.170Z",
   "firstPublished": "2026-12-08T15:32:00.000Z",
@@ -12491,23 +13155,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/08/2765925/ayuntamientos-contaran-2027-mas-millones-ayudas-del-consell.html"
   }
- },
- {
-  "id": "sta842466aae",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T15:28:48.000Z",
-  "articles": [
-   {
-    "id": "14ea0ee88b84",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/12/08/424719/jovent-eivissa-demana-habitatge-digne-treball-just-defensa-del-catala-balanc-del-curs-eivissenc-cultura.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "El jovent d'Eivissa demana habitatge digne, treball just i defensa del català en el balanç del Curs Eivissenc de Cultura",
-    "published": "2026-12-08T15:28:48.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T15:28:48.000Z"
  },
  {
   "id": "st2690fb5661",
@@ -12810,23 +13457,6 @@
   }
  },
  {
-  "id": "st448bf28a50",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T13:47:00.000Z",
-  "articles": [
-   {
-    "id": "d1c4689a0245",
-    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/08/2765895/son-cladera-hace-historia-pone-lider-superdivision-femenina.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Son Cladera hace historia y se pone líder de la Superdivisión Femenina",
-    "published": "2026-12-08T13:47:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T13:47:00.000Z"
- },
- {
   "id": "st0771deb431",
   "createdAt": "2026-12-08T22:20:04.171Z",
   "firstPublished": "2026-12-08T12:29:48.000Z",
@@ -12994,108 +13624,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/08/infanteria-inmaculada-festivo-fiesta-ejercito-137288810.html"
   }
- },
- {
-  "id": "st0c694df325",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T12:10:52.000Z",
-  "articles": [
-   {
-    "id": "2a92e8b55e18",
-    "url": "https://www.mallorcadiario.com/iva-10-viviendas-turisticas-baleares-decreto-congreso",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Hasta 26.143 viviendas turísticas de Baleares estrenan el IVA del 10 por ciento",
-    "published": "2026-12-08T12:10:52.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T12:10:52.000Z"
- },
- {
-  "id": "staf5fdf334d",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T11:48:02.000Z",
-  "articles": [
-   {
-    "id": "d38fbf8ed79e",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/08/marineros-indios-barco-naufragio-ibiza-137283558.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Los ocho marineros indios del barco naufragado frente a Ibiza regresan a casa",
-    "published": "2026-12-08T11:48:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T11:48:02.000Z"
- },
- {
-  "id": "st9715c579a0",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T11:33:00.000Z",
-  "articles": [
-   {
-    "id": "4d5f2eda894f",
-    "url": "https://www.dbalears.cat/balears/llengua/2026/12/08/424713/metge-murcia-coneix-valencia-aixi-justifiquen-vulneracio-dels-drets-linguistics-pacient.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "«El metge és de Múrcia i no coneix el valencià»: així justifiquen la vulneració dels drets lingüístics d'un pacient",
-    "published": "2026-12-08T11:33:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T11:33:00.000Z"
- },
- {
-  "id": "st9ca8b313ff",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T11:09:00.000Z",
-  "articles": [
-   {
-    "id": "2c5d16334701",
-    "url": "https://www.dbalears.cat/balears/balears/2026/12/08/424715/dispositiu-hivern-per-atendre-les-persones-sense-llar-davant-episodis-fred-mallorca.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Dispositiu d’hivern per a atendre les persones sense llar davant episodis de fred a Mallorca",
-    "published": "2026-12-08T11:09:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T11:09:00.000Z"
- },
- {
-  "id": "stb45b791d07",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T11:04:51.000Z",
-  "articles": [
-   {
-    "id": "d8ba50c282a9",
-    "url": "https://www.arabalears.cat/politica/mes-vol-doblar-l-ecotaxa-l-estiu-reservar-ne-part-lloguer-assequible_1_5936607.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "MÉS vol doblar l’ecotaxa a l’estiu i reservar-ne una part per al lloguer assequible",
-    "published": "2026-12-08T11:04:51.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T11:04:51.000Z"
- },
- {
-  "id": "std2b03934e7",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T10:44:30.000Z",
-  "articles": [
-   {
-    "id": "2bede8993790",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/08/2765805/eivissa-classica-clausura-edicion-2026-pianista-internacional-ahmed-alom.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Eivissa Clàssica clausura su edición 2026 con el pianista internacional Ahmed Alom",
-    "published": "2026-12-08T10:44:30.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T10:44:30.000Z"
  },
  {
   "id": "st7309833080",
@@ -13473,23 +14001,6 @@
   }
  },
  {
-  "id": "st46d7809a30",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T09:45:00.000Z",
-  "articles": [
-   {
-    "id": "bc07630beb6d",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/12/08/424711/teatre-municipal-vilafranca-acull-presentacio-dona-espart-juan-manuel-navarro-alfaro.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "El Teatre Municipal de Vilafranca acull la presentació de ‘La dona d’espart’ de Juan Manuel Navarro Alfaro",
-    "published": "2026-12-08T09:45:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T09:45:00.000Z"
- },
- {
   "id": "st049826ebb1",
   "createdAt": "2026-12-08T10:50:20.483Z",
   "firstPublished": "2026-12-08T09:44:47.000Z",
@@ -13778,23 +14289,6 @@
   "distinctFrom": [
    "st6de2325a3d"
   ]
- },
- {
-  "id": "st6623be8f01",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T07:48:49.000Z",
-  "articles": [
-   {
-    "id": "3991d778003d",
-    "url": "https://ib3.org/un-jove-roman-greu-ingressat-a-lhospital-de-son-espases-despres-de-rebre-dues-punyalades-al-barri-de-nou-llevant",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Un jove roman greu ingressat a l’hospital de Son Espases després de rebre dues punyalades al barri de Nou Llevant",
-    "published": "2026-12-08T07:48:49.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T07:48:49.000Z"
  },
  {
   "id": "st6d2391e909",
@@ -14097,176 +14591,6 @@
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/08/ibiza-lucha-violencias-machistas-escuelas-137277437.html"
   }
- },
- {
-  "id": "std16fd611ca",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T03:48:00.000Z",
-  "articles": [
-   {
-    "id": "9797e9982c6c",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/08/2765699/expertos-cuestionan-ayudas-compra-vivienda-porque-encarece-precios.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Expertos cuestionan ayudas a la compra de vivienda porque encarece los precios",
-    "published": "2026-12-08T03:48:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T03:48:00.000Z"
- },
- {
-  "id": "stc84ca59b50",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T03:48:00.000Z",
-  "articles": [
-   {
-    "id": "f4f857a44695",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/08/2765691/victoria-del-deja-aire-congelacion-cerca-100000-alquileres-balears.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La victoria del PP deja en el aire la congelación de cerca de 100.000 alquileres en Baleares",
-    "published": "2026-12-08T03:48:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T03:48:00.000Z"
- },
- {
-  "id": "stb38837caeb",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "4bc376562237",
-    "url": "https://www.menorca.info/menorca/cultura/2026/12/08/2765587/capella-davidica-oferira-concert-nadales-amb-estrena-final-segell-menorqui.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La Capella Davídica oferirà un concert de nadales amb una estrena final de segell menorquí",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st87d993f5fd",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "d8a1ec0f0c8f",
-    "url": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/08/2765577/junto-paso-elevado-rotonda-salle-mao-pueda-ver.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Que junto al paso elevado de la rotonda de La Salle de Maó se pueda ver…",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st0dc0b035db",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "40f246bad940",
-    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/08/2765571/consell-abre-premis-esport-menorqui.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Consell abre los ’Premis a l’Esport Menorquí’",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st9db7255e17",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "a29482503eb0",
-    "url": "https://www.menorca.info/menorca/cultura/2026/12/08/2765565/nom-concepcio-rerefons-historic-mao.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El nom de La Concepció en un rerefons històric de Maó",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st450a35c36e",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "48f6538fa1ed",
-    "url": "https://www.menorca.info/menorca/local/2026/12/08/2765547/mas-millones-inversion-mayor-presupuesto-historia-mercadal-asi-gastaran.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Más de 5 millones de inversión en el mayor presupuesto de la historia en Es Mercadal: así se gastarán",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "stc9e859fe62",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "7ab2835c19bb",
-    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/08/2765521/ciutadella-ponent-busca-reaccionar-igualada-partido-aplazado-primera-jornada.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El CB Ciutadella Ponent busca reaccionar en Igualada en el partido aplazado de la primera jornada",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st4653aa937e",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "254442b767ea",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/08/2765511/baleares-esta-cola-promocion-vivienda-protegida-segun-informe-caixabank-research.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Baleares está a la cola de promoción de vivienda protegida, según un informe de Caixabank Research",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
- },
- {
-  "id": "st6145eeaaf3",
-  "createdAt": "2026-12-08T22:20:04.171Z",
-  "firstPublished": "2026-12-08T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "0517a67a49fb",
-    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/08/2765499/jovent-alaior-crea-argos-sistema-scouting-avanzado-basado-inteligencia-artificial.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Jovent d’Alaior crea Argos, un sistema de scouting avanzado basado en inteligencia artificial",
-    "published": "2026-12-08T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-08T02:59:01.000Z"
  },
  {
   "id": "st26cf3ed49c",
@@ -25562,34 +25886,6 @@
   }
  },
  {
-  "id": "st1302f81ff1",
-  "createdAt": "2026-12-05T03:36:06.110Z",
-  "firstPublished": "2026-12-05T01:26:00.000Z",
-  "articles": [
-   {
-    "id": "22de4854905c",
-    "url": "https://www.dbalears.cat/balears/politica/2026/12/05/424641/llorenc-galmes-continua-empassat-els-calapots-pedro-bestard.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Llorenç Galmés continua empassat-se els calàpots de Pedro Bestard",
-    "published": "2026-12-05T01:26:00.000Z"
-   },
-   {
-    "id": "4635f4840e15",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/10/galmes-somete-arrastre-desgaste-pedro-137323186.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Galmés se somete al arrastre y desgaste de Pedro Bestard",
-    "published": "2026-12-10T05:01:18.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-10T05:01:18.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-05T03:37:15.489Z",
-  "hidden": true
- },
- {
   "id": "st0286ae12d1",
   "createdAt": "2026-12-05T03:36:06.110Z",
   "firstPublished": "2026-12-05T01:10:00.000Z",
@@ -26419,26 +26715,6 @@
   ]
  },
  {
-  "id": "sta9490a68e1",
-  "createdAt": "2026-12-05T03:36:06.110Z",
-  "firstPublished": "2026-12-04T22:11:00.000Z",
-  "articles": [
-   {
-    "id": "a151f70e7b99",
-    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/04/2764269/desactivar-bombas-epoca-mas-dura-eta-coach-del-real-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "De desactivar bombas en la época más dura de ETA a coach del Real Mallorca",
-    "published": "2026-12-04T22:11:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-04T22:11:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-05T03:37:58.859Z",
-  "hidden": true
- },
- {
   "id": "st726d91acff",
   "createdAt": "2026-12-04T22:03:03.640Z",
   "firstPublished": "2026-12-04T21:46:34.000Z",
@@ -26907,26 +27183,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/04/2763999/musica-solidaridad-palau-congressos-palma.html"
   }
- },
- {
-  "id": "st68998d127f",
-  "createdAt": "2026-12-04T22:03:03.640Z",
-  "firstPublished": "2026-12-04T20:00:04.000Z",
-  "articles": [
-   {
-    "id": "a4374300d12c",
-    "url": "https://ib3.org/bona-temporada-pel-sector-del-taxi-de-vila",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Bona temporada pel sector del taxi de Vila",
-    "published": "2026-12-04T20:00:04.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-04T20:00:04.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-04T22:10:20.005Z",
-  "hidden": true
  },
  {
   "id": "st36ca42785a",
