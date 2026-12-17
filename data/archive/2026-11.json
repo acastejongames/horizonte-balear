@@ -9733,5 +9733,968 @@
   "distinctFrom": [
    "st3de37b3a7f"
   ]
+ },
+ {
+  "id": "std7b5f1cb4f",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T18:17:00.000Z",
+  "articles": [
+   {
+    "id": "fe22968abbe2",
+    "url": "https://ib3.org/un-cotxe-sha-incendiat-a-mao-sense-que-el-conductor-resulti-ferit",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Un cotxe s’incendia a Maó sense que el conductor resulti ferit",
+    "published": "2026-11-17T18:35:55.000Z"
+   },
+   {
+    "id": "de2394d3bd1e",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/11/17/2752039/coche-arde-por-completo-mientras-circulaba-por-centro-mao.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Un coche nuevo arde por completo mientras circulaba por el centro de Maó",
+    "published": "2026-11-17T18:17:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T18:35:55.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-17T20:56:24.322Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un coche casi nuevo se incendia en el centro de Mahón",
+   "summary": "Un vehículo prácticamente nuevo se quemó por completo en la calle Sant Lluís Gonzaga de Mahón el martes por la tarde, sin que el conductor resultara herido.",
+   "body": [
+    "El martes por la tarde, un coche de reciente adquisición se incendió mientras circulaba por la calle Sant Lluís Gonzaga, en el centro de Mahón. Según el diario Es Diari, el fuego consumió por completo el vehículo.",
+    "El conductor percibió el olor a quemado, detuvo el coche y logró salir sin sufrir lesiones, según informa IB3 Notícies. Varios peatones alertaron la zona ante las llamas y el intenso olor, pero no se reportaron heridos."
+   ]
+  },
+  "ca": {
+   "title": "Un cotxe gaire nou s’incènvia al centre de Maó",
+   "summary": "Un vehicle pràcticament nou es va cremar completament al carrer Sant Lluís Gonzaga de Maó dimarts al vespre, sense que el conductor resultés ferit.",
+   "body": [
+    "Dimarts al vespre, un cotxe de recent any ha pres foc mentre circulava pel carrer Sant Lluís Gonzaga, al centre de Maó. El diari Es Diari indica que les flames van consumir totalment el vehicle.",
+    "El conductor, que va sentir una forta olor, va aparcar i va sortir del vehicle sense resultar ferit, segons informa IB3 Notícies. Diversos vianants van alertar la zona davant les flames i l’olor intensa, però no hi ha hagut ferits."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Incendio de un coche prácticamente nuevo en la calle Sant Lluís Gonzaga de Mahón",
+    "ca": "Incendi d’un cotxe pràcticament nou al carrer Sant Lluís Gonzaga de Maó",
+    "sources": [
+     "menorcainfo",
+     "ib3"
+    ]
+   },
+   {
+    "es": "El conductor salió sin resultar herido",
+    "ca": "El conductor va sortir sense resultar ferit",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "El suceso ocurrió el martes por la tarde",
+    "ca": "El succés va ocórrer dimarts al vespre",
+    "sources": [
+     "menorcainfo",
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T20:56:24.322Z",
+  "slug": "un-coche-casi-nuevo-se-incendia-en-el-centro-de-mahon-1cb4f",
+  "status": "verified",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/social/4853011.jpg",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/11/17/2752039/coche-arde-por-completo-mientras-circulaba-por-centro-mao.html"
+  }
+ },
+ {
+  "id": "st6ebc7d3178",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T16:38:52.000Z",
+  "articles": [
+   {
+    "id": "60ba165bbda4",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/200-trabajadoras-escoletas-concentran-frente-136550130.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Más de 200 trabajadoras de escoletas se concentran frente a la conselleria de Educación para exigir mejoras económicas",
+    "published": "2026-11-17T17:10:13.000Z"
+   },
+   {
+    "id": "098bdd8b65f8",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/unas-250-personas-exigen-ante-educacion-mas-financiacion-para-las-escoletas-de-0-a-3-anos/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Unas 250 personas exigen ante Educación más financiación para las escoletas de 0 a 3 años",
+    "published": "2026-11-17T16:38:52.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T17:10:13.000Z",
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-18T02:55:49.720Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Unas 200‑250 personas protestan frente a la Conselleria de Educación de Mallorca",
+   "summary": "Un grupo de trabajadores y trabajadoras de las escoletas de 0 a 3 años se ha concentrado frente a la sede de la Conselleria de Educación para exigir una financiación adecuada y mejoras salariales.",
+   "body": [
+    "El 17 de noviembre, entre las 16:00 y 17:00, se registró una concentración frente a la Conselleria de Educación de Mallorca. Según la prensa local, el número de participantes oscila entre 200 y 250 personas, convocadas por el sindicato USO. Los manifestantes exigen una financiación suficiente para los conciertos educativos del primer ciclo de Infantil, de 0 a 3 años, con el objetivo de mejorar los salarios de las trabajadoras y garantizar la continuidad de los centros. La protesta se desarrolló de forma pacífica y sin incidentes."
+   ]
+  },
+  "ca": {
+   "title": "Entre 200 i 250 persones protesten davant la Conselleria d'Educació de Mallorca",
+   "summary": "Un grup de treballadors i treballadores de les escoletes de 0 a 3 anys es va concentrar davant la Conselleria d'Educació per exigir una finançament adequat i millores salarials.",
+   "body": [
+    "El 17 de novembre, entre les 16:00 i 17:00, es va registrar una concentració davant la Conselleria d'Educació de Mallorca. Segons la premsa local, el nombre de participants oscila entre 200 i 250 persones, convocades pel sindicat USO. Els manifestants exigen una finançament suficient per als concerts educatius del primer cicle d'Infantil, de 0 a 3 anys, amb l'objectiu d' millorar els salaris de les treballadores i garantir la continuïtat dels centres. La protesta es va desenvolupar de forma pacífica i sense incidents."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Número de participantes: 200‑250",
+    "ca": "Nombre de participants: 200‑250",
+    "sources": [
+     "noudiari",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Lugar: Conselleria de Educación de Mallorca",
+    "ca": "Lloc: Conselleria d'Educació de Mallorca",
+    "sources": [
+     "noudiari",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Motivo: exigir financiación adecuada y mejoras salariales para escoletas de 0 a 3 años",
+    "ca": "Motiu: exigir finançament adequat i millores salarials per a escoletes de 0 a 3 anys",
+    "sources": [
+     "noudiari",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [
+   {
+    "es": "F1 menciona \"unas 250 personas\"",
+    "ca": "F1 menciona \"uns 250 persones\"",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "F2 menciona \"unas 200 personas\"",
+    "ca": "F2 menciona \"uns 200 persones\"",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "contradiction": true,
+  "updatedAt": "2026-11-18T02:55:49.720Z",
+  "slug": "unas-200-250-personas-protestan-frente-a-la-conselleria-de-educacion-d3178",
+  "status": "disputed",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4dacf638-fa80-4b3a-85b7-da28fe57c25c_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/200-trabajadoras-escoletas-concentran-frente-136550130.html"
+  }
+ },
+ {
+  "id": "ste0c87eb44d",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T16:36:38.000Z",
+  "articles": [
+   {
+    "id": "398f79f24d9f",
+    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/17/2752019/bustinduy-izquierda-peleado-por-tierra-mar-medidas-vivienda.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Bustinduy, en Palma: «La izquierda ha peleado por tierra, mar y aire las medidas de vivienda»",
+    "published": "2026-11-17T18:35:00.000Z"
+   },
+   {
+    "id": "df05095201e4",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/17/2752019/bustinduy-izquierda-peleado-por-tierra-mar-medidas-vivienda.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Bustinduy, en Palma: «La izquierda ha peleado por tierra, mar y aire las medidas de vivienda»",
+    "published": "2026-11-17T18:35:00.000Z"
+   },
+   {
+    "id": "f83d625aaba9",
+    "url": "https://www.arabalears.cat/politica/bustinduy-defensa-intervenir-mercat-l-habitatge-fet-yolanda-diaz-ho-fara-ada-colau_1_5913706.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Bustinduy defensa intervenir el mercat de l’habitatge: “El que ha fet Yolanda Díaz ho farà Ada Colau”",
+    "published": "2026-11-17T17:59:22.000Z"
+   },
+   {
+    "id": "969bead100d4",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/bustinduy-insiste-palma-expropiar-fondos-136550637.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Bustinduy insiste en Palma en expropiar a fondos buitre y gravar con un 10% a grandes tenedores",
+    "published": "2026-11-17T17:24:31.000Z"
+   },
+   {
+    "id": "7d38c912d9ce",
+    "url": "https://www.europapress.es/illes-balears/noticia-bustinduy-celebra-subida-smi-apuesta-intervenir-vivienda-hecho-diaz-hara-colau-20261117173638.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Bustinduy celebra la subida del SMI y apuesta por intervenir la vivienda: \"Lo que ha hecho Díaz lo hará Colau\"",
+    "published": "2026-11-17T16:36:38.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T18:35:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-17T20:54:57.827Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "Bustinduy defiende en Palma la expropiación a fondos buitre y un impuesto del 10% a grandes tenedores",
+   "summary": "El ministro de Consumo y candidato de Frente Amplio ha presentado en Palma su propuesta de vivienda, que incluye medidas de intervención estatal y presión fiscal.",
+   "body": [
+    "Pablo Bustinduy, ministro de Consumo y candidato de Frente Amplio a las elecciones generales, ha defendido este martes en Palma una política de vivienda basada en la intervención estatal. Según ha detallado Diario de Mallorca, la propuesta incluye la expropiación de viviendas en manos de fondos de inversión y la aplicación de un impuesto del 10% sobre el valor de los inmuebles de grandes propietarios que no los destinen al alquiler asequible.",
+    "Bustinduy ha comparado estas medidas con las políticas laborales impulsadas por la vicepresidenta segunda del Gobierno, Yolanda Díaz, asegurando que Ada Colau hará con la vivienda lo que Díaz hizo con el trabajo. Además, ha celebrado la subida del salario mínimo interprofesional (SMI) y ha atribuido la aprobación de los decretos de vivienda a la presión ejercida por la izquierda, acusando al PSOE de resistirse a impulsar estas medidas y señalando que su partido tuvo que plantarse en dos ocasiones en el Consejo de Ministros.",
+    "Las fuentes difieren en la identificación del cargo ministerial del orador: Europa Press y Ara Balears lo citan como ministro de Derechos Sociales, mientras que Diario de Mallorca y Última Hora lo identifican como ministro de Consumo."
+   ]
+  },
+  "ca": {
+   "title": "Bustinduy defensa a Palma l'expropiació a fons buitre i un impost del 10% als grans tenedors",
+   "summary": "El ministre de Consum i candidat de Front Ampli ha presentat a Palma la seva proposta d'habitatge, que inclou mesures d'intervenció estatal i pressió fiscal.",
+   "body": [
+    "Pablo Bustinduy, ministre de Consum i candidat de Front Ampli a les eleccions generals, ha defensat aquest dimarts a Palma una política d'habitatge basada en la intervenció estatal. Segons ha detallat el Diario de Mallorca, la proposta inclou l'expropiació d'habitatges en mans de fons d'inversió i l'aplicació d'un impost del 10% sobre el valor dels immobles de grans propietaris que no els destinin al lloguer assequible.",
+    "Bustinduy ha comparat aquestes mesures amb les polítiques laborals impulsades per la vicepresidenta segona del Govern, Yolanda Díaz, assegurant que Ada Colau farà amb l'habitatge el mateix que Díaz va fer amb el treball. A més, ha celebrat la pujada del salari mínim interprofessional (SMI) i ha atribuït l'aprovació dels decrets d'habitatge a la pressió exercida per l'esquerra, acusant el PSOE de resistir-se a impulsar aquestes mesures i assenyalant que el seu partit va haver de plantar-se en dues ocasions al Consell de Ministres.",
+    "Les fonts difereixen en la identificació del càrrec ministerial de l'orador: Europa Press i Ara Balears el citen com a ministre de Drets Socials, mentre que el Diario de Mallorca i Última Hora l'identifiquen com a ministre de Consum."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Bustinduy propuso la expropiación de viviendas de fondos de inversión y un impuesto del 10% a grandes tenedores.",
+    "ca": "Bustinduy va proposar l'expropiació d'habitatges de fons d'inversió i un impost del 10% als grans tenedors.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Bustinduy comparó las medidas de vivienda con las políticas laborales de Yolanda Díaz y mencionó a Ada Colau.",
+    "ca": "Bustinduy va comparar les mesures d'habitatge amb les polítiques laborals de Yolanda Díaz i va esmentar Ada Colau.",
+    "sources": [
+     "europapress",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Bustinduy acusó al PSOE de resistirse a las medidas de vivienda y afirmó que su partido se plantó en el Consejo de Ministros.",
+    "ca": "Bustinduy va acusar el PSOE de resistir-se a les mesures d'habitatge i va afirmar que el seu partit es va plantar al Consell de Ministres.",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Bustinduy celebró la subida del SMI.",
+    "ca": "Bustinduy va celebrar la pujada del SMI.",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-17T20:54:57.827Z",
+  "slug": "bustinduy-defiende-en-palma-la-expropiacion-a-fondos-buitre-y-un-eb44d",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/309706db-a6dc-4e50-a6d0-7e54f3ce2264_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/bustinduy-insiste-palma-expropiar-fondos-136550637.html"
+  }
+ },
+ {
+  "id": "stad5c9f853d",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T16:08:00.000Z",
+  "articles": [
+   {
+    "id": "790334245b97",
+    "url": "https://www.dbalears.cat/balears/balears/2026/11/17/424143/aurora-picornell-les-victimes-reconegudes-pel-govern-espanyol.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Aurora Picornell, una de les 12 víctimes reconegudes a pel Govern espanyol",
+    "published": "2026-11-17T19:25:00.000Z"
+   },
+   {
+    "id": "dbab47353aa5",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/aurora-picornell-homenajeada-madrid-dia-136552745.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Aurora Picornell, homenajeada en Madrid en el Día de las víctimas del franquismo",
+    "published": "2026-11-17T17:55:11.000Z"
+   },
+   {
+    "id": "c9edb57895ac",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/17/2751923/aurora-picornell-entre-victimas-del-franquismo-homenajeadas-por-gobierno-madrid.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Aurora Picornell, entre las 12 víctimas del franquismo homenajeadas por el Gobierno en Madrid",
+    "published": "2026-11-17T16:08:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T19:25:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-17T20:56:17.538Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Govern rinde homenaje a 12 víctimas del franquismo, entre ellas la mallorquina Aurora Picornell",
+   "summary": "El martes 17 de noviembre el Gobierno español homenajeó a 12 víctimas del franquismo en el Palau de la Música de Madrid, incluida la mallorquina Aurora Picornell Femenías.",
+   "body": [
+    "El Gobierno celebró este martes en el Palau de la Música de Madrid una ceremonia para reconocer a 12 víctimas del franquismo procedentes de distintas partes de España. Entre los homenajeados se encuentra la mallorquina Aurora Picornell Femenías, conocida por su defensa de la libertad, la justicia social y los derechos de la mujer.",
+    "Según el Diario de Mallorca, el acto forma parte del Día del recuerdo de las víctimas del golpe militar, la guerra y la dictadura, una conmemoración fijada para el 31 de octubre pero aplazada este año por el accidente ferroviario de Urda, en la provincia de Toledo. Además de las personas, también fueron reconocidos colectivos como la galerna de huelgas de 1976, el padre Llanos, Justicia Democrática, la Amical de Mauthausen y las Quince Rosas de Grazalema."
+   ]
+  },
+  "ca": {
+   "title": "El Govern rendeix homenatge a 12 víctimes del franquisme, entre elles la mallorquina Aurora Picornell",
+   "summary": "Dimarts 17 de novembre el Govern espanyol ha homenatjat 12 víctimes del franquisme al Palau de la Música de Madrid, inclosa la mallorquina Aurora Picornell Femenías.",
+   "body": [
+    "El Govern ha celebrat aquest dimarts al Palau de la Música de Madrid una cerimònia per reconèixer 12 víctimes del franquisme procedents de diferents punts d'Espanya. Entre les homenatjades hi figura la mallorquina Aurora Picornell Femenías, reconeguda per la seva lluita per la llibertat, la justícia social i els drets de les dones.",
+    "Segons el Diario de Mallorca, l'acte s'emmarca dins del Dia del record de les víctimes del cop militar, la guerra i la dictadura, una commemoració prevista per al 31 d'octubre però ajornada aquest any a causa de l'accident ferroviari d'Urda, a la província de Toledo. A més de les persones, també van ser reconeguts col·lectius com la galerna de vagues de 1976, el pare Llanos, Justícia Democràtica, l'Amical de Mauthausen i les Quince Roses de Grazalema."
+   ]
+  },
+  "facts": [
+   {
+    "es": "12 víctimas del franquismo homenajeadas",
+    "ca": "12 víctimes del franquisme homenatjades",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Aurora Picornell Femenías, mallorquina, entre los homenajeados",
+    "ca": "Aurora Picornell Femenías, mallorquina, entre les homenatjades",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Acto celebrado en el Palau de la Música de Madrid el 17 de noviembre de 2026",
+    "ca": "Acte celebrat al Palau de la Música de Madrid el 17 de novembre de 2026",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La ceremonia se pospuso por el accidente ferroviario de Urda (Toledo)",
+    "ca": "La cerimònia es va ajornar per l'accident ferroviari d'Urda (Toledo)",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T20:56:17.538Z",
+  "slug": "el-govern-rinde-homenaje-a-12-victimas-del-franquismo-entre-ellas-la-f853d",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/3a7fa770-f6a5-4f63-99e6-d8ad86c934bd_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/aurora-picornell-homenajeada-madrid-dia-136552745.html"
+  }
+ },
+ {
+  "id": "st9b4584fae0",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T13:44:00.000Z",
+  "articles": [
+   {
+    "id": "0d1076392ce7",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/17/detenidos-joven-menor-traficar-hachis-136553071.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Detenidos un joven y un menor por traficar con hachís en Inca",
+    "published": "2026-11-17T17:52:50.000Z"
+   },
+   {
+    "id": "832d9021a5b4",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/17/2751801/dos-jovenes-anos-consumian-droga-via-publica-arrestados-por-vender-hachis-inca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Dos jóvenes de 17 y 19 años que consumían droga en la vía pública arrestados por vender hachís en Inca",
+    "published": "2026-11-17T13:44:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T17:52:50.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-18T02:55:47.149Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos jóvenes de 17 y 19 años detenidos en Inca por tráfico de hachís",
+   "summary": "La Guardia Civil arrestó a un joven de 19 años y a un menor de 17 en el municipio de Inca, tras comprobar que consumían droga y portaban hachís y dinero en efectivo.",
+   "body": [
+    "La Guardia Civil procedió a la detención de dos jóvenes, de 19 y 17 años, en Inca, el pasado miércoles. Los agentes intervinieron tras recibir quejas de que los dos chicos estaban fumando un porro de marihuana en la calle y tras comprobar que portaban distintas cantidades de hachís y dinero en efectivo fraccionado.",
+    "Según los informes de la Guardia Civil, los implicados se encontraban cometiendo un presunto delito de tráfico de estupefacientes en la vía pública. No se han publicado detalles sobre la cantidad de droga ni el monto de dinero detenidos.",
+    "Las autoridades no han indicado si los jóvenes serán juzgados o si se aplicarán medidas de prevención. La detención se ha registrado en la policía local de Inca y se ha comunicado a los tribunales competentes."
+   ]
+  },
+  "ca": {
+   "title": "Dos joves de 17 i 19 anys detinguts a Inca per tràfic de hachís",
+   "summary": "La Guardia Civil ha arrestat un jove de 19 anys i un menor de 17 a Inca, després de comprovar que consumien droga i portaven hachís i diners en efectiu.",
+   "body": [
+    "La Guardia Civil ha procedit a la detenció de dos joves, de 19 i 17 anys, a Inca, el passat dimecres. Els agents van intervenir després de rebre queixes que els dos nois estaven fumant un porro de marihuana a la via pública i després de comprovar que portaven diferents quantitats de hachís i diners en efectiu fraccionat.",
+    "Segons els informes de la Guardia Civil, els implicats es trobaven cometent un presumpte delicte de tràfic d’estupefacients a la via pública. No s’han publicat detalls sobre la quantitat de droga ni el valor dels diners detinguts.",
+    "Les autoritats no han indicat si els joves seran jutjats o si s’aplicaran mesures de prevenció. La detenció s’ha registrat a la policia local d’Inca i s’ha comunicat als tribunals competents."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos jóvenes de 19 y 17 años detenidos en Inca por tráfico de hachís",
+    "ca": "Dos joves de 19 i 17 anys detinguts a Inca per tràfic de hachís",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:55:47.149Z",
+  "slug": "dos-jovenes-de-17-y-19-anos-detenidos-en-inca-por-trafico-de-hachis-4fae0",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e930a579-7b67-49e8-887f-222768d0c19a_16-9-aspect-ratio_default_0_x480y201.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/17/detenidos-joven-menor-traficar-hachis-136553071.html"
+  },
+  "distinctFrom": [
+   "stdc3b9d5793"
+  ]
+ },
+ {
+  "id": "stdc3b9d5793",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T13:42:00.000Z",
+  "articles": [
+   {
+    "id": "2a157b810c59",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/17/detenido-hombre-intentaba-introducir-50-136547695.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Detenido un hombre que intentaba introducir 50 placas de hachís en Menorca",
+    "published": "2026-11-17T16:14:16.000Z"
+   },
+   {
+    "id": "8eb01a2dcd53",
+    "url": "https://www.europapress.es/illes-balears/noticia-detenido-hombre-intentaba-introducir-50-placas-hachis-menorca-20261117163005.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detenido un hombre que intentaba introducir 50 placas de hachís en Menorca",
+    "published": "2026-11-17T15:30:05.000Z"
+   },
+   {
+    "id": "100bde42e877",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/11/17/2751803/detenido-puerto-mao-cinco-kilos-hachis-procedentes-barcelona.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Detenido en el puerto de Maó con cinco kilos de hachís procedentes de Barcelona",
+    "published": "2026-11-17T13:42:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T16:14:16.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-18T02:55:19.410Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Detenido en el puerto de Maó un ecuatoriano de 29 años por tráfico de hachís",
+   "summary": "La Guardia Civil interceptó a un hombre de 29 años, originario de Ecuador y residente en Es Castell, mientras desembarcaba de un buque procedente de Barcelona.",
+   "body": [
+    "La Guardia Civil detuvo el pasado viernes en el puerto de Maó a un joven de 29 años, de origen ecuatoriano y residente en Es Castell, como presunto autor de un delito de tráfico de drogas. El operativo se realizó durante un dispositivo de control en la zona de desembarque, coincidiendo con la llegada de un buque procedente de Barcelona.",
+    "Según el medio Es Diari, los agentes localizaron cinco kilos de hachís en el equipaje del detenido. Otros medios, Europa Press Baleares y Diario de Mallorca, informan que el objetivo era introducir 50 placas de hachís, sin precisar el peso exacto."
+   ]
+  },
+  "ca": {
+   "title": "Detingut al port de Maó un equatorià de 29 anys per tràfic d'hasis",
+   "summary": "La Guàrdia Civil va interceptar un home de 29 anys, originari de l'Equador i resident a Es Castell, mentre desembarcava d'un vaixell procedent de Barcelona.",
+   "body": [
+    "La Guàrdia Civil va detenir el divendres passat al port de Maó a un jove de 29 anys, d’origen equatorià i resident a Es Castell, com a presumptiu autor d’un delicte de tràfic de drogues. L’operació es va dur a terme durant un dispositiu de control a la zona d’embarcament, coincidint amb l’arribada d’un vaixell procedent de Barcelona.",
+    "Segons el Diari Es, els agents van localitzar cinc quilos d’hasis al equipatge del detingut. Altres mitjans, Europa Press Balears i Diario de Mallorca, informen que l’objectiu era introduir 50 plaques d’hasis, sense precisar el pes exacte."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Detenido un hombre de 29 años, origen ecuatoriano, residente en Es Castell",
+    "ca": "Detingut un home de 29 anys, origen equatorià, resident a Es Castell",
+    "sources": [
+     "menorcainfo",
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se encontraron cinco kilos de hachís (F1) o se pretendía introducir 50 placas de hachís (F2, F3)",
+    "ca": "Es van trobar cinc quilos d'hasis (F1) o es pretenia introduir 50 plaques d'hasis (F2, F3)",
+    "sources": [
+     "menorcainfo",
+     "europapress",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-18T02:55:19.410Z",
+  "slug": "detenido-un-ecuatoriano-de-29-anos-por-intentar-introducir-50-placas-d5793",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/32717419-5c2b-4ded-8177-d6e024b82311_16-9-aspect-ratio_default_1532438.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/17/detenido-hombre-intentaba-introducir-50-136547695.html"
+  },
+  "distinctFrom": [
+   "steeeac5e607",
+   "st1be58669c7"
+  ]
+ },
+ {
+  "id": "ste454e36105",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T12:43:19.000Z",
+  "articles": [
+   {
+    "id": "2b7c2c8aee9f",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/la-guerra-contra-las-colillas-de-formentera-40-000-colillas-recogidas-en-cinco-meses/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "La guerra contra las colillas de Formentera: 40.000 colillas recogidas en cinco meses",
+    "published": "2026-11-17T16:22:29.000Z"
+   },
+   {
+    "id": "2b22b55d7ab5",
+    "url": "https://www.diariodeibiza.es/formentera/2026/11/17/formentera-colillas-recogidas-calles-136537420.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Casi 40.000 colillas recogidas de las calles de Formentera en solo cinco meses",
+    "published": "2026-11-17T12:43:19.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T16:22:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-18T02:56:12.941Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Casi 40.000 colillas recogidas en Formentera en cinco meses",
+   "summary": "El Consell Insular ha retirado alrededor de 40.000 colillas y 8,13 kg de residuos mediante 26 ceniceros instalados entre junio y octubre de 2026.",
+   "body": [
+    "Los 26 ceniceros instalados en los núcleos urbanos y zonas de paseo de Formentera han permitido la recogida de cerca de 40.000 colillas de cigarrillos en un periodo de cinco meses, según datos facilitados por el Consell Insular. La iniciativa comenzó el 1 de junio de 2026 y ha concluido el 31 de octubre del mismo año.",
+    "En total se han retirado 8,13 kilogramos de este residuo, considerado especialmente contaminante por los componentes de los filtros y las sustancias que retienen. Ambas fuentes coinciden en las cifras de colillas y peso acumulado."
+   ]
+  },
+  "ca": {
+   "title": "Propers 40.000 col·locs recollides a Formentera en cinc mesos",
+   "summary": "El Consell Insular ha retirat al voltant de 40.000 col·locs i 8,13 kg de residus mitjançant 26 cenicers instal·lats entre juny i octubre de 2026.",
+   "body": [
+    "Els 26 cenicers instal·lats als nuclis urbans i zones de passeig de Formentera han permès la recollida d’aproximadament 40.000 col·locs de cigarrets en un període de cinc mesos, segons les dades facilitades pel Consell Insular. La iniciativa va començar el 1 de juny de 2026 i es va tancar el 31 d’octubre del mateix any.",
+    "En total s’han retirat 8,13 kilograms d’aquest residu, considerat especialment contaminant pels components dels filtres i les substàncies que retenen. Les dues fonts coincideixen en les xifres de col·locs i pes acumulat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cerca de 40.000 colillas recollides",
+    "ca": "Propers 40.000 col·locs recollits",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "8,13 kg de residus retirats",
+    "ca": "8,13 kg de residus retirats",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "26 ceniceros instalados",
+    "ca": "26 cenicers instal·lats",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:56:12.941Z",
+  "slug": "casi-40-000-colillas-recogidas-en-formentera-en-cinco-meses-36105",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4d27d67e-bcf1-4b3d-b5c5-64d45047a975_16-9-aspect-ratio_default_0_x738y369.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/formentera/2026/11/17/formentera-colillas-recogidas-calles-136537420.html"
+  }
+ },
+ {
+  "id": "st925979639e",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T11:35:00.000Z",
+  "articles": [
+   {
+    "id": "47ac6fdbf298",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/investigacion-naufragio-yate-lujo-bayesian-136548751.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La investigación del naufragio del yate de lujo Bayesian señala al capitán residente en Mallorca por su reacción tardía ante la tormenta",
+    "published": "2026-11-17T17:03:48.000Z"
+   },
+   {
+    "id": "1faef8841537",
+    "url": "https://www.menorca.info/balears/noticias/2026/11/17/2751621/filtracion-sobre-investigacion-del-yate-lujo-bayesian-apunta-incompetencia-tripulacion.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Una filtración sobre la investigación del yate de lujo Bayesian apunta a la «incompetencia de la tripulación»",
+    "published": "2026-11-17T11:35:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T17:03:48.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-18T02:55:52.441Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Investigación del hundimiento del yate Bayesian señala al capitán James Cuttfield",
+   "summary": "Los peritos italianos de la Fiscalía han revelado una filtración que apunta a errores humanos como causa principal del naufragio del yate de lujo Bayesian, que dejó siete muertos el 19 de agosto de 2024.",
+   "body": [
+    "El informe filtrado, elaborado por los peritos de la Fiscalía italiana, indica que la tragedia se debe a posibles errores humanos y pone el foco en la actuación del capitán James Cuttfield, neozelandés que reside en Mallorca con su familia. Según la fuente, la filtración complica la situación procesal del capitán, que ya estaba bajo investigación por su reacción tardía ante la tormenta. La nave se hundió frente a las costas de Sicilia, provocando la muerte de siete personas, entre ellas el magnate británico Mike Lynch. La Fiscalía italiana continúa analizando los hechos para determinar la responsabilidad del capitán y de la tripulación. La investigación sigue en curso y se espera que se publiquen más detalles en las próximas semanas."
+   ]
+  },
+  "ca": {
+   "title": "Investigació del naufrag de l'yaüt Bayesian apunta al capitó James Cuttfield",
+   "summary": "Els perits italians de la Fiscalitat han revelat una filtració que apunta a errors humans com a causa principal del naufrag de l'yaüt de luxe Bayesian, que va deixar set morts el 19 d'agost de 2024.",
+   "body": [
+    "L'informe filtrat, elaborat pels perits de la Fiscalitat italiana, indica que la tragèdia es deu a possibles errors humans i posa el focus en l'actuació del capitó James Cuttfield, neozelandès que resideix a Mallorca amb la seva família. Segons la font, la filtració complica la situació processal del capitó, que ja estava sota investigació per la seva reacció tardana davant la tempesta. La embarcació es va hundir davant les costes de Sicília, provocant la mort de set persones, entre elles el magnat britànic Mike Lynch. La Fiscalitat italiana continua analitzant els fets per determinar la responsabilitat del capitó i de la tripulació. La investigació continua i s'espera que es publiquin més detalls en les properes setmanes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El yate de lujo Bayesian se hundió el 19 de agosto de 2024 frente a las costas de Sicilia, dejando siete muertos.",
+    "ca": "L'yaüt de luxe Bayesian es va hundir el 19 d'agost de 2024 davant les costes de Sicília, deixant set morts.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El capitán del yate es James Cuttfield (o Cutfield), neozelandés que reside en Mallorca.",
+    "ca": "El capitó de l'yaüt és James Cuttfield (o Cutfield), neozelandès que resideix a Mallorca.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La investigación es llevada a cabo por peritos italianos de la Fiscalía.",
+    "ca": "La investigació és realitzada per perits italians de la Fiscalitat.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:55:52.441Z",
+  "slug": "investigacion-del-hundimiento-del-yate-bayesian-senala-al-capitan-9639e",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/840b59c7-d84c-4ff6-904b-994bad952fab_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/investigacion-naufragio-yate-lujo-bayesian-136548751.html"
+  }
+ },
+ {
+  "id": "st2d7340a6ed",
+  "createdAt": "2026-11-17T11:45:00.556Z",
+  "firstPublished": "2026-11-17T11:05:00.000Z",
+  "articles": [
+   {
+    "id": "627aaccbec78",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/17/2751619/mari-boso-feijoo-okupas-estaran-fuera-horas-endureceremos-penas-multirreincidentes-reforzaremos-seguridad-balears.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Marí Bosó: «Con Feijóo, los okupas estarán fuera en 48 horas»",
+    "published": "2026-11-17T11:05:00.000Z"
+   },
+   {
+    "id": "5a00813103d6",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/mari-boso-pp-defiende-feijoo-136548579.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Marí Bosó (PP) defiende que Feijóo \"acabará con la impunidad de los okupas\" y reforzará la seguridad en Baleares",
+    "published": "2026-11-17T16:31:50.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T16:31:50.000Z",
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-18T02:56:07.577Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Marí Bosó anuncia que Feijóo aprobará ley antiokupación en 48 horas",
+   "summary": "El candidato del PP al Congreso por Baleares, José Vicente Marí Bosó, afirma que el presidente del Gobierno, Alberto Núñez Feijóo, aprobará una ley que permita desalojar a los okupas en 48 horas.",
+   "body": [
+    "El jefe de lista del Partido Popular en las Islas Baleares, José Vicente Marí Bosó, anunció en Palma que el presidente del Gobierno, Alberto Núñez Feijóo, se compromete a aprobar una ley antiokupación que permita desalojar a los okupas en un plazo de 48 horas y recuperar las viviendas ocupadas ilegalmente.",
+    "Según el periódico de Ibiza y Formentera, la medida también incluirá acciones contundentes contra las mafias que se benefician de la propiedad ajena. El Diario de Mallorca añade que Feijóo reforzará la seguridad en las islas y “acabará con la impunidad de los okupas”."
+   ]
+  },
+  "ca": {
+   "title": "Marí Bosó anuncia que Feijóo aprovarà llei antiokupació en 48 hores",
+   "summary": "El candidat del PP a l'Congrés per les Illes Balears, José Vicente Marí Bosó, afirma que l'alcalde del Govern, Alberto Núñez Feijóo, aprovarà una llei que permeti desalojar els okupes en 48 hores.",
+   "body": [
+    "El cap de llista del Partit Popular a les Illes Balears, José Vicente Marí Bosó, va anunciar a Palma que l'alcalde del Govern, Alberto Núñez Feijóo, es compromet a aprovar una llei antiokupació que permeti desalojar els okupes en un termini de 48 hores i recuperar les vivendes ocupades il·legalment.",
+    "Segons el diari d'Ibiza i Formentera, la mesura també inclourà accions contundents contra les mafies que es beneficien de la propietat ajena. El Diari de Mallorca afegeix que Feijóo reforçarà la seguretat a les illes i “acabarà amb la impunitat dels okupes”."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marí Bosó afirma que Feijóo aprobará una ley antiokupación que permita desalojar a los okupas en 48 horas",
+    "ca": "Marí Bosó afirma que Feijóo aprovarà una llei antiokupació que permeti desalojar els okupes en 48 hores",
+    "sources": [
+     "periodicodeibiza",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La ley también actuará contra las mafias que hacen negocio con la propiedad ajena",
+    "ca": "La llei també actuarà contra les mafies que fan negoci amb la propietat ajena",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Feijóo reforzará la seguridad en las Islas Baleares",
+    "ca": "Feijóo reforçarà la seguretat a les Illes Balears",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:56:07.577Z",
+  "slug": "mari-boso-anuncia-que-feijoo-aprobara-ley-antiokupacion-en-48-horas-0a6ed",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/f526a26d-399f-47fd-a4e6-415c97b2b500_16-9-aspect-ratio_default_0_x800y355.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/mari-boso-pp-defiende-feijoo-136548579.html"
+  }
+ },
+ {
+  "id": "stb0aab4b137",
+  "createdAt": "2026-11-17T11:45:00.556Z",
+  "firstPublished": "2026-11-17T09:45:00.000Z",
+  "articles": [
+   {
+    "id": "2936abf03ed3",
+    "url": "https://www.europapress.es/illes-balears/noticia-29n-armengol-defiende-catalan-tilda-infame-pp-quiera-retirar-lenguas-cooficiales-congreso-20261117104500.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "29N.- Armengol defiende el catalán y tilda de \"infame\" que el PP quiera retirar las lenguas cooficiales del Congreso",
+    "published": "2026-11-17T09:45:00.000Z"
+   },
+   {
+    "id": "53ba8a2f9023",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/armengol-defiende-catalan-tilda-infame-136548365.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Armengol defiende el catalán y tilda de \"infame\" que el PP quiera retirar las lenguas cooficiales del Congreso",
+    "published": "2026-11-17T16:27:54.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T16:27:54.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-17T20:57:03.908Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Armengol defiende el uso del catalán y califica de \"infame\" la propuesta del PP de eliminar las lenguas cooficiales del Congreso",
+   "summary": "La candidata del PSOE por Baleares, Francina Armengol, ha reiterado este lunes la importancia de poder expresarse en catalán en el archipiélago y ha calificado de \"infame\" la intención del PP de suprimir las lenguas cooficiales en la Cámara Baja.",
+   "body": [
+    "La candidata del PSOE al Congreso por Baleares, Francina Armengol, ha defendido este lunes el derecho a expresarse en catalán en el archipiélago balear. En declaraciones públicas subrayó que el catalán forma parte esencial de la identidad cultural de la región y que su uso debe estar garantizado en todas las instituciones.",
+    "Al mismo tiempo, Armengol calificó de \"infame\" la propuesta del Partido Popular de retirar las lenguas cooficiales del Congreso, señalando que una medida de ese tipo vulneraría los derechos lingüísticos reconocidos en la Constitución y en el Estatuto de Autonomía de las Islas Baleares."
+   ]
+  },
+  "ca": {
+   "title": "Armengol defensa l'ús del català i qualifica d'\"infame\" la proposta del PP d'eliminar les llengües cooficials del Congrés",
+   "summary": "La candidata del PSOE per les Illes Balears, Francina Armengol, ha reiterat aquest dilluns la importància de poder expressar‑se en català a l'arxipèlag i ha qualificat d'\"infame\" la intenció del PP d'esborrar les llengües cooficials a la Cambra Baixa.",
+   "body": [
+    "La candidata del PSOE al Congrés per les Illes Balears, Francina Armengol, ha defensat aquest dilluns el dret a expressar‑se en català a l'arxipèlag balear. En les seves declaracions ha subratllat que el català és una part essencial de la identitat cultural de la regió i que el seu ús ha d'estar garantitzat en totes les institucions.",
+    "Al mateix temps, Armengol ha qualificat d'\"infame\" la proposta del Partit Popular d'eliminar les llengües cooficials del Congrés, assenyalant que una mesura d'aquest tipus vulneraria els drets lingüístics reconeguts a la Constitució i a l'Estatut d'Autonomia de les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Armengol defendió el derecho a expresarse en catalán en Baleares",
+    "ca": "Armengol defensa el dret a expressar‑se en català a les Illes Balears",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Calificó de \"infame\" la propuesta del PP de retirar las lenguas cooficiales del Congreso",
+    "ca": "Va qualificar d'\"infame\" la proposta del PP d'eliminar les llengües cooficials del Congrés",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T20:57:03.908Z",
+  "slug": "armengol-defiende-el-uso-del-catalan-y-califica-de-infame-la-4b137",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/27ce6255-6960-40de-b616-14a9f4fb88c7_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/17/armengol-defiende-catalan-tilda-infame-136548365.html"
+  }
+ },
+ {
+  "id": "st202c6d5796",
+  "createdAt": "2026-11-16T18:55:21.798Z",
+  "firstPublished": "2026-11-16T11:56:00.000Z",
+  "articles": [
+   {
+    "id": "ac9d1ab97b16",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/16/2750975/reclama-despliegue-permanente-frontex-baleares-ante-aumento-llegada-pateras.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El PP reclama el despliegue permanente de Frontex en Baleares ante el aumento de llegada de pateras",
+    "published": "2026-11-16T11:56:00.000Z"
+   },
+   {
+    "id": "81d541c9b474",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-parlament-aprueba-la-propuesta-del-pp-para-exigir-la-activacion-de-frontex-en-baleares/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Parlament aprueba la propuesta del PP para exigir la activación de Frontex en Baleares",
+    "published": "2026-11-17T16:51:38.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T16:51:38.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-17T20:56:42.376Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Parlament aprueba la propuesta del PP para desplegar Frontex en Baleares",
+   "summary": "La Cámara autonómica ha validado la iniciativa popular para exigir la presencia permanente de la agencia europea de fronteras.",
+   "body": [
+    "El Parlament de les Illes Balears ha aprobado este miércoles la proposición no de ley presentada por el Partido Popular, que cuenta con el apoyo de Vox. La iniciativa busca reclamar el despliegue permanente de Frontex en el archipiélago para reforzar el control de las fronteras marítimas y hacer frente al aumento de llegadas de pateras con migrantes en situación irregular.",
+    "Según Noudiari, la propuesta ha contado con la oposición de los grupos de la izquierda. La medida se debatirá en el pleno de la Cámara autonómica como respuesta a la presión migratoria en las aguas baleares."
+   ]
+  },
+  "ca": {
+   "title": "El Parlament aprova la proposta del PP per desplegar Frontex a les Illes",
+   "summary": "La Cambra autonòmica ha validat la iniciativa popular per exigir la presència permanent de l'agència europea de fronteres.",
+   "body": [
+    "El Parlament de les Illes Balears ha aprovat aquest dimecres la proposició no de llei presentada pel Partit Popular, que compta amb el suport de Vox. La iniciativa busca reclamar el desplegament permanent de Frontex a l'arxipèlag per reforçar el control de les fronteres marítimes i fer front a l'augment d'arribades de pateres amb migrants en situació irregular.",
+    "Segons Noudiari, la proposta ha comptat amb l'oposició dels grups de l'esquerra. La mesura es debaterà al ple de la Cambra autonòmica com a resposta a la pressió migratòria a les aigües balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Parlament aprobó la propuesta del PP para desplegar Frontex.",
+    "ca": "El Parlament va aprovar la proposta del PP per desplegar Frontex.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Vox confirmó su voto favorable a la iniciativa.",
+    "ca": "Vox va confirmar el seu vot favorable a la iniciativa.",
+    "sources": [
+     "ultimahora",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La izquierda se opuso a la proposición no de ley.",
+    "ca": "L'esquerra s'hi va oposar a la proposició no de llei.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El objetivo es frenar la llegada de pateras con migrantes irregulares.",
+    "ca": "L'objectiu és frenar l'arribada de pateres amb migrants irregulars.",
+    "sources": [
+     "ultimahora",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T20:56:42.376Z",
+  "slug": "el-parlament-aprueba-la-propuesta-del-pp-para-desplegar-frontex-en-d5796",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4851135.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/16/2750975/reclama-despliegue-permanente-frontex-baleares-ante-aumento-llegada-pateras.html"
+  }
  }
 ]
