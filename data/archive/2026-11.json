@@ -6371,5 +6371,217 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/16/policia-local-palma-nego-desalojar-136475402.html"
   }
+ },
+ {
+  "id": "st20fe040c6c",
+  "createdAt": "2026-11-17T02:53:59.370Z",
+  "firstPublished": "2026-11-16T22:45:23.000Z",
+  "articles": [
+   {
+    "id": "cb6e98a77006",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/16/2751423/ocio-nocturno-balear-reclama-mayor-reconocimiento-como-atractivo-turistico.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El ocio nocturno balear reclama un mayor reconocimiento como atractivo turístico",
+    "published": "2026-11-16T22:45:23.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-16T22:45:23.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-17T02:58:55.437Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El ocio nocturno balear pide mayor reconocimiento como atractivo turístico",
+   "summary": "El director de Grupo Cursach y presidente de ABONE solicitó que las administraciones consideren el ocio nocturno como un componente esencial del turismo balear.",
+   "body": [
+    "Miguel Pérez‑Marsá, director general del Grupo Cursach y presidente de la Asociación Balear de Ocio y Entretenimiento (ABONE), expresó el lunes que el sector del ocio nocturno necesita ser reconocido como un atractivo turístico propio y no solo como un complemento de la actividad turística. La intervención tuvo lugar durante el sexto Congreso Nacional de Ocio Nocturno, celebrado en la histórica Sala La Paloma de Barcelona.",
+    "Según Pérez‑Marsá, las administraciones deben incluir al ocio nocturno en las estrategias de promoción y planificación turística de las Islas Baleares, garantizando recursos y apoyo institucional para su desarrollo sostenible."
+   ]
+  },
+  "ca": {
+   "title": "L'oci nocturn balear demana més reconeixement com a atractiu turístic",
+   "summary": "El director del Grup Cursach i president d'ABONE ha sol·licitat que les administracions considerin l'oci nocturn com a component essencial del turisme balear.",
+   "body": [
+    "Miguel Pérez‑Marsá, director general del Grup Cursach i president de l'Associació Balear d'Oci i Entreteniment (ABONE), ha manifestat dilluns que el sector de l'oci nocturn necessita ser reconegut com a atractiu turístic propi i no només com a complement de l'activitat turística. La intervenció s'ha realitzat durant el sisè Congrés Nacional d'Oci Nocturn, celebrat a la històrica Sala La Paloma de Barcelona.",
+    "Segons Pérez‑Marsá, les administracions haurien d'incloure l'oci nocturn en les estratègies de promoció i planificació turística de les Illes Balears, garantint recursos i suport institucional per al seu desenvolupament sostenible."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Miguel Pérez‑Marsá, director general del Grupo Cursach y presidente de ABONE, habló en el Congreso Nacional de Ocio Nocturno en Barcelona",
+    "ca": "Miguel Pérez‑Marsá, director general del Grup Cursach i president d'ABONE, va parlar al Congrés Nacional d'Oci Nocturn a Barcelona",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T02:58:55.437Z",
+  "slug": "el-ocio-nocturno-balear-pide-mayor-reconocimiento-como-atractivo-40c6c",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4852007.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/16/2751423/ocio-nocturno-balear-reclama-mayor-reconocimiento-como-atractivo-turistico.html"
+  }
+ },
+ {
+  "id": "ste32ba38b78",
+  "createdAt": "2026-11-17T02:53:59.371Z",
+  "firstPublished": "2026-11-16T22:18:00.000Z",
+  "articles": [
+   {
+    "id": "a683687fa64c",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/16/2751419/controlar-riesgos-desde-ecosistemas-hospitales.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Controlar los riesgos desde ecosistemas a los hospitales",
+    "published": "2026-11-16T22:25:27.000Z"
+   },
+   {
+    "id": "bd3a35377cd5",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/16/2751417/del-val-invita-vigilar-para-evitar-otra-posible-crisis-infecciosa.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Del Val invita a vigilar para evitar otra posible crisis infecciosa",
+    "published": "2026-11-16T22:18:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-16T22:25:27.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-17T02:59:04.153Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "Margarita del Val aboga por fortalecer los sistemas sanitarios frente a crisis infecciosas",
+   "summary": "La viróloga ha clausurado el ciclo 'Los Desafíos de la Biomedicina del Futuro' en Baleares, organizado por Última Hora y la Fundació La Caixa.",
+   "body": [
+    "La investigadora del Centro de Biología Molecular Severo Ochoa, Margarita del Val, ha cerrado este lunes el ciclo 'Los Desafíos de la Biomedicina del Futuro'. El evento, organizado por Última Hora y la Fundació La Caixa, ha servido para analizar la evolución de la respuesta sanitaria ante las enfermedades infecciosas desde la pandemia de COVID-19.",
+    "Durante su intervención, la viróloga ha destacado la necesidad de que los sistemas de salud sean más potentes y reaccionen con mayor antelación. Según sus palabras, el objetivo debe ser que la labor diaria se centre en la vigilancia continua para evitar que las situaciones se conviertan en emergencias.",
+    "Del Val ha señalado que diversos factores actuales hacen más necesario adelantarse a la aparición de nuevas crisis infecciosas. Su análisis ha puesto el foco en la importancia de la prevención y la preparación estructural de los servicios sanitarios."
+   ]
+  },
+  "ca": {
+   "title": "Margarita del Val defensa reforçar els sistemes sanitaris davant crisis infeccioses",
+   "summary": "La viròloga ha tancat el cicle 'Els reptes de la biomedicina del futur' a les Illes, organitzat per Última Hora i la Fundació La Caixa.",
+   "body": [
+    "La investigadora del Centre de Biologia Molecular Severo Ochoa, Margarita del Val, ha tancat aquest dilluns el cicle 'Els reptes de la biomedicina del futur'. L'acte, organitzat per Última Hora i la Fundació La Caixa, ha servit per analitzar l'evolució de la resposta sanitària davant les malalties infeccioses des de la pandèmia de la COVID-19.",
+    "Durant la seva intervenció, la viròloga ha destacat la necessitat que els sistemes de salut siguin més potents i reaccionin amb més antelació. Segons les seves paraules, l'objectiu ha de ser que la feina diària es centri en la vigilància contínua per evitar que les situacions es converteixin en emergències.",
+    "Del Val ha assenyalat que diversos factors actuals fan més necessari anticipar-se a l'aparició de noves crisis infeccioses. El seu anàlisi ha posat l'èmfasi en la importància de la prevenció i la preparació estructural dels serveis sanitaris."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Margarita del Val es viróloga e investigadora del Centro de Biología Molecular Severo Ochoa.",
+    "ca": "Margarita del Val és viròloga i investigadora del Centre de Biologia Molecular Severo Ochoa.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El ciclo 'Los Desafíos de la Biomedicina del Futuro' fue organizado por Última Hora y la Fundació La Caixa.",
+    "ca": "El cicle 'Els reptes de la biomedicina del futur' va ser organitzat per Última Hora i la Fundació La Caixa.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La clausura del ciclo tuvo lugar el lunes 16 de noviembre de 2026.",
+    "ca": "El tancament del cicle va tenir lloc el dilluns 16 de novembre de 2026.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La experta abogó por que los sistemas sanitarios sean más potentes y reaccionen antes.",
+    "ca": "L'experta va defensar que els sistemes sanitaris siguin més potents i reaccionin abans.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T02:59:04.153Z",
+  "slug": "margarita-del-val-aboga-por-fortalecer-los-sistemas-sanitarios-frente-38b78",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4852003.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/16/2751419/controlar-riesgos-desde-ecosistemas-hospitales.html"
+  }
+ },
+ {
+  "id": "staf2d513afe",
+  "createdAt": "2026-11-17T02:53:59.371Z",
+  "firstPublished": "2026-11-16T22:03:00.000Z",
+  "articles": [
+   {
+    "id": "b4a245420fe6",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/16/2751415/apagon-deja-municipio-oscuras-desconectado-durante-minutos.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un apagón deja al municipio a oscuras y desconectado durante unos 15 minutos",
+    "published": "2026-11-16T22:03:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-16T22:03:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-17T02:59:08.150Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un apagón deja a Sóller sin luz ni internet durante unos 15 minutos",
+   "summary": "El municipio de Sóller sufrió un corte generalizado del suministro eléctrico el lunes por la noche, que dejó a los vecinos sin electricidad ni conexión a internet durante aproximadamente quince minutos.",
+   "body": [
+    "El lunes 16 de noviembre, alrededor de las 21:15 horas, el municipio de Sóller experimentó un apagón que afectó a todo el suministro eléctrico y a la red de internet. Según informa Última Hora, la interrupción dejó a los residentes sin luz y sin posibilidad de contactar el teléfono de averías, generando una situación de oscuridad total en la localidad.",
+    "La duración del corte fue de unos quince minutos, tras los cuales el servicio eléctrico se restableció y la conectividad volvió a la normalidad. No se reportaron daños materiales ni heridos como consecuencia del apagón."
+   ]
+  },
+  "ca": {
+   "title": "Un apagó deixa Sóller sense llum ni internet durant uns 15 minuts",
+   "summary": "El municipi de Sóller va patir un tall generalitzat del subministrament elèctric el dilluns a la nit, que va deixar els veïns sense electricitat ni connexió a internet durant aproximadament quinze minuts.",
+   "body": [
+    "Dilluns 16 de novembre, al voltant de les 21:15 hores, el municipi de Sóller va experimentar un apagó que va afectar tot el subministrament elèctric i la xarxa d’internet. Segons informa Última Hora, la interrupció va deixar els residents a la foscor total i sense possibilitat de trucar al telèfon d’avaries.",
+    "La durada del tall va ser d’uns quinze minuts, després dels quals el servei elèctric es va restablir i la connectivitat va tornar a la normalitat. No es van registrar danys materials ni ferits com a conseqüència de l’apagó."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Corte generalizado de luz e internet en Sóller el 16/11/2026 a las 21:15",
+    "ca": "Tall generalitzat de llum i internet a Sóller el 16/11/2026 a les 21:15",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Duración aproximada de 15 minutos",
+    "ca": "Durada aproximada de quinze minuts",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T02:59:08.150Z",
+  "slug": "un-apagon-deja-a-soller-sin-luz-ni-internet-durante-unos-15-minutos-13afe",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4851993.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/11/16/2751415/apagon-deja-municipio-oscuras-desconectado-durante-minutos.html"
+  }
  }
 ]
