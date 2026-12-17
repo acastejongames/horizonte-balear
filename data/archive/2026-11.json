@@ -6583,5 +6583,296 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/11/16/2751415/apagon-deja-municipio-oscuras-desconectado-durante-minutos.html"
   }
+ },
+ {
+  "id": "sta7412fae62",
+  "createdAt": "2026-11-17T11:45:00.557Z",
+  "firstPublished": "2026-11-17T08:22:15.000Z",
+  "articles": [
+   {
+    "id": "5f9c8fba1e24",
+    "url": "https://www.europapress.es/illes-balears/noticia-detenidos-tres-varones-dos-ellos-menores-robar-mujer-enfrentarse-policias-20261117093417.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detenidos tres varones, dos de ellos menores, por robar a una mujer y enfrentarse a los policías",
+    "published": "2026-11-17T08:34:17.000Z"
+   },
+   {
+    "id": "2cbb92f52070",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/17/ibiza-amenazas-golpes-robo-policia-nacional-136525625.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Amenazas, escupitajos y golpes a la Policía tras el robo del bolso a una mujer mayor en Ibiza",
+    "published": "2026-11-17T08:31:17.000Z"
+   },
+   {
+    "id": "5680ded1f2a2",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/11/17/2751463/argelino-dos-menores-edad-agreden-roban-persona-avanzada-edad-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Cuatro argelinos, dos de ellos menores de edad, asaltan a una mujer mayor que tomaba algo en un bar de Ibiza",
+    "published": "2026-11-17T08:27:00.000Z"
+   },
+   {
+    "id": "bc016276fb52",
+    "url": "https://www.noudiari.es/local-ibiza/detenidos-tres-hombres-por-robar-con-violencia-a-una-mujer-mayor-en-una-terraza-de-ibiza/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Detenidos tres hombres por robar con violencia a una mujer mayor en una terraza de Ibiza",
+    "published": "2026-11-17T08:22:15.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T08:34:17.000Z",
+  "writeErrors": 1,
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-17T20:55:07.031Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Detenidos tres hombres por robar a una mujer mayor en una terraza de Ibiza",
+   "summary": "La Policía Nacional ha arrestado a un adulto y dos menores por un robo con violencia y un atentado a agente de la autoridad.",
+   "body": [
+    "Agentes de la Policía Nacional en Ibiza han detenido a tres varones, uno de origen argelino y dos menores de edad, como presuntos autores de un delito de robo con violencia y otro de atentado a agente de la autoridad. Los hechos se produjeron el pasado martes, cuando cuatro hombres se acercaron a una mujer de avanzada edad que se encontraba sentada en la terraza de un bar céntrico de Vila.",
+    "Según el Diario de Ibiza, los arrestados se enfrentaron violentamente a los policías que intentaban identificarlos. Periódico de Ibiza y Formentera añade que, durante la detención, los implicados llegaron a amenazar y escupir a los agentes, intentando zafarse con violencia. Noudiari y Europa Press Baleares confirman la nacionalidad argelina del adulto detenido y la edad de los otros dos implicados."
+   ]
+  },
+  "ca": {
+   "title": "Detinguts tres homes per robar a una dona gran en una terrassa d'Eivissa",
+   "summary": "La Policia Nacional ha detingut un adult i dos menors per un robatori amb violència i un delicte d'atemptat contra agent de l'autoritat.",
+   "body": [
+    "Agents de la Policia Nacional a Eivissa han detingut tres homes, un d'origen argelià i dos menors d'edat, com a presumptes autors d'un delicte de robatori amb violència i un altre d'atemptat contra agent de l'autoritat. Els fets van ocórrer el passat dimarts, quan quatre homes s'acostaren a una dona d'edat avançada que estava asseguda a la terrassa d'un bar cèntric de Vila.",
+    "Segons el Diario de Ibiza, els detinguts es van enfrontar violentament als policies que intentaven identificar-los. El Periódico de Ibiza i Formentera afegeix que, durant la detenció, els implicats van arribar a amenaçar i escopir als agents, intentant alliberar-se amb violència. Noudiari i Europa Press Balears confirmen la nacionalitat argeliana de l'adult detingut i l'edat dels altres dos implicats."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Tres hombres detenidos: un adulto de origen argelino y dos menores.",
+    "ca": "Tres homes detinguts: un adult d'origen argelià i dos menors.",
+    "sources": [
+     "noudiari",
+     "diariodeibiza",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Los hechos ocurrieron el martes en la terraza de un bar céntrico de Vila.",
+    "ca": "Els fets van ocórrer el dimarts a la terrassa d'un bar cèntric de Vila.",
+    "sources": [
+     "noudiari",
+     "diariodeibiza",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Se les imputa un robo con violencia y un atentado a agente de la autoridad.",
+    "ca": "Se'ls imputa un robatori amb violència i un delicte d'atemptat contra agent de l'autoritat.",
+    "sources": [
+     "noudiari",
+     "diariodeibiza",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Cuatro hombres participaron inicialmente en el asalto a la mujer.",
+    "ca": "Quatre homes van participar inicialment a l'assalt a la dona.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Los detenidos amenazaron y escupieron a los agentes durante el arresto.",
+    "ca": "Els detinguts van amenaçar i escopir als agents durant la detenció.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T20:55:07.032Z",
+  "slug": "detenidos-tres-hombres-por-robar-a-una-mujer-mayor-en-una-terraza-de-fae62",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4657962f-ca2c-49d7-9fd2-36325fa6d5d6_16-9-aspect-ratio_default_0_x1214y1138.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/17/ibiza-amenazas-golpes-robo-policia-nacional-136525625.html"
+  },
+  "distinctFrom": [
+   "st2346e41741",
+   "st1be58669c7"
+  ]
+ },
+ {
+  "id": "stf7fa18cf2c",
+  "createdAt": "2026-11-17T02:53:59.371Z",
+  "firstPublished": "2026-11-16T20:46:31.000Z",
+  "articles": [
+   {
+    "id": "fbb301975200",
+    "url": "https://www.arabalears.cat/societat/decret-maricarmen-atura-cop-no-resol-crisi-l-habitatge-desbocada_1_5909390.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El decret Maricarmen atura el primer cop, però no resol una crisi de l’habitatge desbocada",
+    "published": "2026-11-16T20:46:31.000Z"
+   },
+   {
+    "id": "91fdf40e9061",
+    "url": "https://www.mallorcadiario.com/jose-miguel-artieda-presidente-api-baleares-vivienda-alquiler-entrevista-noviembre-2026",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Jose Miguel Artieda: \"El decreto Maricarmen ha provocado una nueva subida en los precios del alquiler\"",
+    "published": "2026-11-17T05:30:42.000Z"
+   },
+   {
+    "id": "cb57d5d475ab",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/17/margalida-87-anos-conocer-sentencia-136515456.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Margalida, de 87 años, tras conocer la sentencia que le da la razón y que no la van a desahuciar de su piso en Palma: “Doy gracias a Dios”",
+    "published": "2026-11-17T05:02:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T05:30:42.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-17T11:50:41.229Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "El decreto Maricarmen evita desahucios pero genera debate sobre su eficacia",
+   "summary": "La PAH valora positivamente el decreto por evitar desahucios, aunque advierte de sus limitaciones. Un juez de Palma ha anulado un desahucio a una inquilina de 87 años, mientras el sector inmobiliario critica el impacto en los precios.",
+   "body": [
+    "La Plataforma de Afectados por la Hipoteca (PAH) y el movimiento por la vivienda han destacado que el decreto Maricarmen ha permitido ganar tiempo a las personas en riesgo de perder su hogar y evitar que algunos conflictos por la finalización de contratos de alquiler lleguen a los tribunales. Sin embargo, las profesionales que trabajan directamente con los afectados advierten de que la normativa es insuficiente y no cubre todos los casos que deberían quedar protegidos.",
+    "En este contexto, un juez de Palma ha dictado sentencia a favor de Margalida, una inquilina de 87 años que llevaba más de 60 años viviendo en su piso en el barrio de Pere Garau. Dos fondos de inversión, propietarios actuales del inmueble, solicitaban la extinción del contrato de renta antigua por impago, pero el tribunal ha fallado en su favor.",
+    "Por su parte, José Miguel Artieda, presidente del Colegio Oficial de Agentes de la Propiedad Inmobiliaria de Baleares, asegura que la norma ha provocado nuevas subidas en un mercado que empezaba a estabilizarse y critica la lentitud de la Administración para asumir los impagos de inquilinos vulnerables."
+   ]
+  },
+  "ca": {
+   "title": "El decret Maricarmen evita desnonaments però genera debat sobre la seva eficàcia",
+   "summary": "La PAH valora positivament el decret per evitar desnonaments, tot i advertir-ne les limitacions. Un jutge de Palma ha anul·lat un desnonament a una inquilina de 87 anys, mentre el sector immobiliari critica l'impacte en els preus.",
+   "body": [
+    "La Plataforma d'Afectats per la Hipoteca (PAH) i el moviment per l'habitatge han destacat que el decret Maricarmen ha permès guanyar temps a les persones en risc de perdre la seva llar i evitar que alguns conflictes per la finalització de contractes de lloguer arribessin als tribunals. No obstant això, les professionals que treballen directament amb els afectats adverteixen que la normativa és insuficient i no arriba a tots els casos que haurien de quedar protegits.",
+    "En aquest context, un jutge de Palma ha dictat sentència a favor de Margalida, una inquilina de 87 anys que fa més de 60 anys que hi viu al seu pis al barri de Pere Garau. Dos fons d'inversió, propietaris actuals de l'immoble, sol·licitaven l'extinció del contracte de renda antiga per impagament, però el tribunal ha fallat a favor seva.",
+    "Per la seva banda, Josep Miquel Artieda, president del Col·legi Oficial d'Agents de la Propietat Inmobiliària de les Illes Balears, assegura que la norma ha provocat noves pujades en un mercat que començava a estabilitzar-se i critica la lentitud de l'Administració per assumir els impagaments dels inquilins vulnerables."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La PAH considera que el decreto ha permitido evitar desahucios, aunque la normativa es insuficiente.",
+    "ca": "La PAH considera que el decret ha permès evitar desnonaments, tot i que la normativa és insuficient.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Un juez de Palma ha fallado a favor de Margalida, de 87 años, evitando su desahucio.",
+    "ca": "Un jutge de Palma ha fallat a favor de Margalida, de 87 anys, evitant-ne el desnonament.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Margalida llevaba más de 60 años viviendo en su piso en el barrio de Pere Garau.",
+    "ca": "Margalida fa més de 60 anys que hi viu al seu pis al barri de Pere Garau.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "José Miguel Artieda afirma que el decreto ha provocado nuevas subidas en los precios del alquiler.",
+    "ca": "Josep Miquel Artieda afirma que el decret ha provocat noves pujades en els preus del lloguer.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-17T11:50:41.229Z",
+  "slug": "el-decreto-maricarmen-protege-parcialmente-a-familias-vulnerables-8cf2c",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/017a53f9-d568-4e3c-aa66-9ecd6a8cd496_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/decret-maricarmen-atura-cop-no-resol-crisi-l-habitatge-desbocada_1_5909390.html"
+  }
+ },
+ {
+  "id": "st5ae4073d45",
+  "createdAt": "2026-11-16T18:55:21.797Z",
+  "firstPublished": "2026-11-16T16:32:00.000Z",
+  "articles": [
+   {
+    "id": "c3f48ce90137",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/11/16/2751235/desalojan-personas-por-incendio-trastero-mao.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Desalojan a 12 personas de una vivienda por el incendio de un trastero en  Maó",
+    "published": "2026-11-16T16:32:00.000Z"
+   },
+   {
+    "id": "a6db9b6aeb11",
+    "url": "https://www.menorca.info/opinion/editorial/2026/11/17/2751341/sucesos-destapan-precariedad-falta-vivienda-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Sucesos que destapan la precariedad y falta de vivienda en Menorca",
+    "published": "2026-11-17T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-17T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-16T19:54:08.092Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Desalojan a 12 personas de una vivienda en Maó tras incendio en trastero",
+   "summary": "Un incendio en el cuarto trastero de una vivienda del Camí des Castell obligó al desalojo de 12 residentes, entre los que se encuentran al menos cinco menores.",
+   "body": [
+    "El domingo por la mañana se produjo un incendio en el cuarto trastero de una vivienda situada en el Camí des Castell, en la ciudad de Maó. Las llamas provocaron la evacuación inmediata de los ocupantes del inmueble.",
+    "Las autoridades desalojaron a las 12 personas que habitaban la vivienda, la mayoría de ellas trabajadores migrantes. Entre los desalojados se encuentran al menos cinco menores de edad, según informó el medio local."
+   ]
+  },
+  "ca": {
+   "title": "Desallotgen a 12 persones d’un habitatge a Maó després d’incendi al magatzem",
+   "summary": "Un incendi al magatzem d’un habitatge del Camí des Castell ha obligat a l’allunyament de 12 residents, entre els quals hi ha almenys cinc menors.",
+   "body": [
+    "Diumenge al matí es va produir un incendi al magatzem d’un habitatge situat al Camí des Castell, a la ciutat de Maó. Les flames van forçar l’evacuació immediata dels ocupants de l’immoble.",
+    "Les autoritats van desallotjar les 12 persones que vivien a l’habitatge, la majoria treballadors migrants. Entre els desallotjats hi ha almenys cinc menors d’edat, segons informa el diari local."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Incendi en el cuarto trastero de una vivienda en el Camí des Castell, Maó",
+    "ca": "Incendi al magatzem d’un habitatge al Camí des Castell, Maó",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Desalojo de 12 personas, mayoría migrantes, al menos cinco menores",
+    "ca": "Desallotjament de 12 persones, majoria migrants, almenys cinc menors",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-16T19:54:08.092Z",
+  "slug": "desalojan-a-12-personas-de-una-vivienda-en-mao-tras-incendio-en-73d45",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4851601.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/11/16/2751235/desalojan-personas-por-incendio-trastero-mao.html"
+  }
  }
 ]
