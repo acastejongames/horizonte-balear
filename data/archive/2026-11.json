@@ -15890,5 +15890,194 @@
   "distinctFrom": [
    "st78ffc6eb47"
   ]
+ },
+ {
+  "id": "stddf83e08ed",
+  "createdAt": "2026-11-19T01:28:17.704Z",
+  "firstPublished": "2026-11-18T20:00:05.000Z",
+  "articles": [
+   {
+    "id": "b47e5fa43652",
+    "url": "https://www.dbalears.cat/balears/economia/2026/11/19/424185/pimem-lliura-els-seus-premis-per-reconeixer-tasca-empreses-fan-possible-avancar-cap-nou-context-economic-social.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "PIMEM lliura els seus premis per reconèixer la tasca d’empreses «que fan possible avançar cap a un nou context econòmic i social»",
+    "published": "2026-11-18T23:45:00.000Z"
+   },
+   {
+    "id": "ce41fd9b3023",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/18/premios-pimem-reune-ocho-empresas-136585316.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Los premios PIMEM reúne a ocho empresas por su trayectoria e innovación y apuesta por el producto local en la isla",
+    "published": "2026-11-18T20:00:05.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-18T23:45:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T01:31:32.840Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "La Federació PIMEM entrega sus premios a ocho empresas por trayectoria e innovación",
+   "summary": "La Federació de la Petita i Mitjana Empresa de Mallorca (PIMEM) ha entregado este martes sus galardones anuales a ocho compañías que destacan por su trayectoria, innovación y apuesta por el producte local.",
+   "body": [
+    "La Federació de la Petita i Mitjana Empresa de Mallorca (PIMEM) celebró el martes la entrega de sus premios anuales, reconeixint la trajectòria i la contribució de les petites i mitjanes empreses al teixit econòmic de l'illa. En aquesta edició, vuit empreses i entitats van rebre els reconeixements en diverses categories que valoren la diversitat productiva, la innovació, la tradició empresarial i la qualitat del producte local.",
+    "Segons el diari dBalears, els premis es concedeixen a aquelles empreses que \"fan possible avançar cap a un nou context econòmic i social\", subratllant la importància de la seva tasca per al desenvolupament de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "La Federació PIMEM entrega els seus premis a vuit empreses per trajectòria i innovació",
+   "summary": "La Federació de la Petita i Mitjana Empresa de Mallorca (PIMEM) ha entregat aquest dimarts els seus premis anuals a vuit companyies que destaquen per la seva trajectòria, innovació i aposta pel producte local.",
+   "body": [
+    "La Federació de la Petita i Mitjana Empresa de Mallorca (PIMEM) ha celebrat aquest dimarts la cerimònia de lliurament dels seus premis anuals, reconeixent la trajectòria i la contribució de les petites i mitjanes empreses al teixit econòmic de l'illa. En aquesta edició, vuit empreses i entitats han rebut els galardons en diferents categories que posen en valor la diversitat productiva, la innovació, la tradició empresarial i la qualitat del producte local.",
+    "Segons el diari dBalears, els premis es concedeixen a aquelles empreses que \"fan possible avançar cap a un nou context econòmic i social\", destacant la importància de la seva tasca per al desenvolupament de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Ocho empresas y entidades recibieron los galardones",
+    "ca": "Vuit empreses i entitats van rebre els galardons",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Los premios reconocen trayectoria, innovación y apuesta por el producto local",
+    "ca": "Els premis reconeixen trajectòria, innovació i aposta pel producte local",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T01:31:32.840Z",
+  "slug": "la-federacio-pimem-entrega-sus-premios-a-ocho-empresas-por-e08ed",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2b47eed9-44ea-4fea-9040-d4486128272e_16-9-aspect-ratio_default_0_x1024y512.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/18/premios-pimem-reune-ocho-empresas-136585316.html"
+  }
+ },
+ {
+  "id": "st58dd75b486",
+  "createdAt": "2026-11-16T18:55:21.798Z",
+  "firstPublished": "2026-11-16T10:50:58.000Z",
+  "articles": [
+   {
+    "id": "6ff26a2c8c38",
+    "url": "https://www.mallorcadiario.com/illes-balears-palma-futsal-alula-copa-intercontinental-2026",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Illes Balears Palma Futsal arrolla al AlUla en su estreno en la Copa Intercontinental",
+    "published": "2026-11-16T10:50:58.000Z"
+   },
+   {
+    "id": "b8e0a6d164f4",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/17/palma-futsal-asusta-mundo-goleada-136520246.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Palma Futsal asusta al mundo: goleada al anfitrión en Brasil y a semifinales",
+    "published": "2026-11-17T00:45:05.000Z"
+   },
+   {
+    "id": "102f4892f539",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/17/2751437/palma-futsal-semifinales-autoridad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal, a semifinales con autoridad",
+    "published": "2026-11-17T03:52:00.000Z"
+   },
+   {
+    "id": "2fc8f7c8420e",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/17/2752193/palma-futsal-busca-lugar-gran-final.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal busca su lugar en la gran final",
+    "published": "2026-11-17T21:56:13.000Z"
+   },
+   {
+    "id": "1e3d746bdf49",
+    "url": "https://www.diariodemallorca.es/videos/deportes/2026/11/18/video-rafa-ramis-mallorquin-cruzado-136570147.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Vídeo | Rafa Ramis, el mallorquín que ha cruzado medio mundo para animar al Palma Futsal en Brasil",
+    "published": "2026-11-18T11:00:29.000Z"
+   },
+   {
+    "id": "ea98935518fe",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/18/palma-futsal-remonta-volver-luchar-136598360.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Palma Futsal remonta para volver a luchar por ser campeón del mundo",
+    "published": "2026-11-18T22:22:36.000Z"
+   },
+   {
+    "id": "6391d1bd7119",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/18/2752989/palma-futsal-paso-del-poker-mundial.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal, a un paso del póquer mundial",
+    "published": "2026-11-18T22:16:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-18T22:22:36.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-18T02:55:01.188Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Illes Balears Palma Futsal avanza a semifinales de la Copa Intercontinental tras vencer al AlUla",
+   "summary": "El equipo de futsal de Palma se impuso 6-0 al AlUla y clasificó como primero del Grupo A para disputar las semifinales en Brasil.",
+   "body": [
+    "El Illes Balears Palma Futsal debutó en la Copa Intercontinental con una contundente victoria de 6-0 frente al AlUla, según informó Mallorcadiario.com. Con ese resultado, el equipo se colocó como líder del Grupo A y aseguró su paso a la fase semifinal del torneo.",
+    "En la segunda jornada, el Palma Futsal volvió a imponerse, esta vez por 5-1 al Pato Futsal, según Última Hora, lo que confirmó su primera plaza en el grupo y le garantiza el enfrentamiento contra el campeón Carlos Barbosa en la semifinal programada para el miércoles a las 21:00 horas."
+   ]
+  },
+  "ca": {
+   "title": "L'Illes Balears Palma Futsal avança a semifinals de la Copa Intercontinental després de vèncer l'AlUla",
+   "summary": "L'equip de futbol sala de Palma va guanyar 6-0 a l'AlUla i es va classificar com a primer del Grup A per disputar les semifinals al Brasil.",
+   "body": [
+    "L'Illes Balears Palma Futsal va debutar a la Copa Intercontinental amb una victòria contundent de 6-0 contra l'AlUla, segons informa Mallorcadiario.com. Amb aquest resultat, l'equip es va col·locar com a líder del Grup A i va assegurar el seu pas a la fase semifinal del torneig.",
+    "En la segona jornada, el Palma Futsal va tornar a imposar-se, aquesta vegada per 5-1 al Pato Futsal, segons Última Hora, confirmant la seva primera plaça al grup i garantint el seu enfrontament contra el campió Carlos Barbosa a la semifinal programada per al dimecres a les 21:00 hores."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Victoria 6-0 al AlUla en el debut del torneo",
+    "ca": "Victòria 6-0 contra l'AlUla en el debut del torneig",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Victoria 5-1 al Pato Futsal que aseguró la primera plaza del Grupo A",
+    "ca": "Victòria 5-1 contra el Pato Futsal que va assegurar la primera plaça del Grup A",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:55:01.188Z",
+  "slug": "el-palma-futsal-triunfa-en-su-debut-de-la-copa-intercontinental-5b486",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/fd8634f9-912b-47b6-84fa-2cabf56b68c1_16-9-aspect-ratio_default_0_x576y408.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/17/palma-futsal-asusta-mundo-goleada-136520246.html"
+  },
+  "writeErrors": 2
  }
 ]
