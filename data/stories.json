@@ -1,5 +1,376 @@
 [
  {
+  "id": "st6f36b55404",
+  "createdAt": "2026-12-19T23:27:45.719Z",
+  "firstPublished": "2026-12-19T23:01:00.000Z",
+  "articles": [
+   {
+    "id": "7215b0e17689",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/20/2772455/espaisalut-consolida-como-punto-digital-acceso-toda-informacion-gestiones-sanitarias-baleares.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "EspaiSalut se consolida como el punto digital de acceso a toda la información y a las gestiones sanitarias en Baleares",
+    "published": "2026-12-19T23:01:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T23:01:00.000Z"
+ },
+ {
+  "id": "st479ca2c5ea",
+  "createdAt": "2026-12-19T23:27:45.719Z",
+  "firstPublished": "2026-12-19T21:54:32.000Z",
+  "articles": [
+   {
+    "id": "74d13b575c79",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/19/2773667/class-sant-antoni-arrolla-huesca-mas-lider-segunda-feb.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Class Sant Antoni arrolla al Huesca y es más líder de la Segunda FEB",
+    "published": "2026-12-19T21:54:32.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T21:54:32.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T23:28:22.255Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Class Sant Antoni vence al Huesca y afianza su liderato en la Segunda FEB",
+   "summary": "El conjunto ibicenco superó con claridad al Lobe Tu Provincia Huesca La Magia (102-78) en el Pabellón Siroko Sa Pedrera. El resultado le permite consolidar la primera posición del Grupo B antes del descanso competitivo.",
+   "body": [
+    "El Class Bàsquet Sant Antoni sumó una victoria contundente este sábado frente al Lobe Tu Provincia Huesca La Magia, con un marcador final de 102-78 en el Pabellón Siroko Sa Pedrera. Con este triunfo, el cuadro balear refuerza su primera plaza en el Grupo B de la Segunda FEB.",
+    "La jornada resultó especialmente propicia para los de Boris Balibrea debido a la derrota del Intermaquinas Benicarló, su principal perseguidor antes de los encuentros, que cayó 69-83 contra el TQ-CB Prat. Tras estos marcadores, el equipo isleño cuenta con una victoria de ventaja sobre el Prat, el CB Zaragoza, el Benicarló y el CE Bàsquet Llíria."
+   ]
+  },
+  "ca": {
+   "title": "El Class Sant Antoni supera l'Osca i consolida el lideratge a la Segona FEB",
+   "summary": "El conjunt eivissenc es va imposar clarament al Lobe Tu Provincia Huesca La Magia (102-78) al Pavelló Siroko Sa Pedrera. Aquest triomf permet als balears afermar la primera posició del Grup B abans de les vacances.",
+   "body": [
+    "El Class Bàsquet Sant Antoni va aconseguir una victòria contundent aquest dissabte contra el Lobe Tu Provincia Huesca La Magia, amb un resultat final de 102-78 al Pavelló Siroko Sa Pedrera. Amb aquest triomf, la plantilla eivissenca referma la seva condició de líder del Grup B de la Segona FEB.",
+    "La jornada va resultar molt favorable per a l'equip entrenat per Boris Balibrea gràcies a la desfeta de l'Intermaquinas Benicarló, que era el seu màxim perseguidor i va caure per 69-83 davant el TQ-CB Prat. D'aquesta manera, el Sant Antoni manté una victòria d'avantatge sobre el Prat, el CB Zaragoza, el Benicarló i el CE Bàsquet Llíria."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Class Sant Antoni venció al Huesca por 102-78 en el Pabellón Siroko Sa Pedrera.",
+    "ca": "El Class Sant Antoni va derrotar l'Osca per 102-78 al Pavelló Siroko Sa Pedrera.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El Intermaquinas Benicarló perdió frente al TQ-CB Prat por 69-83.",
+    "ca": "L'Intermaquinas Benicarló va perdre davant el TQ-CB Prat per 69-83.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El equipo dirigido por Boris Balibrea supera por una victoria a Prat, CB Zaragoza, Benicarló y Llíria.",
+    "ca": "L'equip entrenat per Boris Balibrea supera en una victòria el Prat, el CB Zaragoza, el Benicarló i el Llíria.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:28:22.255Z",
+  "slug": "el-class-sant-antoni-vence-al-huesca-y-afianza-su-liderato-en-la-2c5ea",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4897153.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/19/2773667/class-sant-antoni-arrolla-huesca-mas-lider-segunda-feb.html"
+  }
+ },
+ {
+  "id": "stf1e5af2ebe",
+  "createdAt": "2026-12-19T23:27:45.719Z",
+  "firstPublished": "2026-12-19T20:52:59.000Z",
+  "articles": [
+   {
+    "id": "c9735e0ae458",
+    "url": "https://www.diariodemallorca.es/sociedad/2026/12/19/resultados-primitiva-sabado-19-diciembre-137677347.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Resultados de la Primitiva del sábado 19 de diciembre de 2026",
+    "published": "2026-12-19T20:52:59.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T20:52:59.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T23:29:57.184Z",
+  "hidden": true
+ },
+ {
+  "id": "st2b5e4ad1c6",
+  "createdAt": "2026-12-19T23:27:45.719Z",
+  "firstPublished": "2026-12-19T20:48:00.000Z",
+  "articles": [
+   {
+    "id": "433513d87bc9",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/19/mal-tercer-cuarto-condena-palmer-137677181.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un mal tercer cuarto condena al Palmer Basket en Fuenlabrada",
+    "published": "2026-12-19T20:52:30.000Z"
+   },
+   {
+    "id": "894ed94bede4",
+    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/12/19/2773645/palmer-basket-muestra-cara-b.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palmer Basket muestra su cara B",
+    "published": "2026-12-19T20:48:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T20:52:30.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:28:01.903Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palmer Basket cae en Fuenlabrada por 91-83 tras un mal tercer cuarto",
+   "summary": "El equipo mallorquín no pudo mantener su ventaja inicial y perdió en la duodécima jornada de la Primera FEB.",
+   "body": [
+    "El Palmer Basket Mallorca ha sufrido una derrota por 91-83 en su visita a Fuenlabrada, correspondiente a la duodécima jornada de la Primera FEB. Según el Diario de Mallorca, el conjunto dirigido por Íñigo Núñez llegó al descanso con seis puntos de ventaja, pero no logró aprovechar su buen inicio de partido.",
+    "El encuentro se decantó en el tercer cuarto, donde el equipo local impuso un parcial de 30-13, según Última Hora. Las pérdidas de balón y las dificultades ofensivas lastraron a los isleños en un choque descrito como físico y competido.",
+    "En cuanto a las individualidades, D’Moi Hodge y Dezayne Mingo fueron los máximos anotadores de la escuadra mallorquina, con 19 puntos cada uno, según los datos de Última Hora."
+   ]
+  },
+  "ca": {
+   "title": "El Palmer Basket cau a Fuenlabrada per 91-83 després d'un mal tercer quart",
+   "summary": "L'equip mallorquí no va poder mantenir el seu avantatge inicial i va perdre a la dotzena jornada de la Primera FEB.",
+   "body": [
+    "El Palmer Basket Mallorca ha patit una derrota per 91-83 en la seva visita a Fuenlabrada, corresponent a la dotzena jornada de la Primera FEB. Segons el Diario de Mallorca, el conjunt dirigit per Íñigo Núñez va arribar a l'interval amb sis punts d'avantatge, però no va saber aprofitar el seu bon inici de partit.",
+    "El partit es va decantar al tercer quart, on l'equip local va imposar un parcial de 30-13, segons Última Hora. Les pèrdues de pilota i les dificultats ofensives van lastrar els illencs en un xoc descrit com a físic i competitiu.",
+    "Pel que fa a les individualitats, D’Moi Hodge i Dezayne Mingo van ser els màxims anotadors de l'escuadra mallorquina, amb 19 punts cadascun, segons les dades d'Última Hora."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El resultado final fue 91-83 a favor de Fuenlabrada.",
+    "ca": "El resultat final va ser 91-83 a favor de Fuenlabrada.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido correspondió a la duodécima jornada de la Primera FEB.",
+    "ca": "El partit corresponia a la dotzena jornada de la Primera FEB.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El equipo local anotó un parcial de 30-13 en el tercer cuarto.",
+    "ca": "L'equip local va anotar un parcial de 30-13 al tercer quart.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "D’Moi Hodge y Dezayne Mingo anotaron 19 puntos cada uno.",
+    "ca": "D’Moi Hodge i Dezayne Mingo van anotar 19 punts cadascun.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El Palmer Basket llegó al descanso con seis puntos de ventaja.",
+    "ca": "El Palmer Basket va arribar a l'interval amb sis punts d'avantatge.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:28:01.903Z",
+  "slug": "el-palmer-basket-cae-en-fuenlabrada-por-91-83-tras-un-mal-tercer-ad1c6",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/23e277a6-b3ea-488e-b4d1-7e8af79e23aa_16-9-aspect-ratio_default_0_x1680y892.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/mal-tercer-cuarto-condena-palmer-137677181.html"
+  }
+ },
+ {
+  "id": "st49a432064f",
+  "createdAt": "2026-12-19T23:27:45.719Z",
+  "firstPublished": "2026-12-19T20:45:02.000Z",
+  "articles": [
+   {
+    "id": "1d9de8651e16",
+    "url": "https://www.diariodemallorca.es/sociedad/2026/12/19/sorteo-bonoloto-sabado-19-diciembre-137677222.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Sorteo Bonoloto del sábado 19 de diciembre de 2026",
+    "published": "2026-12-19T20:45:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T20:45:02.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:29:58.620Z",
+  "hidden": true
+ },
+ {
+  "id": "stb8120a6db4",
+  "createdAt": "2026-12-19T23:27:45.720Z",
+  "firstPublished": "2026-12-19T20:29:00.000Z",
+  "articles": [
+   {
+    "id": "6bca60d06fbf",
+    "url": "https://www.menorca.info/deportes/voleibol/2026/12/19/2773629/avarca-cae-ante-heidelberg-pero-mantiene-liderato-superliga.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Avarca cae ante el Heidelberg, pero mantiene el liderato de la Superliga",
+    "published": "2026-12-19T20:29:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T20:29:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:30:09.742Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Avarca cae en Heidelberg pero conserva el liderato de la Superliga",
+   "summary": "El equipo menorquín perdió su primer partido de la segunda vuelta ante el segundo clasificado, pero sigue en lo más alto de la tabla.",
+   "body": [
+    "El Avarca de Menorca ha iniciado la segunda vuelta de la Superliga con una derrota a domicilio frente al Heidelberg, que ocupa la segunda posición en la clasificación. El conjunto rojillo afrontaba lo que se consideraba la visita más complicada de la temporada, y el encuentro se desarrolló con una alta intensidad y buen nivel de juego por parte de ambos equipos.",
+    "Según el medio Es Diari, las jugadoras del Heidelberg fueron más acertadas en los momentos decisivos de los dos primeros sets, logrando una ventaja que resultó determinante para el resultado final. A pesar de esta derrota, el Avarca de Menorca mantiene el liderato de la competición."
+   ]
+  },
+  "ca": {
+   "title": "L'Avarca cau a Heidelberg però conserva el liderat de la Superliga",
+   "summary": "L'equip menorquí va perdre el seu primer partit de la segona volta davant el segon classificat, però continua al capdavant de la taula.",
+   "body": [
+    "L'Avarca de Menorca ha iniciat la segona volta de la Superliga amb una derrota a domicili davant el Heidelberg, que ocupa la segona posició a la classificació. El conjunt rojillo s'enfrontava al que es considerava la visita més complicada de la temporada, i el partit es va desenvolupar amb una alta intensitat i bon nivell de joc per part de tots dos equips.",
+    "Segons el mitjà Es Diari, les jugadores del Heidelberg van ser més encertades en els moments decisius dels dos primers sets, aconseguint un avantatge que va resultar determinant per al resultat final. Malgrat aquesta derrota, l'Avarca de Menorca manté el liderat de la competició."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Avarca de Menorca perdió contra el Heidelberg en la segunda vuelta de la Superliga.",
+    "ca": "L'Avarca de Menorca va perdre contra el Heidelberg a la segona volta de la Superliga.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El Heidelberg ocupa la segunda posición en la tabla clasificatoria.",
+    "ca": "El Heidelberg ocupa la segona posició a la taula classificatòria.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El Avarca de Menorca mantiene el liderato de la Superliga tras el partido.",
+    "ca": "L'Avarca de Menorca manté el liderat de la Superliga després del partit.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:09.742Z",
+  "slug": "el-avarca-cae-en-heidelberg-pero-conserva-el-liderato-de-la-superliga-a6db4",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4897083.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/voleibol/2026/12/19/2773629/avarca-cae-ante-heidelberg-pero-mantiene-liderato-superliga.html"
+  }
+ },
+ {
+  "id": "stc35467d82f",
+  "createdAt": "2026-12-19T23:27:45.720Z",
+  "firstPublished": "2026-12-19T20:13:14.000Z",
+  "articles": [
+   {
+    "id": "c31e9320a5ad",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/19/2773623/eivissa-despide-del-ano-una-importante-victoria-contra-zarautz.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El HC Eivissa se despide del año con una importante victoria contra el Zarautz",
+    "published": "2026-12-19T20:13:14.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T20:13:14.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:14.127Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El HC Eivissa cierra 2026 con victoria sobre el Zarautz",
+   "summary": "El Trasmapi Gobycar & Citubo HC Eivissa superó al Zarautz por 31-27 en la segunda parte, manteniendo el empate en puntos en la clasificación.",
+   "body": [
+    "El Trasmapi Gobycar & Citubo HC Eivissa finalizó el año con una victoria importante frente al Zarautz, con el que estaba empatado a puntos en la tabla clasificatoria. El equipo, dirigido por Eugenio Tilves, empezó perdiendo pero logró dar la vuelta en la segunda parte.",
+    "El marcador final fue de 31-27 a favor del HC Eivissa, que se impuso tras una remontada que le permitió consolidar su posición en la clasificación."
+   ]
+  },
+  "ca": {
+   "title": "L'HC Eivissa tanca el 2026 amb victòria sobre el Zarautz",
+   "summary": "El Trasmapi Gobycar & Citubo HC Eivissa va superar el Zarautz per 31-27 a la segona part, mantenint l'empat en punts a la classificació.",
+   "body": [
+    "El Trasmapi Gobycar & Citubo HC Eivissa va acabar l'any amb una victòria important davant del Zarautz, amb el qual estava empat en punts a la taula classificatòria. L'equip, dirigit per Eugenio Tilves, va començar perdent però va aconseguir donar la volta a la segona part.",
+    "El marcador final va ser de 31-27 a favor de l'HC Eivissa, que es va imposar després d'una remontada que li va permetre consolidar la seva posició a la classificació."
+   ]
+  },
+  "facts": [
+   {
+    "es": "HC Eivissa venció al Zarautz por 31-27",
+    "ca": "L'HC Eivissa va vèncer el Zarautz per 31-27",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El equipo está empatado a puntos con el Zarautz en la tabla clasificatoria",
+    "ca": "L'equip està empat en punts amb el Zarautz a la taula classificatòria",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El entrenador es Eugenio Tilves",
+    "ca": "L'entrenador és Eugenio Tilves",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:14.127Z",
+  "slug": "el-hc-eivissa-cierra-2026-con-victoria-sobre-el-zarautz-7d82f",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4897081.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/19/2773623/eivissa-despide-del-ano-una-importante-victoria-contra-zarautz.html"
+  }
+ },
+ {
   "id": "st834c13eddc",
   "createdAt": "2026-12-19T20:12:59.752Z",
   "firstPublished": "2026-12-19T19:46:00.000Z",
@@ -11,10 +382,90 @@
     "lang": "es",
     "title": "El Azulmarino no falla en Son Moix",
     "published": "2026-12-19T19:46:00.000Z"
+   },
+   {
+    "id": "fe3b749e9abf",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/19/azulmarino-mallorca-sigue-intratable-mantiene-137677545.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Azulmarino Mallorca sigue intratable y se mantiene en lo más alto",
+    "published": "2026-12-19T21:20:50.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T19:46:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T21:20:50.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:27:53.870Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Azulmarino Mallorca vence al Gernika Bizkaia y lidera la Liga Femenina",
+   "summary": "El equipo palmesano sumó su duodécima victoria en 13 jornadas al imponerse por 76-55 en Son Moix. Se mantiene en lo más alto de la clasificación junto al Casademont Zaragoza.",
+   "body": [
+    "El Azulmarino Mallorca ha confirmado su buen estado de forma en la Liga Femenina Endesa al vencer este sábado al Inversus Gernika Bizkaia en el Palau d’Esports de Son Moix. El conjunto dirigido por Alberto Antuña se impuso con un resultado de 76-55, lo que supone su duodécima victoria en las trece jornadas disputadas hasta la fecha.",
+    "Gracias a este triunfo, el equipo palmesano se mantiene en la primera posición de la tabla clasificatoria, empatado a puntos con el Casademont Zaragoza. La clasificación definitiva de la jornada quedará pendiente del resultado del partido que el Valencia Basket disputa este domingo, según informa el Diario de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "L'Azulmarino Mallorca venç al Gernika Bizkaia i lidera la Lliga Femenina",
+   "summary": "L'equip palmesà ha sumat la seva dotzena victòria en 13 jornades en imposar-se per 76-55 a Son Moix. Es manté al capdavant de la classificació juntament amb el Casademont Zaragoza.",
+   "body": [
+    "L'Azulmarino Mallorca ha confirmat la seva bona dinàmica a la Lliga Femenina Endesa en vèncer aquest dissabte l'Inversus Gernika Bizkaia al Palau d'Esports de Son Moix. L'equip dirigit per Alberto Antuña s'ha imposat amb un marcador de 76-55, que suposa la seva dotzena victòria en les tretze jornades disputades fins ara.",
+    "Gràcies a aquesta victòria, l'equip palmesà es manté en la primera posició de la taula classificatòria, empatat a punts amb el Casademont Zaragoza. La classificació definitiva de la jornada restarà pendent del resultat del partit que el Valencia Basket disputa aquest diumenge, segons informa el Diario de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Azulmarino Mallorca venció al Inversus Gernika Bizkaia por 76-55.",
+    "ca": "L'Azulmarino Mallorca va vèncer l'Inversus Gernika Bizkaia per 76-55.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido se disputó en el Palau d’Esports de Son Moix.",
+    "ca": "El partit es va disputar al Palau d'Esports de Son Moix.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Es la duodécima victoria del equipo en 13 jornadas de la Liga Femenina Endesa.",
+    "ca": "És la dotzena victòria de l'equip en 13 jornades de la Lliga Femenina Endesa.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El entrenador del equipo es Alberto Antuña.",
+    "ca": "L'entrenador de l'equip és Alberto Antuña.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El equipo lidera la clasificación junto al Casademont Zaragoza.",
+    "ca": "L'equip lidera la classificació juntament amb el Casademont Zaragoza.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:27:53.870Z",
+  "slug": "el-azulmarino-mallorca-vence-al-gernika-bizkaia-y-lidera-la-liga-3eddc",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/858d6610-62d8-4ca1-92d5-41701b9370c6_16-9-aspect-ratio_default_0_x1120y1181.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/azulmarino-mallorca-sigue-intratable-mantiene-137677545.html"
+  }
  },
  {
   "id": "st0e2f256a53",
@@ -30,8 +481,49 @@
     "published": "2026-12-19T19:41:47.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T19:41:47.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T19:41:47.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:16.474Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Rotary Club Mallorca celebra su centenario con más de cien asistentes",
+   "summary": "El Rotary Club Mallorca reunió a más de un centenar de personas en el Hotel Meliá Palma Marina para conmemorar cien años de labor solidaria.",
+   "body": [
+    "Este sábado, el Rotary Club Mallorca organizó un evento para celebrar su centenario. La asociación, conocida por sus actividades solidarias, congregó a más de cien personas en el Hotel Meliá Palma Marina, situado en la zona de Palma Marina.",
+    "La reunión, descrita como un día especial, contó con la presencia de miembros del club y simpatizantes que compartieron recuerdos y proyectos futuros, reforzando el compromiso de la entidad con la comunidad mallorquina."
+   ]
+  },
+  "ca": {
+   "title": "El Rotary Club Mallorca celebra el seu centenari amb més d’un centenar d’assistents",
+   "summary": "El Rotary Club Mallorca va reunir més d’un centenar de persones a l'Hotel Meliá Palma Marina per commemorar cent anys d'actuació solidària.",
+   "body": [
+    "Aquest dissabte, el Rotary Club Mallorca va organitzar un esdeveniment per celebrar el seu centenari. L'associació, reconeguda per les seves activitats solidàries, va congregar més d'un centenar de persones a l'Hotel Meliá Palma Marina, situat a la zona de Palma Marina.",
+    "La reunió, descrita com un dia especial, va comptar amb la presència de membres del club i simpatitzants que van compartir records i projectes futurs, reforçant el compromís de l'entitat amb la comunitat mallorquina."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Más de un centenar de personas asistieron al evento",
+    "ca": "Més d'un centenar de persones van assistir a l'esdeveniment",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:16.474Z",
+  "slug": "rotary-club-mallorca-celebra-su-centenario-con-mas-de-cien-asistentes-56a53",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4897003.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773431/rotary-club-mallorca-celebrando-cien-anos-solidaridad.html"
+  }
  },
  {
   "id": "sta53f8904ef",
@@ -47,8 +539,49 @@
     "published": "2026-12-19T19:34:52.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T19:34:52.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T19:34:52.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:19.226Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los taxistas de Ibiza llevan la Navidad a 25 residentes de Cas Serres",
+   "summary": "Este sábado, 25 usuarios de la residencia de Cas Serres visitaron el mercado de Navidad de Vara de Rey gracias a una iniciativa solidaria de los taxistas de la isla y la asociación Voluntaris d’Eivissa.",
+   "body": [
+    "Los taxistas de Ibiza repiten cada año una acción solidaria para acercar la Navidad a los mayores de las residencias de la isla. En esta ocasión, 25 usuarios de la residencia de Cas Serres fueron trasladados al mercado de Navidad de Vara de Rey, donde pudieron disfrutar del ambiente festivo y de los puestos típicos. La iniciativa contó con el apoyo logístico de la asociación Voluntaris d’Eivissa, que colaboró en la organización y el acompañamiento de los residentes.",
+    "Según el Diario de Ibiza, la actividad se desarrolló el sábado 19 de diciembre y forma parte de una tradición que busca combatir la soledad y ofrecer momentos de alegría a los mayores durante la época navideña."
+   ]
+  },
+  "ca": {
+   "title": "Els taxistes d'Eivissa porten el Nadal a 25 residents de Cas Serres",
+   "summary": "Aquest dissabte, 25 usuaris de la residència de Cas Serres van visitar el mercat de Nadal de Vara de Rey gràcies a una iniciativa solidària dels taxistes de l'illa i l'associació Voluntaris d'Eivissa.",
+   "body": [
+    "Els taxistes d'Eivissa repeteixen cada any una acció solidària per acostar el Nadal a les persones grans de les residències de l'illa. En aquesta ocasió, 25 residents de la residència de Cas Serres van ser transportats al mercat de Nadal de Vara de Rey, on van poder gaudir de l'ambient festiu i dels estands típics. La iniciativa va comptar amb el suport logístic de l'associació Voluntaris d'Eivissa, que va col·laborar en l'organització i acompanyament dels residents.",
+    "Segons el Diario d'Eivissa, l'activitat es va desenvolupar el dissabte 19 de desembre i forma part d'una tradició que pretén combatre la solitud i oferir moments d'alegria a les persones grans durant l'època nadalenca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "25 usuarios de la residencia de Cas Serres visitaron el mercado de Navidad de Vara de Rey",
+    "ca": "25 residents de la residència de Cas Serres van visitar el mercat de Nadal de Vara de Rey",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:19.226Z",
+  "slug": "los-taxistas-de-ibiza-llevan-la-navidad-a-25-residentes-de-cas-serres-904ef",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/6d861de3-a632-404f-bfde-82c685e8325d_16-9-aspect-ratio_default_0_x942y664.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/taxi-solidario-ibiza-residencias-mayores-137673473.html"
+  }
  },
  {
   "id": "st07708506ce",
@@ -494,7 +1027,12 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4896909.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2773563/vox-baleares-reune-simpatizantes-gran-comida-navidena-algaida.html"
-  }
+  },
+  "distinctFrom": [
+   "stf61106f5c6",
+   "st7b25f4157b",
+   "stbc36b7de31"
+  ]
  },
  {
   "id": "st3825f2ba89",
@@ -1204,7 +1742,10 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4896831.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/futbol/2026/12/19/2773491/atletico-baleares-juega-ante-lider-poblense-mallorca-reciben-orihuela-castellonense.html"
-  }
+  },
+  "distinctFrom": [
+   "st3862112a87"
+  ]
  },
  {
   "id": "ste77bff7c5b",
@@ -1312,8 +1853,63 @@
     "published": "2026-12-19T16:23:45.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T16:23:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T16:23:45.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:21.655Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Más de 400 personas asisten al Encuentro de Casas Regionales en Palma",
+   "summary": "El Consell de Mallorca organizó en la Misericòrdia de Palma un encuentro que reunió a más de 400 participantes.",
+   "body": [
+    "El Consell de Mallorca celebró el Encuentro de Casas Regionales en la Misericòrdia de Palma, con la asistencia de más de 400 personas. El evento, destinado a reunir a representantes y vecinas de las casas regionales, contó con la presencia de autoridades locales y de la comunidad.",
+    "Según el informe publicado por Mallorcadiario.com, la convocatoria superó las expectativas y se convirtió en un punto de encuentro para debatir cuestiones vinculadas a la vivienda y la cohesión social en la isla."
+   ]
+  },
+  "ca": {
+   "title": "Més de 400 persones assisteixen a l'Encontre de Cases Regionals a Palma",
+   "summary": "El Consell de Mallorca va organitzar a la Misericòrdia de Palma un encontre que va reunir més de 400 participants.",
+   "body": [
+    "El Consell de Mallorca va celebrar l'Encontre de Cases Regionals a la Misericòrdia de Palma, amb la participació de més de 400 persones. L'esdeveniment, destinat a reunir representants i veïnes de les cases regionals, va comptar amb la presència d'autoritats locals i de la comunitat.",
+    "Segons l'informe publicat per Mallorcadiario.com, la convocatòria va superar les expectatives i es va convertir en un punt de trobada per debatre qüestions relacionades amb l'habitatge i la cohesió social a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Más de 400 personas participaron en el Encuentro de Casas Regionales",
+    "ca": "Més de 400 persones van participar a l'Encontre de Cases Regionals",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El evento fue organizado por el Consell de Mallorca",
+    "ca": "L'esdeveniment va ser organitzat pel Consell de Mallorca",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Se celebró en la Misericòrdia de Palma",
+    "ca": "Es va celebrar a la Misericòrdia de Palma",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:21.655Z",
+  "slug": "mas-de-400-personas-asisten-al-encuentro-de-casas-regionales-en-palma-44716",
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/actuacion-musical-publico-patio.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/mas-de-400-personas-participan-en-el-encuentro-de-casas-regionales-en-palma"
+  }
  },
  {
   "id": "st4bc25c4970",
@@ -1329,8 +1925,49 @@
     "published": "2026-12-19T15:58:46.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T15:58:46.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T15:58:46.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:24.160Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Marga Prohens felicita al Palma Futsal por su primer título nacional",
+   "summary": "La presidenta del Govern balear, Marga Prohens, ha publicado un mensaje de felicitación en redes sociales tras la histórica victoria del Palma Futsal.",
+   "body": [
+    "La presidenta del Govern de les Illes Balears, Marga Prohens, ha expresado su orgullo por el triunfo del Palma Futsal, que ha conseguido su primer título nacional. En un mensaje difundido a través de sus redes sociales, la mandatària ha destacado la importancia del logro para el deporte mallorquín y ha felicitado a los jugadores, al cuerpo técnico y a la afició.",
+    "Según el Diario de Mallorca, la reacción de Prohens forma parte de una oleada de felicitaciones que ha recibido el club tras la consecución del campeonato, considerado un hito histórico para el equipo y para la comunidad deportiva de la isla."
+   ]
+  },
+  "ca": {
+   "title": "Marga Prohens felicita el Palma Futsal pel seu primer títol nacional",
+   "summary": "La presidenta del Govern balear, Marga Prohens, ha publicat un missatge de felicitació a les xarxes socials després de la victòria històrica del Palma Futsal.",
+   "body": [
+    "La presidenta del Govern de les Illes Balears, Marga Prohens, ha manifestat el seu orgull per l'èxit del Palma Futsal, que ha aconseguit el seu primer títol nacional. En un missatge difós a les seves xarxes socials, la mandatària ha ressaltat la importància d'aquest assoliment per a l'esport mallorquí i ha felicitat els jugadors, l'entrenador i la afició.",
+    "Segons el Diario de Mallorca, la reacció de Prohens s'emmarca dins d'una ona de felicitacions que ha rebut el club després d'aconseguir el campionat, considerat un esdeveniment històric per a l'equip i per a la comunitat esportiva de l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marga Prohens, presidenta del Govern balear, felicita al Palma Futsal por su primer título nacional",
+    "ca": "Marga Prohens, presidenta del Govern balear, felicita el Palma Futsal pel seu primer títol nacional",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:24.160Z",
+  "slug": "marga-prohens-felicita-al-palma-futsal-por-su-primer-titulo-nacional-c4970",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/eca485cd-069d-41ee-b664-0230f9338dd5_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/prohens-galmes-rinden-palma-futsal-137670989.html"
+  }
  },
  {
   "id": "stc5c932138c",
@@ -1346,8 +1983,11 @@
     "published": "2026-12-19T15:57:48.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T15:57:48.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T15:57:48.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:25.866Z",
+  "hidden": true
  },
  {
   "id": "st72b1b522c1",
@@ -1363,8 +2003,11 @@
     "published": "2026-12-19T15:57:25.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T15:57:25.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T15:57:25.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:35.803Z",
+  "hidden": true
  },
  {
   "id": "stf61106f5c6",
@@ -1438,7 +2081,8 @@
    "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773461/marcando-ritmo-diada-baile-salon.html"
   },
   "distinctFrom": [
-   "st33173c8779"
+   "st33173c8779",
+   "stbc36b7de31"
   ]
  },
  {
@@ -2208,7 +2852,8 @@
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/19/investigado-dueno-perro-mato-seis-137669990.html"
   },
   "distinctFrom": [
-   "stf91408aa78"
+   "stf91408aa78",
+   "stb83b950edb"
   ]
  },
  {
@@ -2293,8 +2938,56 @@
     "published": "2026-12-19T12:50:29.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:50:29.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:50:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:44.049Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "Ryanair mantiene 18 rutas estacionales en Menorca y Volotea reduce sus conexiones directas",
+   "summary": "Ryanair seguirá operando 18 rutas de temporada en la isla, mientras que Volotea baja de 15 a 12 sus vuelos directos en el marco de un preconcurso de acreedores.",
+   "body": [
+    "La compañía aérea irlandesa Ryanair ha confirmado que mantendrá sus 18 rutas de temporada en Menorca, pese a haber incrementado su operativa en otras partes de España. La decisión se produce en un contexto de ajustes en la oferta aérea de las Islas Baleares.",
+    "Por su parte, la aerolínea española Volotea ha anunciado la reducción de sus conexiones directas con la isla, pasando de 15 a 12 rutas. Este recorte forma parte de un proceso de preconcurso de acreedores que la empresa está gestionando."
+   ]
+  },
+  "ca": {
+   "title": "Ryanair manté 18 rutes estacionals a Menorca i Volotea redueix les seves connexions directes",
+   "summary": "Ryanair continuarà operant 18 rutes de temporada a l'illa, mentre que Volotea baixa de 15 a 12 els seus vols directes en el marc d'un preconcurs de creditors.",
+   "body": [
+    "La companyia aèria irlandesa Ryanair ha confirmat que mantindrà les seves 18 rutes de temporada a Menorca, tot i haver augmentat la seva operativa a altres zones d'Espanya. La decisió s'emmarca en una reestructuració de l'oferta aèria de les Illes Balears.",
+    "D'altra banda, l'aerolínia espanyola Volotea ha anunciat la reducció de les seves connexions directes amb l'illa, passant de 15 a 12 rutes. Aquesta reducció forma part d'un procés de preconcurs de creditors que l'empresa està gestionant."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Ryanair mantendrá 18 rutas de temporada en Menorca",
+    "ca": "Ryanair mantindrà 18 rutes de temporada a Menorca",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Volotea reduce de 15 a 12 sus conexiones directas a Menorca",
+    "ca": "Volotea redueix de 15 a 12 les seves connexions directes a Menorca",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:44.049Z",
+  "slug": "ryanair-mantiene-18-rutas-estacionales-en-menorca-y-volotea-reduce-2f0d1",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4894955.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/19/2772535/menorca-esquiva-expansion-ryanair-sufre-recorte-rutas-estivales-volotea.html"
+  }
  },
  {
   "id": "st46260e15cf",
@@ -2310,8 +3003,42 @@
     "published": "2026-12-19T12:49:50.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:49:50.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:49:50.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:30:56.887Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Más de 1.000 mayores participan en la Diada de Baile de Salón en Muro",
+   "summary": "El Consell de Mallorca organizó la segunda Diada de Baile de Salón en Muro, con la asistencia de más de mil personas mayores el sábado.",
+   "body": [
+    "El sábado se celebró en Muro la segunda edición de la Diada de Baile de Salón, una iniciativa del Consell de Mallorca destinada a promover la actividad física y el encuentro social entre la tercera edad. Según informa Mallorcadiario.com, la jornada contó con la participación de más de 1.000 personas mayores, que disfrutaron de clases y bailes de salón al aire libre. La actividad forma parte de un programa más amplio de fomento del envejecimiento activo en la isla. Los organizadores destacaron la buena asistencia y el ambiente festivo que se vivió durante el evento."
+   ]
+  },
+  "ca": {
+   "title": "Més de 1.000 majors participen a la Diada de Ball de Saló a Muro",
+   "summary": "El Consell de Mallorca va organitzar la segona Diada de Ball de Saló a Muro, amb la presència de més d'un miler de persones majors dissabte.",
+   "body": [
+    "Dissabte es va celebrar a Muro la segona edició de la Diada de Ball de Saló, una iniciativa del Consell de Mallorca destinada a promoure l'activitat física i el trobament social entre la tercera edat. Segons informa Mallorcadiario.com, la jornada va comptar amb la participació de més d'1.000 persones majors, que van gaudir de classes i balls de saló a l'aire lliure. L'activitat forma part d'un programa més ampli de foment de l'envelliment actiu a l'illa. Els organitzadors van destacar la bona assistència i l'ambient festiu que es va viure durant l'esdeveniment."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Més de 1.000 persones majors van participar en la Diada de Baile de Salón a Muro",
+    "ca": "Més d'1.000 persones majors van participar a la Diada de Ball de Saló a Muro",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:30:56.887Z",
+  "slug": "mas-de-1-000-mayores-participan-en-la-diada-de-baile-de-salon-en-muro-e15cf",
+  "status": "single"
  },
  {
   "id": "stfce29b6509",
@@ -2327,8 +3054,11 @@
     "published": "2026-12-19T12:46:59.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:46:59.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:46:59.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:31:11.117Z",
+  "hidden": true
  },
  {
   "id": "stf399c8fad2",
@@ -2344,8 +3074,49 @@
     "published": "2026-12-19T12:46:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:46:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:46:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:31:28.442Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Joven de 19 años es evacuado al Hospital Mateu Orfila tras accidente de tráfico en Menorca",
+   "summary": "Un conductor de 19 años fue trasladado al Hospital Mateu Orfila después de que su coche se saliera de la vía y realizara una vuelta de campana en la carretera de la General.",
+   "body": [
+    "El pasado sábado, un joven de 19 años perdió el control de su vehículo en la carretera de la General, en Menorca, y el coche se salió de la calzada, completando una vuelta de campana. El conductor resultó ileso pero fue trasladado de urgencia al Hospital Mateu Orfila para ser evaluado por el personal sanitario.",
+    "Según informa Es Diari, el accidente no ha causado víctimas mortales ni heridos graves. Las autoridades locales han abierto una investigación para determinar las causas del siniestro y valorar si procede alguna medida de seguridad vial adicional."
+   ]
+  },
+  "ca": {
+   "title": "Jove de 19 anys és traslladat a l'Hospital Mateu Orfila després d'un accident de trànsit a Menorca",
+   "summary": "Un conductor de 19 anys va ser traslladat a l'Hospital Mateu Orfila després que el seu cotxe sortís de la via i fes una volta de campana a la carretera de la General.",
+   "body": [
+    "El dissabte passat, un jove de 19 anys va perdre el control del seu vehicle a la carretera de la General, a Menorca, i el cotxe va sortir de la calçada, completant una volta de campana. El conductor va resultar il·les, però va ser traslladat d'emergència a l'Hospital Mateu Orfila per ser valorat pel personal sanitari.",
+    "Segons informa Es Diari, l'accident no ha provocat víctimes mortals ni ferits greus. Les autoritats locals han obert una investigació per determinar les causes del sinistre i valorar si cal alguna mesura de seguretat viària addicional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Conductor de 19 años evacuado al Hospital Mateu Orfila tras accidente en la carretera de la General",
+    "ca": "Conductor de 19 anys traslladat a l'Hospital Mateu Orfila després d'accident a la carretera de la General",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:31:28.442Z",
+  "slug": "joven-de-19-anos-es-evacuado-al-hospital-mateu-orfila-tras-accidente-8fad2",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896431.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/12/19/2773325/accident-carretera.html"
+  }
  },
  {
   "id": "sta6edcf08a8",
@@ -2361,8 +3132,11 @@
     "published": "2026-12-19T12:28:43.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:28:43.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:28:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:31:32.705Z",
+  "hidden": true
  },
  {
   "id": "st85bf9c97aa",
@@ -2454,7 +3228,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4896659.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/19/2773341/sant-josep-premia-mejores-deportistas-2026-gala-reconocimientos.html"
-  }
+  },
+  "distinctFrom": [
+   "stfb1f423a54"
+  ]
  },
  {
   "id": "st5727d94838",
@@ -2578,8 +3355,63 @@
     "published": "2026-12-19T12:24:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:44:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:44:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:31:31.077Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palma Futsal se corona con su primer título nacional tras vencer al Jimbee Cartagena",
+   "summary": "Antonio Vadillo y su equipo logran su decimotercer triunfo consecutivo y consiguen el primer campeonato nacional de la historia del club.",
+   "body": [
+    "El equipo de futsal de Palma, dirigido por Antonio Vadillo, ganó la final contra el Jimbee Cartagena, asegurando así el primer título nacional del club. La victoria se produce tras una racha de trece triunfos consecutivos en la temporada, la más larga del campeonato.",
+    "Con este logro, el Palma Futsal amplía su palmarés y se consolida como una de las formaciones más destacadas del futsal español, celebrando un hito histórico para el deporte balear."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal es proclama campiona nacional després de vèncer el Jimbee Cartagena",
+   "summary": "Antonio Vadillo i el seu equip aconsegueixen el seu tretzè triomf consecutiu i guanyen el primer títol nacional de la història del club.",
+   "body": [
+    "L'equip de futbol sala de Palma, dirigit per Antonio Vadillo, va guanyar la final contra el Jimbee Cartagena, assegurant així el primer títol nacional del club. La victòria arriba després d'una ratxa de tretze victòries consecutives en la temporada, la més llarga del campionat.",
+    "Amb aquest assoliment, el Palma Futsal amplia el seu palmarès i es consolida com una de les formacions més destacades del futbol sala espanyol, celebrant un fet històric per l'esport balear."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Palma Futsal venció al Jimbee Cartagena y obtuvo su primer título nacional",
+    "ca": "El Palma Futsal va vèncer al Jimbee Cartagena i va obtenir el seu primer títol nacional",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Antonio Vadillo es el entrenador del equipo ganador",
+    "ca": "Antonio Vadillo és l'entrenador de l'equip guanyador",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El equipo logró su decimotercer triunfo consecutivo de la temporada",
+    "ca": "L'equip va aconseguir el seu tretzè triomf consecutiu de la temporada",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:31:31.077Z",
+  "slug": "el-palma-futsal-se-corona-con-su-primer-titulo-nacional-tras-vencer-930d0",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896521.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773333/sueno-cumplido-3.html"
+  }
  },
  {
   "id": "st47b7affccc",
@@ -2595,8 +3427,49 @@
     "published": "2026-12-19T12:23:14.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T12:23:14.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T12:23:14.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:31:38.918Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Los lectores de Diario de Ibiza recuerdan la nostalgia de las navidades de su infancia",
+   "summary": "En una encuesta publicada en Facebook, los lectores evocan recuerdos de chocolate caliente, turrón y otras tradiciones navideñas de su niñez en Ibiza.",
+   "body": [
+    "El Diario de Ibiza ha publicado los resultados de una pregunta planteada a sus lectores en la página de Facebook del periódico: “¿Qué había en las navidades de tu infancia que echas de menos en las de ahora?”. Las respuestas destacan elementos como un vaso de chocolate caliente, un caballo de cartón, turrón, zapatos en el balcón, una casa llena de gente y una mesa con sitio para todos.",
+    "Los testimonios reflejan una visión idílica del pasado, resaltando la sencillez y la felicidad que, según los participantes, se encontraba en esos pequeños detalles. El artículo también menciona que, aunque la iniciativa ha despertado nostalgia, ha generado también humor y opiniones de quienes no comparten esa visión romántica de la Navidad tradicional."
+   ]
+  },
+  "ca": {
+   "title": "Els lectors del Diario d'Eivissa recorden la nostàlgia de les nadales de la seva infància",
+   "summary": "En una enquesta publicada a Facebook, els lectors evoquen records de xocolata calenta, torró i altres tradicions nadalenques de la seva infància a Eivissa.",
+   "body": [
+    "El Diario d'Eivissa ha publicat els resultats d’una pregunta plantejada als seus lectors a la pàgina de Facebook del diari: “Què hi havia a les nadales de la teva infància que en eixes de menys ara?”. Les respostes destaquen elements com un got de xocolata calenta, un cavall de cartró, torró, sabates al balcó, una casa plena de gent i una taula amb lloc per a tothom.",
+    "Els testimonis reflecteixen una visió idíl·lica del passat, subratllant la senzillesa i la felicitat que, segons els participants, es trobava en aquests petits detalls. L’article també assenyala que, tot i que la iniciativa ha despertat nostàlgia, ha generat també humor i opinions de qui no comparteix aquesta visió romàntica de la Nadal tradicional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los lectores recuerdan chocolate caliente, caballo de cartón, turrón y zapatos en el balcó como elementos típicos de sus navidades infantiles",
+    "ca": "Els lectors recorden xocolata calenta, cavall de cartró, torró i sabates al balcó com a elements típics de les seves nadales infantils",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:31:38.918Z",
+  "slug": "los-lectores-de-diario-de-ibiza-recuerdan-la-nostalgia-de-las-ffccc",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/b506b6ed-a77b-46df-bcad-8c1813b27aec_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/maria-catalina-roig-ribas-nostalgia-navidad-ibiza-lectores-137666203.html"
+  }
  },
  {
   "id": "st715fa61397",
@@ -2612,8 +3485,63 @@
     "published": "2026-12-19T11:53:27.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T11:53:27.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T11:53:27.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:31:51.456Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "Las empresas eléctricas de Baleares necesitan más de 500 instaladores al año",
+   "summary": "El sector de instalaciones eléctricas en las Islas Baleares presenta un déficit anual superior a los 500 profesionales, pese a que cada año se forman unos 200 nuevos técnicos.",
+   "body": [
+    "Según IB3 Notícies, las empresas de instalaciones eléctricas de las Islas Baleares afrontan un déficit anual de más de 500 trabajadores. Cada año se forman en el archipiélago unos 200 profesionales para este sector, que incluye la instalación de placas solares, entre otras tareas.",
+    "Sin embargo, la demanda del sector se sitúa entre 700 y 750 nuevos empleados al año, lo que genera un desajuste importante entre la oferta formativa y las necesidades del mercado laboral."
+   ]
+  },
+  "ca": {
+   "title": "Les empreses elèctriques de les Balears necessiten més de 500 instal·ladors anualment",
+   "summary": "El sector d'instal·lacions elèctriques a les Illes Balears presenta un dèficit anual superior a 500 professionals, tot i que cada any es formen uns 200 nous tècnics.",
+   "body": [
+    "Segons IB3 Notícies, les empreses d’instal·lacions elèctriques de les Illes Balears afronten un dèficit anual de més de 500 treballadors. Cada any es formen a l’arxipèlag uns 200 professionals per a aquest sector, que inclou instal·lacions com les de plaques solars, entre altres tasques.",
+    "No obstant això, les necessitats del sector es situen entre 700 i 750 nous empleats anuals, generant un desajust important entre l’oferta formativa i la demanda del mercat laboral."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Déficit anual superior a 500 instal·ladors",
+    "ca": "Dèficit anual superior a 500 instal·ladors",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Se forman unos 200 profesionales al año",
+    "ca": "Es formen uns 200 professionals al any",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Necesidades del sector entre 700 y 750 nuevos empleados anuales",
+    "ca": "Necessitats del sector entre 700 i 750 nous empleats anuals",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:31:51.456Z",
+  "slug": "las-empresas-electricas-de-baleares-necesitan-mas-de-500-instaladores-61397",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20660969_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/manquen-500-installadors-cada-any"
+  }
  },
  {
   "id": "st2ce2b4f8ee",
@@ -2710,8 +3638,63 @@
     "published": "2026-12-19T11:23:51.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T11:23:51.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T11:23:51.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:31:54.283Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Ayuntamiento de Manacor instala paneles en Son Coletes sobre la memoria democrática",
+   "summary": "El consistorio ha colocado nuevas señales informativas en el cementerio municipal para explicar los hechos de la Guerra Civil y la represión franquista.",
+   "body": [
+    "El Ayuntamiento de Manacor ha procedido a la instalación de nuevos paneles informativos en el cementerio municipal de Son Coletes. Esta iniciativa tiene como objetivo principal dar a conocer la historia de las fosas en las que fueron enterradas muchas de las víctimas de la Guerra Civil y de la posterior represión franquista.",
+    "Según la información publicada por Diario de Mallorca, estos elementos buscan dignificar a las víctimas y convertir el espacio en un lugar de memoria democrática. Los paneles detallan los hechos ocurridos en la localidad durante ese periodo histórico, ofreciendo a la ciudadanía y a los visitantes información sobre el contexto de la época."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Manacor instal·la panells a Son Coletes sobre la memòria democràtica",
+   "summary": "L'ajuntament ha col·locat nous senyals informatius al cementeri municipal per explicar els fets de la Guerra Civil i la repressió franquista.",
+   "body": [
+    "L'Ajuntament de Manacor ha instal·lat nous panells informatius al cementeri municipal de Son Coletes. Aquesta iniciativa té com a objectiu principal donar a conèixer la història de les fosses on van ser enterrades moltes de les víctimes de la Guerra Civil i de la repressió franquista posterior.",
+    "Segons la informació publicada per Diario de Mallorca, aquests elements busquen dignificar les víctimes i convertir l'espai en un lloc de memòria democràtica. Els panells detallen els fets ocorreguts a la localitat durant aquest període històric, oferint a la ciutadania i als visitants informació sobre el context de l'època."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Ayuntamiento de Manacor ha instalado nuevos paneles informativos en el cementerio de Son Coletes.",
+    "ca": "L'Ajuntament de Manacor ha instal·lat nous panells informatius al cementeri de Son Coletes.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los paneles explican los hechos de la Guerra Civil, la represión franquista y la historia de las fosas.",
+    "ca": "Els panells expliquen els fets de la Guerra Civil, la repressió franquista i la història de les fosses.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La iniciativa busca dignificar a las víctimas y crear un espacio de memoria democrática.",
+    "ca": "La iniciativa busca dignificar les víctimes i crear un espai de memòria democràtica.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:31:54.283Z",
+  "slug": "el-ayuntamiento-de-manacor-instala-paneles-en-son-coletes-sobre-la-e9443",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/28954603-8aeb-4c23-8878-22c478839951_16-9-aspect-ratio_default_0_x190y95.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/19/son-coletes-espacio-memoria-democratica-137665107.html"
+  }
  },
  {
   "id": "st3862112a87",
@@ -4021,8 +5004,56 @@
     "published": "2026-12-19T05:01:50.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:50.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:50.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:32:04.287Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Conflicto entre la ORA y el comité de empresa por el convenio de la SMAP",
+   "summary": "La negociación del nuevo convenio colectivo de la Sociedad Municipal de Aparcamientos y Proyectos ha generado una disputa entre los trabajadores de la ORA de Palma y el comité de empresa, con exigencias de dimisión por parte del sindicato Siteib.",
+   "body": [
+    "La Sociedad Municipal de Aparcamientos y Proyectos (SMAP) está en proceso de negociación de un nuevo convenio colectivo. Según informa el Diario de Mallorca, este proceso ha desencadenado una fuerte confrontación entre los trabajadores de la ORA de Palma y el comité de empresa, que representa a la plantilla.",
+    "El Sindicato Independiente de Trabajadores y Empleados de las Islas (Siteib) ha pedido la dimisión de los representantes del comité, acusándolos de ceder ante la dirección y de no atender la voluntad de los empleados de organizar movilizaciones para defender sus condiciones laborales."
+   ]
+  },
+  "ca": {
+   "title": "Conflicte entre l'ORA i el comitè d'empresa per al conveni de la SMAP",
+   "summary": "La negociació del nou conveni col·lectiu de la Societat Municipal d'Aparcaments i Projectes ha generat una disputa entre els treballadors de l'ORA de Palma i el comitè d'empresa, amb exigències de dimissió per part del sindicat Siteib.",
+   "body": [
+    "La Societat Municipal d'Aparcaments i Projectes (SMAP) es troba en procés de negociació d'un nou conveni col·lectiu. Segons informa el Diario de Mallorca, aquest procés ha desencadenat una forta confrontació entre els treballadors de l'ORA de Palma i el comitè d'empresa, que representa la plantilla.",
+    "El Sindicat Independent de Treballadors i Empleats de les Illes (Siteib) ha demanat la dimissió dels representants del comitè, acusant-los d'acceptar les pressions de la direcció i d'ignorar la voluntat dels empleats d'organitzar mobilitzacions per defensar les seves condicions laborals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La negociació del nou conveni col·lectiu de la SMAP ha provocat una guerra entre els treballadors de l'ORA de Palma i el comitè d'empresa",
+    "ca": "La negociació del nou conveni col·lectiu de la SMAP ha provocat una guerra entre els treballadors de l'ORA de Palma i el comitè d'empresa",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El sindicat Siteib ha exigit la dimissió dels representants del comitè d'empresa",
+    "ca": "El sindicat Siteib ha exigit la dimissió dels representants del comitè d'empresa",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:32:04.287Z",
+  "slug": "conflicto-entre-la-ora-y-el-comite-de-empresa-por-el-convenio-de-la-ab4a8",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/f2d2ee94-51f8-4275-96ce-ef201509e674_16-9-aspect-ratio_default_0_x1000y451.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/palma/2026/12/19/trabajadores-ora-condiciones-laborales-convenios-empresas-publicas-137653095.html"
+  }
  },
  {
   "id": "sta5c79c141c",
@@ -4038,8 +5069,49 @@
     "published": "2026-12-19T05:01:48.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:48.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:48.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:32:17.270Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "Los ibicencos eligen el Caribe, el sudeste asiático y Canarias para las fiestas navideñas",
+   "summary": "Según agencias locales, la mayoría de los residentes de Ibiza viajan a destinos lejanos como el Caribe, el sudeste asiático y las Islas Canarias durante la Navidad y Año Nuevo.",
+   "body": [
+    "En la semana previa a la Navidad y el Año Nuevo, una parte importante de la población ibicenca prepara sus maletas para pasar las fiestas fuera de la isla. Las agencias de viajes de Ibiza señalan que el Caribe, el sudeste asiático y las Islas Canarias son los destinos preferidos por los residentes.",
+    "Los viajeros valoran el trato personalizado que ofrecen las agencias locales frente a la automatización de las plataformas online. Según los propios agentes, estos destinos se destacan por su clima cálido y la oferta de actividades festivas, lo que explica su popularidad entre los ibicencos durante el periodo vacacional."
+   ]
+  },
+  "ca": {
+   "title": "Els ibicenços triuen el Carib, el sud‑est asiàtic i les Canàries per a les festes nadalenques",
+   "summary": "Segons les agències locals, la majoria dels residents d'Eivissa viatgen a destins llunyans com el Carib, el sud‑est asiàtic i les Illes Canàries durant la Nadal i l'Any Nou.",
+   "body": [
+    "En la setmana anterior al Nadal i a l'Any Nou, una part important de la població eivissenca prepara les maletes per passar les festes fora de l'illa. Les agències de viatges d'Eivissa indiquen que el Carib, el sud‑est asiàtic i les Illes Canàries són les destinacions preferides pels residents.",
+    "Els viatgers valoren l'atenció personalitzada que ofereixen les agències locals enfront de la automatització de les plataformes en línia. Segons els mateixos agents, aquests destins destaquen per el seu clima càlid i l'oferta d'activitats festives, cosa que explica la seva popularitat entre els eivissenys durant el període vacacional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los destinos favoritos son el Caribe, el sudeste asiático y las Islas Canarias",
+    "ca": "Els destins preferits són el Carib, el sud‑est asiàtic i les Illes Canàries",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:32:17.270Z",
+  "slug": "los-ibicencos-eligen-el-caribe-el-sudeste-asiatico-y-canarias-para-c141c",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/14828fb5-44cf-46a0-9766-895c8bd50c88_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/vacaciones-ano-nuevo-navidad-ibiza-caribe-137501915.html"
+  }
  },
  {
   "id": "std62df9b8fe",
@@ -4055,8 +5127,77 @@
     "published": "2026-12-19T05:01:47.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:47.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:47.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:32:30.153Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "La Audiencia Provincial de Baleares juzgará a un joven de 23 años por estafar 5.000 euros mediante phishing",
+   "summary": "Un joven español de 23 años, residente en Barcelona, será juzgado en Palma por haber supuestamente transferido 5.000 euros de la cuenta de un vecino mediante suplantación de identidad bancaria.",
+   "body": [
+    "La Audiencia Provincial de Baleares ha fijado la fecha del juicio contra un joven de 23 años acusado de estafar 5.000 euros a un vecino de Palma mediante una técnica de phishing bancario. Según el Diario de Mallorca, el acusado, de nacionalidad española y residente en la provincia de Barcelona, habría suplantado la identidad de un empleado del banco de la víctima para ordenar la transferencia del dinero a una cuenta propia.",
+    "El delito se habría producido a principios de 2024. La Fiscalía sostiene que el joven se hizo pasar por un trabajador del banco, obtuvo los datos de la cuenta de la víctima y realizó la transferencia de 5.000 euros a una cuenta bajo su control. El proceso judicial se desarrollará en la Audiencia Provincial de Baleares, que determinará la responsabilidad penal del acusado."
+   ]
+  },
+  "ca": {
+   "title": "L'Audiència Provincial de les Balears jutjarà un jove de 23 anys per estafar 5.000 euros mitjançant phishing",
+   "summary": "Un jove espanyol de 23 anys, resident a Barcelona, serà jutjat a Palma per haver suposadament transferit 5.000 euros del compte d'un veí mitjançant suplantació d'identitat bancària.",
+   "body": [
+    "L'Audiència Provincial de les Balears ha fixat la data del judici contra un jove de 23 anys acusat d'estafar 5.000 euros a un veí de Palma mitjançant una tècnica de phishing bancari. Segons el Diario de Mallorca, l'acusat, de nacionalitat espanyola i resident a la província de Barcelona, hauria suplantat la identitat d'un empleat del banc de la víctima per ordenar la transferència del diners al seu compte.",
+    "El delicte es va produir a principis de 2024. La Fiscalia sosté que el jove es va fer passar per un treballador del banc, va obtenir les dades del compte de la víctima i va realitzar la transferència de 5.000 euros a un compte sota el seu control. El procés judicial es desenvoluparà a l'Audiència Provincial de les Balears, que determinarà la responsabilitat penal de l'acusat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El joven tiene 23 años y reside en la provincia de Barcelona",
+    "ca": "El jove té 23 anys i resideix a la província de Barcelona",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La víctima es un vecino de Palma",
+    "ca": "La víctima és un veí de Palma",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El importe supuestamente estafado es de 5.000 euros",
+    "ca": "L'import suposadament estafat és de 5.000 euros",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El delito se habría cometido a principios de 2024 mediante phishing bancario",
+    "ca": "El delicte s'hauria comès a principis de 2024 mitjançant phishing bancari",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El caso será juzgado por la Audiencia Provincial de Baleares",
+    "ca": "El cas serà jutjat per l'Audiència Provincial de les Balears",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:32:30.153Z",
+  "slug": "la-audiencia-provincial-de-baleares-juzgara-a-un-joven-de-23-anos-por-9b8fe",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/069d2483-e5b0-4146-8855-487f67fb55ca_16-9-aspect-ratio_default_0_x600y225.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/juicio-joven-estafar-5-000-137362620.html"
+  }
  },
  {
   "id": "st54fc678ae7",
@@ -4072,8 +5213,49 @@
     "published": "2026-12-19T05:01:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:32:43.715Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Pere Sánchez, candidato de Coalició per Mallorca, se presenta a las autonómicas del 23 de mayo",
+   "summary": "El candidato del PP per Mallorca, nacido en Palma en 1985, ha dejado su puesto en IB3 para centrarse en la campaña electoral prevista para el 23 de mayo.",
+   "body": [
+    "Pere Sánchez, de 41 años y originario de Palma, ha sido anunciado como candidato al Govern por Coalició per Mallorca de cara a las próximas elecciones autonómicas del 23 de mayo de 2026. Según el Diario de Mallorca, Sánchez ha decidido abandonar su puesto en el canal autonómico IB3, donde trabajaba sin excedencia, para dedicarse por completo a la campaña electoral.",
+    "El candidato, que se presenta como un rostro popular del canal, ha declarado que su objetivo es concentrar el mallorquinismo dentro de la estela del Pi y ha mencionado la necesidad de una \"pausa demográfica\" para evitar que \"estalle la bomba\" en la isla."
+   ]
+  },
+  "ca": {
+   "title": "Pere Sánchez, candidat de Coalició per Mallorca, es presenta a les autonòmiques del 23 de maig",
+   "summary": "El candidat del PP per Mallorca, nascut a Palma el 1985, ha deixat el seu lloc a IB3 per centrar-se en la campanya electoral prevista per al 23 de maig.",
+   "body": [
+    "Pere Sánchez, de 41 anys i originari de Palma, ha estat anunciat com a candidat al Govern per Coalició per Mallorca d'ara a les properes eleccions autonòmiques del 23 de maig de 2026. Segons el Diario de Mallorca, Sánchez ha decidit abandonar el seu càrrec al canal autonòmic IB3, on treballava sense excedència, per dedicar-se completament a la campanya electoral.",
+    "El candidat, que es presenta com una cara popular del canal, ha declarat que el seu objectiu és concentrar el mallorquínisme dins de l'estela del Pi i ha esmentat la necessitat d'una \"pausa demogràfica\" per evitar que \"estalli la bomba\" a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Pere Sánchez, nacido en Palma en 1985, es candidato de Coalició per Mallorca para las elecciones del 23 de mayo de 2026",
+    "ca": "Pere Sánchez, nascut a Palma el 1985, és candidat de Coalició per Mallorca per a les eleccions del 23 de maig de 2026",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:32:43.715Z",
+  "slug": "pere-sanchez-candidato-de-coalicio-per-mallorca-se-presenta-a-las-78ae7",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4a5b39ab-1b3d-41c2-a720-977721d18866_16-9-aspect-ratio_default_0_x411y95.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/pere-sanchez-candidato-coalicio-per-137656353.html"
+  }
  },
  {
   "id": "stfa245f48bc",
@@ -4089,8 +5271,72 @@
     "published": "2026-12-19T05:01:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:41.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:32:46.982Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "El Ayuntamiento de Palma pospone el derribo de la antigua cárcel por la presencia de okupas",
+   "summary": "La ocupación irregular de los edificios ha impedido al consistorio ejecutar la demolición prevista en la calle Alfons el Magnànim.",
+   "body": [
+    "El Ayuntamiento de Palma ha decidido suspender temporalmente el derribo de las viviendas de la antigua cárcel de Palma debido a la presencia de personas que ocupan los inmuebles. Según ha explicado el concejal Cort, esta renuncia es provisional y está supeditada a la recuperación de la plena disponibilidad del edificio para poder llevar a cabo las obras.",
+    "El complejo, situado en el número 85 de la calle Alfons el Magnànim, está formado por cinco edificios aislados de entre una y tres plantas. Tres de estas estructuras fueron antiguas viviendas de funcionarios de prisiones, mientras que otro albergó las oficinas del centro penitenciario.",
+    "El último edificio, ubicado frente a la entrada principal, funcionaba como la recepción del complejo, un espacio que estaba abierto al público. La situación actual impide al consistorio avanzar con el proyecto de demolición hasta que se resuelva la ocupación de las instalaciones."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Palma ajorna l'enderroc de l'antiga presó per la presència d'ocupes",
+   "summary": "L'ocupació irregular dels edificis ha impedit al consistori executar la demolició prevista al carrer Alfons el Magnànim.",
+   "body": [
+    "L'Ajuntament de Palma ha decidit suspendre temporalment l'enderroc de les vivendes de l'antiga presó de Palma a causa de la presència de persones que ocupen els immobles. Segons ha explicat l'edil Cort, aquesta renúncia és provisional i està supeditada a la recuperació de la plena disponibilitat de l'edifici per poder dur a terme les obres.",
+    "El complex, situat al número 85 del carrer Alfons el Magnànim, està format per cinc edificis aïllats d'entre una i tres plantes. Tres d'aquestes estructures van ser antigues vivendes de funcionaris de presons, mentre que un altre va albergar les oficines del centre penitenciari.",
+    "L'últim edifici, ubicat davant l'entrada principal, funcionava com a recepció del complex, un espai que estava obert al públic. La situació actual impedeix al consistori avançar amb el projecte d'enderroc fins que es resolgui l'ocupació de les instal·lacions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Ayuntamiento de Palma ha suspendido temporalmente el derribo de la antigua cárcel.",
+    "ca": "L'Ajuntament de Palma ha suspès temporalment l'enderroc de l'antiga presó.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La suspensión se debe a la presencia de okupas en los edificios.",
+    "ca": "La suspensió es deu a la presència d'ocupes als edificis.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El complejo está ubicado en el número 85 de la calle Alfons el Magnànim.",
+    "ca": "El complex està ubicat al número 85 del carrer Alfons el Magnànim.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El conjunto está formado por cinco edificios de entre una y tres plantas.",
+    "ca": "El conjunt està format per cinc edificis d'entre una i tres plantes.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:32:46.982Z",
+  "slug": "el-ayuntamiento-de-palma-pospone-el-derribo-de-la-antigua-carcel-por-f48bc",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/c2fbf8b3-bbe0-4886-9dcf-5f672ba9a927_16-9-aspect-ratio_default_0_x780y346.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/12/19/presencia-okupas-obliga-ayuntamiento-palma-renunciar-derribo-viviendas-antigua-carcel-137651075.html"
+  }
  },
  {
   "id": "std73c7aaaac",
@@ -4106,8 +5352,11 @@
     "published": "2026-12-19T05:01:40.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:40.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:40.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:32:54.896Z",
+  "hidden": true
  },
  {
   "id": "st777033d755",
@@ -4123,8 +5372,11 @@
     "published": "2026-12-19T05:01:39.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:39.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:39.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:33:01.499Z",
+  "hidden": true
  },
  {
   "id": "st86ed3431e0",
@@ -4138,10 +5390,89 @@
     "lang": "es",
     "title": "El ConectaBalear Manacor busca dar un golpe sobre la mesa en Soria",
     "published": "2026-12-19T05:01:38.000Z"
+   },
+   {
+    "id": "cbd8d4538158",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/19/conectabalear-manacor-da-golpe-autoridad-137677929.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El ConectaBalear Manacor da un golpe de autoridad en Soria",
+    "published": "2026-12-19T21:45:31.000Z"
+   },
+   {
+    "id": "06cbaf7e692b",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/19/2773633/conectabalear-logra-gran-victoria-soria.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El ConectaBalear logra una gran victoria en Soria",
+    "published": "2026-12-19T20:37:21.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:38.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T21:45:31.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:27:51.400Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El ConectaBalear Manacor vence al Río Duero Soria por 0-3 en la Superliga",
+   "summary": "El equipo mallorquín se impuso en el pabellón Los Pajaritos en la undécima jornada de la Superliga Masculina.",
+   "body": [
+    "El ConectaBalear Club Voleibol Manacor logró una victoria ante el Río Duero Soria en el encuentro correspondiente a la undécima jornada de la Superliga Masculina. El partido se disputó el sábado por la noche en el pabellón Los Pajaritos, en Soria.",
+    "El conjunto mallorquín se impuso por 0-3, con parciales de 27-25, 25-21 y 25-19. Según Diario de Mallorca, el duelo se presentaba como uno de los más exigentes de la primera vuelta y un posible anticipo de un cruce en la Copa del Rey."
+   ]
+  },
+  "ca": {
+   "title": "El ConectaBalear Manacor venç al Río Duero Soria per 0-3 a la Superliga",
+   "summary": "L'equip mallorquí s'imposà al pavelló Los Pajaritos en l'onzena jornada de la Superliga Masculina.",
+   "body": [
+    "El ConectaBalear Club Voleibol Manacor aconseguí una victòria davant el Río Duero Soria en el partit corresponent a l'onzena jornada de la Superliga Masculina. El duel es disputà el dissabte a la nit al pavelló Los Pajaritos, a Soria.",
+    "L'equip mallorquí s'imposà per 0-3, amb parciais de 27-25, 25-21 i 25-19. Segons el Diario de Mallorca, el partit es presentava com un dels més exigents de la primera volta i un possible avançament d'un creuament a la Copa del Rei."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El ConectaBalear Manacor ganó al Río Duero Soria por 0-3.",
+    "ca": "El ConectaBalear Manacor va guanyar al Río Duero Soria per 0-3.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Los parciales del partido fueron 27-25, 25-21 y 25-19.",
+    "ca": "Els parciais del partit van ser 27-25, 25-21 i 25-19.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El partido se jugó en el pabellón Los Pajaritos de Soria.",
+    "ca": "El partit es va jugar al pavelló Los Pajaritos de Soria.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El encuentro correspondía a la undécima jornada de la Superliga Masculina.",
+    "ca": "El partit corresponia a l'onzena jornada de la Superliga Masculina.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:27:51.400Z",
+  "slug": "el-conectabalear-manacor-vence-al-rio-duero-soria-por-0-3-en-la-431e0",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ba63f833-4e3d-49bb-9b38-bb1b681f28ea_16-9-aspect-ratio_default_0_x512y227.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/conectabalear-manacor-busca-dar-golpe-137654978.html"
+  }
  },
  {
   "id": "stb72ba8bb40",
@@ -4157,8 +5488,63 @@
     "published": "2026-12-19T05:01:33.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:33.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:33.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:33:07.658Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "La última jornada de Tercera Federación se disputa este fin de semana en Mallorca",
+   "summary": "La decimosexta jornada de Tercera Federación, última del año, se jugará en varios partidos en Mallorca y otras islas balears antes del parón navideño.",
+   "body": [
+    "La decimosexta jornada de Tercera Federación, la última del año 2026 antes del parón navideño, se celebrará este fin de semana con cinco encuentros en Mallorca: Mercadal‑Sineu a las 15:30, Cardassar‑Arenal a las 16:00, Santanyí‑Inter Ibiza a las 17:00, Llosetense‑Platges de Calvià a las 17:30 y Alcúdia‑Andratx a las 18:00.",
+    "Mañana se jugarán cuatro partidos en otras islas del archipiélago: Ibiza‑Manacor a las 12:00, Constància‑Formentera a las 12:45, Porreres‑Migjorn a las 15:30 y PE Sant Jordi‑Binissalem a las 16:30. La competición se reanudará el fin de semana del 9 y 10 de enero, una vez finalizadas las fiestas navideñas."
+   ]
+  },
+  "ca": {
+   "title": "L'última jornada de Tercera Federació es disputa aquest cap de setmana a Mallorca",
+   "summary": "La decimotzena jornada de Tercera Federació, l'última de l'any, es jugarà en diversos partits a Mallorca i altres illes balears abans del descans nadalenc.",
+   "body": [
+    "La decimotzena jornada de Tercera Federació, l'última del 2026 abans del descans nadalenc, es celebrarà aquest cap de setmana amb cinc enfrontaments a Mallorca: Mercadal‑Sineu a les 15:30, Cardassar‑Arenal a les 16:00, Santanyí‑Inter Ibiza a les 17:00, Llosetense‑Platges de Calvià a les 17:30 i Alcúdia‑Andratx a les 18:00.",
+    "Demà es jugaran quatre partits a altres illes de l'arxipèlag: Ibiza‑Manacor a les 12:00, Constància‑Formentera a les 12:45, Porreres‑Migjorn a les 15:30 i PE Sant Jordi‑Binissalem a les 16:30. La competició es reprendrà el cap de setmana del 9 i 10 de gener, una vegada finalitzades les festes nadalenques."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Partits programats el cap de setmana: Mercadal‑Sineu 15:30, Cardassar‑Arenal 16:00, Santanyí‑Inter Ibiza 17:00, Llosetense‑Platges de Calvià 17:30, Alcúdia‑Andratx 18:00",
+    "ca": "Partits programats el cap de setmana: Mercadal‑Sineu 15:30, Cardassar‑Arenal 16:00, Santanyí‑Inter Ibiza 17:00, Llosetense‑Platges de Calvià 17:30, Alcúdia‑Andratx 18:00",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Partits programats demà: Ibiza‑Manacor 12:00, Constància‑Formentera 12:45, Porreres‑Migjorn 15:30, PE Sant Jordi‑Binissalem 16:30",
+    "ca": "Partits programats demà: Ibiza‑Manacor 12:00, Constància‑Formentera 12:45, Porreres‑Migjorn 15:30, PE Sant Jordi‑Binissalem 16:30",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Reincorporació de la competició el 9‑10 de gener",
+    "ca": "Reincorporació de la competició el 9‑10 de gener",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:33:07.658Z",
+  "slug": "la-ultima-jornada-de-tercera-federacion-se-disputa-este-fin-de-semana-8bb40",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/587bd48e-9a13-420d-8007-b5bf71856d72_16-9-aspect-ratio_default_0_x994y823.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/pilotades-competiciones-dirimen-ultima-jornada-137653390.html"
+  }
  },
  {
   "id": "ste04b211b78",
@@ -4174,8 +5560,56 @@
     "published": "2026-12-19T05:01:27.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:27.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:27.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T23:33:23.765Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Mercat Nou de Ibiza registra compras navideñas de última hora",
+   "summary": "Los comerciantes del Mercat Nou de Ibiza indican que la mayoría de sus clientes realizan las compras navideñas en los últimos días antes de la festividad, manteniendo una tendencia similar a la del año anterior.",
+   "body": [
+    "Según los propios comerciantes del Mercat Nou de Ibiza, la frase más repetida entre los paradistas es \"para el último momento\", reflejando que la mayor parte de las compras navideñas se efectúan en los días previos al inicio de la celebración religiosa. Aunque queda menos de una semana para la Navidad, el ritmo de venta avanza de forma pausada, según afirman la mayoría de los vendedores del mercado.",
+    "Los vendedores señalan que esta dinámica coincide con la observada en las mismas fechas de 2025, sin que se hayan detectado variaciones significativas en el comportamiento de los compradores."
+   ]
+  },
+  "ca": {
+   "title": "El Mercat Nou d'Eivissa registra compres nadalenques d'últim moment",
+   "summary": "Els comerciants del Mercat Nou d'Eivissa indiquen que la majoria dels clients fan les compres nadalenques en els últims dies abans de la festivitat, mantenint una tendència similar a l'any anterior.",
+   "body": [
+    "Segons els propis comerciants del Mercat Nou d'Eivissa, la frase més repetida entre els paradistes és \"per a l'últim moment\", reflectint que la major part de les compres nadalenques es realitzen en els dies previs a l'inici de la celebració religiosa. Encara que queda menys d'una setmana per Nadal, el ritme de venda avança de forma pausada, segons afirmen la majoria dels venedors del mercat.",
+    "Els venedors assenyalen que aquesta dinàmica coincideix amb la observada en les mateixes dates del 2025, sense haver detectat variacions significatives en el comportament dels compradors."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los comerciantes afirman que la mayoría de las compras navideñas se hacen en la última semana antes de la festividad",
+    "ca": "Els comerciants afirmen que la majoria de les compres nadalenques es fan en l'última setmana abans de la festivitat",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La tendencia es similar a la registrada en las mismas fechas de 2025",
+    "ca": "La tendència és similar a la registrada en les mateixes dates de 2025",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:33:23.765Z",
+  "slug": "el-mercat-nou-de-ibiza-registra-compras-navidenas-de-ultima-hora-11b78",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/479c527f-c320-4a07-8ccf-20764f567815_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/congeladores-llenos-compras-ultima-hora-137644524.html"
+  }
  },
  {
   "id": "ste35426b28d",
@@ -4192,7 +5626,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:25.000Z"
+  "lastArticleAt": "2026-12-19T05:01:25.000Z",
+  "writeErrors": 1
  },
  {
   "id": "sta26695f194",
@@ -4208,8 +5643,63 @@
     "published": "2026-12-19T05:01:16.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:16.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:16.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T23:33:42.528Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Consell de Mallorca regulariza más de 1,9 millones en facturas pendientes",
+   "summary": "El equipo de gobierno de PP y Vox ha dedicado la sesión del Consell Executiu a aprobar gastos generados fuera de los procedimientos ordinarios.",
+   "body": [
+    "El Consell de Mallorca ha abordado el cierre del ejercicio económico con una lista extensa de facturas pendientes de regularizar. Según Diario de Mallorca, el equipo de gobierno formado por el PP y Vox dedicó este miércoles prácticamente la totalidad de la reunión del Consell Executiu a dar salida a estos gastos.",
+    "Los expedientes incluidos inicialmente en el orden del día sumaban más de 1,9 millones de euros. Estas operaciones se habían generado al margen de los procedimientos ordinarios de contratación o fiscalización, lo que ha requerido una gestión extraordinaria para su aprobación antes del cierre del año."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Mallorca regularitza més de 1,9 milions en factures pendents",
+   "summary": "L'equip de govern del PP i Vox ha dedicat la sessió del Consell Executiu a aprovar despeses generades fora dels procediments ordinaris.",
+   "body": [
+    "El Consell de Mallorca ha abordat el tancament de l'exercici econòmic amb una llista extensa de factures pendents de regularitzar. Segons el Diario de Mallorca, l'equip de govern format pel PP i Vox va dedicar aquest dimecres pràcticament la totalitat de la reunió del Consell Executiu a donar sortida a aquestes despeses.",
+    "Els expedients inclosos inicialment a l'ordre del dia sumaven més de 1,9 milions d'euros. Aquestes operacions s'havien generat al marge dels procediments ordinaris de contractació o fiscalització, la qual cosa ha requerit una gestió extraordinària per a la seva aprovació abans del tancament de l'any."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Consell de Mallorca ha regularizado facturas pendientes de más de 1,9 millones de euros.",
+    "ca": "El Consell de Mallorca ha regularitzat factures pendents de més de 1,9 milions d'euros.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La sesión del Consell Executiu se dedicó casi por completo a estos gastos.",
+    "ca": "La sessió del Consell Executiu es va dedicar gairebé per complet a aquestes despeses.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los gastos se generaron fuera de los procedimientos ordinarios de contratación.",
+    "ca": "Les despeses es van generar fora dels procediments ordinaris de contractació.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T23:33:42.528Z",
+  "slug": "el-consell-de-mallorca-regulariza-mas-de-1-9-millones-en-facturas-5f194",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/70a97cf6-c18b-4d7d-bd37-c1593d6ae5fd_16-9-aspect-ratio_default_0_x886y393.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/consell-mallorca-encara-cierre-ano-137646461.html"
+  }
  },
  {
   "id": "st745b5e3e5e",
@@ -7380,7 +8870,8 @@
    "articleUrl": "https://ib3.org/nova-edicio-de-fira-dartesania-de-nadal-als-jardins-de-la-misericordia-de-palma"
   },
   "distinctFrom": [
-   "st39daf5f531"
+   "st39daf5f531",
+   "stbc36b7de31"
   ]
  },
  {
@@ -25160,57 +26651,6 @@
   }
  },
  {
-  "id": "stc412db96b6",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:58:08.000Z",
-  "articles": [
-   {
-    "id": "e47183515454",
-    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/16/2771577/natacion-balear-afronta-copa-espana-primera-division-tres-equipos-pontevedra.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La natación balear afronta la Copa de España de Primera División con tres equipos en Pontevedra",
-    "published": "2026-12-16T19:58:08.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:58:08.000Z"
- },
- {
-  "id": "st48167b4b32",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:58:00.000Z",
-  "articles": [
-   {
-    "id": "812b576f0a2e",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/16/2771567/wetherspoon-popular-cadena-pubs-del-reino-unido-abrira-local-magaluf-2027.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Wetherspoon, la popular cadena de pubs del Reino Unido, abrirá local en Magaluf en 2027",
-    "published": "2026-12-16T19:58:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:58:00.000Z"
- },
- {
-  "id": "stccbcdb50ca",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:49:00.000Z",
-  "articles": [
-   {
-    "id": "537fccf6d2d5",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771575/taxis-solidarios-acercan-navidad-sant-antoni-mayores-serra.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los taxis solidarios acercan la Navidad de Sant Antoni a los mayores de Sa Serra",
-    "published": "2026-12-16T19:49:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:49:00.000Z"
- },
- {
   "id": "st4cf70c134a",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T19:47:54.000Z",
@@ -25359,278 +26799,6 @@
   }
  },
  {
-  "id": "st3083b713e8",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:40:47.000Z",
-  "articles": [
-   {
-    "id": "2a4b2c1fda05",
-    "url": "https://www.diariodemallorca.es/nacional/2026/12/16/frente-amplio-carga-pp-sentencia-137572692.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Frente Amplio carga contra el PP por la sentencia de la \"Kitchen\"",
-    "published": "2026-12-16T19:40:47.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:40:47.000Z"
- },
- {
-  "id": "st59d2a08f4e",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:30:00.000Z",
-  "articles": [
-   {
-    "id": "d37d89f9c492",
-    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/16/2771555/ibiza-celebra-gala-deportiva.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El CN Ibiza celebra su Gala Deportiva",
-    "published": "2026-12-16T19:30:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:30:00.000Z"
- },
- {
-  "id": "st395b9ceba2",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:23:18.000Z",
-  "articles": [
-   {
-    "id": "8edacac48642",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/16/cierra-acuerdo-ere-plus-ultra-137572256.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Cierra sin acuerdo el ERE de Plus Ultra, que prevé despedir a la mayoría de los empleados",
-    "published": "2026-12-16T19:23:18.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:23:18.000Z"
- },
- {
-  "id": "st58c14a12f6",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T19:01:56.000Z",
-  "articles": [
-   {
-    "id": "195694ca71af",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771487/protesta-cort-por-perros-jako-rubia-zeus.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Protesta en Cort por los perros Jako, Rubia y Zeus",
-    "published": "2026-12-16T19:01:56.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T19:01:56.000Z"
- },
- {
-  "id": "stcb093153aa",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T18:52:00.000Z",
-  "articles": [
-   {
-    "id": "c72b7442efa3",
-    "url": "https://www.dbalears.cat/balears/balears/2026/12/16/424947/cucorba-placa-mural-muro.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Cucorba ja té plaça i mural a Muro",
-    "published": "2026-12-16T18:52:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T18:52:00.000Z"
- },
- {
-  "id": "st081c6c8515",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T18:41:14.000Z",
-  "articles": [
-   {
-    "id": "9e5ef4b27e82",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771113/bola-navidena-aterriza-plaza-espana.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La bola navideña de passeig Sagrera se muda a la plaza de España",
-    "published": "2026-12-16T18:41:14.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T18:41:14.000Z"
- },
- {
-  "id": "st87ee24bbba",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T18:07:00.000Z",
-  "articles": [
-   {
-    "id": "a8d07a8ea20d",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771493/lagrimas-emocion-estreno-obra-oliver-twist-alumnos-real-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Lágrimas y emoción en el estreno de la obra ‘Oliver Twist’ de los alumnos de Sa Real en Ibiza",
-    "published": "2026-12-16T18:07:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T18:07:00.000Z"
- },
- {
-  "id": "stcbcaa18089",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T18:04:00.000Z",
-  "articles": [
-   {
-    "id": "7d7883ab5d3a",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771477/martinez-senala-compra-can-pesquet-sigue-adelante.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El alcalde de Palma asegura que «Cort va a comprar Can Pesquet para que haya una plaza y un casal»",
-    "published": "2026-12-16T18:04:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T18:04:00.000Z"
- },
- {
-  "id": "st622f050edb",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:57:35.000Z",
-  "articles": [
-   {
-    "id": "1d3a5abd8785",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/16/detienen-jovenes-robo-violencia-perfumes-137567602.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Detienen a dos jóvenes por intentar robar perfumes en una droguería de la Plaza de España de Palma",
-    "published": "2026-12-16T17:57:35.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:57:35.000Z"
- },
- {
-  "id": "stbcc0f8c815",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:55:34.000Z",
-  "articles": [
-   {
-    "id": "54b641026017",
-    "url": "https://www.mallorcadiario.com/palma-y-milan-lideran-los-destinos-mas-baratos-en-vuelos-para-nochevieja",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Palma y Milán lideran los destinos más baratos en vuelos para Nochevieja",
-    "published": "2026-12-16T17:55:34.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:55:34.000Z"
- },
- {
-  "id": "st1cdf623538",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:53:28.000Z",
-  "articles": [
-   {
-    "id": "39cb4a9dda14",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/16/uned-atrae-vez-jovenes-ibiza-137567213.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "La UNED atrae cada vez a más jóvenes de Ibiza que no pueden costearse estudiar fuera",
-    "published": "2026-12-16T17:53:28.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:53:28.000Z"
- },
- {
-  "id": "st7542388234",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:48:00.000Z",
-  "articles": [
-   {
-    "id": "9a3c4a6de8d8",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/16/2771467/ocho-condenados-por-estafar-heredera-mallorquina-enganarla-para-hipotecar-cinco-inmuebles.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Ocho condenados por estafar a una heredera mallorquina y engañarla para hipotecar cinco inmuebles",
-    "published": "2026-12-16T17:48:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:48:00.000Z"
- },
- {
-  "id": "st462a7420ab",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:32:00.000Z",
-  "articles": [
-   {
-    "id": "242ec57d9969",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/16/2771431/compra-millonaria-solares-para-colegio-desata-pleno-maxima-tension.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La compra millonaria de solares para el nuevo colegio desata la tensión: «Dos millones son pocos para evitar que un niño muera»",
-    "published": "2026-12-16T17:32:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:32:00.000Z"
- },
- {
-  "id": "ste81a215b10",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:29:00.000Z",
-  "articles": [
-   {
-    "id": "5ba47cf05bab",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771425/alcalde-achaca-repunte-mortalidad-retraso-seis-dias-servicios-funerarios.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El alcalde de Palma achaca al repunte de la mortalidad el retraso de seis días en los servicios funerarios",
-    "published": "2026-12-16T17:29:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:29:00.000Z"
- },
- {
-  "id": "st8c2215a432",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:23:40.000Z",
-  "articles": [
-   {
-    "id": "8a9a40628ea8",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/16/iglesia-catolica-recibe-11-millones-137567082.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "La Iglesia católica recibe casi 11 millones de euros a través de la renta en Baleares, un 12,5% más que en 2025",
-    "published": "2026-12-16T17:23:40.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:23:40.000Z"
- },
- {
-  "id": "st601e5babda",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:13:34.000Z",
-  "articles": [
-   {
-    "id": "110a25109de5",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/16/investigan-cuatro-jovenes-magrebies-robos-137566573.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Investigan a cuatro jóvenes magrebíes por robos de coches en Santa Maria",
-    "published": "2026-12-16T17:13:34.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:13:34.000Z"
- },
- {
   "id": "st1052875558",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T17:10:59.000Z",
@@ -25712,23 +26880,6 @@
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/16/video-despedida-manu-san-felix-formentera-ibiza-137566012.html"
   }
- },
- {
-  "id": "st9170bb5995",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T17:03:14.000Z",
-  "articles": [
-   {
-    "id": "ee596521be2f",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/16/tres-angeles-60-figuritas-animales-137565116.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Tres ángeles y más de 60 figuritas de animales en el belén más tierno y solidario de la ciudad amurallada de Ibiza",
-    "published": "2026-12-16T17:03:14.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T17:03:14.000Z"
  },
  {
   "id": "stc00e2a4b0a",
@@ -25891,23 +27042,6 @@
   }
  },
  {
-  "id": "stca0733d48e",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:55:05.000Z",
-  "articles": [
-   {
-    "id": "da11a5608114",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771401/historiadores-tan-solo-cinco-anos-aprenden-sobre-geologia-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Historiadores de tan solo cinco años aprenden sobre la geología de Ibiza",
-    "published": "2026-12-16T16:55:05.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:55:05.000Z"
- },
- {
   "id": "st631b93b828",
   "createdAt": "2026-12-17T23:51:14.861Z",
   "firstPublished": "2026-12-16T16:41:44.000Z",
@@ -26027,65 +27161,6 @@
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/menorca-acumula-86-denuncies-irregularitats-pous-d-aigua-durant-2026_1_5945491.html"
   }
- },
- {
-  "id": "stfa74a2aeea",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:34:36.000Z",
-  "articles": [
-   {
-    "id": "ac66f72ddccb",
-    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/16/2771379/sant-antoni-recibe-leo-nino-nueve-anos-portmany-sufrio-lesion-ocular-durante-partido.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Sant Antoni recibe a Leo, el niño de nueve años de la SD Portmany que sufrió una lesión ocular durante un partido",
-    "published": "2026-12-16T16:34:36.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:34:36.000Z"
- },
- {
-  "id": "st932b7ddc15",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:29:31.000Z",
-  "articles": [
-   {
-    "id": "5ebb62d0345b",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/12/16/has-comprado-decimo-son-municipios-dvl-137521331.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "¿Dónde has comprado tu décimo? Estos son los municipios de Mallorca donde nunca ha tocado el Gordo de Navidad",
-    "published": "2026-12-16T16:29:31.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:29:31.000Z"
- },
- {
-  "id": "st67dc8d79da",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:26:53.000Z",
-  "articles": [
-   {
-    "id": "be967a7ede08",
-    "url": "https://www.ultimahora.es/noticias/nacional/2026/12/16/2771371/mercadona-inditex-repsol-lideran-ranking-empresas-mejor-atraen-fidelizan-talento-espana.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Mercadona, Inditex y Repsol lideran el ranking de las empresas que mejor atraen y fidelizan talento en España",
-    "published": "2026-12-16T16:26:53.000Z"
-   },
-   {
-    "id": "edfcb2120704",
-    "url": "https://www.menorca.info/actualidad/nacional/2026/12/16/2771371/mercadona-inditex-repsol-lideran-ranking-empresas-mejor-atraen-fidelizan-talento-espana.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Mercadona, Inditex y Repsol lideran el ranking de las empresas que mejor atraen y fidelizan talento en España",
-    "published": "2026-12-16T16:26:53.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:26:53.000Z"
  },
  {
   "id": "stfd5d183ed8",
@@ -26324,23 +27399,6 @@
   }
  },
  {
-  "id": "st1573aedc77",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:18:14.000Z",
-  "articles": [
-   {
-    "id": "6fb1e7bd0f1b",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/16/alcalde-selva-ausenta-pleno-aprueba-137562932.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El alcalde de Selva se ausenta del pleno que aprueba la compra de los terrenos de la nueva escuela por 2,1 millones",
-    "published": "2026-12-16T16:18:14.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:18:14.000Z"
- },
- {
   "id": "st3fd15f3e92",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T16:17:51.000Z",
@@ -26432,23 +27490,6 @@
   }
  },
  {
-  "id": "ste6f4267922",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T16:11:00.000Z",
-  "articles": [
-   {
-    "id": "57b529a3110c",
-    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/16/2771365/rastro-abdelmalek-familia-busca-ibiza-hijo-desaparecido-patera.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Sin rastro de Abdelmalek: una familia busca en Ibiza a su hijo desaparecido en una patera desde agosto",
-    "published": "2026-12-16T16:11:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T16:11:00.000Z"
- },
- {
   "id": "stde520e4bbb",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T16:02:08.000Z",
@@ -26537,74 +27578,6 @@
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/16/baleares-supera-8-000-inmigrantes-137570162.html"
   }
- },
- {
-  "id": "ste58edaee4f",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T15:53:42.000Z",
-  "articles": [
-   {
-    "id": "5bbb7dd0d79f",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/16/divorcios-litigiosos-disparan-86-verano-137562818.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Los divorcios litigiosos se disparan un 86% este verano en Baleares",
-    "published": "2026-12-16T15:53:42.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:53:42.000Z"
- },
- {
-  "id": "stbd387b9a47",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T15:44:01.000Z",
-  "articles": [
-   {
-    "id": "7cd8e80beaf6",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771341/seis-dias-ibiza-para-dar-vida-pelicula-segundo-ibicine-scriptlab-abre-convocatoria.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Seis días en Ibiza para dar vida a una película, el segundo IBICINE ScriptLAB abre la convocatoria",
-    "published": "2026-12-16T15:44:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:44:01.000Z"
- },
- {
-  "id": "st585ffb14ef",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T15:44:00.000Z",
-  "articles": [
-   {
-    "id": "20e08c05a548",
-    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/16/2771339/alfonso-diaz-gana-poder-nueva-estructura-ejecutiva-deportiva-del-real-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Alfonso Díaz gana poder en la nueva estructura ejecutiva y deportiva del Real Mallorca",
-    "published": "2026-12-16T15:44:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:44:00.000Z"
- },
- {
-  "id": "st5f6de26375",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T15:33:23.000Z",
-  "articles": [
-   {
-    "id": "2371c350654f",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/16/tiempo-residentes-baleares-trabajo-deporte-137561631.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Así emplean su tiempo los residentes en Baleares: más trabajo y menos deporte que la media española",
-    "published": "2026-12-16T15:33:23.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:33:23.000Z"
  },
  {
   "id": "stcfc28cf028",
@@ -126243,280 +127216,6 @@
   ]
  },
  {
-  "id": "st967593327a",
-  "createdAt": "2026-11-20T01:13:38.188Z",
-  "firstPublished": "2026-11-19T23:19:00.000Z",
-  "articles": [
-   {
-    "id": "751d8ce177d8",
-    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/20/2753739/polemica-obliga-repetir-sorteo-copa-del-rey-tras-aparecer-eivissa-cangas-antes-tiempo.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La polémica obliga a repetir el sorteo de la Copa del Rey tras aparecer el HC Eivissa-Cangas antes de tiempo",
-    "published": "2026-11-19T23:19:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T23:19:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T01:15:47.988Z",
-  "islands": [
-   "ibiza",
-   "formentera"
-  ],
-  "topic": "deportes",
-  "es": {
-   "title": "La RFEBM anula y reprograma el sorteo de la Copa del Rey tras la aparición anticipada del HC Eivissa-Cangas",
-   "summary": "El sorteo de la segunda ronda de la Copa del Rey de balonmano se ha anulado y se repetirá el viernes a partir de las 10:00 horas tras la polémica generada por la presencia anticipada del HC Eivissa-Cangas.",
-   "body": [
-    "La Real Federación Española de Balonmano (RFEBM) ha decidido anular el sorteo celebrado el jueves para la segunda ronda de la Copa del Rey de balonmano, después de que el HC Eivissa-Cangas apareciera antes de tiempo en el proceso. La federación ha comunicado que el sorteo se volverá a realizar el viernes a partir de las 10:00 horas, lo que obligará al Trasmapi Gobycar & Citubo HC Eivissa a esperar unas horas más para conocer a su rival.",
-    "Según el Periódico de Ibiza y Formentera, la polémica surgida durante el sorteo ha sido el motivo de la anulación y la nueva convocatoria, sin que se hayan indicado otros cambios en el formato del torneo."
-   ]
-  },
-  "ca": {
-   "title": "La RFEBM anul·la i reprograma el sorteig de la Copa del Rei després de l'aparició anticipada del HC Eivissa-Cangas",
-   "summary": "El sorteig de la segona ronda de la Copa del Rei de handbol s'ha anul·lat i es repetirà divendres a partir de les 10:00 hores a causa de la polèmica generada per la presència anticipada del HC Eivissa-Cangas.",
-   "body": [
-    "La Real Federació Espanyola de Handbol (RFEBM) ha decidit anul·lar el sorteig celebrat dijous per a la segona ronda de la Copa del Rei de handbol, després que el HC Eivissa-Cangas aparegués abans del temps previst en el procés. La federació ha comunicat que el sorteig es tornarà a realitzar divendres a partir de les 10:00 hores, obligant el Trasmapi Gobycar & Citubo HC Eivissa a esperar unes hores més per conèixer el seu rival.",
-    "Segons el Periódico d'Eivissa i Formentera, la polèmica sorgida durant el sorteig ha estat la causa de l'anul·lació i de la nova convocatòria, sense que s'hagin indicat altres canvis en el format del torneig."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El sorteo de la segunda ronda de la Copa del Rey de balonmano fue anulado y se repetirá el viernes a partir de las 10:00 horas",
-    "ca": "El sorteig de la segona ronda de la Copa del Rei de handbol va ser anul·lat i es repetirà divendres a partir de les 10:00 hores",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:15:47.988Z",
-  "slug": "la-rfebm-anula-y-reprograma-el-sorteo-de-la-copa-del-rey-tras-la-3327a",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4856257.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/20/2753739/polemica-obliga-repetir-sorteo-copa-del-rey-tras-aparecer-eivissa-cangas-antes-tiempo.html"
-  }
- },
- {
-  "id": "st4ac45d349d",
-  "createdAt": "2026-11-20T01:13:38.188Z",
-  "firstPublished": "2026-11-19T21:03:00.000Z",
-  "articles": [
-   {
-    "id": "8669125574bb",
-    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/11/19/2753707/palmer-basket-supera-ourense-copa-espana.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Palmer Basket supera al Ourense en la Copa de España",
-    "published": "2026-11-19T21:03:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T21:03:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T01:16:09.936Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "deportes",
-  "es": {
-   "title": "El Palmer Basket avanza a cuartos de la Copa de España tras vencer al Ourense",
-   "summary": "El Palmer Basket, dirigido por Iñigo Núñez, derrotó al CB Ourense 83-79 en octavos de final y se clasificó para los cuartos donde enfrentará al Cajasiete Gran Canaria.",
-   "body": [
-    "El Palmer Basket mantuvo su buen momento al superar al CB Ourense en el partido de octavos de final de la Copa de España. El encuentro, disputado el 19 de noviembre, terminó con un marcador de 83-79 a favor de los de Palma, bajo la dirección de Iñigo Núñez.",
-    "Con la victoria, el equipo mallorquín asegura su plaza en los cuartos de final, donde se medirá al Cajasiete Gran Canaria por un puesto en la Final Four del torneo."
-   ]
-  },
-  "ca": {
-   "title": "El Palmer Basket avança a quarts de la Copa d'Espanya després de vèncer l'Ourense",
-   "summary": "El Palmer Basket, dirigit per Iñigo Núñez, va derrotar el CB Ourense 83-79 en octaves de final i es va classificar per als quarts on s'enfrontarà al Cajasiete Gran Canaria.",
-   "body": [
-    "El Palmer Basket va mantenir el seu bon moment en superar el CB Ourense en el partit d'octaves de final de la Copa d'Espanya. El xoc, disputat el 19 de novembre, va acabar amb un marcador de 83-79 a favor dels de Palma, sota la direcció d'Iñigo Núñez.",
-    "Amb la victòria, l'equip mallorquí assegura la seva plaça en els quarts de final, on es medirà amb el Cajasiete Gran Canaria per un lloc a la Final Four del torneig."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El Palmer Basket venció al CB Ourense 83-79 en octavos de final de la Copa de España",
-    "ca": "El Palmer Basket va derrotar el CB Ourense 83-79 en octaves de final de la Copa d'Espanya",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "El equipo avanza a cuartos donde jugará contra el Cajasiete Gran Canaria por un puesto en la Final Four",
-    "ca": "L'equip avança a quarts on jugarà contra el Cajasiete Gran Canaria per un lloc a la Final Four",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:16:09.936Z",
-  "slug": "el-palmer-basket-avanza-a-cuartos-de-la-copa-de-espana-tras-vencer-al-d349d",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4856183.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/deportes/baloncesto/2026/11/19/2753707/palmer-basket-supera-ourense-copa-espana.html"
-  },
-  "distinctFrom": [
-   "ste1355cc71e",
-   "stb06f068bc5"
-  ]
- },
- {
-  "id": "st6e7d3362f1",
-  "createdAt": "2026-11-20T01:13:38.188Z",
-  "firstPublished": "2026-11-19T20:29:43.000Z",
-  "articles": [
-   {
-    "id": "b8e55753d3e2",
-    "url": "https://www.arabalears.cat/societat/m-convertit-presoner-violencia-invisible-parelles-homosexuals_1_5909205.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "“M’ha convertit en el seu presoner”: la violència invisible dins les parelles homosexuals",
-    "published": "2026-11-19T20:29:43.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T20:29:43.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T01:16:23.028Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Un hombre de 28 años denuncia violencia económica y psicológica en su relación homosexual en Mallorca",
-   "summary": "Pau, de 28 años, afirma depender económicamente de su pareja de 34 años, quien lo habría agredido física y psicológicamente tras perder su empleo hace más de seis meses.",
-   "body": [
-    "Pau, de 28 años, lleva cinco años conviviendo con su pareja, un hombre de 34 años, en Mallorca. Desde que perdió su empleo hace más de medio año, no ha conseguido volver a trabajar y ha agotado la prestación por desempleo. Según su relato, depende económicamente de su pareja, a quien acusa de haberle agredido tanto física como psicológicamente, lo que ha agravado su situación de depresión diagnosticada.",
-    "El joven declara que no cuenta con familiares en la isla a quienes acudir ni con otro lugar donde refugiarse. “No tengo trabajo, no tengo ingresos, no tengo un sitio al que ir y dependo económicamente de quien me agrede”, resume, subrayando la falta de recursos y apoyo que enfrenta."
-   ]
-  },
-  "ca": {
-   "title": "Un home de 28 anys denuncia violència econòmica i psicològica en la seva relació homosexual a Mallorca",
-   "summary": "Pau, de 28 anys, afirma dependre econòmicament de la seva parella de 34 anys, a qui ha acusat d'agredir-lo física i psicològicament després de perdre la feina fa més de sis mesos.",
-   "body": [
-    "Pau, de 28 anys, porta cinc anys vivint amb la seva parella, un home de 34 anys, a Mallorca. Des que va perdre la feina fa més d’un mig any, no ha pogut tornar a treballar i ha esgotat la prestació d'atur. Segons el seu relat, depèn econòmicament de la parella, a qui acusa d'haver-lo agreujat tant físicament com psicològicament, agreujant la seva depressió diagnosticada.",
-    "El jove declara que no té familiars a l'illa a qui demanar ajuda ni cap altre lloc on refugiar-se. “No tinc feina, no tinc ingressos, no tinc un lloc on anar i depenc econòmicament de qui m'agredeix”, resumeix, subratllant la manca de recursos i suport que afronta."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Pau té 28 anys i manté una relació de cinc anys amb una persona de 34 anys",
-    "ca": "Pau té 28 anys i manté una relació de cinc anys amb una persona de 34 anys",
-    "sources": [
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Ha perdut la feina fa més de mig any i ha esgotat la prestació d'atur",
-    "ca": "Ha perdut la feina fa més de mig any i ha esgotat la prestació d'atur",
-    "sources": [
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Denuncia violència física i psicològica per part de la seva parella i pateix depressió diagnosticada",
-    "ca": "Denuncia violència física i psicològica per part de la seva parella i pateix depressió diagnosticada",
-    "sources": [
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:16:23.028Z",
-  "slug": "un-hombre-de-28-anos-denuncia-violencia-economica-y-psicologica-en-su-362f1",
-  "status": "single",
-  "image": {
-   "url": "https://static1.ara.cat/clip/f020f5e7-9a83-4a7c-82d7-a59b0ad94950_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/societat/m-convertit-presoner-violencia-invisible-parelles-homosexuals_1_5909205.html"
-  }
- },
- {
-  "id": "st284846ebc5",
-  "createdAt": "2026-11-20T01:13:38.188Z",
-  "firstPublished": "2026-11-19T20:28:34.000Z",
-  "articles": [
-   {
-    "id": "ad9a3c421b34",
-    "url": "https://ib3.org/son-roca-relats-i-secrets-els-veinats-mostren-el-barri-amb-els-seus-ulls",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "“Son Roca: Relats i secrets” els veinats mostren el barri amb els seus ulls",
-    "published": "2026-11-19T20:28:34.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T20:28:34.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T01:16:36.178Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "Inaugurada la exposición “Son Roca: Relats i secrets” en la Misericòrdia",
-   "summary": "La muestra, que retrata el barrio de Son Roca a través de los ojos de sus jóvenes, abre sus puertas en la Misericòrdia de Palma.",
-   "body": [
-    "La exposición “Son Roca: Relats i secrets” se ha inaugurado en la Misericòrdia, en Palma de Mallorca. El proyecto muestra el barrio de Son Roca y sus vecindarios mediante relatos y fotografías realizadas por veinte jóvenes y sus familias residentes en la zona.",
-    "Entre los participantes destaca Esther, de 14 años, que forma parte del grupo de jóvenes que ha contribuido con su visión al retrato del barrio. La muestra pretende ofrecer una mirada interna del entorno, resaltando la vida cotidiana y los secretos que los propios vecinos consideran significativos."
-   ]
-  },
-  "ca": {
-   "title": "Inaugurada l'exposició “Son Roca: Relats i secrets” a la Misericòrdia",
-   "summary": "La mostra, que retrata el barri de Son Roca a través dels ulls dels seus joves, obre les seves portes a la Misericòrdia de Palma.",
-   "body": [
-    "L'exposició “Son Roca: Relats i secrets” s'ha inaugurat a la Misericòrdia, a Palma de Mallorca. El projecte posa de relleu el barri de Son Roca i els seus veïns mitjançant relats i fotografies realitzades per vint joves i les seves famílies residents a la zona.",
-    "Entre les participants destaca Esther, de 14 anys, que forma part del grup de joves que ha contribuït amb la seva visió al retrat del barri. La mostra pretén oferir una mirada interna del entorn, ressaltant la vida quotidiana i els secrets que els propis veïns consideren significatius."
-   ]
-  },
-  "facts": [
-   {
-    "es": "La exposición se inauguró en la Misericòrdia, Palma de Mallorca",
-    "ca": "L'exposició s'ha inaugurat a la Misericòrdia, Palma de Mallorca",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "El proyecto incluye a 20 jóvenes y sus familias del barrio de Son Roca",
-    "ca": "El projecte inclou vint joves i les seves famílies del barri de Son Roca",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Esther, una de las participantes, tiene 14 años",
-    "ca": "Esther, una de les participants, té 14 anys",
-    "sources": [
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:16:36.178Z",
-  "slug": "inaugurada-la-exposicion-son-roca-relats-i-secrets-en-la-misericordia-6ebc5",
-  "status": "single",
-  "image": {
-   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20364583_1.webp",
-   "sourceId": "ib3",
-   "articleUrl": "https://ib3.org/son-roca-relats-i-secrets-els-veinats-mostren-el-barri-amb-els-seus-ulls"
-  },
-  "hidden": true,
-  "mergedInto": "std26cfbfb52"
- },
- {
   "id": "stc3a0d098ec",
   "createdAt": "2026-11-20T01:13:38.188Z",
   "firstPublished": "2026-11-19T19:25:39.000Z",
@@ -129315,97 +130014,6 @@
    "stb0b43ec403"
   ],
   "writeErrors": 1
- },
- {
-  "id": "std26cfbfb52",
-  "createdAt": "2026-11-17T20:48:35.402Z",
-  "firstPublished": "2026-11-17T19:02:14.000Z",
-  "articles": [
-   {
-    "id": "741be97541b6",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/17/2752091/son-roca-protagoniza-nueva-exposicion-misericordia.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Son Roca protagoniza una nueva exposición en La Misericòrdia",
-    "published": "2026-11-17T19:02:14.000Z"
-   },
-   {
-    "id": "fdf5ffe9ca27",
-    "url": "https://www.ultimahora.es/noticias/local/2026/11/18/2752843/ver-son-roca-desde-ojos-juventud.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Ver Son Roca desde los ojos de su juventud",
-    "published": "2026-11-18T18:10:22.000Z"
-   },
-   {
-    "id": "ad9a3c421b34",
-    "url": "https://ib3.org/son-roca-relats-i-secrets-els-veinats-mostren-el-barri-amb-els-seus-ulls",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "“Son Roca: Relats i secrets” els veinats mostren el barri amb els seus ulls",
-    "published": "2026-11-19T20:28:34.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T20:28:34.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T18:05:12.681Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "Inauguran la exposición “Son Roca: relatos y secretos” en La Misericòrdia",
-   "summary": "El miércoles a las 19:00 se abre al público la muestra fotográfica participativa realizada por jóvenes y familias del barrio de Son Roca.",
-   "body": [
-    "Este miércoles, a las 19.00 horas, se inaugura en La Misericòrdia la exposición “Son Roca: relatos y secretos”. La muestra, de carácter participativo, ha sido creada por jóvenes y familias del barrio de Son Roca, que seleccionaron las imágenes, redactaron el texto de sala y eligieron el título de la exposición.",
-    "Según la información de IB3 Notícies, la exposición muestra el barrio a través de los ojos de sus vecinos. Entre los 20 jóvenes y familias que colaboraron destaca Esther, de 14 años, que forma parte del proyecto."
-   ]
-  },
-  "ca": {
-   "title": "Inauguren l'exposició “Son Roca: Relats i secrets” a la Misericòrdia",
-   "summary": "Dimecres a les 19:00 s'obre al públic la mostra fotogràfica participativa realitzada per joves i famílies del barri de Son Roca.",
-   "body": [
-    "Aquest dimecres, a les 19.00 hores, s'inaugura a la Misericòrdia l'exposició “Son Roca: Relats i secrets”. La mostra, de caràcter participatiu, ha estat creada per joves i famílies del barri de Son Roca, que van seleccionar les imatges, redactar el text de sala i escollir el títol de l'exposició.",
-    "Segons la informació d'IB3 Notícies, l'exposició retrata el barri a través dels ulls dels seus veïns. Entre els 20 joves i famílies que hi han col·laborat destaca Esther, de 14 anys, que forma part del projecte."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Inauguración el miércoles a las 19:00 en La Misericòrdia",
-    "ca": "Inauguració el dimecres a les 19:00 a la Misericòrdia",
-    "sources": [
-     "ultimahora",
-     "ib3"
-    ]
-   },
-   {
-    "es": "Exposición titulada “Son Roca: relatos y secretos”",
-    "ca": "Exposició titulada “Son Roca: Relats i secrets”",
-    "sources": [
-     "ultimahora",
-     "ib3"
-    ]
-   },
-   {
-    "es": "Participan jóvenes y familias del barrio, entre ellos 20 participantes, incluida Esther de 14 años",
-    "ca": "Participen joves i famílies del barri, entre ells 20 participants, inclosa Esther de 14 anys",
-    "sources": [
-     "ultimahora",
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T18:05:12.681Z",
-  "slug": "se-inaugura-la-exposicion-fotografica-son-roca-relatos-y-secretos-en-bfb52",
-  "status": "verified",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4853055.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/17/2752091/son-roca-protagoniza-nueva-exposicion-misericordia.html"
-  }
  },
  {
   "id": "st824109eb59",
