@@ -16729,5 +16729,904 @@
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/16/2750833/hay-fecha-para-cierre-definitivo-del-parking-ses-variades-sant-antoni.html"
   }
+ },
+ {
+  "id": "stbcc229b699",
+  "createdAt": "2026-11-19T09:32:51.827Z",
+  "firstPublished": "2026-11-19T08:29:00.000Z",
+  "articles": [
+   {
+    "id": "4691b3d8b6fc",
+    "url": "https://www.menorca.info/menorca/local/2026/11/19/2753033/viento-obliga-cerrar-puerto-ciutadella-suspender-trayectos-maritimo.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El viento obliga a cerrar el puerto de Ciutadella y a suspender trayectos marítimo",
+    "published": "2026-11-19T08:29:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T08:29:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-19T09:39:18.786Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El temporal cierra el puerto de Ciutadella y suspende las líneas marítimas",
+   "summary": "La fuerte racha de viento ha provocado el cierre del puerto de Son Blanc a las 5:00 de la madrugada.",
+   "body": [
+    "El viento y las condiciones adversas del temporal marítimo han obligado a cerrar el puerto de Son Blanc, en Ciutadella de Menorca, a las cinco de la madrugada de este jueves.",
+    "Esta medida ha alterado el tráfico marítimo, suspendiendo las rutas que conectan la ciudad menorquina con Mallorca y Barcelona."
+   ]
+  },
+  "ca": {
+   "title": "El temporal tanca el port de Ciutadella i suspend les línies marítimes",
+   "summary": "Les fortes rafegades de vent han provocat el tancament del port de Son Blanc a les cinc de la matinada.",
+   "body": [
+    "El vent i les condicions adverses del temporal marítim han obligat a tancar el port de Son Blanc, a Ciutadella de Menorca, a les cinc de la matinada d'aquest dijous.",
+    "Aquesta mesura ha alterat el trànsit marítim, suspent les rutes que connecten la ciutat menorquina amb Mallorca i Barcelona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El puerto de Son Blanc en Ciutadella cerró a las 5:00 de la madrugada del jueves.",
+    "ca": "El port de Son Blanc a Ciutadella va tancar a les cinc de la matinada del dijous.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Se suspendieron las rutas marítimas entre Ciutadella, Mallorca y Barcelona.",
+    "ca": "Es van suspendre les rutes marítimes entre Ciutadella, Mallorca i Barcelona.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La causa fue el viento y el temporal marítimo.",
+    "ca": "La causa va ser el vent i el temporal marítim.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:39:18.786Z",
+  "slug": "el-temporal-cierra-el-puerto-de-ciutadella-y-suspende-las-lineas-9b699",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4854845.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/11/19/2753033/viento-obliga-cerrar-puerto-ciutadella-suspender-trayectos-maritimo.html"
+  }
+ },
+ {
+  "id": "st0aab6364af",
+  "createdAt": "2026-11-19T09:32:51.827Z",
+  "firstPublished": "2026-11-19T08:26:29.000Z",
+  "articles": [
+   {
+    "id": "e21c3f909377",
+    "url": "https://www.europapress.es/illes-balears/noticia-noche-tropical-pleno-noviembre-mallorca-minimas-24c-20261119092629.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Noche tropical en pleno noviembre en Mallorca: mínimas de 24ºC",
+    "published": "2026-11-19T08:26:29.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T08:26:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T09:39:53.027Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Noche tropical en Mallorca con mínimas de 24 ºC",
+   "summary": "Mallorca ha registrado una noche tropical, con temperaturas mínimas superiores a los 20 ºC, alcanzando los 24 ºC en Banyalbufar.",
+   "body": [
+    "En las últimas horas, el archipiélago balear ha experimentado lo que se denomina noche tropical, un fenómeno en el que las temperaturas mínimas superan los 20 ºC. Según Europa Press Baleares, este fenómeno se ha extendido a prácticamente todas las islas.",
+    "En Mallorca, el municipio de Banyalbufar ha registrado la mínima más alta, con 24 ºC, mientras que el resto del territorio ha mantenido valores por encima de los 20 ºC."
+   ]
+  },
+  "ca": {
+   "title": "Nit tropical a Mallorca amb mínimes de 24 ºC",
+   "summary": "Mallorca ha registrat una nit tropical, amb temperatures mínimes superiors a 20 ºC, arribant a 24 ºC a Banyalbufar.",
+   "body": [
+    "En les últimes hores, l'arxipèlag balear ha experimentat el que es coneix com a nit tropical, un fenomen en què les temperatures mínimes superen els 20 ºC. Segons Europa Press Balears, aquest fenomen s'ha estès a pràcticament totes les illes.",
+    "A Mallorca, el municipi de Banyalbufar ha registrat la mínima més alta, amb 24 ºC, mentre que la resta del territori ha mantingut valors per sobre dels 20 ºC."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Mínima de 24 ºC registrada en Banyalbufar",
+    "ca": "Mínima de 24 ºC registrada a Banyalbufar",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:39:53.027Z",
+  "slug": "noche-tropical-en-mallorca-con-minimas-de-24-c-364af",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261119092629_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-noche-tropical-pleno-noviembre-mallorca-minimas-24c-20261119092629.html"
+  },
+  "hidden": true,
+  "mergedInto": "stf5996f5ecf"
+ },
+ {
+  "id": "stfa1b52e269",
+  "createdAt": "2026-11-19T09:32:51.827Z",
+  "firstPublished": "2026-11-19T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "5faff85f4b44",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/19/2753015/ultimo-dia-para-pedir-voto-por-correo-donde-hasta-hora-tramitarlo-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Último día para pedir el voto por correo: ¿dónde y hasta qué hora tramitarlo en Ibiza?",
+    "published": "2026-11-19T07:59:00.000Z"
+   },
+   {
+    "id": "4dd3b300399f",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/19/2739233/ultimo-dia-para-solicitar-voto-por-correo-para-elecciones-generales-2026.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Ultimo día para solicitar el voto por correo para las elecciones generales de 2026",
+    "published": "2026-11-19T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T07:59:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T09:44:01.040Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Último día para solicitar el voto por correo en Ibiza y Formentera",
+   "summary": "Hoy, 19 de noviembre, se cierra el plazo legal para pedir el voto por correo de cara a las elecciones generales del 29 de noviembre.",
+   "body": [
+    "La cuenta atrás para las elecciones generales del próximo domingo 29 de noviembre entra este jueves en una de sus fechas clave. En Ibiza y Formentera, el 19 de noviembre es el último día para solicitar el voto por correo, trámite indispensable para quienes no puedan acudir a su colegio electoral o estén fuera de su residencia habitual.",
+    "Este límite solo afecta a la solicitud de la modalidad de sufragio; el depósito de las papeletas podrá realizarse en la fecha de votación, sin que exista un plazo adicional para ello."
+   ]
+  },
+  "ca": {
+   "title": "Últim dia per sol·licitar el vot per correu a Eivissa i Formentera",
+   "summary": "Avui, 19 de novembre, es tanca el termini legal per demanar el vot per correu d’antena a les eleccions generals del 29 de novembre.",
+   "body": [
+    "El compte enrere per a les eleccions generals del proper diumenge 29 de novembre entra aquest dijous en una de les seves dates clau. A Eivissa i Formentera, el 19 de novembre és l’últim dia per sol·licitar el vot per correu, tràmit indispensable per a qui prevegi que no podrà acudir al seu col·legi electoral o es trobi fora del seu lloc de residència habitual.",
+    "Aquest límit només afecta a la sol·licitud d’aquesta modalitat de sufragi; el dipòsit de les paperetes es podrà fer el dia de votació, sense cap termini addicional per a això."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El plazo para solicitar el voto por correo finaliza el 19 de noviembre de 2026 (F1)",
+    "ca": "El termini per sol·licitar el vot per correu finalitza el 19 de novembre de 2026 (F1)",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Las elecciones generales se celebrarán el domingo 29 de noviembre de 2026 (F1)",
+    "ca": "Les eleccions generals es celebraran el diumenge 29 de novembre de 2026 (F1)",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:44:01.040Z",
+  "slug": "ultimo-dia-para-solicitar-el-voto-por-correo-en-ibiza-y-formentera-2e269",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4854817.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/19/2753015/ultimo-dia-para-pedir-voto-por-correo-donde-hasta-hora-tramitarlo-ibiza.html"
+  },
+  "distinctFrom": [
+   "st5164b06088",
+   "stc116cbdb87"
+  ],
+  "hidden": true,
+  "mergedInto": "std5a04bc621"
+ },
+ {
+  "id": "st61ea7bda69",
+  "createdAt": "2026-11-19T01:28:17.704Z",
+  "firstPublished": "2026-11-18T20:31:00.000Z",
+  "articles": [
+   {
+    "id": "8fda7a53f1a8",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/18/2752593/colegio-psicologos-homenajea-profesionales-llevan-anos-vinculados-entidad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Colegio de Psicólogos homenajea a los profesionales que llevan 25 años vinculados a la entidad",
+    "published": "2026-11-18T20:31:00.000Z"
+   },
+   {
+    "id": "8c0ea35b7178",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/19/colegio-psicologia-baleares-homenajea-profesionales-136608012.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Colegio de Psicología de Baleares homenajea a los profesionales con 25 años de colegiación",
+    "published": "2026-11-19T10:06:56.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T10:06:56.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T01:15:24.302Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Colegio de Psicólogos de Baleares homenajea a 46 profesionales por 25 años de colegiación",
+   "summary": "El Colegio Oficial de Psicología de las Illes Balears reconoció a 46 psicólogos que cumplen 25 años de colegiación en una ceremonia celebrada en el Hospital Universitario Son Espases.",
+   "body": [
+    "El Colegio de Psicólogos de las Illes Balears (COPIB) organizó un acto de homenaje el miércoles en el Hospital Universitario Son Espases, donde fueron reconocidos 46 profesionales que cumplen 25 años de colegiación. La ceremonia, descrita por Última Hora y Diario de Mallorca, tuvo como objetivo valorar el compromiso de los psicólogos y su contribución al desarrollo de la disciplina.",
+    "La jornada también sirvió para destacar avances de la psicología en ámbitos como la educación y la Atención Primaria, y para premiar los mejores trabajos académicos de estudiantes, según la información de ambas fuentes."
+   ]
+  },
+  "ca": {
+   "title": "El Col·legi de Psicologia de les Illes Balears homenatja 46 professionals per 25 anys d'adhesió",
+   "summary": "El Col·legi Oficial de Psicologia de les Illes Balears ha reconegut 46 psicòlegs que celebren 25 anys d'adhesió en una cerimònia celebrada a l'Hospital Universitari Son Espases.",
+   "body": [
+    "El Col·legi de Psicologia de les Illes Balears (COPIB) va organitzar un acte d'homenatge aquest dimecres a l'Hospital Universitari Son Espases, on van ser reconeguts 46 professionals que compleixen 25 anys d'adhesió. La cerimònia, descrita per Última Hora i Diario de Mallorca, va tenir com a objectiu valorar el compromís dels psicòlegs i la seva aportació al desenvolupament de la disciplina.",
+    "La jornada també va servir per destacar els avenços de la psicologia en àmbits com l'educació i l'Atenció Primària, i per premiar els millors treballs acadèmics d'estudiants, segons la informació de les dues fonts."
+   ]
+  },
+  "facts": [
+   {
+    "es": "46 profesionales homenajeados por 25 años de colegiación",
+    "ca": "46 professionals homenatjats per 25 anys d'adhesió",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Acto celebrado en el Hospital Universitario Son Espases",
+    "ca": "Acte celebrat a l'Hospital Universitari Son Espases",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Organizado por el Colegio de Psicólogos de les Illes Balears (COPIB)",
+    "ca": "Organitzat pel Col·legi de Psicologia de les Illes Balears (COPIB)",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T01:15:24.302Z",
+  "slug": "el-colegio-de-psicologos-de-las-islas-baleares-homenajea-a-46-bda69",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4854445.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/18/2752593/colegio-psicologos-homenajea-profesionales-llevan-anos-vinculados-entidad.html"
+  }
+ },
+ {
+  "id": "ste2a513294d",
+  "createdAt": "2026-11-18T19:34:22.237Z",
+  "firstPublished": "2026-11-18T15:25:44.000Z",
+  "articles": [
+   {
+    "id": "5a4f53380a93",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/18/2752631/vox-intentan-evitar-comparecencia-del-regidor-llorenc-bauza-por-desalojo-acampada-plaza-espana.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Vox y PP intentan evitar la comparecencia del regidor Llorenç Bauzá por el desalojo de la acampada de Plaza España",
+    "published": "2026-11-18T15:25:44.000Z"
+   },
+   {
+    "id": "2bbe22b9af2b",
+    "url": "https://www.europapress.es/illes-balears/noticia-izquierda-pide-comparecencia-alcalde-palma-explique-desalojo-acampados-vivienda-20261119113930.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "La izquierda pide la comparecencia del alcalde de Palma para que explique el desalojo de los acampados por la vivienda",
+    "published": "2026-11-19T10:39:30.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T10:39:30.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-20T01:15:13.767Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "La izquierda exige la comparecencia del alcalde de Palma por el desalojo de la acampada",
+   "summary": "PSIB, MÉS per Palma y Unidas Podemos han solicitado que Jaime Martínez explique el desalojo de la plaza de España, una medida que Vox y PP intentaron bloquear en comisión.",
+   "body": [
+    "Los grupos municipales de PSIB, MÉS per Palma y Unidas Podemos han reclamado la comparecencia del alcalde de Palma, Jaime Martínez, para que dé explicaciones sobre el desalojo de la acampada por la vivienda situada en la plaza de España. Esta petición se produce tras las críticas de la oposición a la actuación realizada.",
+    "Según informa Última Hora, Vox y el PP intentaron este miércoles evitar la comparecencia del regidor de Seguridad Ciudadana, Llorenç Bauzá, en la comisión correspondiente. Jero Mayas, concejala de Vox y presidenta de la comisión, propuso retirar las preguntas argumentando que se trataba de temas jurídicos, una decisión que la oposición calificó de cuestionable incluso para la Policía Local.",
+    "Mientras que la derecha local buscaba limitar la intervención del concejal de Seguridad, la izquierda ha elevado la petición exigiendo la presencia del primer edil para aclarar los motivos del desalojo."
+   ]
+  },
+  "ca": {
+   "title": "L'esquerra exigeix la compareixença de l'alcalde de Palma pel desallotjament de l'acampada",
+   "summary": "PSIB, MÉS per Palma i Unidas Podemos han demanat que Jaime Martínez expliqui el desallotjament de la plaça d'Espanya, una mesura que Vox i PP van intentar bloquejar en comissió.",
+   "body": [
+    "Els grups municipals de PSIB, MÉS per Palma i Unidas Podemos han reclamat la compareixença de l'alcalde de Palma, Jaime Martínez, perquè doni explicacions sobre el desallotjament de l'acampada per l'habitatge situada a la plaça d'Espanya. Aquesta petició es produeix després de les crítiques de l'oposició a l'actuació realitzada.",
+    "Segons informa Última Hora, Vox i el PP van intentar aquest dimecres evitar la compareixença de l'regidor de Seguretat Ciutadana, Llorenç Bauzá, a la comissió corresponent. Jero Mayas, regidora de Vox i presidenta de la comissió, va proposar retirar les preguntes argumentant que es tractava de temes jurídics, una decisió que l'oposició va qualificar de qüestionable fins i tot per la Policia Local.",
+    "Mentrestant que la dreta local buscava limitar la intervenció de l'regidor de Seguretat, l'esquerra ha elevat la petició exigint la presència del primer edil per aclarir els motius del desallotjament."
+   ]
+  },
+  "facts": [
+   {
+    "es": "PSIB, MÉS per Palma y Unidas Podemos piden la comparecencia del alcalde Jaime Martínez.",
+    "ca": "PSIB, MÉS per Palma i Unidas Podemos demanen la compareixença de l'alcalde Jaime Martínez.",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "Vox y PP intentaron evitar la comparecencia del regidor Llorenç Bauzá.",
+    "ca": "Vox i PP van intentar evitar la compareixença de l'regidor Llorenç Bauzá.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Jero Mayas, de Vox, propuso retirar las preguntas por ser temas jurídicos.",
+    "ca": "Jero Mayas, de Vox, va proposar retirar les preguntes per ser temes jurídics.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El desalojo afecta a la acampada por la vivienda en la plaza de España.",
+    "ca": "El desallotjament afecta a l'acampada per l'habitatge a la plaça d'Espanya.",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T01:15:13.767Z",
+  "slug": "la-izquierda-exige-la-comparecencia-del-alcalde-de-palma-por-el-3294d",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4854013.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/18/2752631/vox-intentan-evitar-comparecencia-del-regidor-llorenc-bauza-por-desalojo-acampada-plaza-espana.html"
+  }
+ },
+ {
+  "id": "stc718d07527",
+  "createdAt": "2026-11-18T11:30:55.830Z",
+  "firstPublished": "2026-11-18T10:20:42.000Z",
+  "articles": [
+   {
+    "id": "aa319613e6da",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/18/ibiza-aemet-tiempo-calor-dvl-136568026.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "¿Por qué hace tanto calor en Ibiza y Formentera en pleno noviembre? La Aemet explica qué está pasando",
+    "published": "2026-11-18T10:20:42.000Z"
+   },
+   {
+    "id": "8e9cc667a3e1",
+    "url": "https://www.noudiari.es/local-ibiza/las-temperaturas-tropicales-se-abren-paso-en-pleno-noviembre-en-ibiza-y-formentera-hasta-11-grados-por-encima-de-la-minima-habitual/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Las temperaturas tropicales se abren paso en pleno noviembre en Ibiza y Formentera: hasta 11 grados por encima de la mínima habitual",
+    "published": "2026-11-19T09:22:43.000Z"
+   },
+   {
+    "id": "4b39a8599d3c",
+    "url": "https://www.arabalears.cat/societat/banyalbufar-registra-24-graus-minima-durant-nit-tropical-arreu-balears_1_5915633.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Banyalbufar registra 24 graus de mínima durant una nit tropical arreu de les Balears",
+    "published": "2026-11-19T08:47:15.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T09:22:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T09:33:16.871Z",
+  "islands": [
+   "ibiza",
+   "formentera",
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Un episodio de calor nocturno eleva las mínimas a 21 grados en Ibiza y 24 en Mallorca",
+   "summary": "La Aemet registra temperaturas mínimas inusuales en varias islas balears, superando los 20 grados en la madrugada de noviembre.",
+   "body": [
+    "En la madrugada del 18 de noviembre, la Agencia Estatal de Meteorología (Aemet) informó que Ibiza alcanzó una temperatura mínima de 21 °C en Sant Antoni y 20,3 °C en la localidad de Ibiza, valores muy superiores a la media histórica para esa fecha. Según la propia Aemet, el fenómeno está ligado a vientos de componente oeste procedentes de la península que interactúan con el relieve montañoso de la zona.",
+    "Por su parte, en la isla de Mallorca, el municipio de Banyalbufar registró la mínima más alta del conjunto de las Islas Baleares, con 24 °C, según los datos publicados por la Aemet y citados por Ara Balears. Estas lecturas confirman la presencia de una noche tropical que ha afectado a gran parte del archipiélago, con mínimas superiores a los 20 °C en varios puntos."
+   ]
+  },
+  "ca": {
+   "title": "Un episodi de calor nocturn eleva les mínimes fins a 21 graus a Eivissa i 24 a Mallorca",
+   "summary": "L'Aemet registra temperatures mínimes inusuals a diverses illes balears, superant els 20 graus en la matinada de novembre.",
+   "body": [
+    "En la matinada del 18 de novembre, l'Agència Estatal de Meteorologia (Aemet) va comunicar que Eivissa va assolir una temperatura mínima de 21 °C a Sant Antoni i 20,3 °C a la localitat d'Eivissa, valors molt superiors a la mitjana històrica per a aquesta data. Segons l'Aemet, el fenomen està relacionat amb vents de component oest procedents de la península que interactuen amb el relleu muntanyós de la zona.",
+    "Al mateix temps, a l'illa de Mallorca, el municipi de Banyalbufar va registrar la mínima més alta de tot l'arxipèlag balear, amb 24 °C, segons les dades publicades per l'Aemet i citades per Ara Balears. Aquestes lectures confirmen la presència d'una nit tropical que ha afectat gran part de les Illes Balears, amb mínimes superiors als 20 °C en diversos punts."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Temperatura mínima de 21 °C en Sant Antoni (Ibiza) y 20,3 °C en Ibiza (isla)",
+    "ca": "Temperatura mínima de 21 °C a Sant Antoni (Eivissa) i 20,3 °C a Eivissa (illa)",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Temperatura mínima de 24 °C en Banyalbufar (Mallorca)",
+    "ca": "Temperatura mínima de 24 °C a Banyalbufar (Mallorca)",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:33:16.871Z",
+  "slug": "la-aemet-registra-temperaturas-nocturnas-de-21-c-en-ibiza-y-20-3-c-en-07527",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/88f32e4a-6b18-4cf0-8a9c-792ba4a73afd_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/18/ibiza-aemet-tiempo-calor-dvl-136568026.html"
+  },
+  "distinctFrom": [
+   "st4c0992775f",
+   "st3dab318a54"
+  ],
+  "hidden": true,
+  "mergedInto": "stf5996f5ecf"
+ },
+ {
+  "id": "stfaadac3654",
+  "createdAt": "2026-11-18T11:30:55.830Z",
+  "firstPublished": "2026-11-18T10:16:48.000Z",
+  "articles": [
+   {
+    "id": "ddc71c45eafd",
+    "url": "https://www.arabalears.cat/societat/fiscal-superior-reclama-recursos-perque-dones-maltractades-puguin-mantenir-denuncies_1_5914522.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El fiscal superior reclama recursos perquè les dones maltractades puguin mantenir les denúncies",
+    "published": "2026-11-18T10:16:48.000Z"
+   },
+   {
+    "id": "206ba596d2f6",
+    "url": "https://ib3.org/el-fiscal-superior-de-balears-reclama-mes-suport-social-i-economic-per-a-les-victimes-de-violencia-de-genere",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El fiscal superior de les Balears reclama més suport social i econòmic per a les víctimes de violència de gènere",
+    "published": "2026-11-19T08:42:30.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T08:42:30.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T09:35:06.730Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El fiscal superior de Baleares solicita recursos para que las mujeres víctimas mantengan sus denuncias",
+   "summary": "El fiscal superior de las Illes Balears, Adrián Salazar, ha pedido medidas urgentes de apoyo económico y social para evitar que las mujeres maltratadas retiren sus denuncias o se vean obligadas a volver a convivir con sus agresores.",
+   "body": [
+    "El fiscal superior de las Illes Balears, Adrián Salazar, ha reclamado este miércoles la adopción de medidas urgentes que garanticen una mejor atención económica y social a las mujeres víctimas de violencia de género. Según su intervención, la falta de alternativas residenciales y de recursos económicos obliga a muchas a retirar sus denuncias o a retomar la convivencia con sus agresores.",
+    "Salazar ha subrayado que la prioridad es que las víctimas puedan mantener sus denuncias sin verse forzadas a regresar al entorno del agresor por carencias materiales. La solicitud se ha dirigido a las autoridades competentes para que se implementen recursos que faciliten la independencia y la seguridad de las mujeres afectadas."
+   ]
+  },
+  "ca": {
+   "title": "El fiscal superior de les Balears demana recursos perquè les dones víctimes mantinguin les denúncies",
+   "summary": "El fiscal superior de les Illes Balears, Adrián Salazar, ha sol·licitat mesures urgents de suport econòmic i social per evitar que les dones maltractades retirin les denúncies o es vegin obligades a tornar a convivir amb els seus agressors.",
+   "body": [
+    "El fiscal superior de les Illes Balears, Adrián Salazar, ha reclamat aquest dimecres que s’adoptin mesures urgents per garantir una millor atenció econòmica i social a les dones víctimes de violència masclista. Segons la seva intervenció, la manca d’alternatives residencials i de recursos econòmics obliga moltes a retirar les denúncies o a reprendre la convivència amb l’agressor.",
+    "Salazar ha subratllat que l’objectiu és que les víctimes puguin mantenir les denúncies sense veure’s forçades a tornar al entorn de l’agressor per carències materials. La sol·licitud s’ha adreçat a les autoritats competents perquè implementin recursos que facilitin la independència i la seguretat de les dones afectades."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El fiscal superior de les Illes Balears es diu Adrián Salazar",
+    "ca": "El fiscal superior de les Illes Balears es diu Adrián Salazar",
+    "sources": [
+     "arabalears",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Ha reclamat mesures urgents d’assistència econòmica i social per a les dones víctimes de violència masclista",
+    "ca": "Ha reclamat mesures urgents d’assistència econòmica i social per a les dones víctimes de violència masclista",
+    "sources": [
+     "arabalears",
+     "ib3"
+    ]
+   },
+   {
+    "es": "L’objectiu és que les dones puguin mantenir les denúncies i no hagin de reprendre la convivència amb l’agressor",
+    "ca": "L’objectiu és que les dones puguin mantenir les denúncies i no hagin de reprendre la convivència amb l’agressor",
+    "sources": [
+     "arabalears",
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:35:06.730Z",
+  "slug": "el-fiscal-superior-de-baleares-pide-medidas-urgentes-para-que-las-c3654",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/c584f8bb-cb68-41a1-8827-34b66025c9f9_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/fiscal-superior-reclama-recursos-perque-dones-maltractades-puguin-mantenir-denuncies_1_5914522.html"
+  },
+  "distinctFrom": [
+   "st614a142468"
+  ]
+ },
+ {
+  "id": "st5614f96227",
+  "createdAt": "2026-11-16T18:55:21.797Z",
+  "firstPublished": "2026-11-16T17:21:00.000Z",
+  "articles": [
+   {
+    "id": "df4847f2742f",
+    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/rels-b-maria-jaume-fades-y-pitxorines-optaran-a-los-premis-enderrock-de-la-musica-balear-en-su-9-edicion/",
+    "sourceId": "cronicabalear",
+    "lang": "es",
+    "title": "Rels B, Maria Jaume, Fades y Pitxorines optarán a los Premis Enderrock de la Música Balear en su 9ª edición",
+    "published": "2026-11-16T17:21:00.000Z"
+   },
+   {
+    "id": "5482b1697858",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/11/16/424125/tot-punt-per-gala-dels-premis-enderrock-guia-per-perdre-res.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Tot a punt per la gala dels premis Enderrock: guia per no perdre’s res",
+    "published": "2026-11-16T22:10:00.000Z"
+   },
+   {
+    "id": "1dd8d3363ac9",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/11/19/424183/palmares-2026-dels-premis-enderrock-musica-balear.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Palmarès 2026 dels IX Premis Enderrock de la Música Balear",
+    "published": "2026-11-18T23:27:00.000Z"
+   },
+   {
+    "id": "afa6e2d20395",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/11/19/424181/maria-jaume-xanguito-guanyadors-per-partida-doble-als-premis-enderrock-musica-balear-2026.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Maria Jaume i Xanguito, guanyadors per partida doble als Premis Enderrock de la Música Balear 2026",
+    "published": "2026-11-18T23:06:00.000Z"
+   },
+   {
+    "id": "987d6238bbc0",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/18/2752741/maria-jaume-xanguito-grandes-triunfadores-premis-enderrock-musica-balear.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Maria Jaume y Xanguito, grandes triunfadores de uno Premis Enderrock muy nostálgicos",
+    "published": "2026-11-18T21:50:00.000Z"
+   },
+   {
+    "id": "53908383bf90",
+    "url": "https://www.diariodemallorca.es/fotos/cultura/2026/11/18/fotos-premis-enderrock-musica-balear-136598095.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "FOTOS | Premis Enderrock de la Música Balear, en imágenes",
+    "published": "2026-11-18T21:47:01.000Z"
+   },
+   {
+    "id": "d57153b6c4da",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/18/2752925/joan-miquel-oliver-toni-rubio-nos-consiguio-primer-contrato-antonia-font-virgin-ahi-nacio-alegria.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Joan Miquel Oliver: «Toni Rubio nos consiguió el primer contrato de Antònia Font con Virgin, de ahí nació ‘Alegria’»",
+    "published": "2026-11-18T21:37:00.000Z"
+   },
+   {
+    "id": "30ff4b818c55",
+    "url": "https://www.diariodemallorca.es/cultura/2026/11/18/maria-jaume-xanguito-doblete-premis-136587316.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Maria Jaume y Xanguito hacen doblete en los Premis Enderrock de la Música Balear",
+    "published": "2026-11-18T21:00:46.000Z"
+   },
+   {
+    "id": "4328ab28ca2f",
+    "url": "https://ib3.org/maria-jaume-julia-colom-i-maria-del-mar-bonet-triomfen-als-premis-enderrock",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Maria Jaume, Júlia Colom i Maria del Mar Bonet triomfen als Premis Enderrock",
+    "published": "2026-11-18T20:13:38.000Z"
+   },
+   {
+    "id": "2dc9790219e5",
+    "url": "https://www.arabalears.cat/cultura/maria-jaume-xanguito-triomfen-als-premis-enderrock-musica-balear_1_5915591.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Maria Jaume i Xanguito triomfen als premis Enderrock de la Música Balear",
+    "published": "2026-11-19T07:52:42.000Z"
+   },
+   {
+    "id": "189920bc546b",
+    "url": "https://www.menorca.info/menorca/cultura/2026/11/19/2753009/cris-juanico-gana-enderrock-rosa-des-vents.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cris Juanico gana un Enderrock con su disco ‘Rosa des vents’",
+    "published": "2026-11-19T07:42:31.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T07:52:42.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T01:30:54.512Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Los Premis Enderrock de la Música Balear se celebran en el Teatre Principal de Palma",
+   "summary": "La gala de la novena edición de los Premis Enderrock tuvo lugar el miércoles en el Teatre Principal de Palma, con la presentación de varios artistas y la entrega de premios en distintas categorías.",
+   "body": [
+    "El acto se celebró el miércoles a las 20:00 horas en el Teatre Principal de Palma, según la información de Crónica Balear (F1). La noche incluyó la entrega de premios en varias categorías de la música balear, aunque los medios difieren en la identificación de los galardonados principales.",
+    "Según IB3 Notícies (F3), las principales guardonades fueron Maria Jaume (Mejor Artista del Año), Júlia Colom (Mejor Disco por “Paradís”) y Maria del Mar Bonet (Premi Especial). Por su parte, Diario de Mallorca (F4) indica que Maria Jaume y Xanguito fueron los mayores ganadores, cada uno con dos galardones, entre los que destaca el premio a Mejor Artista del Año para Jaume tanto en la votación popular como de la crítica.",
+    "Otros artistas también participaron en la gala. Joan Miquel Oliver subió al escenario para recibir el Premi a Millor Disc de Pop‑Cançó d'Autor por “Roïssos”, según Última Hora (F5)."
+   ]
+  },
+  "ca": {
+   "title": "Els Premis Enderrock de la Música Balear es celebren al Teatre Principal de Palma",
+   "summary": "La gala de la novena edició dels Premis Enderrock va tenir lloc el dimecres al Teatre Principal de Palma, amb la presentació de diversos artistes i l'entrega de premis en diferents categories.",
+   "body": [
+    "L'acte es va celebrar el dimecres a les 20:00 hores al Teatre Principal de Palma, segons Crònica Balear (F1). La nit va incloure l'entrega de premis en diverses categories de la música balear, tot i que els mitjans difereixen en la identificació dels guardonats principals.",
+    "Segons IB3 Notícies (F3), les principals guardonades van ser Maria Jaume (Millor Artista de l'any), Júlia Colom (Millor Disc per “Paradís”) i Maria del Mar Bonet (Premi Especial). En canvi, Diario de Mallorca (F4) indica que Maria Jaume i Xanguito van ser els majors guanyadors, amb dos premis cada un, destacant el guardó a Millor Artista de l'any per a Jaume tant en la votació popular com en la de la crítica.",
+    "Altres artistes també van participar a la gala. Joan Miquel Oliver va pujar a l'escenari per rebre el Premi a Millor Disc de Pop‑Cançó d'Autor per “Roïssos”, segons Última Hora (F5)."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La gala se celebró el miércoles a las 20:00 horas en el Teatre Principal de Palma",
+    "ca": "L'acte es va celebrar el dimecres a les 20:00 hores al Teatre Principal de Palma",
+    "sources": [
+     "cronicabalear"
+    ]
+   },
+   {
+    "es": "Maria Jaume recibió el premio a Mejor Artista del Año",
+    "ca": "Maria Jaume va rebre el guardó a Millor Artista de l'any",
+    "sources": [
+     "ib3",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Júlia Colom ganó el premio al Mejor Disco por “Paradís”",
+    "ca": "Júlia Colom va guanyar el guardó al Millor Disc per “Paradís”",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Maria del Mar Bonet recibió un premio especial",
+    "ca": "Maria del Mar Bonet va rebre un premi especial",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Xanguito obtuvo dos galardones, incluido Mejor Artista del Año",
+    "ca": "Xanguito va obtenir dos guardons, inclòs Millor Artista de l'any",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-19T01:30:54.512Z",
+  "slug": "rels-b-maria-jaume-fades-y-pitxorines-optan-a-los-premis-enderrock-de-96227",
+  "status": "verified",
+  "image": {
+   "url": "https://www.cronicabalear.es/access/public/img/noticias/upload/0_1788289669.jpg",
+   "sourceId": "cronicabalear",
+   "articleUrl": "https://www.cronicabalear.es/mallorca/2026-11-16/rels-b-maria-jaume-fades-y-pitxorines-optaran-a-los-premis-enderrock-de-la-musica-balear-en-su-9-edicion/"
+  }
+ },
+ {
+  "id": "st658f3f9797",
+  "createdAt": "2026-11-16T18:55:21.798Z",
+  "firstPublished": "2026-11-16T10:27:37.000Z",
+  "articles": [
+   {
+    "id": "29654c156e0d",
+    "url": "https://www.arabalears.cat/societat/consell-haura-d-abonar-16-9-milions-mes-l-anul-lacio-concessio-tunel-soller_1_5912141.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El Consell haurà d’abonar 16,9 milions més per l’anul·lació del rescat del túnel de Sóller",
+    "published": "2026-11-16T12:00:18.000Z"
+   },
+   {
+    "id": "b645e26b626b",
+    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/el-consell-de-mallorca-debera-pagar-hasta-332-millones-por-el-rescate-ilegal-del-tunel-de-soller/",
+    "sourceId": "cronicabalear",
+    "lang": "es",
+    "title": "El Consell de Mallorca deberá pagar hasta 33,2 millones por el rescate ilegal del túnel de Sóller",
+    "published": "2026-11-16T11:53:00.000Z"
+   },
+   {
+    "id": "67e1654d0f11",
+    "url": "https://www.mallorcadiario.com/justicia-condena-consell-pagar-otros-17-millones-rescate-pacte-tunel-de-soller",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "La Justicia condena al Consell a pagar otros 17 millones por el rescate del Pacte del túnel de Sóller",
+    "published": "2026-11-16T11:35:51.000Z"
+   },
+   {
+    "id": "8010f1a22b4f",
+    "url": "https://www.europapress.es/illes-balears/noticia-consell-mallorca-debera-pagar-1693-millones-euros-mas-empresa-tunel-soller-rescate-anulado-20261116122653.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "El Consell de Mallorca deberá pagar 16,93 millones de euros más a la empresa del túnel de Sóller por el rescate anulado",
+    "published": "2026-11-16T11:26:53.000Z"
+   },
+   {
+    "id": "b72668e21d15",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/16/2750923/consell-debera-pagar-casi-millones-euros-mas-por-rescate-del-tunel-soller.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Consell deberá pagar casi 17 millones de euros más por el rescate del túnel de Sóller",
+    "published": "2026-11-16T11:11:00.000Z"
+   },
+   {
+    "id": "facae88b4d2e",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/16/consell-debera-pagar-16-9-136488288.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Consell deberá pagar 16,9 millones más por el rescate del túnel de Sóller",
+    "published": "2026-11-16T10:27:37.000Z"
+   },
+   {
+    "id": "0c7acce0fec3",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/17/rescate-tunel-soller-costara-33-136512111.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El rescate del túnel de Sóller costará 33,2 millones al Consell de Mallorca tras una nueva resolución judicial",
+    "published": "2026-11-17T05:01:26.000Z"
+   },
+   {
+    "id": "79a5b1089d62",
+    "url": "https://www.ultimahora.es/opinion/editorial/2026/11/17/2751421/tunel-gratuito-factura-millonaria.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El túnel gratuito, una factura millonaria",
+    "published": "2026-11-17T03:48:01.000Z"
+   },
+   {
+    "id": "e3e827f621da",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/17/2751713/consell-recurrira-pago-del-rescate-del-tunel-soller-estudia-emprender-acciones-legales-contra-pacto-izquierdas-2017.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Consell estudia emprender acciones legales contra el pacto de izquierdas de 2017 por el rescate del túnel de Sóller",
+    "published": "2026-11-17T12:50:00.000Z"
+   },
+   {
+    "id": "53cc3dcdc88a",
+    "url": "https://www.ultimahora.es/opinion/tribuna/2026/11/18/2752083/peaje-mas-caro-mallorca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El peaje más caro de Mallorca",
+    "published": "2026-11-18T03:48:01.000Z"
+   },
+   {
+    "id": "f22c53bda99d",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/18/pp-pedira-responsabilidades-politicas-partidos-136586557.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El PP pedirá responsabilidades políticas a los partidos del Pacte por el rescate del túnel de Sóller",
+    "published": "2026-11-18T16:24:38.000Z"
+   },
+   {
+    "id": "87505cd049f2",
+    "url": "https://www.mallorcadiario.com/un-tunel-sin-peaje-pero-con-factura-miguel-lazaro",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Un túnel sin peaje, pero con factura",
+    "published": "2026-11-19T06:00:34.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T06:00:34.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-16T18:57:32.429Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "El Consell de Mallorca deberá pagar 16,9 millones más por el rescate del túnel de Sóller",
+   "summary": "Un auto del Juzgado Contencioso‑Administrativo obliga al Consell a abonar una indemnización adicional de 16,9 millones de euros a la concesionaria Globalvia, elevando el coste total del rescate a más de 33 millones.",
+   "body": [
+    "El Juzgado Contencioso‑Administrativo de Palma ha dictado un auto que obliga al Consell de Mallorca a pagar una indemnización adicional de 16,9 millones de euros a la empresa Globalvia por la anulación del rescate del túnel de Sóller, aprobado en 2017 bajo el Pacte de Progrés Insular presidido por Miquel Ensenyat.",
+    "La cantidad, que incluye intereses de demora actualizados hasta el 30 de junio de 2022, eleva el coste total del rescate a más de 33,2 millones de euros, según varios medios. Con los pagos ya realizados en 2017 (más de 16 millones), el Consell afrontará una carga financiera superior a 33 millones de euros."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Mallorca haurà d’abonar 16,9 milions més per al rescat del túnel de Sóller",
+   "summary": "Un auto del jutjat contenciós‑administratiu obliga el Consell a pagar una indemnització addicional de 16,9 milions d’euros a la concessionària Globalvia, portant el cost total del rescat a més de 33 milions.",
+   "body": [
+    "El Jutjat Contenciós Administratiu de Palma ha dictat un auto que obliga el Consell de Mallorca a pagar una indemnització addicional de 16,9 milions d’euros a l’empresa Globalvia per l’anul·lació del rescat del túnel de Sóller, aprovat el 2017 dins del Pacte de Progrés Insular presidit per Miquel Ensenyat.",
+    "La quantitat, que inclou els interessos de demora actualitzats fins al 30 de juny de 2022, eleva el cost total del rescat a més de 33,2 milions d’euros, segons diversos mitjans. Amb els pagaments ja efectuats el 2017 (més de 16 milions), el Consell afrontarà una càrrega financera superior a 33 milions d’euros."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Indemnización adicional de 16,9 millones de euros a Globalvia",
+    "ca": "Indemnització addicional de 16,9 milions d’euros a Globalvia",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora",
+     "mallorcadiario",
+     "cronicabalear",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Cost total del rescate supera los 33,2 millones de euros",
+    "ca": "Cost total del rescat supera els 33,2 milions d’euros",
+    "sources": [
+     "ultimahora",
+     "europapress",
+     "mallorcadiario",
+     "cronicabalear",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Rescate aprobado en diciembre de 2017 bajo el Pacte de Progrés Insular",
+    "ca": "Rescat aprovat al desembre de 2017 dins del Pacte de Progrés Insular",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-16T18:57:32.429Z",
+  "slug": "el-consell-de-mallorca-debera-pagar-16-9-millones-mas-por-el-rescate-f9797",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/8826c1e3-506a-47f8-b148-e0f595fe2d92_16-9-aspect-ratio_default_0_x461y205.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/16/consell-debera-pagar-16-9-136488288.html"
+  }
  }
 ]

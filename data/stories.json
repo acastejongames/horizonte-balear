@@ -1,5 +1,1166 @@
 [
  {
+  "id": "st715fa61397",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T11:53:27.000Z",
+  "articles": [
+   {
+    "id": "95af4eeffc90",
+    "url": "https://ib3.org/manquen-500-installadors-cada-any",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Manquen 500 instal·ladors cada any",
+    "published": "2026-12-19T11:53:27.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T11:53:27.000Z"
+ },
+ {
+  "id": "st2ce2b4f8ee",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T11:24:32.000Z",
+  "articles": [
+   {
+    "id": "484988319692",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/19/2773323/viento-obliga-cancelar-dos-actividades-navidenas-previstas-para-este-sabado-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El viento obliga a cancelar dos actividades navideñas previstas para este sábado en Ibiza",
+    "published": "2026-12-19T11:24:32.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T11:24:32.000Z"
+ },
+ {
+  "id": "st8c2aae9443",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T11:23:51.000Z",
+  "articles": [
+   {
+    "id": "baeda6ff4899",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/12/19/son-coletes-espacio-memoria-democratica-137665107.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Son Coletes, un espacio de memoria democrática para dignificar a las víctimas del franquismo",
+    "published": "2026-12-19T11:23:51.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T11:23:51.000Z"
+ },
+ {
+  "id": "st3862112a87",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T11:12:52.000Z",
+  "articles": [
+   {
+    "id": "9584939bbccd",
+    "url": "https://www.mallorcadiario.com/el-mallorca-busca-cerrar-un-ano-para-olvidar-con-una-victoria-en-albacete",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Mallorca busca cerrar un año para olvidar con una victoria en Albacete",
+    "published": "2026-12-19T11:12:52.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T11:12:52.000Z"
+ },
+ {
+  "id": "st0dd33112e1",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T10:26:44.000Z",
+  "articles": [
+   {
+    "id": "cad57aa0fd3f",
+    "url": "https://www.arabalears.cat/politica/consell-mallorca-augmenta-13-4-pressupost-turisme_1_5948583.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El Consell de Mallorca augmenta un 13,4% el pressupost de Turisme",
+    "published": "2026-12-19T10:26:44.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:26:44.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T12:00:32.106Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El Consell de Mallorca incrementa un 13,4% el presupuesto de Turismo para 2027",
+   "summary": "La institución insular destinará 23,4 millones de euros al departamento de Turismo el próximo año, un aumento del 13,4% respecto a la actual legislatura.",
+   "body": [
+    "El Departamento de Turismo del Consell de Mallorca contará con una dotación de 23,4 millones de euros para el ejercicio 2027. Esta cifra representa un incremento del 13,4% en comparación con el presupuesto actual, según informa Ara Balears.",
+    "Las principales líneas de actuación previstas para el próximo año se centrarán en la lucha contra la oferta turística ilegal, el desarrollo de la inteligencia turística y el apoyo a los municipios de la isla."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Mallorca augmenta un 13,4% el pressupost de Turisme per al 2027",
+   "summary": "L'entitat insular destinarà 23,4 milions d'euros al departament de Turisme el proper any, un augment del 13,4% respecte a l'exercici actual.",
+   "body": [
+    "El Departament de Turisme del Consell de Mallorca disposarà d'una dotació de 23,4 milions d'euros per a l'exercici 2027. Aquesta xifra representa un increment del 13,4% en comparació amb el pressupost actual, segons informa Ara Balears.",
+    "Les principals línies d'actuació previstes per al proper any se centraran en la lluita contra l'oferta turística il·legal, el desenvolupament de la intel·ligència turística i el suport als municipis de la illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El presupuesto de Turismo para 2027 será de 23,4 millones de euros.",
+    "ca": "El pressupost de Turisme per al 2027 serà de 23,4 milions d'euros.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El incremento presupuestario es del 13,4% respecto al año actual.",
+    "ca": "L'increment pressupostari és del 13,4% respecte a l'any actual.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Las prioridades incluyen la lucha contra la oferta ilegal, la inteligencia turística y el apoyo a los municipios.",
+    "ca": "Les prioritats inclouen la lluita contra l'oferta il·legal, la intel·ligència turística i el suport als municipis.",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:00:32.106Z",
+  "slug": "el-consell-de-mallorca-incrementa-un-13-4-el-presupuesto-de-turismo-112e1",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/bfa80368-1883-4ff5-a424-ab550048e08f_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/politica/consell-mallorca-augmenta-13-4-pressupost-turisme_1_5948583.html"
+  }
+ },
+ {
+  "id": "stf7d91c7027",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T10:23:15.000Z",
+  "articles": [
+   {
+    "id": "0bbac5056e6a",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773231/preocupa-aprovechen-mando-del-garaje-para-desvalijar-coches-trasteros-denuncian-robo-aparcamiento-comunitario-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "«Me preocupa que aprovechen el mando del garaje para desvalijar coches y trasteros»: denuncian un robo en un aparcamiento comunitario de Palma",
+    "published": "2026-12-19T10:23:15.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:23:15.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T12:00:35.868Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un vecino de Palma denuncia el robo de objetos de su coche en un parking comunitario",
+   "summary": "Un residente de la calle Pare Bayó ha presentado una denuncia ante la Policía Nacional tras ser sustraídos varios objetos de su vehículo, que se encontraba aparcado en la plaza del edificio.",
+   "body": [
+    "Un vecino de un edificio situado en la calle Pare Bayó, en Palma, ha denunciado ante la Policía Nacional la sustracción de distintos objetos del interior de su automóvil. El vehículo se encontraba estacionado en la plaza asignada dentro del parking comunitario del inmueble.",
+    "Según la información publicada por Última Hora, el afectado ha expresado su preocupación por la seguridad del aparcamiento. El vecino ha señalado que teme que los autores del delito aprovechen el mando del garaje para acceder a otros vehículos y trasteros de la comunidad y sustraer más pertenencias."
+   ]
+  },
+  "ca": {
+   "title": "Un veí de Palma denuncia el robatori d'objectes del seu cotxe en un aparcament comunitari",
+   "summary": "Un resident del carrer Pare Bayó ha presentat una denúncia davant la Policia Nacional després que li sustraeixin diversos objectes del seu vehicle, que estava aparcats a la plaça de l'edifici.",
+   "body": [
+    "Un veí d'un edifici situat al carrer Pare Bayó, a Palma, ha denunciat davant la Policia Nacional la sustracció de diversos objectes de l'interior del seu automòbil. El vehicle es trobava estacionat a la plaça assignada dins de l'aparcament comunitari de l'immoble.",
+    "Segons la informació publicada per Última Hora, l'afectat ha expressat la seva preocupació per la seguretat de l'aparcament. El veí ha assenyalat que té por que els autors del delicte aprofitin el comandament del garatge per accedir a altres vehicles i trasters de la comunitat i sustraure més pertanyences."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El robo ocurrió en un parking comunitario de un edificio en la calle Pare Bayó, Palma.",
+    "ca": "El robatori va tenir lloc en un aparcament comunitari d'un edifici al carrer Pare Bayó, a Palma.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La víctima denunció ante la Policía Nacional la sustracción de objetos de su vehículo.",
+    "ca": "La víctima va denunciar davant la Policia Nacional la sustracció d'objectes del seu vehicle.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El vecino teme que se use el mando del garaje para robar en otros coches y trasteros.",
+    "ca": "El veí té por que s'aprofiti el comandament del garatge per robar en altres cotxes i trasters.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:00:35.868Z",
+  "slug": "un-vecino-de-palma-denuncia-el-robo-de-objetos-de-su-coche-en-un-c7027",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896395.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773231/preocupa-aprovechen-mando-del-garaje-para-desvalijar-coches-trasteros-denuncian-robo-aparcamiento-comunitario-palma.html"
+  }
+ },
+ {
+  "id": "std0b020740b",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T10:19:57.000Z",
+  "articles": [
+   {
+    "id": "53fe4cfe171e",
+    "url": "https://www.europapress.es/illes-balears/noticia-psib-exige-retirar-plan-general-estellencs-despues-informe-tecnico-confirme-graves-incumplimientos-20261219111957.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "El PSIB exige retirar el Plan General de Estellencs después de que un informe técnico confirme \"graves incumplimientos\"",
+    "published": "2026-12-19T10:19:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:19:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T12:02:40.791Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El PSIB pide la retirada del Plan General de Estellencs tras informe técnico",
+   "summary": "El Partido Socialista Insular de Baleares ha solicitado al Consell de Mallorca la eliminación del Plan General de Estellencs y su sustitución por un nuevo planeamiento, tras un informe que señala graves incumplimientos.",
+   "body": [
+    "El PSIB ha exigido al Consell de Mallorca la retirada inmediata del Plan General de Estellencs y la elaboración de un nuevo planeamiento. La petición se produce después de que los Servicios Técnicos de Urbanismo de la institución insular emitieran un informe en el que se confirman \"graves incumplimientos\" en la normativa vigente.",
+    "Según el informe, los incumplimientos detectados afectan a varios aspectos del desarrollo urbanístico del municipio, aunque la fuente no detalla cuáles son exactamente. El partido ha instado al Govern a actuar con celeridad para corregir la situación y garantizar la legalidad del planeamiento futuro."
+   ]
+  },
+  "ca": {
+   "title": "El PSIB demana la retirada del Pla General d’Estellencs després d’informe tècnic",
+   "summary": "El Partit Socialista Insular de les Balears ha sol·licitat al Consell de Mallorca l’eliminació del Pla General d’Estellencs i la seva substitució per un nou planejament, després d’un informe que assenyala greus incompliments.",
+   "body": [
+    "El PSIB ha exigit al Consell de Mallorca la retirada immediata del Pla General d’Estellencs i l’elaboració d’un nou planejament. La demanda sorgeix després que els Serveis Tècnics d’Urbanisme de la institució insular publiquin un informe en què es confirmen \"greus incompliments\" en la normativa vigent.",
+    "Segons l’informe, els incompliments detectats afecten diversos aspectes del desenvolupament urbanístic del municipi, encara que la font no especifica quins són exactament. El partit ha instat el Govern a actuar amb celeritat per corregir la situació i garantir la legalitat del futur planejament."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El PSIB exige la retirada inmediata del Plan General de Estellencs y la redacción de un nuevo planeamiento",
+    "ca": "El PSIB demana la retirada immediata del Pla General d’Estellencs i la redacció d’un nou planejament",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "El informe de los Servicios Técnicos de Urbanismo confirma \"graves incumplimientos\"",
+    "ca": "L’informe dels Serveis Tècnics d’Urbanisme confirma \"greus incompliments\"",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:02:40.791Z",
+  "slug": "el-psib-pide-la-retirada-del-plan-general-de-estellencs-tras-informe-0740b",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261219111957_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-psib-exige-retirar-plan-general-estellencs-despues-informe-tecnico-confirme-graves-incumplimientos-20261219111957.html"
+  }
+ },
+ {
+  "id": "st0766ff99b6",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T10:15:46.000Z",
+  "articles": [
+   {
+    "id": "e10d7017cb2e",
+    "url": "https://www.noudiari.es/deportes-ibiza/el-murcia-castiga-la-falta-de-colmillo-de-la-ud-ibiza-y-le-saca-del-play-off-en-el-ultimo-partido-del-ano/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Murcia castiga la falta de colmillo del Ibiza y le saca del play-off en el último partido del año",
+    "published": "2026-12-19T10:15:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:15:46.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T12:02:44.242Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Real Murcia vence al Ibiza en Can Misses y asciende a la zona de play-off",
+   "summary": "La UD Ibiza perdió 1-2 ante el Real Murcia en el estadio de Can Misses, un resultado que deja al equipo ibicenco fuera de la zona de promoción de ascenso.",
+   "body": [
+    "La Unión Deportiva Ibiza se ha despedido del año con una derrota en casa frente al Real Murcia. El encuentro, disputado en el estadio de Can Misses, terminó con un marcador de 1-2 a favor de los visitantes, lo que supone un golpe directo en la clasificación de la temporada.",
+    "Según Noudiari, este resultado ha provocado que el Real Murcia asalte la zona de promoción de ascenso, mientras que el Ibiza queda fuera de dicha posición. El medio describe la situación como un 'regusto amargo' por las oportunidades perdidas en un duelo directo que marcaba el paso de la temporada.",
+    "Con este resultado, el equipo ibicenco se marcha al parón navideño sin poder mantener la posición que le permitía optar al play-off de ascenso, tras ceder los tres puntos en el último partido del año."
+   ]
+  },
+  "ca": {
+   "title": "El Real Murcia venç a l'Ibiza a Can Misses i puja a la zona de play-off",
+   "summary": "La UD Ibiza ha perdut 1-2 davant del Real Murcia a l'estadi de Can Misses, un resultat que deixa l'equip ibicenc fora de la zona de promoció d'ascens.",
+   "body": [
+    "La Unió Esportiva Ibiza s'ha acomiadat de l'any amb una derrota a casa davant del Real Murcia. El partit, disputat a l'estadi de Can Misses, ha acabat amb un marcador de 1-2 a favor dels visitants, un cop directe a la classificació de la temporada.",
+    "Segons Noudiari, aquest resultat ha provocat que el Real Murcia s'apropiï de la zona de promoció d'ascens, mentre que l'Ibiza en queda fora. El mitjà descriu la situació com un 'regust amarg' per les oportunitats perdudes en un duel directe que marcava el pas de la temporada.",
+    "Amb aquest resultat, l'equip ibicenc es marxa a la pausa nadalenca sense poder mantenir la posició que li permetia optar al play-off d'ascens, després de cedir els tres punts en l'últim partit de l'any."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Real Murcia ganó 1-2 a la UD Ibiza en el estadio de Can Misses.",
+    "ca": "El Real Murcia va guanyar 1-2 a la UD Ibiza a l'estadi de Can Misses.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El Real Murcia ha entrado en la zona de promoción de ascenso (play-off).",
+    "ca": "El Real Murcia ha entrat a la zona de promoció d'ascens (play-off).",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La UD Ibiza queda fuera de la zona de promoción de ascenso.",
+    "ca": "La UD Ibiza queda fora de la zona de promoció d'ascens.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El partido se disputó el 19 de diciembre de 2026, siendo el último del año.",
+    "ca": "El partit es va disputar el 19 de desembre de 2026, sent l'últim de l'any.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:02:44.242Z",
+  "slug": "el-real-murcia-vence-al-ibiza-en-can-misses-y-asciende-a-la-zona-de-f99b6",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/12/ud-ibiza.webp",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/deportes-ibiza/el-murcia-castiga-la-falta-de-colmillo-de-la-ud-ibiza-y-le-saca-del-play-off-en-el-ultimo-partido-del-ano/"
+  }
+ },
+ {
+  "id": "stb81bbccdf1",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T10:03:28.000Z",
+  "articles": [
+   {
+    "id": "faa2f40c0cc1",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/12/19/425043/andratx-ret-homenatge-maria-ensenyat-bestard-amb-emotiu-concert-nadal.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Andratx ret homenatge a Maria Ensenyat Bestard amb emotiu concert de Nadal",
+    "published": "2026-12-19T10:03:28.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:03:28.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T12:02:49.587Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Andratx rinde homenaje a Maria Ensenyat Bestard con un emotivo concierto de Navidad",
+   "summary": "La iglesia de Andratx ha acogido este viernes el tradicional Concierto de Navidad, una cita que este año ha servido para rendir homenaje a la figura de Maria Ensenyat Bestard.",
+   "body": [
+    "El municipio de Andratx ha celebrado este viernes su tradicional Concierto de Navidad en la iglesia parroquial. El evento, descrito como emotivo, ha tenido como eje central un homenaje a Maria Ensenyat Bestard, según informa dBalears.",
+    "La cita musical forma parte de la programación navideña de la localidad y ha reunido a los vecinos para disfrutar de la música en un ambiente festivo. La organización ha querido destacar la figura de Ensenyat Bestard a través de este acto cultural."
+   ]
+  },
+  "ca": {
+   "title": "Andratx fa homenatge a Maria Ensenyat Bestard amb un emotiu concert de Nadal",
+   "summary": "L'església d'Andratx ha acollit aquest divendres el tradicional Concert de Nadal, una cita que enguany ha servit per fer homenatge a la figura de Maria Ensenyat Bestard.",
+   "body": [
+    "El municipi d'Andratx ha celebrat aquest divendres el seu tradicional Concert de Nadal a l'església parroquial. L'acte, descrit com a emotiu, ha tingut com a eix central un homenatge a Maria Ensenyat Bestard, segons informa dBalears.",
+    "La cita musical forma part de la programació nadalenca de la localitat i ha reunit els veïns per gaudir de la música en un ambient festiu. L'organització ha volgut destacar la figura d'Ensenyat Bestard a través d'aquest acte cultural."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El concierto de Navidad se celebró el viernes en la iglesia de Andratx.",
+    "ca": "El concert de Nadal es va celebrar el divendres a l'església d'Andratx.",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "El evento incluyó un homenaje a Maria Ensenyat Bestard.",
+    "ca": "L'acte va incloure un homenatge a Maria Ensenyat Bestard.",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:02:49.587Z",
+  "slug": "andratx-rinde-homenaje-a-maria-ensenyat-bestard-con-un-emotivo-ccdf1",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267271.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/cultura/2026/12/19/425043/andratx-ret-homenatge-maria-ensenyat-bestard-amb-emotiu-concert-nadal.html"
+  }
+ },
+ {
+  "id": "st3f0a37ae4b",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:59:24.000Z",
+  "articles": [
+   {
+    "id": "a7816d74e32c",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/19/425041/els-policies-tutors-palma-imparteixen-diversos-tallers-educatius-amb-participacio-prop-800-alumnes.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Els policies tutors de Palma imparteixen diversos tallers educatius amb la participació de prop de 800 alumnes",
+    "published": "2026-12-19T09:59:24.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:59:24.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T12:03:00.767Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "Los policías tutores de Palma imparten talleres a cerca de 800 alumnos",
+   "summary": "La Unidad de Policía Tutor de Palma, compuesta por diez agentes, ha desarrollado actividades educativas con la participación de aproximadamente 800 estudiantes.",
+   "body": [
+    "La Unidad de Policía Tutor de Palma, integrada por diez agentes, ha llevado a cabo una serie de talleres educativos dirigidos a estudiantes de la zona. Según el informe de dBalears, la iniciativa ha contado con la participación de cerca de 800 alumnos.",
+    "Los talleres, cuyo objetivo es fomentar la convivencia y la prevención del delito, se han impartido en varios centros educativos de Palma. La acción forma parte del programa de proximidad policial que busca acercar a la ciudadanía a las fuerzas de seguridad."
+   ]
+  },
+  "ca": {
+   "title": "Els policies tutors de Palma imparteixen tallers a prop de 800 alumnes",
+   "summary": "La Unitat de Policia Tutor de Palma, formada per deu agents, ha desenvolupat activitats educatives amb la participació d'uns 800 estudiants.",
+   "body": [
+    "La Unitat de Policia Tutor de Palma, integrada per deu agents, ha realitzat una sèrie de tallers educatius dirigits a estudiants de la zona. Segons dBalears, la iniciativa ha comptat amb la participació d'uns 800 alumnes.",
+    "Els tallers, amb l'objectiu de fomentar la convivència i la prevenció del delicte, s'han impartit en diversos centres educatius de Palma. Aquesta acció forma part del programa de proximitat policial que pretén acostar la ciutadania a les forces de seguretat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Unitat de Policia Tutor de Palma està integrada per 10 agents",
+    "ca": "La Unitat de Policia Tutor de Palma està integrada per 10 agents",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Han participat cerca de 800 alumnes en els tallers",
+    "ca": "Han participat prop de 800 alumnes en els tallers",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:03:00.767Z",
+  "slug": "los-policias-tutores-de-palma-imparten-talleres-a-cerca-de-800-alumnos-7ae4b",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267269.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/19/425041/els-policies-tutors-palma-imparteixen-diversos-tallers-educatius-amb-participacio-prop-800-alumnes.html"
+  }
+ },
+ {
+  "id": "st7e2beac798",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:42:58.000Z",
+  "articles": [
+   {
+    "id": "bdd412a86e46",
+    "url": "https://www.mallorcadiario.com/el-gobierno-entrega-a-pp-y-vox-2-200-paginas-de-documentacion-para-el-traspaso-de-poderes",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Gobierno entrega a PP y Vox 2.200 páginas de documentación para el traspaso de poderes",
+    "published": "2026-12-19T09:42:58.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:42:58.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T12:04:46.116Z",
+  "hidden": true
+ },
+ {
+  "id": "st9347008ba0",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:42:50.000Z",
+  "articles": [
+   {
+    "id": "09e2ab578552",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/19/jesus-recupera-domingo-belen-viviente-137662709.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Jesús recupera este domingo su Belén viviente con chocolate caliente como fin de fiesta",
+    "published": "2026-12-19T09:42:50.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:42:50.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T12:04:48.077Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La parroquia de Jesús celebrará su Belén viviente este domingo",
+   "summary": "La iniciativa, iniciada en 2024, tendrá lugar entre la plaza de Jesús y el porche de la iglesia.",
+   "body": [
+    "La parroquia de Nuestra Señora de Jesús representará este domingo, 20 de diciembre, su Belén viviente. Según ha informado el Obispado de Ibiza en un comunicado, la actividad comenzará a las 19 horas y se desarrollará en el espacio comprendido entre la plaza de Jesús y el porche de la iglesia.",
+    "Esta iniciativa, que arrancó en 2024 dentro de las celebraciones navideñas de la localidad, ha congregado a numerosos vecinos desde su creación. El evento concluirá con la distribución de chocolate caliente como fin de fiesta."
+   ]
+  },
+  "ca": {
+   "title": "La parròquia de Jesús celebrarà el seu Betlem vivent aquest diumenge",
+   "summary": "La iniciativa, iniciada el 2024, tindrà lloc entre la plaça de Jesús i el pòrtic de l'església.",
+   "body": [
+    "La parròquia de Nostra Senyora de Jesús representarà aquest diumenge, 20 de desembre, el seu Betlem vivent. Segons ha informat l'Obispat d'Eivissa en un comunicat, l'activitat començarà a les 19 hores i es desenvoluparà a l'espai comprès entre la plaça de Jesús i el pòrtic de l'església.",
+    "Aquesta iniciativa, que va començar el 2024 dins de les celebracions nadalenques de la localitat, ha congregat nombrosos veïns des de la seva creació. L'esdeveniment s'acabarà amb la distribució de xocolata calenta com a final de festa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Belén viviente se celebrará el domingo 20 de diciembre a las 19 horas.",
+    "ca": "El Betlem vivent se celebrarà el diumenge 20 de desembre a les 19 hores.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La representación tendrá lugar entre la plaza de Jesús y el porche de la iglesia.",
+    "ca": "La representació tindrà lloc entre la plaça de Jesús i el pòrtic de l'església.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La iniciativa comenzó en 2024 y ha congregado a numerosos vecinos.",
+    "ca": "La iniciativa va començar el 2024 i ha congregat nombrosos veïns.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "El evento finalizará con chocolate caliente.",
+    "ca": "L'esdeveniment s'acabarà amb xocolata calenta.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:04:48.077Z",
+  "slug": "la-parroquia-de-jesus-celebrara-su-belen-viviente-este-domingo-08ba0",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ae97aea4-339e-486d-9811-b68f152993e9_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/jesus-recupera-domingo-belen-viviente-137662709.html"
+  }
+ },
+ {
+  "id": "st3cc1ce9a6a",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:42:14.000Z",
+  "articles": [
+   {
+    "id": "4e6994a72bfe",
+    "url": "https://www.mallorcadiario.com/luz-verde-a-los-primeros-pagos-del-cheque-canguro-para-gastos-de-campamentos-y-escuelas-de-verano",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Luz verde a los primeros pagos del 'Cheque canguro' para gastos de campamentos y escuelas de verano",
+    "published": "2026-12-19T10:50:03.000Z"
+   },
+   {
+    "id": "f578c3f48ee0",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/19/2773281/luz-verde-primeros-pagos-del-cheque-canguro-cubre-gastos-campamentos-escuelas-verano.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Luz verde a los primeros pagos del «Cheque canguro» que cubre los gastos de campamentos y escuelas de verano",
+    "published": "2026-12-19T09:42:14.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:50:03.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:58:44.062Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Govern autoriza los primeros pagos del «Cheque canguro» para campamentos y escuelas de verano",
+   "summary": "Cerca de 900 familias de Baleares recibirán las primeras ayudas del «Cheque canguro» destinadas a cubrir gastos de conciliación en periodos no lectivos. La resolución definitiva ha sido publicada en el boletín oficial autonómico.",
+   "body": [
+    "El Govern de las Illes Balears ha dado luz verde a los primeros abonos correspondientes al programa 3 del denominado «Cheque canguro». Esta línea de subvenciones busca facilitar la conciliación laboral y familiar financiando el cuidado y la atención de menores durante las vacaciones escolares, incluidos campamentos y escuelas de verano.",
+    "La resolución definitiva se ha hecho pública este sábado en el Boletín Oficial de las Illes Balears (BOIB). Según los datos facilitados, la medida beneficiará a cerca de 900 familias; en concreto, se han aprobado 884 solicitudes por un importe total que asciende a 574.583 euros."
+   ]
+  },
+  "ca": {
+   "title": "El Govern autoritza els primers pagaments del «Xec cangur» per a campaments i escoles d'estiu",
+   "summary": "Prop de 900 famílies de les Balears rebran les primeres ajudes del «Xec cangur» destinades a cobrir despeses de conciliació durant períodes no lectius. La resolució definitiva s'ha publicat al butlletí oficial autonòmic.",
+   "body": [
+    "El Govern de les Illes Balears ha donat llum verda als primers abonaments corresponents al programa 3 de l'anomenat «Xec cangur». Aquesta línia de subvencions té com a objectiu facilitar la conciliació laboral i familiar finançant la cura i l'atenció de menors durant les vacances escolars, inclosos campaments i escoles d'estiu.",
+    "La resolució definitiva s'ha fet pública aquest dissabte al Butlletí Oficial de les Illes Balears (BOIB). Segons les dades facilitades, la mesura beneficiarà prop de 900 famílies; en concret, s'han aprovat 884 sol·licituds per un import global que arriba als 574.583 euros."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La resolución definitiva del programa 3 del «Cheque canguro» se publicó en el BOIB este sábado.",
+    "ca": "La resolució definitiva del programa 3 del «Xec cangur» s'ha publicat al BOIB aquest dissabte.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se han aprobado 884 solicitudes (cerca de 900 familias) para facilitar la conciliación en vacaciones escolares.",
+    "ca": "S'han aprovat 884 sol·licituds (prop de 900 famílies) per facilitar la conciliació durant les vacances escolars.",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El importe total de las ayudas concedidas asciende a 574.583 euros.",
+    "ca": "L'import total de les ajudes concedides ascendeix a 574.583 euros.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:58:44.062Z",
+  "slug": "el-govern-autoriza-los-primeros-pagos-del-cheque-canguro-para-e9a6a",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896377.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2773281/luz-verde-primeros-pagos-del-cheque-canguro-cubre-gastos-campamentos-escuelas-verano.html"
+  }
+ },
+ {
+  "id": "steb72b8b477",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:32:52.000Z",
+  "articles": [
+   {
+    "id": "bef97f8cd22b",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/19/treinta-profesionales-figuran-nombres-historicos-137663487.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Adiós a treinta profesionales del hospital y los centros de salud de Ibiza, entre ellos algunos históricos: jubilación en el Área de Salud de Ibiza y Formentera",
+    "published": "2026-12-19T10:37:15.000Z"
+   },
+   {
+    "id": "463e058716d1",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/19/2773279/area-salud-ibiza-formentera-homenajea-profesionales-jubilados-2026.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Área de Salud de Ibiza y Formentera homenajea a 30 profesionales jubilados en 2026",
+    "published": "2026-12-19T09:32:52.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T10:37:15.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:59:26.482Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "El Área de Salud de Ibiza y Formentera homenajea a una treintena de trabajadores jubilados en 2026",
+   "summary": "El Área de Salud de Ibiza y Formentera ha celebrado un acto institucional para reconocer la trayectoria de 30 profesionales retirados este año.",
+   "body": [
+    "Un total de 30 trabajadores sanitarios que han alcanzado la jubilación a lo largo de 2026 han recibido un homenaje por parte del Área de Salud de Ibiza y Formentera. El evento se ha llevado a cabo en el salón de actos del Hospital Can Misses.",
+    "Durante la ceremonia, la gerencia de la entidad ha puesto en valor la dedicación, la trayectoria y el servicio prestado a la sanidad pública por parte de estos empleados, agradeciendo el legado profesional y formativo que transmiten a las futuras generaciones de la plantilla."
+   ]
+  },
+  "ca": {
+   "title": "L'Àrea de Salut d'Eivissa i Formentera homenatja una trentena de treballadors jubilats el 2026",
+   "summary": "L'Àrea de Salut d'Eivissa i Formentera ha celebrat un acte institucional per reconèixer la trajectòria de 30 professionals retirats enguany.",
+   "body": [
+    "Un total de 30 treballadors sanitaris que s'han jubilat al llarg del 2026 han rebut un homenatge per part de l'Àrea de Salut d'Eivissa i Formentera. L'esdeveniment s'ha dut a terme a la sala d'actes de l'Hospital Can Misses.",
+    "Durant la cerimònia, la gerència de l'entitat ha posat en relleu la dedicació, la trajectòria i el servei prestat a la sanitat pública per part d'aquests empleats, i ha agraït el llegat professional i formatiu que transmeten a les futures generacions de la plantilla."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se ha homenajeado a 30 profesionales jubilados en 2026.",
+    "ca": "S'ha homenatjat 30 professionals jubilats el 2026.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "El acto se ha celebrado en la sala de actos del Hospital Can Misses.",
+    "ca": "L'acte s'ha celebrat a la sala d'actes de l'Hospital Can Misses.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La gerencia reconoció su trayectoria y dedicación a la sanidad pública.",
+    "ca": "La gerència va reconèixer la seva trajectòria i dedicació a la sanitat pública.",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:59:26.482Z",
+  "slug": "el-area-de-salud-de-ibiza-y-formentera-homenajea-a-una-treintena-de-8b477",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/1fbb7b0e-d67a-475c-ae47-369e6090d215_16-9-aspect-ratio_default_0_x687y288.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/treinta-profesionales-figuran-nombres-historicos-137663487.html"
+  }
+ },
+ {
+  "id": "st3029c910ed",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T09:26:43.000Z",
+  "articles": [
+   {
+    "id": "dc30c3ed52a8",
+    "url": "https://www.arabalears.cat/societat/aquest-nadal-ports-balears-s-omplen-vida_1_5947500.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Aquest Nadal, els ports de les Balears s’omplen de vida",
+    "published": "2026-12-19T09:26:43.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:26:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-19T12:08:51.045Z",
+  "hidden": true
+ },
+ {
+  "id": "st1c81424383",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T08:58:59.000Z",
+  "articles": [
+   {
+    "id": "6baf9c67bed2",
+    "url": "https://www.dbalears.cat/balears/educacio/2026/12/19/425049/educacio-destina-150000-euros-projectes-innovacio-transferencia-coneixement-formacio-professional.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Educació destina 150.000 euros a projectes d'innovació i transferència de coneixement en la formació professional",
+    "published": "2026-12-19T11:21:54.000Z"
+   },
+   {
+    "id": "3a58c1bdb764",
+    "url": "https://www.europapress.es/illes-balears/noticia-educacion-destina-150000-euros-proyectos-innovacion-transferencia-conocimiento-formacion-profesional-20261219103449.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Educación destina 150.000 euros a proyectos de innovación y transferencia de conocimiento en la formación profesional",
+    "published": "2026-12-19T09:34:49.000Z"
+   },
+   {
+    "id": "c999ed864ba9",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/19/2773251/educacio-destina-150000-euros-proyectos-innovacion-transferencia-conocimiento-formacion-profesional.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Educació destina 150.000 euros a proyectos de innovación y transferencia de conocimiento en la formación profesional",
+    "published": "2026-12-19T08:58:59.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T11:21:54.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:57:02.548Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "La Conselleria de Educación convoca 150.000 euros en ayudas para proyectos de formación profesional",
+   "summary": "La Conselleria de Educación y Universidades ha publicado una convocatoria de ayudas de hasta 150.000 euros para financiar iniciativas de innovación en la formación profesional. Los fondos están dirigidos al curso académico 2026-2027.",
+   "body": [
+    "La Conselleria de Educación y Universidades ha abierto una convocatoria dotada con un importe máximo de 150.000 euros para respaldar proyectos de innovación y transferencia de conocimiento en el ámbito de la formación profesional durante el curso 2026-2027.",
+    "El objetivo de este programa es estrechar los lazos y la colaboración entre los centros educativos, el tejido empresarial y otras entidades, promoviendo el intercambio de experiencias y conocimientos entre el sector formativo y el productivo."
+   ]
+  },
+  "ca": {
+   "title": "La Conselleria d'Educació convoca 150.000 euros en ajudes per a projectes de formació professional",
+   "summary": "La Conselleria d'Educació i Universitats ha obert una convocatòria d'ajudes de fins a 150.000 euros per a iniciatives d'innovació en la formació professional. Els fons es destinaran al curs 2026-2027.",
+   "body": [
+    "La Conselleria d'Educació i Universitats ha convocat ajudes per un import màxim de 150.000 euros destinades a finançar projectes d'innovació i transferència de coneixement en l'àmbit de la formació professional durant el curs 2026-2027.",
+    "Aquesta iniciativa té com a finalitat afavorir la col·laboració entre els centres educatius, el teixit empresarial i altres entitats, a més de potenciar l'intercanvi d'experiències i coneixements entre l'entorn educatiu i el món productiu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Conselleria de Educación y Universidades convoca ayudas por un máximo de 150.000 euros.",
+    "ca": "La Conselleria d'Educació i Universitats convoca ajudes per un màxim de 150.000 euros.",
+    "sources": [
+     "ultimahora",
+     "europapress",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Las ayudas se destinan a proyectos de innovación y transferencia de conocimiento en formación profesional para el curso 2026-2027.",
+    "ca": "Les ajudes es destinen a projectes d'innovació i transferència de coneixement en formació professional per al curs 2026-2027.",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "El objetivo es fomentar la colaboración entre centros educativos, empresas y otras entidades.",
+    "ca": "L'objectiu és fomentar la col·laboració entre centres educatius, empreses i altres entitats.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:57:02.548Z",
+  "slug": "la-conselleria-de-educacion-convoca-150-000-euros-en-ayudas-para-24383",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896341.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2773251/educacio-destina-150000-euros-proyectos-innovacion-transferencia-conocimiento-formacion-profesional.html"
+  }
+ },
+ {
+  "id": "st77eb1d7d02",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T08:52:40.000Z",
+  "articles": [
+   {
+    "id": "85fbc0392f3c",
+    "url": "https://www.europapress.es/illes-balears/noticia-dos-menores-amenazan-otro-joven-padre-palma-te-vamos-rajar-20261219102107.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Dos menores amenazan a otro joven y a su padre en Palma: \"Te vamos a rajar\"",
+    "published": "2026-12-19T09:21:07.000Z"
+   },
+   {
+    "id": "3ff8858f57b8",
+    "url": "https://www.mallorcadiario.com/dos-menores-agreden-a-punetazos-y-amenazan-con-un-cuchillo-a-otro-menor-en-son-cotoner",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Dos menores agreden a puñetazos y amenazan con un cuchillo a otro menor en Son Cotoner",
+    "published": "2026-12-19T08:53:45.000Z"
+   },
+   {
+    "id": "6461d287a3de",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773253/detenidos-dos-menores-palma-por-amenazar-otro-padre-cuchillo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Detenidos dos menores en Palma por amenazar a otro y a su padre con un cuchillo",
+    "published": "2026-12-19T08:52:40.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:21:07.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-19T11:56:01.609Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Policía Nacional detiene a dos menores en Palma por amenazar con un cuchillo a un joven y su padre",
+   "summary": "Los hechos ocurrieron el sábado por la tarde en el barrio de Son Cotoner. Según la Jefatura Superior de Policía, los agresores llevaban meses intimidando a la víctima.",
+   "body": [
+    "La Policía Nacional ha detenido en Palma a dos menores de edad por presuntamente amenazar con un cuchillo a otro adolescente y a su padre. Según ha informado la Jefatura Superior de Policía de Baleares, los incidentes se registraron la tarde del pasado sábado en el barrio de Son Cotoner.",
+    "Las fuentes policiales indican que los presuntos agresores llevaban meses advirtiendo al joven de que le iban a matar. Durante el incidente, la víctima tuvo que refugiarse en un comercio cercano para protegerse, según detalla Mallorcadiario.com. Europa Press Baleares recoge además la frase \"Te vamos a rajar\" como parte de las amenazas proferidas.",
+    "La actuación policial culminó con la detención de los dos menores implicados en las agresiones y amenazas."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional deté a dos menors a Palma per amenaçar amb un ganivet un jove i el seu pare",
+   "summary": "Els fets van tenir lloc el dissabte a la tarda al barri de Son Cotoner. Segons la Jefatura Superior de Policia, els agressors portaven mesos intimidant la víctima.",
+   "body": [
+    "La Policia Nacional ha detingut a Palma dos menors d'edat per presumptament amenaçar amb un ganivet un altre adolescent i el seu pare. Segons ha informat la Jefatura Superior de Policia de les Illes Balears, els incidents es van registrar la tarda del passat dissabte al barri de Son Cotoner.",
+    "Les fonts policials indiquen que els presumptes agressors portaven mesos advertint al jove que l'anaven a matar. Durant l'incident, la víctima va haver de refugiar-se en un comerç proper per protegir-se, segons detalla Mallorcadiario.com. Europa Press Balears recull, a més, la frase \"Te vamos a rajar\" com a part de les amenaces profetitzades.",
+    "L'actuació policial ha culminat amb la detenció dels dos menors implicats en les agressions i amenaces."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos menores fueron detenidos por la Policía Nacional en Palma.",
+    "ca": "Dos menors van ser detinguts per la Policia Nacional a Palma.",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Los hechos ocurrieron el sábado por la tarde en el barrio de Son Cotoner.",
+    "ca": "Els fets van tenir lloc el dissabte a la tarda al barri de Son Cotoner.",
+    "sources": [
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Las víctimas fueron un adolescente y su padre, a quienes amenazaron con un cuchillo.",
+    "ca": "Les víctimes van ser un adolescent i el seu pare, a qui van amenaçar amb un ganivet.",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Los agresores llevaban meses advirtiendo a la víctima de que le iban a matar.",
+    "ca": "Els agressors portaven mesos advertint la víctima que l'anaven a matar.",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "La víctima tuvo que refugiarse en un comercio.",
+    "ca": "La víctima va haver de refugiar-se en un comerç.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:56:01.609Z",
+  "slug": "la-policia-nacional-detiene-a-dos-menores-en-palma-por-amenazar-con-d7d02",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896337.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773253/detenidos-dos-menores-palma-por-amenazar-otro-padre-cuchillo.html"
+  }
+ },
+ {
+  "id": "st0a69b70971",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T08:27:41.000Z",
+  "articles": [
+   {
+    "id": "fe2b5cda56d3",
+    "url": "https://www.europapress.es/illes-balears/noticia-dos-detenidos-extorsionar-otro-hombre-accidente-trafico-palma-no-pagues-te-voy-matar-20261219101130.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detenidos por extorsionar a otro hombre tras un accidente de tráfico en Palma: \"Como no pagues te voy a matar\"",
+    "published": "2026-12-19T09:11:30.000Z"
+   },
+   {
+    "id": "19ac8e69a274",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773235/dos-hombres-obligan-otro-les-pague-750-euros-tras-accidente-palma-como-pagues-voy-matar.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Dos hombres obligan a otro a que les pague 750 euros tras un accidente en Palma: «Como no pagues te voy a matar»",
+    "published": "2026-12-19T08:40:32.000Z"
+   },
+   {
+    "id": "140aea39a79e",
+    "url": "https://www.mallorcadiario.com/detenidos-dos-individuos-por-extorsionar-a-un-conductor-tras-un-accidente-de-trafico-en-palma",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Detenidos dos individuos por extorsionar a un conductor tras un accidente de tráfico en Palma",
+    "published": "2026-12-19T08:27:41.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:11:30.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:56:40.225Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Policía Nacional detiene a dos hombres por extorsionar a un conductor tras un accidente en Palma",
+   "summary": "Dos personas han sido arrestadas en Palma acusadas de exigir 750 euros a un conductor mediante amenazas de muerte tras haber sufrido un choque de tráfico.",
+   "body": [
+    "Agentes de la Policía Nacional han arrestado a dos hombres en Palma acusados de un delito de extorsión contra otro conductor implicado en un accidente de tráfico previo. Los detenidos reclamaron a la víctima una cantidad de 750 euros bajo constantes intimidaciones.",
+    "Según las investigaciones y los testimonios recogidos, los sospechosos profirieron graves amenazas contra el afectado para forzar el desembolso. De acuerdo con Última Hora, las coacciones continuaron a pesar de que el perjudicado ya había alcanzado un acuerdo con la compañía de seguros."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional deté dos homes per extorquir un conductor després d'un accident a Palma",
+   "summary": "Dues persones han estat arrestades a Palma acusades d'exigir 750 euros a un conductor sota amenaces de mort després d'un xoc de trànsit.",
+   "body": [
+    "Agents de la Policia Nacional han arrestat dos homes a Palma acusats d'un delicte d'extorsió contra un altre conductor implicat en un accident de trànsit previ. Els detinguts van reclamar a la víctima una quantitat de 750 euros mitjançant greus intimidacions.",
+    "Segons les investigacions i els testimonis recollits, els sospitosos van proferir amenaces de mort contra l'afectat per forçar el pagament. D'acord amb Última Hora, les coaccions van continuar malgrat que el perjudicat ja havia arribat a un acord amb la companyia d'assegurances."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos hombres han sido detenidos por la Policía Nacional en Palma acusados de extorsión.",
+    "ca": "Dos homes han estat detinguts per la Policia Nacional a Palma acusats d'extorsió.",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Los arrestados exigieron el pago de 750 euros bajo amenazas de muerte tras un accidente de tráfico.",
+    "ca": "Els arrestats van exigir el pagament de 750 euros sota amenaces de mort després d'un accident de trànsit.",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "La víctima ya había alcanzado un acuerdo con su aseguradora.",
+    "ca": "La víctima ja havia arribat a un acord amb la seva asseguradora.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:56:40.225Z",
+  "slug": "la-policia-nacional-detiene-a-dos-hombres-por-extorsionar-a-un-70971",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896323.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773235/dos-hombres-obligan-otro-les-pague-750-euros-tras-accidente-palma-como-pagues-voy-matar.html"
+  }
+ },
+ {
+  "id": "stf1e69750dd",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-19T07:39:40.000Z",
+  "articles": [
+   {
+    "id": "d4ab6ba2499e",
+    "url": "https://www.mallorcadiario.com/baleares-en-alerta-amarilla-por-fuertes-vientos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Baleares, en alerta amarilla por fuertes vientos",
+    "published": "2026-12-19T11:32:58.000Z"
+   },
+   {
+    "id": "53e001995c5e",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/19/425047/les-balears-troben-alerta-groga-per-onatge-fort-vent-durant-tot-cap-setmana.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Les Balears es troben en alerta groga per onatge i fort vent durant tot el cap de setmana",
+    "published": "2026-12-19T11:17:00.000Z"
+   },
+   {
+    "id": "cd133035dba4",
+    "url": "https://www.europapress.es/illes-balears/noticia-baleares-espera-sabado-fuertes-rachas-vientos-podrian-ir-acompanados-algun-chubasco-ocasional-20261219095837.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Baleares espera este sábado fuertes rachas de vientos que podrían ir acompañados de algún chubasco ocasional",
+    "published": "2026-12-19T08:58:37.000Z"
+   },
+   {
+    "id": "ce0302aed695",
+    "url": "https://www.mallorcadiario.com/prediccion-meteorologica-para-este-sabado-19-de-diciembre-en-baleares",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Predicción meteorológica para este sábado 19 de diciembre en Baleares",
+    "published": "2026-12-19T07:39:40.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T11:32:58.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:55:59.448Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Un temporal de viento y oleaje pone en alerta a las Islas Baleares este fin de semana",
+   "summary": "La Agencia Estatal de Meteorología prevé un episodio meteorológico adverso en el archipiélago con intensas rachas de viento y fuerte oleaje. Según algunos medios, las ráfagas podrían alcanzar los 120 km/h en la Serra de Tramuntana.",
+   "body": [
+    "Las Islas Baleares afrontan un fin de semana marcado por la inestabilidad meteorológica. La Agencia Estatal de Meteorología (Aemet) ha pronosticado rachas de viento significativas y no descarta la presencia de precipitaciones débiles y de carácter ocasional en el archipiélago.",
+    "De acuerdo con dBalears, la situación ha motivado la activación del aviso amarillo por fenómenos costeros y viento durante todo el fin de semana. Por su parte, mallorcadiario.com apunta que el temporal podría dejar olas de hasta siete metros y rachas máximas de 120 km/h en la Serra de Tramuntana."
+   ]
+  },
+  "ca": {
+   "title": "Un temporal de vent i onatge posa en alerta les Illes Balears aquest cap de setmana",
+   "summary": "L'Agència Estatal de Meteorologia preveu un episodi advers a l'arxipèlag amb fortes ventades i mar alterada. Segons alguns mitjans, les ràfegues podrien arribar als 120 km/h a la serra de Tramuntana.",
+   "body": [
+    "Les Illes Balears afronten un cap de setmana marcat per la inestabilitat meteorològica. L'Agència Estatal de Meteorologia (Aemet) ha pronosticat fortes ratxes de vent i no descarta precipitacions febles i de caràcter ocasional a l'arxipèlag.",
+    "D'acord amb dBalears, aquesta situació ha motivat l'activació de l'alerta groga per fenòmens costaners i vent durant tot el cap de setmana. Per la seva banda, mallorcadiario.com assenyala que el temporal podria provocar onades de fins a set metres i ràfegues màximes de 120 km/h a la serra de Tramuntana."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Aemet prevé fuertes rachas de viento y posibles chubascos ocasionales en Baleares.",
+    "ca": "L'Aemet preveu fortes ratxes de vent i possibles ruixats ocasionals a les Balears.",
+    "sources": [
+     "europapress",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Se ha activado la alerta amarilla por viento y oleaje durante todo el fin de semana.",
+    "ca": "S'ha activat l'alerta groga per vent i onatge durant tot el cap de setmana.",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Se prevén olas de hasta siete metros y rachas de 120 km/h en la Serra de Tramuntana según mallorcadiario.com.",
+    "ca": "Es preveuen onades de fins a set metres i ratxes de 120 km/h a la serra de Tramuntana segons mallorcadiario.com.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:55:59.449Z",
+  "slug": "un-temporal-de-viento-y-oleaje-pone-en-alerta-a-las-islas-baleares-750dd",
+  "status": "verified",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261219095837_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-baleares-espera-sabado-fuertes-rachas-vientos-podrian-ir-acompanados-algun-chubasco-ocasional-20261219095837.html"
+  }
+ },
+ {
   "id": "ste76efab4a8",
   "createdAt": "2026-12-19T05:42:19.839Z",
   "firstPublished": "2026-12-19T05:01:50.000Z",
@@ -384,7 +1545,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/26e24d69-7e49-4000-808b-2b559089afe5_16-9-aspect-ratio_default_0_x800y400.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/19/inca-prepara-frente-inundaciones-incendios-137640646.html"
-  }
+  },
+  "distinctFrom": [
+   "stfa18540693"
+  ]
  },
  {
   "id": "stba3a68bf8b",
@@ -597,7 +1761,12 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4896071.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/19/2773113/poetica-arboles-transforma-arte-una-colectiva-bellver.html"
-  }
+  },
+  "distinctFrom": [
+   "st77bfd5408a",
+   "stec15f1188e",
+   "st7ee7ff4c71"
+  ]
  },
  {
   "id": "st256de0688b",
@@ -788,7 +1957,10 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4896009.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2773061/supremo-condena-por-contrabando-hombre-llego-palma-desde-zurich-reloj-valorado-180000-euros.html"
-  }
+  },
+  "distinctFrom": [
+   "stf1c07dd053"
+  ]
  },
  {
   "id": "st8d5055c385",
@@ -1041,7 +2213,9 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4895887.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2772957/bestard-aporta-fotos-actos-para-justificar-uso-coches-oficiales.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st519afc2b23"
  },
  {
   "id": "st47cb6b552e",
@@ -1157,7 +2331,11 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4895819.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/19/2772919/cercle-economia-abre-debate-sobre-como-generar-retener-talento-balears.html"
-  }
+  },
+  "distinctFrom": [
+   "stbc36b7de31",
+   "st164b5d469a"
+  ]
  },
  {
   "id": "st0ecf3d7cc6",
@@ -1485,7 +2663,11 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4895303.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2772753/hombre-abuso-menor-conocio-poblado-chabolista-palma-acepta-seis-anos-medio-carcel.html"
-  }
+  },
+  "distinctFrom": [
+   "st37bb3d5248",
+   "st2cdd3f5ce7"
+  ]
  },
  {
   "id": "sta75cac396c",
@@ -1658,6 +2840,23 @@
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-19T05:48:03.543Z",
   "hidden": true
+ },
+ {
+  "id": "ste20c87218e",
+  "createdAt": "2026-12-19T11:54:00.296Z",
+  "firstPublished": "2026-12-19T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "3d6eb4f95702",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/19/2772197/cierra-sandro-restaurante-emblema-cocina-italiana-cabeza-pide-parar-pero-volveremos.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Cierra Sandro Restaurante, un emblema de la cocina italiana: «La cabeza me pide parar, pero volveremos»",
+    "published": "2026-12-19T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-19T03:48:01.000Z"
  },
  {
   "id": "st7ee7ff4c71",
@@ -2330,7 +3529,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/3ebc0286-8b67-4445-81ab-75fc44b93726_16-9-aspect-ratio_default_0_x609y270.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/futuro-mercat-nou-ibiza-divide-137635532.html"
-  }
+  },
+  "distinctFrom": [
+   "stddf1ed8f2a"
+  ]
  },
  {
   "id": "st922780cdba",
@@ -2542,44 +3744,122 @@
     "lang": "es",
     "title": "Mueren dos jóvenes de 19 y 18 años en un accidente de tráfico entre Porreres y Campos",
     "published": "2026-12-19T00:44:54.000Z"
+   },
+   {
+    "id": "1d115867cfe9",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/19/jovenes-accidente-campos-estaban-celebrando-137664271.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Los jóvenes del accidente de Campos estaban celebrando la fiesta del 18 cumpleaños de la fallecida",
+    "published": "2026-12-19T11:34:53.000Z"
+   },
+   {
+    "id": "41959f965a8e",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/19/2773317/sido-noche-muy-triste-aun-cuesta-encontrar-palabras-ante-tanto-dolor.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "«Ha sido una noche muy triste, aún me cuesta encontrar las palabras ante tanto dolor»",
+    "published": "2026-12-19T11:00:00.000Z"
+   },
+   {
+    "id": "c476ad31ffd8",
+    "url": "https://www.elmundo.es/baleares/2026/12/19/6b26579021efa0482e8b4594.html",
+    "sourceId": "elmundobaleares",
+    "lang": "es",
+    "title": "Mueren dos jóvenes de 18 y 19 años y tres menores resultan heridas en un accidente de tráfico en Porreres (Mallorca)",
+    "published": "2026-12-19T10:20:11.000Z"
+   },
+   {
+    "id": "3ccd812445af",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/19/campos-decreta-dia-luto-muerte-137663416.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Campos decreta un día de luto por la muerte de dos jóvenes en un accidente de tráfico",
+    "published": "2026-12-19T10:08:54.000Z"
+   },
+   {
+    "id": "40de8b4ebecb",
+    "url": "https://ib3.org/dos-joves-de-18-i-19-anys-moren-en-un-accident-de-transit-entre-campos-i-porreres",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Dos joves de 18 i 19 anys moren en un accident de trànsit entre Campos i Porreres",
+    "published": "2026-12-19T09:22:55.000Z"
+   },
+   {
+    "id": "1d9e5dac0fd8",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/conmocion-en-mallorca-por-la-muerte-de-dos-jovenes-en-un-accidente-de-trafico/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Conmoción en Mallorca por la muerte de dos jóvenes en un accidente de tráfico",
+    "published": "2026-12-19T09:00:14.000Z"
+   },
+   {
+    "id": "f76fde44b4c1",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/19/jovenes-mueren-estrellarse-coche-arbol-137661361.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Dos jóvenes mueren al estrellarse con un coche contra un árbol en la carretera de Campos a Porreres",
+    "published": "2026-12-19T08:09:33.000Z"
+   },
+   {
+    "id": "e5626bbb9084",
+    "url": "https://www.europapress.es/illes-balears/noticia-mueren-dos-jovenes-19-18-anos-tres-menores-resultan-heridas-accidente-trafico-mallorca-20261219000437.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Mueren dos jóvenes y tres menores resultan heridas en un accidente de tráfico en Mallorca",
+    "published": "2026-12-18T23:04:37.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-19T00:44:54.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T05:43:32.274Z",
+  "lastArticleAt": "2026-12-19T11:34:53.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:54:39.399Z",
   "islands": [
    "mallorca"
   ],
-  "topic": "sociedad",
+  "topic": "sucesos",
   "es": {
-   "title": "Dos jóvenes de 19 y 18 años mueren en accidente de tráfico en Porreres",
-   "summary": "Un Porsche se salió de la vía y chocó contra un árbol en la carretera MA‑5040, provocando la muerte de dos jóvenes de 19 y 18 años.",
+   "title": "Dos jóvenes mueren y tres menores resultan heridas tras chocar contra un árbol entre Porreres y Campos",
+   "summary": "Un joven de 19 años y una chica de 18 han fallecido en un accidente de tráfico ocurrido en la carretera MA-5040. En el vehículo viajaban otras tres adolescentes que requirieron hospitalización.",
    "body": [
-    "El pasado viernes por la tarde un Porsche que circulaba por la carretera MA‑5040, a la altura del kilómetro 4, se salió de la vía y colisionó contra un árbol en el término municipal de Porreres. Según la información de los medios, el impacto fue de gran intensidad.",
-    "Los ocupantes del vehículo eran dos jóvenes de 19 y 18 años, quienes fallecieron en el accidente. Un medio indica que había tres personas en los asientos traseros que fueron rescatadas por los bomberos, lo que genera una discrepancia respecto al número de ocupantes citados en la otra fuente."
+    "Un joven de 19 años y una chica de 18 murieron este viernes por la noche en un siniestro vial registrado en la carretera MA-5040, entre los municipios de Porreres y Campos. El vehículo en el que viajaban, un Porsche, se salió de la vía e impactó fuertemente contra un árbol a la altura del kilómetro 4, sobre las 22:15 horas según IB3 Notícies.",
+    "En los asientos traseros del coche se encontraban otras tres menores, de 16 y 17 años, que tuvieron que ser rescatadas por los bomberos. Todas ellas resultaron heridas —una de gravedad y las otras dos menos graves, según detalla Diario de Mallorca— y fueron trasladadas a centros hospitalarios."
    ]
   },
   "ca": {
-   "title": "Dos joves de 19 i 18 anys moren en accident de trànsit a Porreres",
-   "summary": "Un Porsche es va sortir de la via i ha xocat contra un arbre a la carretera MA‑5040, provocant la mort de dos joves de 19 i 18 anys.",
+   "title": "Dos joves moren i tres menors resulten ferides en xocar contra un arbre entre Porreres i Campos",
+   "summary": "Un jove de 19 anys i una noia de 18 han mort en un accident de trànsit a la carretera MA-5040. Al vehicle hi viatjaven tres adolescents més que van haver de ser hospitalitzades.",
    "body": [
-    "Divendres al vespre, un Porsche que circulava per la carretera MA‑5040, a l’alçada del quilòmetre 4, es va sortir de la via i ha col·lidit contra un arbre al terme municipal de Porreres. Segons les fonts, l’impacte va ser de gran intensitat.",
-    "Els ocupants del vehicle eren dos joves de 19 i 18 anys, que van morir en l’accident. Un mitjà indica que hi havia tres persones als seients del darrere que van ser rescates pels bombers, cosa que genera una discrepància respecte al nombre d’ocupants indicat per l’altra font."
+    "Un jove de 19 anys i una noia de 18 van morir aquest divendres vespre en un sinistre viari ocorregut a la carretera MA-5040, entre Porreres i Campos. El vehicle en què viatjaven, un Porsche, va sortir de la via i va col·lidir amb gran força contra un arbre a l'altura del quilòmetre 4, cap a les 22.15 hores segons IB3 Notícies.",
+    "Als seients del darrere del cotxe viatjaven tres menors més, de 16 i 17 anys, que van haver de ser rescatades pels bombers. Totes tres van resultar ferides —una d'elles greu i les altres dues menys greus, segons Diario de Mallorca— i van ser traslladades a centres hospitalaris."
    ]
   },
   "facts": [
    {
-    "es": "Dos jóvenes de 19 y 18 años murieron en el accidente",
-    "ca": "Dos joves de 19 i 18 anys van morir en l'accident",
+    "es": "Dos jóvenes de 19 y 18 años han fallecido en un choque contra un árbol en la carretera MA-5040 entre Porreres y Campos.",
+    "ca": "Dos joves de 19 i 18 anys han mort en un xoc contra un arbre a la carretera MA-5040 entre Porreres i Campos.",
     "sources": [
      "arabalears",
-     "mallorcadiario"
+     "europapress",
+     "mallorcadiario",
+     "diariodemallorca",
+     "noudiari",
+     "ib3"
     ]
    },
    {
-    "es": "El vehículo era un Porsche que chocó contra un árbol en la carretera MA‑5040, km 4, en Porreres",
-    "ca": "El vehicle era un Porsche que va xocar contra un arbre a la carretera MA‑5040, km 4, a Porreres",
+    "es": "Otras tres ocupantes, menores de edad, resultaron heridas y fueron hospitalizadas tras ser rescatadas por los bomberos.",
+    "ca": "Tres ocupants més, menors d'edat, van resultar ferides i hospitalitzades després de ser rescatades pels bombers.",
+    "sources": [
+     "europapress",
+     "mallorcadiario",
+     "diariodemallorca",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El vehículo implicado en el siniestro era un Porsche.",
+    "ca": "El vehicle implicat en el sinistre era un Porsche.",
     "sources": [
      "arabalears",
      "mallorcadiario"
@@ -2587,8 +3867,8 @@
    }
   ],
   "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-12-19T05:43:32.274Z",
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:54:39.399Z",
   "slug": "dos-jovenes-de-19-y-18-anos-mueren-en-accidente-de-trafico-en-porreres-b74f1",
   "status": "verified",
   "image": {
@@ -4378,7 +5658,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/ab906e80-e818-46eb-9eb0-0768dd899d81_16-9-aspect-ratio_default_0_x1000y444.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/18/mercat-vell-ibiza-reabrira-semana-137647348.html"
-  }
+  },
+  "distinctFrom": [
+   "st6a65243a0c",
+   "st52ac122da2"
+  ]
  },
  {
   "id": "st9297840a4e",
@@ -4777,6 +6061,80 @@
   "distinctFrom": [
    "st4325b79db9"
   ]
+ },
+ {
+  "id": "ste250f97d2c",
+  "createdAt": "2026-12-19T11:54:00.295Z",
+  "firstPublished": "2026-12-18T16:17:04.000Z",
+  "articles": [
+   {
+    "id": "cc816de3a734",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/19/2773227/aeropuerto-ibiza-preve-1783-vuelos-durante-fiestas-navidad.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El aeropuerto de Ibiza prevé 1.783 vuelos durante las fiestas de Navidad",
+    "published": "2026-12-19T07:38:28.000Z"
+   },
+   {
+    "id": "88f26f6ef423",
+    "url": "https://www.europapress.es/illes-balears/noticia-aeropuertos-baleares-operaran-total-10249-vuelos-navidad-20261218171704.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Los aeropuertos de Baleares operarán un total 10.249 de vuelos esta Navidad",
+    "published": "2026-12-18T16:17:04.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T07:38:28.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T12:00:30.496Z",
+  "islands": [
+   "baleares",
+   "ibiza"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "Los aeropuertos de Baleares prevén operar más de 10.000 vuelos durante la Navidad",
+   "summary": "Las instalaciones aeroportuarias de las islas tienen programadas 10.249 operaciones entre el 18 de diciembre y el 10 de enero. De estas conexiones, el aeródromo de Ibiza asumirá 1.783 movimientos.",
+   "body": [
+    "Los aeropuertos del archipiélago balear gestionarán un total de 10.249 vuelos a lo largo del periodo festivo de Navidad. La operativa abarca desde el viernes 18 de diciembre hasta el domingo 10 de enero.",
+    "Dentro de esta programación conjunta de la red balear, el aeropuerto de Ibiza tiene previstos 1.783 vuelos comerciales para esas mismas fechas, según los datos facilitados por Aena."
+   ]
+  },
+  "ca": {
+   "title": "Els aeroports de les Balears preveuen operar més de 10.000 vols durant el Nadal",
+   "summary": "Les instal·lacions aeroportuàries de les illes tenen programades 10.249 operacions entre el 18 de desembre i el 10 de gener. D'aquestes connexions, l'aeròdrom d'Eivissa n'assumirà 1.783.",
+   "body": [
+    "Els aeroports de l'arxipèlag balear gestionaran un total de 10.249 vols al llarg del període festiu de Nadal. L'operativa s'estén des del divendres 18 de desembre fins al diumenge 10 de gener.",
+    "Dins aquesta programació conjunta de la xarxa balear, l'aeroport d'Eivissa té previstos 1.783 vols comercials per a aquestes mateixes dates, segons les dades facilitades per Aena."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los aeropuertos de Baleares operarán 10.249 vuelos entre el 18 de diciembre y el 10 de enero.",
+    "ca": "Els aeroports de les Balears operaran 10.249 vols entre el 18 de desembre i el 10 de gener.",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "El aeropuerto de Ibiza tiene programados 1.783 vuelos en el mismo periodo navideño, según Aena.",
+    "ca": "L'aeroport d'Eivissa té programats 1.783 vols en el mateix període nadalenc, segons Aena.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T12:00:30.496Z",
+  "slug": "los-aeropuertos-de-baleares-preven-operar-mas-de-10-000-vuelos-97d2c",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4896309.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/19/2773227/aeropuerto-ibiza-preve-1783-vuelos-durante-fiestas-navidad.html"
+  }
  },
  {
   "id": "st0116ae5fd7",
@@ -5957,10 +7315,76 @@
     "lang": "ca",
     "title": "Aprovada la reconversió de sòl rústic per al nou polígon d’Andratx",
     "published": "2026-12-18T13:18:14.000Z"
+   },
+   {
+    "id": "d639b967dc93",
+    "url": "https://www.arabalears.cat/societat/andratx-inicia-requalificacio-17-hectarees-sol-rustic-protegit-construir-poligon_1_5948567.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Andratx inicia la requalificació de 17 hectàrees de sòl rústic protegit per construir-hi un polígon",
+    "published": "2026-12-19T09:15:13.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-18T13:18:14.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T09:15:13.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-19T11:59:46.765Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Ayuntamiento de Andratx inicia la reconversión de suelo rústico para un polígono de servicios",
+   "summary": "El pleno municipal aprueba de forma inicial la modificación urbanística de más de 170.000 metros cuadrados protegidos cerca de Camp de Mar. La propuesta ha salido adelante con el apoyo del PP.",
+   "body": [
+    "El Ayuntamiento de Andratx ha dado luz verde al inicio de los trámites para crear un nuevo polígono de servicios en el municipio. La iniciativa contempla la reclasificación de terrenos rústicos protegidos ubicados junto a la carretera que conecta Andratx con Camp de Mar, los cuales abarcan más de 170.000 metros cuadrados (176.320 metros cuadrados según Ara Balears).",
+    "La modificación inicial del planeamiento urbanístico afecta a un espacio catalogado actualmente como Área Rural de Interés Paisajístico (ARIP). La medida fue aprobada por el pleno con el voto favorable del Partido Popular, la oposición del PSIB-PSOE y Més, y la abstención de El Pi y Vox."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament d'Andratx inicia la reconversió de sòl rústic per a un polígon de serveis",
+   "summary": "El ple municipal aprova inicialment la modificació urbanística de més de 170.000 metres quadrats protegits a prop de Camp de Mar. La proposta ha tirat endavant amb el suport del PP.",
+   "body": [
+    "L'Ajuntament d'Andratx ha donat llum verda a l'inici dels tràmits per crear un nou polígon de serveis al municipi. La iniciativa contempla la reclassificació de terrenys rústics protegits situats devora la carretera que connecta Andratx amb Camp de Mar, els quals abasten més de 170.000 metres quadrats (176.320 metres quadrats segons l'Ara Balears).",
+    "La modificació inicial del planejament urbanístic afecta un espai catalogat actualment com a Àrea Rural d'Interès Paisatgístic (ARIP). La mesura es va aprovar al ple amb el vot favorable del Partit Popular, l'oposició del PSIB-PSOE i Més, i l'abstenció d'El Pi i Vox."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El pleno de Andratx aprueba inicialmente la modificación urbanística para el nuevo polígono de servicios.",
+    "ca": "El ple d'Andratx aprova inicialment la modificació urbanística per al nou polígon de serveis.",
+    "sources": [
+     "ib3",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La superficie afectada supera los 170.000 metros cuadrados de suelo rústico protegido junto a Camp de Mar.",
+    "ca": "La superfície afectada supera els 170.000 metres quadrats de sòl rústic protegit devora Camp de Mar.",
+    "sources": [
+     "ib3",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La votación contó con los votos a favor del PP, el voto en contra de PSIB y Més, y la abstención de El Pi y Vox.",
+    "ca": "La votació va comptar amb els vots a favor del PP, el vot en contra de PSIB i Més, i l'abstenció d'El Pi i Vox.",
+    "sources": [
+     "ib3",
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-19T11:59:46.765Z",
+  "slug": "el-ayuntamiento-de-andratx-inicia-la-reconversion-de-suelo-rustico-90b95",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/59d15cd6-3c15-444c-9e94-7722c0252967_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/andratx-inicia-requalificacio-17-hectarees-sol-rustic-protegit-construir-poligon_1_5948567.html"
+  }
  },
  {
   "id": "stc2280b09fb",
@@ -18209,61 +19633,70 @@
     "lang": "es",
     "title": "El PP y Vox en Cort rechazan apoyar la personación del Consell de Mallorca en el caso Bestard",
     "published": "2026-12-17T16:43:50.000Z"
+   },
+   {
+    "id": "60e14c568fba",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/19/2772957/bestard-aporta-fotos-actos-para-justificar-uso-coches-oficiales.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Bestard aporta fotos en actos para justificar el uso de coches oficiales",
+    "published": "2026-12-19T03:48:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-17T20:16:56.000Z",
+  "lastArticleAt": "2026-12-19T03:48:01.000Z",
   "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-17T20:35:53.549Z",
+  "writtenAt": "2026-12-19T11:54:41.728Z",
   "islands": [
    "mallorca"
   ],
   "topic": "tribunales",
   "es": {
-   "title": "Bestard, imputado por malversación, declaró ante la jueza sobre el uso de coches oficiales",
-   "summary": "El vicepresidente segundo del Consell de Mallorca, Pedro Bestard, ha sido imputado por presunta malversación de caudales públicos. Su exsecretaria técnica ha detallado ante la justicia las instrucciones recibidas para el uso personal de vehículos oficiales.",
+   "title": "Bestard investigado por malversación tras declarar su exsecretaria y debatirse su personación en Cort",
+   "summary": "La exsecretaria técnica de Pedro Bestard ha declarado ante la jueza sobre el uso personal de coches oficiales, mientras PP y Vox han rechazado apoyar la personación del Consell de Mallorca en la causa.",
    "body": [
-    "Pedro Bestard, dirigente de Vox y vicepresidente segundo del Consell de Mallorca, ha sido imputado por la jueza que investiga un presunto delito de malversación de caudales públicos. La investigación se centra en el uso personal de vehículos oficiales asignados al departamento de Medio Ambiente, Medio Rural y Deportes, del que Bestard era responsable.",
-    "Magdalena Ribot, exsecretaria técnica de Bestard, declaró la semana pasada ante el juzgado. Según relató, en diciembre de 2023 Bestard le preguntó si sobraba dinero ese año y, al recibir respuesta afirmativa, propuso comprar un coche para uso personal. Además, según Ara Balears, el político habría enviado correos electrónicos a sus subordinados ordenando eliminar los distintivos del Consell de un vehículo de la flota para utilizarlo él mismo, a pesar de tener otro coche a su disposición.",
-    "Paralelamente, el caso ha llegado al pleno del Ayuntamiento de Palma. Vox y el PP han rechazado una moción de MÉS per Palma para apoyar la personación del Consell de Mallorca en la causa judicial. Neus Truyol, portavoz de MÉS, calificó la situación de «caso muy grave» que afecta a la institución insular."
+    "Magdalena Ribot, exsecretaria técnica de Pedro Bestard en el departamento de Medio Ambiente del Consell de Mallorca, ha declarado ante la jueza que investiga al vicepresidente segundo de la institución insular por presunta malversación. Según Diario de Mallorca, Ribot relató que en diciembre de 2023 Bestard le preguntó si sobraba dinero para comprar un coche que él utilizaría personalmente.",
+    "Ara Balears añade que el dirigente de Vox habría dado instrucciones por correo electrónico a sus subordinados para eliminar los distintivos oficiales de uno de los vehículos adquiridos para renovar la flota, con el fin de usarlo privadamente. La investigación se centra en el uso indebido de vehículos oficiales.",
+    "Paralelamente, la causa ha llegado al pleno del Ayuntamiento de Palma. Según Última Hora y Europa Press, los grupos de Vox y PP han rechazado la moción de MÉS per Palma para apoyar la personación del Consell de Mallorca en el procedimiento judicial, manteniendo la presunción de inocencia del investigado."
    ]
   },
   "ca": {
-   "title": "Bestard, imputat per malversació, va declarar davant la jutgessa sobre l'ús de cotxes oficials",
-   "summary": "El vicepresident segon del Consell de Mallorca, Pedro Bestard, ha estat imputat per presumpta malversació de cabals públics. La seva exsecretària tècnica ha detallat davant la justícia les instruccions rebudes per a l'ús personal de vehicles oficials.",
+   "title": "Bestard investigat per malversació després de la declaració de la seva exsecretària i el debat a Cort",
+   "summary": "L'exsecretària tècnica de Pedro Bestard ha declarat davant la jutgessa sobre l'ús personal de cotxes oficials, mentre que el PP i Vox han rebutjat donar suport a la personació del Consell de Mallorca en la causa.",
    "body": [
-    "Pedro Bestard, dirigent de Vox i vicepresident segon del Consell de Mallorca, ha estat imputat per la jutgessa que investiga un presumpte delicte de malversació de cabals públics. La investigació se centra en l'ús personal de vehicles oficials assignats al departament de Medi Ambient, Medi Rural i Esports, del qual Bestard era responsable.",
-    "Magdalena Ribot, exsecretària tècnica de Bestard, va declarar la setmana passada davant el jutjat. Segons va relatar, el desembre de 2023 Bestard li va preguntar si sobrava diners aquell any i, en rebre resposta afirmativa, va proposar comprar un cotxe per a ús personal. A més, segons Ara Balears, el polític hauria enviat correus electrònics als subordinats ordenant eliminar els distintius del Consell d'un vehicle de la flota per a fer-lo servir ell mateix, tot i tenir-ne un altre a la seva disposició.",
-    "Paral·lelament, el cas ha arribat al ple de l'Ajuntament de Palma. Vox i el PP han rebutjat una moció de MÉS per Palma per a donar suport a la personació del Consell de Mallorca en la causa judicial. Neus Truyol, portaveu de MÉS, va qualificar la situació de «cas molt greu» que afecta la institució insular."
+    "Magdalena Ribot, exsecretària tècnica de Pedro Bestard al departament de Medi Ambient del Consell de Mallorca, ha declarat davant la jutgessa que investiga el vicepresident segon de la institució insular per un presumpte delicte de malversació. Segons el Diario de Mallorca, Ribot va explicar que el desembre de 2023 Bestard li va preguntar si sobrava diners per comprar un cotxe que ell utilitzaria personalment.",
+    "L'Ara Balears afegeix que el dirigent de Vox hauria donat instruccions per correu electrònic als subordinats per eliminar els distintius oficials d'un dels vehicles adquirits per renovar la flota, amb l'objectiu de fer-lo servir privadament. La investigació se centra en l'ús indegut de vehicles oficials.",
+    "Paral·lelament, la causa ha arribat al ple de l'Ajuntament de Palma. Segons l'Última Hora i l'Europa Press, els grups de Vox i PP han rebutjat la moció de MÉS per Palma per donar suport a la personació del Consell de Mallorca en el procediment judicial, mantenint la presumpció d'innocència de l'investigat."
    ]
   },
   "facts": [
    {
-    "es": "Pedro Bestard ha sido imputado por presunta malversación de caudales públicos.",
-    "ca": "Pedro Bestard ha estat imputat per presumpta malversació de cabals públics.",
+    "es": "Magdalena Ribot declaró ante la jueza sobre el uso personal de coches por parte de Bestard.",
+    "ca": "Magdalena Ribot va declarar davant la jutgessa sobre l'ús personal de cotxes per part de Bestard.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Bestard es investiga por presunta malversación en el uso de vehículos oficiales.",
+    "ca": "Bestard s'investiga per un presumpte delicte de malversació en l'ús de vehicles oficials.",
     "sources": [
      "diariodemallorca",
+     "ultimahora",
+     "europapress",
      "arabalears"
     ]
    },
    {
-    "es": "Magdalena Ribot, exsecretaria técnica, declaró ante la jueza sobre las instrucciones de Bestard.",
-    "ca": "Magdalena Ribot, exsecretària tècnica, va declarar davant la jutgessa sobre les instruccions de Bestard.",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Bestard habría ordenado por correo electrónico eliminar los distintivos oficiales de un coche para uso personal.",
-    "ca": "Bestard hauria ordenat per correu electrònic eliminar els distintius oficials d'un cotxe per a ús personal.",
+    "es": "Según Ara Balears, Bestard ordenó por email eliminar los distintivos oficiales de un coche.",
+    "ca": "Segons l'Ara Balears, Bestard va ordenar per correu electrònic eliminar els distintius oficials d'un cotxe.",
     "sources": [
      "arabalears"
     ]
    },
    {
-    "es": "Vox y PP rechazaron en el Ayuntamiento de Palma apoyar la personación del Consell en la causa.",
-    "ca": "Vox i el PP van rebutjar a l'Ajuntament de Palma donar suport a la personació del Consell en la causa.",
+    "es": "PP y Vox rechazaron en Cort apoyar la personación del Consell de Mallorca en la causa.",
+    "ca": "El PP i Vox van rebutjar a Cort donar suport a la personació del Consell de Mallorca en la causa.",
     "sources": [
      "ultimahora",
      "europapress"
@@ -18272,7 +19705,7 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-17T20:35:53.549Z",
+  "updatedAt": "2026-12-19T11:54:41.728Z",
   "slug": "bestard-imputado-por-malversacion-declaro-ante-la-jueza-sobre-el-uso-c2b23",
   "status": "verified",
   "image": {
@@ -37450,26 +38883,6 @@
   }
  },
  {
-  "id": "st7dedddce37",
-  "createdAt": "2026-12-12T11:29:21.988Z",
-  "firstPublished": "2026-12-12T08:00:00.000Z",
-  "articles": [
-   {
-    "id": "baf94929e7d8",
-    "url": "https://www.diariodemallorca.es/mallorca-delicia/2026/12/12/vorera-huerto-mar-mesa-sabor-137102897.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Vorera, del huerto y del mar a la mesa con todo el sabor de Mallorca",
-    "published": "2026-12-12T08:00:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-12T08:00:00.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-12T11:39:42.905Z",
-  "hidden": true
- },
- {
   "id": "st6b3343ede2",
   "createdAt": "2026-12-12T11:29:21.988Z",
   "firstPublished": "2026-12-12T07:58:00.000Z",
@@ -37669,26 +39082,6 @@
    "sourceId": "noudiari",
    "articleUrl": "https://www.noudiari.es/local-ibiza/20-anos-de-picudo-rojo-en-ibiza-miles-de-palmeras-arrasadas-y-278-000-escarabajos-atrapados/"
   }
- },
- {
-  "id": "stc5e3918e08",
-  "createdAt": "2026-12-12T11:29:21.988Z",
-  "firstPublished": "2026-12-12T07:35:00.000Z",
-  "articles": [
-   {
-    "id": "cb136b2402cf",
-    "url": "https://www.periodicodeibiza.es/noticias/nacional/2026/12/12/2768527/profugo-puigdemont-embarca-rumbo-espana-tras-nueve-anos-huido.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El prófugo Puigdemont aterriza en España tras nueve años huido",
-    "published": "2026-12-12T07:35:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-12T07:35:00.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-12T11:40:23.542Z",
-  "hidden": true
  },
  {
   "id": "st5da9edfb37",
@@ -126062,138 +127455,6 @@
   ]
  },
  {
-  "id": "stbcc229b699",
-  "createdAt": "2026-11-19T09:32:51.827Z",
-  "firstPublished": "2026-11-19T08:29:00.000Z",
-  "articles": [
-   {
-    "id": "4691b3d8b6fc",
-    "url": "https://www.menorca.info/menorca/local/2026/11/19/2753033/viento-obliga-cerrar-puerto-ciutadella-suspender-trayectos-maritimo.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El viento obliga a cerrar el puerto de Ciutadella y a suspender trayectos marítimo",
-    "published": "2026-11-19T08:29:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T08:29:00.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-11-19T09:39:18.786Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "movilidad",
-  "es": {
-   "title": "El temporal cierra el puerto de Ciutadella y suspende las líneas marítimas",
-   "summary": "La fuerte racha de viento ha provocado el cierre del puerto de Son Blanc a las 5:00 de la madrugada.",
-   "body": [
-    "El viento y las condiciones adversas del temporal marítimo han obligado a cerrar el puerto de Son Blanc, en Ciutadella de Menorca, a las cinco de la madrugada de este jueves.",
-    "Esta medida ha alterado el tráfico marítimo, suspendiendo las rutas que conectan la ciudad menorquina con Mallorca y Barcelona."
-   ]
-  },
-  "ca": {
-   "title": "El temporal tanca el port de Ciutadella i suspend les línies marítimes",
-   "summary": "Les fortes rafegades de vent han provocat el tancament del port de Son Blanc a les cinc de la matinada.",
-   "body": [
-    "El vent i les condicions adverses del temporal marítim han obligat a tancar el port de Son Blanc, a Ciutadella de Menorca, a les cinc de la matinada d'aquest dijous.",
-    "Aquesta mesura ha alterat el trànsit marítim, suspent les rutes que connecten la ciutat menorquina amb Mallorca i Barcelona."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El puerto de Son Blanc en Ciutadella cerró a las 5:00 de la madrugada del jueves.",
-    "ca": "El port de Son Blanc a Ciutadella va tancar a les cinc de la matinada del dijous.",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Se suspendieron las rutas marítimas entre Ciutadella, Mallorca y Barcelona.",
-    "ca": "Es van suspendre les rutes marítimes entre Ciutadella, Mallorca i Barcelona.",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "La causa fue el viento y el temporal marítimo.",
-    "ca": "La causa va ser el vent i el temporal marítim.",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-19T09:39:18.786Z",
-  "slug": "el-temporal-cierra-el-puerto-de-ciutadella-y-suspende-las-lineas-9b699",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4854845.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/menorca/local/2026/11/19/2753033/viento-obliga-cerrar-puerto-ciutadella-suspender-trayectos-maritimo.html"
-  }
- },
- {
-  "id": "st0aab6364af",
-  "createdAt": "2026-11-19T09:32:51.827Z",
-  "firstPublished": "2026-11-19T08:26:29.000Z",
-  "articles": [
-   {
-    "id": "e21c3f909377",
-    "url": "https://www.europapress.es/illes-balears/noticia-noche-tropical-pleno-noviembre-mallorca-minimas-24c-20261119092629.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "Noche tropical en pleno noviembre en Mallorca: mínimas de 24ºC",
-    "published": "2026-11-19T08:26:29.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T08:26:29.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-19T09:39:53.027Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "medioambiente",
-  "es": {
-   "title": "Noche tropical en Mallorca con mínimas de 24 ºC",
-   "summary": "Mallorca ha registrado una noche tropical, con temperaturas mínimas superiores a los 20 ºC, alcanzando los 24 ºC en Banyalbufar.",
-   "body": [
-    "En las últimas horas, el archipiélago balear ha experimentado lo que se denomina noche tropical, un fenómeno en el que las temperaturas mínimas superan los 20 ºC. Según Europa Press Baleares, este fenómeno se ha extendido a prácticamente todas las islas.",
-    "En Mallorca, el municipio de Banyalbufar ha registrado la mínima más alta, con 24 ºC, mientras que el resto del territorio ha mantenido valores por encima de los 20 ºC."
-   ]
-  },
-  "ca": {
-   "title": "Nit tropical a Mallorca amb mínimes de 24 ºC",
-   "summary": "Mallorca ha registrat una nit tropical, amb temperatures mínimes superiors a 20 ºC, arribant a 24 ºC a Banyalbufar.",
-   "body": [
-    "En les últimes hores, l'arxipèlag balear ha experimentat el que es coneix com a nit tropical, un fenomen en què les temperatures mínimes superen els 20 ºC. Segons Europa Press Balears, aquest fenomen s'ha estès a pràcticament totes les illes.",
-    "A Mallorca, el municipi de Banyalbufar ha registrat la mínima més alta, amb 24 ºC, mentre que la resta del territori ha mantingut valors per sobre dels 20 ºC."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Mínima de 24 ºC registrada en Banyalbufar",
-    "ca": "Mínima de 24 ºC registrada a Banyalbufar",
-    "sources": [
-     "europapress"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-19T09:39:53.027Z",
-  "slug": "noche-tropical-en-mallorca-con-minimas-de-24-c-364af",
-  "status": "single",
-  "image": {
-   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261119092629_800.jpg",
-   "sourceId": "europapress",
-   "articleUrl": "https://www.europapress.es/illes-balears/noticia-noche-tropical-pleno-noviembre-mallorca-minimas-24c-20261119092629.html"
-  },
-  "hidden": true,
-  "mergedInto": "stf5996f5ecf"
- },
- {
   "id": "stcae21939b7",
   "createdAt": "2026-11-19T09:32:51.827Z",
   "firstPublished": "2026-11-19T05:01:36.000Z",
@@ -126594,86 +127855,6 @@
   ]
  },
  {
-  "id": "stfa1b52e269",
-  "createdAt": "2026-11-19T09:32:51.827Z",
-  "firstPublished": "2026-11-19T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "5faff85f4b44",
-    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/19/2753015/ultimo-dia-para-pedir-voto-por-correo-donde-hasta-hora-tramitarlo-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Último día para pedir el voto por correo: ¿dónde y hasta qué hora tramitarlo en Ibiza?",
-    "published": "2026-11-19T07:59:00.000Z"
-   },
-   {
-    "id": "4dd3b300399f",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/19/2739233/ultimo-dia-para-solicitar-voto-por-correo-para-elecciones-generales-2026.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ultimo día para solicitar el voto por correo para las elecciones generales de 2026",
-    "published": "2026-11-19T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T07:59:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-19T09:44:01.040Z",
-  "islands": [
-   "ibiza",
-   "formentera"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Último día para solicitar el voto por correo en Ibiza y Formentera",
-   "summary": "Hoy, 19 de noviembre, se cierra el plazo legal para pedir el voto por correo de cara a las elecciones generales del 29 de noviembre.",
-   "body": [
-    "La cuenta atrás para las elecciones generales del próximo domingo 29 de noviembre entra este jueves en una de sus fechas clave. En Ibiza y Formentera, el 19 de noviembre es el último día para solicitar el voto por correo, trámite indispensable para quienes no puedan acudir a su colegio electoral o estén fuera de su residencia habitual.",
-    "Este límite solo afecta a la solicitud de la modalidad de sufragio; el depósito de las papeletas podrá realizarse en la fecha de votación, sin que exista un plazo adicional para ello."
-   ]
-  },
-  "ca": {
-   "title": "Últim dia per sol·licitar el vot per correu a Eivissa i Formentera",
-   "summary": "Avui, 19 de novembre, es tanca el termini legal per demanar el vot per correu d’antena a les eleccions generals del 29 de novembre.",
-   "body": [
-    "El compte enrere per a les eleccions generals del proper diumenge 29 de novembre entra aquest dijous en una de les seves dates clau. A Eivissa i Formentera, el 19 de novembre és l’últim dia per sol·licitar el vot per correu, tràmit indispensable per a qui prevegi que no podrà acudir al seu col·legi electoral o es trobi fora del seu lloc de residència habitual.",
-    "Aquest límit només afecta a la sol·licitud d’aquesta modalitat de sufragi; el dipòsit de les paperetes es podrà fer el dia de votació, sense cap termini addicional per a això."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El plazo para solicitar el voto por correo finaliza el 19 de noviembre de 2026 (F1)",
-    "ca": "El termini per sol·licitar el vot per correu finalitza el 19 de novembre de 2026 (F1)",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   },
-   {
-    "es": "Las elecciones generales se celebrarán el domingo 29 de noviembre de 2026 (F1)",
-    "ca": "Les eleccions generals es celebraran el diumenge 29 de novembre de 2026 (F1)",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-19T09:44:01.040Z",
-  "slug": "ultimo-dia-para-solicitar-el-voto-por-correo-en-ibiza-y-formentera-2e269",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4854817.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/19/2753015/ultimo-dia-para-pedir-voto-por-correo-donde-hasta-hora-tramitarlo-ibiza.html"
-  },
-  "distinctFrom": [
-   "st5164b06088",
-   "stc116cbdb87"
-  ],
-  "hidden": true,
-  "mergedInto": "std5a04bc621"
- },
- {
   "id": "stb06f068bc5",
   "createdAt": "2026-11-19T01:28:17.704Z",
   "firstPublished": "2026-11-18T21:49:21.000Z",
@@ -126756,89 +127937,6 @@
   "distinctFrom": [
    "st58dd75b486"
   ]
- },
- {
-  "id": "st61ea7bda69",
-  "createdAt": "2026-11-19T01:28:17.704Z",
-  "firstPublished": "2026-11-18T20:31:00.000Z",
-  "articles": [
-   {
-    "id": "8fda7a53f1a8",
-    "url": "https://www.ultimahora.es/noticias/local/2026/11/18/2752593/colegio-psicologos-homenajea-profesionales-llevan-anos-vinculados-entidad.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Colegio de Psicólogos homenajea a los profesionales que llevan 25 años vinculados a la entidad",
-    "published": "2026-11-18T20:31:00.000Z"
-   },
-   {
-    "id": "8c0ea35b7178",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/19/colegio-psicologia-baleares-homenajea-profesionales-136608012.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El Colegio de Psicología de Baleares homenajea a los profesionales con 25 años de colegiación",
-    "published": "2026-11-19T10:06:56.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T10:06:56.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-20T01:15:24.302Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "El Colegio de Psicólogos de Baleares homenajea a 46 profesionales por 25 años de colegiación",
-   "summary": "El Colegio Oficial de Psicología de las Illes Balears reconoció a 46 psicólogos que cumplen 25 años de colegiación en una ceremonia celebrada en el Hospital Universitario Son Espases.",
-   "body": [
-    "El Colegio de Psicólogos de las Illes Balears (COPIB) organizó un acto de homenaje el miércoles en el Hospital Universitario Son Espases, donde fueron reconocidos 46 profesionales que cumplen 25 años de colegiación. La ceremonia, descrita por Última Hora y Diario de Mallorca, tuvo como objetivo valorar el compromiso de los psicólogos y su contribución al desarrollo de la disciplina.",
-    "La jornada también sirvió para destacar avances de la psicología en ámbitos como la educación y la Atención Primaria, y para premiar los mejores trabajos académicos de estudiantes, según la información de ambas fuentes."
-   ]
-  },
-  "ca": {
-   "title": "El Col·legi de Psicologia de les Illes Balears homenatja 46 professionals per 25 anys d'adhesió",
-   "summary": "El Col·legi Oficial de Psicologia de les Illes Balears ha reconegut 46 psicòlegs que celebren 25 anys d'adhesió en una cerimònia celebrada a l'Hospital Universitari Son Espases.",
-   "body": [
-    "El Col·legi de Psicologia de les Illes Balears (COPIB) va organitzar un acte d'homenatge aquest dimecres a l'Hospital Universitari Son Espases, on van ser reconeguts 46 professionals que compleixen 25 anys d'adhesió. La cerimònia, descrita per Última Hora i Diario de Mallorca, va tenir com a objectiu valorar el compromís dels psicòlegs i la seva aportació al desenvolupament de la disciplina.",
-    "La jornada també va servir per destacar els avenços de la psicologia en àmbits com l'educació i l'Atenció Primària, i per premiar els millors treballs acadèmics d'estudiants, segons la informació de les dues fonts."
-   ]
-  },
-  "facts": [
-   {
-    "es": "46 profesionales homenajeados por 25 años de colegiación",
-    "ca": "46 professionals homenatjats per 25 anys d'adhesió",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Acto celebrado en el Hospital Universitario Son Espases",
-    "ca": "Acte celebrat a l'Hospital Universitari Son Espases",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Organizado por el Colegio de Psicólogos de les Illes Balears (COPIB)",
-    "ca": "Organitzat pel Col·legi de Psicologia de les Illes Balears (COPIB)",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:15:24.302Z",
-  "slug": "el-colegio-de-psicologos-de-las-islas-baleares-homenajea-a-46-bda69",
-  "status": "verified",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4854445.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/18/2752593/colegio-psicologos-homenajea-profesionales-llevan-anos-vinculados-entidad.html"
-  }
  },
  {
   "id": "st014aa5f271",
@@ -127269,96 +128367,6 @@
   ]
  },
  {
-  "id": "ste2a513294d",
-  "createdAt": "2026-11-18T19:34:22.237Z",
-  "firstPublished": "2026-11-18T15:25:44.000Z",
-  "articles": [
-   {
-    "id": "5a4f53380a93",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/18/2752631/vox-intentan-evitar-comparecencia-del-regidor-llorenc-bauza-por-desalojo-acampada-plaza-espana.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Vox y PP intentan evitar la comparecencia del regidor Llorenç Bauzá por el desalojo de la acampada de Plaza España",
-    "published": "2026-11-18T15:25:44.000Z"
-   },
-   {
-    "id": "2bbe22b9af2b",
-    "url": "https://www.europapress.es/illes-balears/noticia-izquierda-pide-comparecencia-alcalde-palma-explique-desalojo-acampados-vivienda-20261119113930.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "La izquierda pide la comparecencia del alcalde de Palma para que explique el desalojo de los acampados por la vivienda",
-    "published": "2026-11-19T10:39:30.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T10:39:30.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-11-20T01:15:13.767Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "La izquierda exige la comparecencia del alcalde de Palma por el desalojo de la acampada",
-   "summary": "PSIB, MÉS per Palma y Unidas Podemos han solicitado que Jaime Martínez explique el desalojo de la plaza de España, una medida que Vox y PP intentaron bloquear en comisión.",
-   "body": [
-    "Los grupos municipales de PSIB, MÉS per Palma y Unidas Podemos han reclamado la comparecencia del alcalde de Palma, Jaime Martínez, para que dé explicaciones sobre el desalojo de la acampada por la vivienda situada en la plaza de España. Esta petición se produce tras las críticas de la oposición a la actuación realizada.",
-    "Según informa Última Hora, Vox y el PP intentaron este miércoles evitar la comparecencia del regidor de Seguridad Ciudadana, Llorenç Bauzá, en la comisión correspondiente. Jero Mayas, concejala de Vox y presidenta de la comisión, propuso retirar las preguntas argumentando que se trataba de temas jurídicos, una decisión que la oposición calificó de cuestionable incluso para la Policía Local.",
-    "Mientras que la derecha local buscaba limitar la intervención del concejal de Seguridad, la izquierda ha elevado la petición exigiendo la presencia del primer edil para aclarar los motivos del desalojo."
-   ]
-  },
-  "ca": {
-   "title": "L'esquerra exigeix la compareixença de l'alcalde de Palma pel desallotjament de l'acampada",
-   "summary": "PSIB, MÉS per Palma i Unidas Podemos han demanat que Jaime Martínez expliqui el desallotjament de la plaça d'Espanya, una mesura que Vox i PP van intentar bloquejar en comissió.",
-   "body": [
-    "Els grups municipals de PSIB, MÉS per Palma i Unidas Podemos han reclamat la compareixença de l'alcalde de Palma, Jaime Martínez, perquè doni explicacions sobre el desallotjament de l'acampada per l'habitatge situada a la plaça d'Espanya. Aquesta petició es produeix després de les crítiques de l'oposició a l'actuació realitzada.",
-    "Segons informa Última Hora, Vox i el PP van intentar aquest dimecres evitar la compareixença de l'regidor de Seguretat Ciutadana, Llorenç Bauzá, a la comissió corresponent. Jero Mayas, regidora de Vox i presidenta de la comissió, va proposar retirar les preguntes argumentant que es tractava de temes jurídics, una decisió que l'oposició va qualificar de qüestionable fins i tot per la Policia Local.",
-    "Mentrestant que la dreta local buscava limitar la intervenció de l'regidor de Seguretat, l'esquerra ha elevat la petició exigint la presència del primer edil per aclarir els motius del desallotjament."
-   ]
-  },
-  "facts": [
-   {
-    "es": "PSIB, MÉS per Palma y Unidas Podemos piden la comparecencia del alcalde Jaime Martínez.",
-    "ca": "PSIB, MÉS per Palma i Unidas Podemos demanen la compareixença de l'alcalde Jaime Martínez.",
-    "sources": [
-     "europapress"
-    ]
-   },
-   {
-    "es": "Vox y PP intentaron evitar la comparecencia del regidor Llorenç Bauzá.",
-    "ca": "Vox i PP van intentar evitar la compareixença de l'regidor Llorenç Bauzá.",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Jero Mayas, de Vox, propuso retirar las preguntas por ser temas jurídicos.",
-    "ca": "Jero Mayas, de Vox, va proposar retirar les preguntes per ser temes jurídics.",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "El desalojo afecta a la acampada por la vivienda en la plaza de España.",
-    "ca": "El desallotjament afecta a l'acampada per l'habitatge a la plaça d'Espanya.",
-    "sources": [
-     "ultimahora",
-     "europapress"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-20T01:15:13.767Z",
-  "slug": "la-izquierda-exige-la-comparecencia-del-alcalde-de-palma-por-el-3294d",
-  "status": "verified",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4854013.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/18/2752631/vox-intentan-evitar-comparecencia-del-regidor-llorenc-bauza-por-desalojo-acampada-plaza-espana.html"
-  }
- },
- {
   "id": "stbe5226c982",
   "createdAt": "2026-11-18T19:34:22.236Z",
   "firstPublished": "2026-11-18T15:20:56.000Z",
@@ -127775,181 +128783,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/futbol/copa-rey/2026-2027/alcoyano-mallorca-3312026_01_03_20262501_2026181.html"
   }
- },
- {
-  "id": "stc718d07527",
-  "createdAt": "2026-11-18T11:30:55.830Z",
-  "firstPublished": "2026-11-18T10:20:42.000Z",
-  "articles": [
-   {
-    "id": "aa319613e6da",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/18/ibiza-aemet-tiempo-calor-dvl-136568026.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "¿Por qué hace tanto calor en Ibiza y Formentera en pleno noviembre? La Aemet explica qué está pasando",
-    "published": "2026-11-18T10:20:42.000Z"
-   },
-   {
-    "id": "8e9cc667a3e1",
-    "url": "https://www.noudiari.es/local-ibiza/las-temperaturas-tropicales-se-abren-paso-en-pleno-noviembre-en-ibiza-y-formentera-hasta-11-grados-por-encima-de-la-minima-habitual/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "Las temperaturas tropicales se abren paso en pleno noviembre en Ibiza y Formentera: hasta 11 grados por encima de la mínima habitual",
-    "published": "2026-11-19T09:22:43.000Z"
-   },
-   {
-    "id": "4b39a8599d3c",
-    "url": "https://www.arabalears.cat/societat/banyalbufar-registra-24-graus-minima-durant-nit-tropical-arreu-balears_1_5915633.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Banyalbufar registra 24 graus de mínima durant una nit tropical arreu de les Balears",
-    "published": "2026-11-19T08:47:15.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T09:22:43.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-19T09:33:16.871Z",
-  "islands": [
-   "ibiza",
-   "formentera",
-   "mallorca"
-  ],
-  "topic": "medioambiente",
-  "es": {
-   "title": "Un episodio de calor nocturno eleva las mínimas a 21 grados en Ibiza y 24 en Mallorca",
-   "summary": "La Aemet registra temperaturas mínimas inusuales en varias islas balears, superando los 20 grados en la madrugada de noviembre.",
-   "body": [
-    "En la madrugada del 18 de noviembre, la Agencia Estatal de Meteorología (Aemet) informó que Ibiza alcanzó una temperatura mínima de 21 °C en Sant Antoni y 20,3 °C en la localidad de Ibiza, valores muy superiores a la media histórica para esa fecha. Según la propia Aemet, el fenómeno está ligado a vientos de componente oeste procedentes de la península que interactúan con el relieve montañoso de la zona.",
-    "Por su parte, en la isla de Mallorca, el municipio de Banyalbufar registró la mínima más alta del conjunto de las Islas Baleares, con 24 °C, según los datos publicados por la Aemet y citados por Ara Balears. Estas lecturas confirman la presencia de una noche tropical que ha afectado a gran parte del archipiélago, con mínimas superiores a los 20 °C en varios puntos."
-   ]
-  },
-  "ca": {
-   "title": "Un episodi de calor nocturn eleva les mínimes fins a 21 graus a Eivissa i 24 a Mallorca",
-   "summary": "L'Aemet registra temperatures mínimes inusuals a diverses illes balears, superant els 20 graus en la matinada de novembre.",
-   "body": [
-    "En la matinada del 18 de novembre, l'Agència Estatal de Meteorologia (Aemet) va comunicar que Eivissa va assolir una temperatura mínima de 21 °C a Sant Antoni i 20,3 °C a la localitat d'Eivissa, valors molt superiors a la mitjana històrica per a aquesta data. Segons l'Aemet, el fenomen està relacionat amb vents de component oest procedents de la península que interactuen amb el relleu muntanyós de la zona.",
-    "Al mateix temps, a l'illa de Mallorca, el municipi de Banyalbufar va registrar la mínima més alta de tot l'arxipèlag balear, amb 24 °C, segons les dades publicades per l'Aemet i citades per Ara Balears. Aquestes lectures confirmen la presència d'una nit tropical que ha afectat gran part de les Illes Balears, amb mínimes superiors als 20 °C en diversos punts."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Temperatura mínima de 21 °C en Sant Antoni (Ibiza) y 20,3 °C en Ibiza (isla)",
-    "ca": "Temperatura mínima de 21 °C a Sant Antoni (Eivissa) i 20,3 °C a Eivissa (illa)",
-    "sources": [
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "Temperatura mínima de 24 °C en Banyalbufar (Mallorca)",
-    "ca": "Temperatura mínima de 24 °C a Banyalbufar (Mallorca)",
-    "sources": [
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-19T09:33:16.871Z",
-  "slug": "la-aemet-registra-temperaturas-nocturnas-de-21-c-en-ibiza-y-20-3-c-en-07527",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/88f32e4a-6b18-4cf0-8a9c-792ba4a73afd_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "diariodeibiza",
-   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/18/ibiza-aemet-tiempo-calor-dvl-136568026.html"
-  },
-  "distinctFrom": [
-   "st4c0992775f",
-   "st3dab318a54"
-  ],
-  "hidden": true,
-  "mergedInto": "stf5996f5ecf"
- },
- {
-  "id": "stfaadac3654",
-  "createdAt": "2026-11-18T11:30:55.830Z",
-  "firstPublished": "2026-11-18T10:16:48.000Z",
-  "articles": [
-   {
-    "id": "ddc71c45eafd",
-    "url": "https://www.arabalears.cat/societat/fiscal-superior-reclama-recursos-perque-dones-maltractades-puguin-mantenir-denuncies_1_5914522.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "El fiscal superior reclama recursos perquè les dones maltractades puguin mantenir les denúncies",
-    "published": "2026-11-18T10:16:48.000Z"
-   },
-   {
-    "id": "206ba596d2f6",
-    "url": "https://ib3.org/el-fiscal-superior-de-balears-reclama-mes-suport-social-i-economic-per-a-les-victimes-de-violencia-de-genere",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El fiscal superior de les Balears reclama més suport social i econòmic per a les víctimes de violència de gènere",
-    "published": "2026-11-19T08:42:30.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T08:42:30.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-19T09:35:06.730Z",
-  "islands": [
-   "baleares"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "El fiscal superior de Baleares solicita recursos para que las mujeres víctimas mantengan sus denuncias",
-   "summary": "El fiscal superior de las Illes Balears, Adrián Salazar, ha pedido medidas urgentes de apoyo económico y social para evitar que las mujeres maltratadas retiren sus denuncias o se vean obligadas a volver a convivir con sus agresores.",
-   "body": [
-    "El fiscal superior de las Illes Balears, Adrián Salazar, ha reclamado este miércoles la adopción de medidas urgentes que garanticen una mejor atención económica y social a las mujeres víctimas de violencia de género. Según su intervención, la falta de alternativas residenciales y de recursos económicos obliga a muchas a retirar sus denuncias o a retomar la convivencia con sus agresores.",
-    "Salazar ha subrayado que la prioridad es que las víctimas puedan mantener sus denuncias sin verse forzadas a regresar al entorno del agresor por carencias materiales. La solicitud se ha dirigido a las autoridades competentes para que se implementen recursos que faciliten la independencia y la seguridad de las mujeres afectadas."
-   ]
-  },
-  "ca": {
-   "title": "El fiscal superior de les Balears demana recursos perquè les dones víctimes mantinguin les denúncies",
-   "summary": "El fiscal superior de les Illes Balears, Adrián Salazar, ha sol·licitat mesures urgents de suport econòmic i social per evitar que les dones maltractades retirin les denúncies o es vegin obligades a tornar a convivir amb els seus agressors.",
-   "body": [
-    "El fiscal superior de les Illes Balears, Adrián Salazar, ha reclamat aquest dimecres que s’adoptin mesures urgents per garantir una millor atenció econòmica i social a les dones víctimes de violència masclista. Segons la seva intervenció, la manca d’alternatives residencials i de recursos econòmics obliga moltes a retirar les denúncies o a reprendre la convivència amb l’agressor.",
-    "Salazar ha subratllat que l’objectiu és que les víctimes puguin mantenir les denúncies sense veure’s forçades a tornar al entorn de l’agressor per carències materials. La sol·licitud s’ha adreçat a les autoritats competents perquè implementin recursos que facilitin la independència i la seguretat de les dones afectades."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El fiscal superior de les Illes Balears es diu Adrián Salazar",
-    "ca": "El fiscal superior de les Illes Balears es diu Adrián Salazar",
-    "sources": [
-     "arabalears",
-     "ib3"
-    ]
-   },
-   {
-    "es": "Ha reclamat mesures urgents d’assistència econòmica i social per a les dones víctimes de violència masclista",
-    "ca": "Ha reclamat mesures urgents d’assistència econòmica i social per a les dones víctimes de violència masclista",
-    "sources": [
-     "arabalears",
-     "ib3"
-    ]
-   },
-   {
-    "es": "L’objectiu és que les dones puguin mantenir les denúncies i no hagin de reprendre la convivència amb l’agressor",
-    "ca": "L’objectiu és que les dones puguin mantenir les denúncies i no hagin de reprendre la convivència amb l’agressor",
-    "sources": [
-     "arabalears",
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-19T09:35:06.730Z",
-  "slug": "el-fiscal-superior-de-baleares-pide-medidas-urgentes-para-que-las-c3654",
-  "status": "verified",
-  "image": {
-   "url": "https://static1.ara.cat/clip/c584f8bb-cb68-41a1-8827-34b66025c9f9_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/societat/fiscal-superior-reclama-recursos-perque-dones-maltractades-puguin-mantenir-denuncies_1_5914522.html"
-  },
-  "distinctFrom": [
-   "st614a142468"
-  ]
  },
  {
   "id": "st0c8c37aa73",
@@ -129089,345 +129922,6 @@
    "url": "https://db.gsstatic.es/sfAttachPlugin/266141.webp",
    "sourceId": "dbalears",
    "articleUrl": "https://www.dbalears.cat/mitjans-mallorquins/ona-mediterrania/2026/11/16/424123/nora-ancarola-exposicio-ferida-llengua-la_langue-parla-migracions-exilis-llengues.html"
-  }
- },
- {
-  "id": "st5614f96227",
-  "createdAt": "2026-11-16T18:55:21.797Z",
-  "firstPublished": "2026-11-16T17:21:00.000Z",
-  "articles": [
-   {
-    "id": "df4847f2742f",
-    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/rels-b-maria-jaume-fades-y-pitxorines-optaran-a-los-premis-enderrock-de-la-musica-balear-en-su-9-edicion/",
-    "sourceId": "cronicabalear",
-    "lang": "es",
-    "title": "Rels B, Maria Jaume, Fades y Pitxorines optarán a los Premis Enderrock de la Música Balear en su 9ª edición",
-    "published": "2026-11-16T17:21:00.000Z"
-   },
-   {
-    "id": "5482b1697858",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/11/16/424125/tot-punt-per-gala-dels-premis-enderrock-guia-per-perdre-res.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Tot a punt per la gala dels premis Enderrock: guia per no perdre’s res",
-    "published": "2026-11-16T22:10:00.000Z"
-   },
-   {
-    "id": "1dd8d3363ac9",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/11/19/424183/palmares-2026-dels-premis-enderrock-musica-balear.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Palmarès 2026 dels IX Premis Enderrock de la Música Balear",
-    "published": "2026-11-18T23:27:00.000Z"
-   },
-   {
-    "id": "afa6e2d20395",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/11/19/424181/maria-jaume-xanguito-guanyadors-per-partida-doble-als-premis-enderrock-musica-balear-2026.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Maria Jaume i Xanguito, guanyadors per partida doble als Premis Enderrock de la Música Balear 2026",
-    "published": "2026-11-18T23:06:00.000Z"
-   },
-   {
-    "id": "987d6238bbc0",
-    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/18/2752741/maria-jaume-xanguito-grandes-triunfadores-premis-enderrock-musica-balear.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Maria Jaume y Xanguito, grandes triunfadores de uno Premis Enderrock muy nostálgicos",
-    "published": "2026-11-18T21:50:00.000Z"
-   },
-   {
-    "id": "53908383bf90",
-    "url": "https://www.diariodemallorca.es/fotos/cultura/2026/11/18/fotos-premis-enderrock-musica-balear-136598095.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "FOTOS | Premis Enderrock de la Música Balear, en imágenes",
-    "published": "2026-11-18T21:47:01.000Z"
-   },
-   {
-    "id": "d57153b6c4da",
-    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/18/2752925/joan-miquel-oliver-toni-rubio-nos-consiguio-primer-contrato-antonia-font-virgin-ahi-nacio-alegria.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Joan Miquel Oliver: «Toni Rubio nos consiguió el primer contrato de Antònia Font con Virgin, de ahí nació ‘Alegria’»",
-    "published": "2026-11-18T21:37:00.000Z"
-   },
-   {
-    "id": "30ff4b818c55",
-    "url": "https://www.diariodemallorca.es/cultura/2026/11/18/maria-jaume-xanguito-doblete-premis-136587316.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Maria Jaume y Xanguito hacen doblete en los Premis Enderrock de la Música Balear",
-    "published": "2026-11-18T21:00:46.000Z"
-   },
-   {
-    "id": "4328ab28ca2f",
-    "url": "https://ib3.org/maria-jaume-julia-colom-i-maria-del-mar-bonet-triomfen-als-premis-enderrock",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Maria Jaume, Júlia Colom i Maria del Mar Bonet triomfen als Premis Enderrock",
-    "published": "2026-11-18T20:13:38.000Z"
-   },
-   {
-    "id": "2dc9790219e5",
-    "url": "https://www.arabalears.cat/cultura/maria-jaume-xanguito-triomfen-als-premis-enderrock-musica-balear_1_5915591.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Maria Jaume i Xanguito triomfen als premis Enderrock de la Música Balear",
-    "published": "2026-11-19T07:52:42.000Z"
-   },
-   {
-    "id": "189920bc546b",
-    "url": "https://www.menorca.info/menorca/cultura/2026/11/19/2753009/cris-juanico-gana-enderrock-rosa-des-vents.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Cris Juanico gana un Enderrock con su disco ‘Rosa des vents’",
-    "published": "2026-11-19T07:42:31.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T07:52:42.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-19T01:30:54.512Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "Los Premis Enderrock de la Música Balear se celebran en el Teatre Principal de Palma",
-   "summary": "La gala de la novena edición de los Premis Enderrock tuvo lugar el miércoles en el Teatre Principal de Palma, con la presentación de varios artistas y la entrega de premios en distintas categorías.",
-   "body": [
-    "El acto se celebró el miércoles a las 20:00 horas en el Teatre Principal de Palma, según la información de Crónica Balear (F1). La noche incluyó la entrega de premios en varias categorías de la música balear, aunque los medios difieren en la identificación de los galardonados principales.",
-    "Según IB3 Notícies (F3), las principales guardonades fueron Maria Jaume (Mejor Artista del Año), Júlia Colom (Mejor Disco por “Paradís”) y Maria del Mar Bonet (Premi Especial). Por su parte, Diario de Mallorca (F4) indica que Maria Jaume y Xanguito fueron los mayores ganadores, cada uno con dos galardones, entre los que destaca el premio a Mejor Artista del Año para Jaume tanto en la votación popular como de la crítica.",
-    "Otros artistas también participaron en la gala. Joan Miquel Oliver subió al escenario para recibir el Premi a Millor Disc de Pop‑Cançó d'Autor por “Roïssos”, según Última Hora (F5)."
-   ]
-  },
-  "ca": {
-   "title": "Els Premis Enderrock de la Música Balear es celebren al Teatre Principal de Palma",
-   "summary": "La gala de la novena edició dels Premis Enderrock va tenir lloc el dimecres al Teatre Principal de Palma, amb la presentació de diversos artistes i l'entrega de premis en diferents categories.",
-   "body": [
-    "L'acte es va celebrar el dimecres a les 20:00 hores al Teatre Principal de Palma, segons Crònica Balear (F1). La nit va incloure l'entrega de premis en diverses categories de la música balear, tot i que els mitjans difereixen en la identificació dels guardonats principals.",
-    "Segons IB3 Notícies (F3), les principals guardonades van ser Maria Jaume (Millor Artista de l'any), Júlia Colom (Millor Disc per “Paradís”) i Maria del Mar Bonet (Premi Especial). En canvi, Diario de Mallorca (F4) indica que Maria Jaume i Xanguito van ser els majors guanyadors, amb dos premis cada un, destacant el guardó a Millor Artista de l'any per a Jaume tant en la votació popular com en la de la crítica.",
-    "Altres artistes també van participar a la gala. Joan Miquel Oliver va pujar a l'escenari per rebre el Premi a Millor Disc de Pop‑Cançó d'Autor per “Roïssos”, segons Última Hora (F5)."
-   ]
-  },
-  "facts": [
-   {
-    "es": "La gala se celebró el miércoles a las 20:00 horas en el Teatre Principal de Palma",
-    "ca": "L'acte es va celebrar el dimecres a les 20:00 hores al Teatre Principal de Palma",
-    "sources": [
-     "cronicabalear"
-    ]
-   },
-   {
-    "es": "Maria Jaume recibió el premio a Mejor Artista del Año",
-    "ca": "Maria Jaume va rebre el guardó a Millor Artista de l'any",
-    "sources": [
-     "ib3",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Júlia Colom ganó el premio al Mejor Disco por “Paradís”",
-    "ca": "Júlia Colom va guanyar el guardó al Millor Disc per “Paradís”",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Maria del Mar Bonet recibió un premio especial",
-    "ca": "Maria del Mar Bonet va rebre un premi especial",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Xanguito obtuvo dos galardones, incluido Mejor Artista del Año",
-    "ca": "Xanguito va obtenir dos guardons, inclòs Millor Artista de l'any",
-    "sources": [
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-11-19T01:30:54.512Z",
-  "slug": "rels-b-maria-jaume-fades-y-pitxorines-optan-a-los-premis-enderrock-de-96227",
-  "status": "verified",
-  "image": {
-   "url": "https://www.cronicabalear.es/access/public/img/noticias/upload/0_1788289669.jpg",
-   "sourceId": "cronicabalear",
-   "articleUrl": "https://www.cronicabalear.es/mallorca/2026-11-16/rels-b-maria-jaume-fades-y-pitxorines-optaran-a-los-premis-enderrock-de-la-musica-balear-en-su-9-edicion/"
-  }
- },
- {
-  "id": "st658f3f9797",
-  "createdAt": "2026-11-16T18:55:21.798Z",
-  "firstPublished": "2026-11-16T10:27:37.000Z",
-  "articles": [
-   {
-    "id": "29654c156e0d",
-    "url": "https://www.arabalears.cat/societat/consell-haura-d-abonar-16-9-milions-mes-l-anul-lacio-concessio-tunel-soller_1_5912141.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "El Consell haurà d’abonar 16,9 milions més per l’anul·lació del rescat del túnel de Sóller",
-    "published": "2026-11-16T12:00:18.000Z"
-   },
-   {
-    "id": "b645e26b626b",
-    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/el-consell-de-mallorca-debera-pagar-hasta-332-millones-por-el-rescate-ilegal-del-tunel-de-soller/",
-    "sourceId": "cronicabalear",
-    "lang": "es",
-    "title": "El Consell de Mallorca deberá pagar hasta 33,2 millones por el rescate ilegal del túnel de Sóller",
-    "published": "2026-11-16T11:53:00.000Z"
-   },
-   {
-    "id": "67e1654d0f11",
-    "url": "https://www.mallorcadiario.com/justicia-condena-consell-pagar-otros-17-millones-rescate-pacte-tunel-de-soller",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "La Justicia condena al Consell a pagar otros 17 millones por el rescate del Pacte del túnel de Sóller",
-    "published": "2026-11-16T11:35:51.000Z"
-   },
-   {
-    "id": "8010f1a22b4f",
-    "url": "https://www.europapress.es/illes-balears/noticia-consell-mallorca-debera-pagar-1693-millones-euros-mas-empresa-tunel-soller-rescate-anulado-20261116122653.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "El Consell de Mallorca deberá pagar 16,93 millones de euros más a la empresa del túnel de Sóller por el rescate anulado",
-    "published": "2026-11-16T11:26:53.000Z"
-   },
-   {
-    "id": "b72668e21d15",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/16/2750923/consell-debera-pagar-casi-millones-euros-mas-por-rescate-del-tunel-soller.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Consell deberá pagar casi 17 millones de euros más por el rescate del túnel de Sóller",
-    "published": "2026-11-16T11:11:00.000Z"
-   },
-   {
-    "id": "facae88b4d2e",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/11/16/consell-debera-pagar-16-9-136488288.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El Consell deberá pagar 16,9 millones más por el rescate del túnel de Sóller",
-    "published": "2026-11-16T10:27:37.000Z"
-   },
-   {
-    "id": "0c7acce0fec3",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/11/17/rescate-tunel-soller-costara-33-136512111.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El rescate del túnel de Sóller costará 33,2 millones al Consell de Mallorca tras una nueva resolución judicial",
-    "published": "2026-11-17T05:01:26.000Z"
-   },
-   {
-    "id": "79a5b1089d62",
-    "url": "https://www.ultimahora.es/opinion/editorial/2026/11/17/2751421/tunel-gratuito-factura-millonaria.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El túnel gratuito, una factura millonaria",
-    "published": "2026-11-17T03:48:01.000Z"
-   },
-   {
-    "id": "e3e827f621da",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/17/2751713/consell-recurrira-pago-del-rescate-del-tunel-soller-estudia-emprender-acciones-legales-contra-pacto-izquierdas-2017.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Consell estudia emprender acciones legales contra el pacto de izquierdas de 2017 por el rescate del túnel de Sóller",
-    "published": "2026-11-17T12:50:00.000Z"
-   },
-   {
-    "id": "53cc3dcdc88a",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/11/18/2752083/peaje-mas-caro-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El peaje más caro de Mallorca",
-    "published": "2026-11-18T03:48:01.000Z"
-   },
-   {
-    "id": "f22c53bda99d",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/11/18/pp-pedira-responsabilidades-politicas-partidos-136586557.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El PP pedirá responsabilidades políticas a los partidos del Pacte por el rescate del túnel de Sóller",
-    "published": "2026-11-18T16:24:38.000Z"
-   },
-   {
-    "id": "87505cd049f2",
-    "url": "https://www.mallorcadiario.com/un-tunel-sin-peaje-pero-con-factura-miguel-lazaro",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Un túnel sin peaje, pero con factura",
-    "published": "2026-11-19T06:00:34.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-19T06:00:34.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-16T18:57:32.429Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "tribunales",
-  "es": {
-   "title": "El Consell de Mallorca deberá pagar 16,9 millones más por el rescate del túnel de Sóller",
-   "summary": "Un auto del Juzgado Contencioso‑Administrativo obliga al Consell a abonar una indemnización adicional de 16,9 millones de euros a la concesionaria Globalvia, elevando el coste total del rescate a más de 33 millones.",
-   "body": [
-    "El Juzgado Contencioso‑Administrativo de Palma ha dictado un auto que obliga al Consell de Mallorca a pagar una indemnización adicional de 16,9 millones de euros a la empresa Globalvia por la anulación del rescate del túnel de Sóller, aprobado en 2017 bajo el Pacte de Progrés Insular presidido por Miquel Ensenyat.",
-    "La cantidad, que incluye intereses de demora actualizados hasta el 30 de junio de 2022, eleva el coste total del rescate a más de 33,2 millones de euros, según varios medios. Con los pagos ya realizados en 2017 (más de 16 millones), el Consell afrontará una carga financiera superior a 33 millones de euros."
-   ]
-  },
-  "ca": {
-   "title": "El Consell de Mallorca haurà d’abonar 16,9 milions més per al rescat del túnel de Sóller",
-   "summary": "Un auto del jutjat contenciós‑administratiu obliga el Consell a pagar una indemnització addicional de 16,9 milions d’euros a la concessionària Globalvia, portant el cost total del rescat a més de 33 milions.",
-   "body": [
-    "El Jutjat Contenciós Administratiu de Palma ha dictat un auto que obliga el Consell de Mallorca a pagar una indemnització addicional de 16,9 milions d’euros a l’empresa Globalvia per l’anul·lació del rescat del túnel de Sóller, aprovat el 2017 dins del Pacte de Progrés Insular presidit per Miquel Ensenyat.",
-    "La quantitat, que inclou els interessos de demora actualitzats fins al 30 de juny de 2022, eleva el cost total del rescat a més de 33,2 milions d’euros, segons diversos mitjans. Amb els pagaments ja efectuats el 2017 (més de 16 milions), el Consell afrontarà una càrrega financera superior a 33 milions d’euros."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Indemnización adicional de 16,9 millones de euros a Globalvia",
-    "ca": "Indemnització addicional de 16,9 milions d’euros a Globalvia",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora",
-     "mallorcadiario",
-     "cronicabalear",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Cost total del rescate supera los 33,2 millones de euros",
-    "ca": "Cost total del rescat supera els 33,2 milions d’euros",
-    "sources": [
-     "ultimahora",
-     "europapress",
-     "mallorcadiario",
-     "cronicabalear",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Rescate aprobado en diciembre de 2017 bajo el Pacte de Progrés Insular",
-    "ca": "Rescat aprovat al desembre de 2017 dins del Pacte de Progrés Insular",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora",
-     "mallorcadiario"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-16T18:57:32.429Z",
-  "slug": "el-consell-de-mallorca-debera-pagar-16-9-millones-mas-por-el-rescate-f9797",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/8826c1e3-506a-47f8-b148-e0f595fe2d92_16-9-aspect-ratio_default_0_x461y205.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/16/consell-debera-pagar-16-9-136488288.html"
   }
  },
  {
