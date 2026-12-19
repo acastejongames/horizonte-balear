@@ -16079,5 +16079,655 @@
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/17/palma-futsal-asusta-mundo-goleada-136520246.html"
   },
   "writeErrors": 2
+ },
+ {
+  "id": "st3961652038",
+  "createdAt": "2026-11-18T19:34:22.236Z",
+  "firstPublished": "2026-11-18T12:37:29.000Z",
+  "articles": [
+   {
+    "id": "6807dc1de924",
+    "url": "https://ib3.org/comenca-a-eivissa-lenderrocament-del-complex-hoteler-situat-a-cala-den-serra",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Comença a Eivissa l’enderrocament del complex hoteler situat a Cala d’en Serra",
+    "published": "2026-11-18T17:37:59.000Z"
+   },
+   {
+    "id": "becb4273d793",
+    "url": "https://www.noudiari.es/local-ibiza/comienza-la-demolicion-de-la-estructura-de-hormigon-en-cala-den-serra/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Comienza la demolición de la estructura de hormigón en Cala d’en Serra",
+    "published": "2026-11-18T12:47:29.000Z"
+   },
+   {
+    "id": "a3b42a1f5733",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/18/2752535/adios-estructura-inacabada-cala-serra-ibiza-empiezan-derribarla.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Adiós a la estructura inacabada de Cala d'en Serra en Ibiza: empiezan a derribarla",
+    "published": "2026-11-18T12:37:29.000Z"
+   },
+   {
+    "id": "42a8cf5d7f52",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/19/2752971/dia-historico-ibiza-derribo-ruinas-cala-serra-tras-mas-medio-siglo-abandono.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Día histórico en Ibiza con el derribo de las ruinas de Cala d’en Serra tras más de medio siglo de abandono",
+    "published": "2026-11-19T02:58:02.000Z"
+   },
+   {
+    "id": "2d2370153d05",
+    "url": "https://www.periodicodeibiza.es/opinion/editorial/2026/11/19/2752959/cala-serra-ibiza-empieza-cerrar-herida-historica.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Cala d’en Serra: Ibiza empieza a cerrar una herida histórica",
+    "published": "2026-11-19T02:58:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T02:58:02.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T01:30:56.614Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El Consell de Ibiza inicia la demolición de la estructura abandonada en Cala d'en Serra",
+   "summary": "El Consell Insular de Ibiza ha comenzado a derribar la construcción de hormigón inacabada en Cala d'en Serra, con un presupuesto de 1,2 millones de euros y una previsión de obra de un año.",
+   "body": [
+    "El Consell Insular de Ibiza dio comienzo esta mañana a las obras de demolición de la estructura de hormigón que se encuentra en la cala de Cala d'en Serra, en el norte de la isla. La medida busca recuperar el paisaje natural del enclave, que lleva décadas afectado por la presencia del edificio inacabado.",
+    "Según los medios, la obra cuenta con un presupuesto de 1,2 millones de euros, financiado con el impuesto de turismo sostenible, y se estima que los trabajos se prolongarán durante aproximadamente un año. La construcción, abandonada desde principios de la década de los 80, había quedado como un hotel sin terminar y se había convertido en un elemento degradante del entorno."
+   ]
+  },
+  "ca": {
+   "title": "El Consell d'Eivissa inicia l'enderrocament de l'estructura abandonada a Cala d'en Serra",
+   "summary": "El Consell Insular d'Eivissa ha començat a demolicionar la construcció de formigó inacabada a Cala d'en Serra, amb un pressupost d'1,2 milions d'euros i una previsió d'un any d'obres.",
+   "body": [
+    "El Consell Insular d'Eivissa ha iniciat aquest matí les tasques d'enderrocament de l'estructura de formigó situada a la cala de Cala d'en Serra, al nord de l'illa. L'acció pretén recuperar el paisatge natural del lloc, que porta dècades afectat per la presència d'aquest edifici inacabat.",
+    "Segons les fonts, l'obra disposa d'un pressupost d'1,2 milions d'euros, finançat amb l'impost de turisme sostenible, i es calcula que les obres es perllongaran aproximadament un any. L'estructura, abandonada des de principis de la dècada dels anys 80, havia quedat com un hotel inacabat i esdevingut un element degradant del entorn."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Consell Insular de Ibiza ha iniciado la demolición de la estructura en Cala d'en Serra",
+    "ca": "El Consell Insular d'Eivissa ha iniciat l'enderrocament de l'estructura a Cala d'en Serra",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El presupuesto de la obra es de 1,2 millones de euros, financiado por el impuesto de turismo sostenible",
+    "ca": "El pressupost de l'obra és d'1,2 milions d'euros, finançat per l'impost de turisme sostenible",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Se estima que los trabajos durarán alrededor de un año",
+    "ca": "Es calcula que les obres duraran aproximadament un any",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "La estructura está abandonada desde principios de la década de los 80",
+    "ca": "L'estructura està abandonada des de principis de la dècada dels anys 80",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T01:30:56.614Z",
+  "slug": "el-consell-inicia-la-demolicion-de-la-estructura-de-hormigon-en-cala-52038",
+  "status": "verified",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/11/enderroc-cala-den-serra-5.jpeg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/local-ibiza/comienza-la-demolicion-de-la-estructura-de-hormigon-en-cala-den-serra/"
+  },
+  "distinctFrom": [
+   "st745d120d9f"
+  ]
+ },
+ {
+  "id": "st6d264fe2b5",
+  "createdAt": "2026-11-18T11:30:55.830Z",
+  "firstPublished": "2026-11-18T10:57:48.000Z",
+  "articles": [
+   {
+    "id": "a8149b99386b",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/18/compraventa-viviendas-desploma-14-7-136568718.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La compraventa de viviendas se desploma un 14,7 % en Baleares mientras los precios alcanzan nuevos máximos",
+    "published": "2026-11-18T10:57:48.000Z"
+   },
+   {
+    "id": "2a9bd10e1b31",
+    "url": "https://ib3.org/es-moderen-les-compravendes-i-els-preus-de-lhabitatge",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Es moderen les compravendes i els preus de l’habitatge",
+    "published": "2026-11-18T13:34:04.000Z"
+   },
+   {
+    "id": "977890ea2574",
+    "url": "https://www.europapress.es/illes-balears/noticia-actividad-inmobiliaria-cae-147-baleares-mientras-precios-marcan-nuevo-maximo-historico-20261118122510.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "La actividad inmobiliaria cae un 14,7% en Baleares mientras los precios marcan un nuevo máximo histórico",
+    "published": "2026-11-18T11:25:10.000Z"
+   },
+   {
+    "id": "ef965d8c797e",
+    "url": "https://www.menorca.info/menorca/local/2026/11/19/2752841/compraventa-inmobiliaria-cae-por-ciento-menorca-mientras-precio-sigue-alza.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La compraventa inmobiliaria cae un 5 por ciento en Menorca mientras el precio sigue al alza",
+    "published": "2026-11-19T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-19T09:32:57.267Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "Las compraventas de viviendas caen un 14,7 % en Baleares mientras los precios suben",
+   "summary": "El mercado inmobiliario balear registra un descenso interanual de las operaciones en el tercer trimestre de 2026, a pesar de que los precios medios alcanzan niveles récord.",
+   "body": [
+    "El número de compraventas de viviendas en Baleares se redujo un 14,7 % en el tercer trimestre de 2026 en comparación con el mismo periodo del año anterior. Según los datos de Diario de Mallorca, se formalizaron 3.082 operaciones entre julio y septiembre.",
+    "Mientras la actividad cae, los precios continúan al alza. Europa Press Baleares sitúa el precio medio en 4.262 euros por metro cuadrado, un 9,1 % más que en 2025, mientras que Diario de Mallorca y Es Diari de Menorca indican una cifra de 4.502 euros por metro cuadrado, lo que supone un incremento del 4,4 % respecto al trimestre anterior.",
+    "IB3 Notícies atribuye este enfriamiento del mercado a la evolución de los precios, los tipos de interés y la inflación, y señala que la tendencia a la baja en las compraventas podría mantenerse."
+   ]
+  },
+  "ca": {
+   "title": "Les compravendes d'habitatge cauen un 14,7 % a les Illes Balears mentre els preus pugen",
+   "summary": "El mercat immobiliari balear registra un descens interanual de les operacions al tercer trimestre de 2026, tot i que els preus mitjans arriben a nivells rècord.",
+   "body": [
+    "El nombre de compravendes d'habitatge a les Illes Balears va baixar un 14,7 % al tercer trimestre de 2026 en comparació amb el mateix període de l'any anterior. Segons les dades del Diari de Mallorca, es van formalitzar 3.082 operacions entre juliol i setembre.",
+    "Mentrestant l'activitat cau, els preus continuen pujant. Europa Press Balears situa el preu mitjà en 4.262 euros per metre quadrat, un 9,1 % més que el 2025, mentre que el Diari de Mallorca i Es Diari de Menorca indiquen una xifra de 4.502 euros per metre quadrat, cosa que suposa un increment del 4,4 % respecte al trimestre anterior.",
+    "IB3 Notícies atribueix aquest refredament del mercat a l'evolució dels preus, els tipus d'interès i la inflació, i assenyala que la tendència a la baixa en les compravendes podria mantenir-se."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las compraventas de viviendas cayeron un 14,7 % interanual en el tercer trimestre de 2026.",
+    "ca": "Les compravendes d'habitatge van caure un 14,7 % interanual al tercer trimestre de 2026.",
+    "sources": [
+     "diariodemallorca",
+     "europapress",
+     "ib3",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Se formalizaron 3.082 operaciones entre julio y septiembre.",
+    "ca": "Es van formalitzar 3.082 operacions entre juliol i setembre.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El precio medio se situó en 4.502 euros por metro cuadrado, un 4,4 % más que el trimestre anterior.",
+    "ca": "El preu mitjà es va situar en 4.502 euros per metre quadrat, un 4,4 % més que el trimestre anterior.",
+    "sources": [
+     "diariodemallorca",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El precio medio se situó en 4.262 euros por metro cuadrado, un 9,1 % más que en el mismo periodo de 2025.",
+    "ca": "El preu mitjà es va situar en 4.262 euros per metre quadrat, un 9,1 % més que al mateix període de 2025.",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-19T09:32:57.267Z",
+  "slug": "el-mercado-inmobiliario-de-baleares-registra-una-caida-del-14-7-en-fe2b5",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/bc5d02a9-2342-4db3-b8be-64feb01f47f3_16-9-aspect-ratio_default_0_x705y354.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/18/compraventa-viviendas-desploma-14-7-136568718.html"
+  },
+  "distinctFrom": [
+   "stb4d9a38d29",
+   "st363415a7c5",
+   "st762f8798e8",
+   "st6ca3d5282a"
+  ]
+ },
+ {
+  "id": "st46f1ea6af0",
+  "createdAt": "2026-11-18T11:30:55.830Z",
+  "firstPublished": "2026-11-18T08:55:18.000Z",
+  "articles": [
+   {
+    "id": "03f5c40a8c9b",
+    "url": "https://www.noudiari.es/cultura-ibiza/anthony-gofer-presenta-museum-art-ii-una-muestra-de-grabados-y-esculturas-de-su-coleccion-privada-en-sant-rafel/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Anthony Gofer presenta “Museum Art II”, una muestra de grabados y esculturas de su colección privada en Sant Rafel",
+    "published": "2026-11-18T08:55:18.000Z"
+   },
+   {
+    "id": "f804a85b7f0b",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/11/19/2752961/sant-rafel-reune-grabados-esculturas-siglos-xix-exposicion-museum-art.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sant Rafel reúne grabados y esculturas de los siglos XIX y XX en la exposición ‘Museum Art II’",
+    "published": "2026-11-19T02:58:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T02:58:02.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T01:15:36.100Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Anthony Gofer inaugura la exposición “Museum Art II” en Sant Rafel",
+   "summary": "El artista y coleccionista Anthony Gofer presenta la muestra “Museum Art II”, con grabados y esculturas de los siglos XIX y XX, en el Espai Cultural Can Portmany del 18 al 25 de noviembre.",
+   "body": [
+    "El miércoles 18 de noviembre, a las 18 horas, el artista y coleccionista Anthony Gofer (nacido en 1958) abre la exposición “Museum Art II” en el Espai Cultural Can Portmany, situado en Sant Rafel, Mallorca. La muestra reúne una selección de grabados y esculturas de los siglos XIX y XX procedentes de la colección privada de Gofer.",
+    "La exposición permanecerá abierta al público hasta el 25 de noviembre, ofreciendo a los visitantes la oportunidad de conocer obras de dos siglos de arte mediante una muestra que combina diferentes soportes y estilos."
+   ]
+  },
+  "ca": {
+   "title": "Anthony Gofer inaugura l'exposició “Museum Art II” a Sant Rafel",
+   "summary": "L'artista i col·leccionista Anthony Gofer presenta la mostra “Museum Art II”, amb gravats i escultures dels segles XIX i XX, a l'Espai Cultural Can Portmany del 18 al 25 de novembre.",
+   "body": [
+    "Dimecres 18 de novembre, a les 18 h, l'artista i col·leccionista Anthony Gofer (nascut el 1958) obre l'exposició “Museum Art II” a l'Espai Cultural Can Portmany, situat a Sant Rafel, Mallorca. La mostra reuneix una selecció de gravats i escultures dels segles XIX i XX procedents de la col·lecció privada de Gofer.",
+    "L'exposició romandrà oberta al públic fins al 25 de novembre, oferint als visitants l'oportunitat de conèixer obres de dos segles d'art mitjançant una mostra que combina diferents suports i estils."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Anthony Gofer (nacido en 1958) inaugura la exposición “Museum Art II” el 18 de noviembre a las 18 h en el Espai Cultural Can Portmany, Sant Rafel, del 18 al 25 de noviembre.",
+    "ca": "Anthony Gofer (neix el 1958) inaugura l'exposició “Museum Art II” el 18 de novembre a les 18 h a l'Espai Cultural Can Portmany, Sant Rafel, del 18 al 25 de novembre.",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T01:15:36.100Z",
+  "slug": "anthony-gofer-inaugura-la-exposicion-museum-art-ii-en-sant-rafel-a6af0",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4854565.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/11/19/2752961/sant-rafel-reune-grabados-esculturas-siglos-xix-exposicion-museum-art.html"
+  },
+  "distinctFrom": [
+   "std26cfbfb52",
+   "std8e47bc452"
+  ]
+ },
+ {
+  "id": "st7c0b6718db",
+  "createdAt": "2026-11-17T11:45:00.556Z",
+  "firstPublished": "2026-11-17T10:30:00.000Z",
+  "articles": [
+   {
+    "id": "f6f4c06db55c",
+    "url": "https://www.noudiari.es/local-ibiza/el-govern-incorpora-el-primer-refugio-privado-legal-para-lagartijas-en-ibiza/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Govern incorpora el primer refugio privado «legal» para lagartijas en Ibiza",
+    "published": "2026-11-17T11:24:30.000Z"
+   },
+   {
+    "id": "a63e99b956c8",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/17/autorizado-primer-refugio-privado-lagartijas-136531519.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Autorizado el primer refugio privado para lagartijas de Ibiza en plena polémica por la multa de 6.000 euros",
+    "published": "2026-11-17T11:04:30.000Z"
+   },
+   {
+    "id": "42c11fcabe04",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/17/2751603/primer-refugio-titularidad-privada-ibiza-para-conservacion-lagartija-pitiusa-incorpora-red-refugios-seguros-del-govern.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El primer refugio de titularidad privada en Ibiza para la conservación de la lagartija pitiusa se incorpora a la red de refugios seguros del Govern",
+    "published": "2026-11-17T10:55:17.000Z"
+   },
+   {
+    "id": "7569cc79fcfd",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/17/2751583/salvar-lagartija-pitiusa-govern-incorpora-primer-centro-privado-mision-conservacion.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Salvar a la lagartija pitiusa: El Govern incorpora el primer centro privado a su misión de conservación",
+    "published": "2026-11-17T10:30:00.000Z"
+   },
+   {
+    "id": "aed5f7216531",
+    "url": "https://ib3.org/el-govern-creara-a-eivissa-el-primer-refugi-privat-per-a-sargantanes",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Govern crearà a Eivissa el primer refugi privat per a sargantanes",
+    "published": "2026-11-17T19:08:44.000Z"
+   },
+   {
+    "id": "04d0efc34fd1",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/18/ibiza-lagartija-lectores-refugios-facebook-136563727.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "«¿Qué fue primero, el huevo o la gallina? Pues la lagartija»: los lectores defienden los refugios privados",
+    "published": "2026-11-18T08:01:50.000Z"
+   },
+   {
+    "id": "4b82065e2743",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/19/llama-atencion-ibiza-lagartijas-refugios-136595886.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Llama la atención: el contraste entre los dos refugios para lagartijas de Ibiza",
+    "published": "2026-11-19T05:01:18.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T05:01:18.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-18T02:54:51.923Z",
+  "islands": [
+   "ibiza",
+   "baleares"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El Govern incorpora el primer refugio privado para la lagartija pitiusa en Ibiza",
+   "summary": "El conseller Joan Simonet ha anunciado la formalización de un acuerdo con entidades privadas para crear un espacio seguro en la isla.",
+   "body": [
+    "El Govern balear ha formalizado el primer acuerdo de cesión de una instalación de titularidad privada en Ibiza para incorporarla a la red de refugios seguros destinados a la conservación de la lagartija pitiusa (Podarcis pityusensis). El conseller d'Agricultura, Pesca i Medi Natural, Joan Simonet, ha informado de esta medida en respuesta a una pregunta parlamentaria sobre las actuaciones de protección de la especie endémica.",
+    "Según el Diario de Ibiza, el convenio ha sido suscrito con las entidades Ibiza Botánico Biotecnológico e Ibizaloe. La iniciativa busca frenar la desaparición de las lagartijas, una especie amenazada por la expansión de serpientes invasoras en la isla.",
+    "IB3 Notícies señala que esta acción se produce una semana después de que se hiciera público que una vecina de la isla se exponía a una multa de 6.000 euros por haber construido un refugio por su cuenta, lo que ha generado cierta polémica en torno a la gestión de la conservación."
+   ]
+  },
+  "ca": {
+   "title": "El Govern incorpora el primer refugi privat per a la sargantana pitiusa a Eivissa",
+   "summary": "El conseller Joan Simonet ha anunciat la formalització d'un acord amb entitats privades per crear un espai segur a l'illa.",
+   "body": [
+    "El Govern balear ha formalitzat el primer acord de cessió d'una instal·lació de titularitat privada a Eivissa per incorporar-la a la xarxa de refugis segurs destinats a la conservació de la sargantana pitiusa (Podarcis pityusensis). El conseller d'Agricultura, Pesca i Medi Natural, Joan Simonet, ha informat d'aquesta mesura en resposta a una pregunta parlamentària sobre les actuacions de protecció de l'espècie endèmica.",
+    "Segons el Diario de Ibiza, el conveni ha estat subscrit amb les entitats Ibiza Botánico Biotecnológico i Ibizaloe. La iniciativa busca frenar la desaparició de les sargantanes, una espècie amenaçada per l'expansió de serps invasores a l'illa.",
+    "IB3 Notícies assenyala que aquesta acció es produeix una setmana després que es fes públic que una veïna de l'illa s'exposava a una multa de 6.000 euros per haver construït un refugi pel seu compte, fet que ha generat certa polèmica entorn de la gestió de la conservació."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El conseller Joan Simonet ha informado de la formalización del acuerdo en respuesta a una pregunta parlamentaria.",
+    "ca": "El conseller Joan Simonet ha informat de la formalització de l'acord en resposta a una pregunta parlamentària.",
+    "sources": [
+     "ultimahora",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El acuerdo es con las entidades Ibiza Botánico Biotecnológico e Ibizaloe.",
+    "ca": "L'acord és amb les entitats Ibiza Botánico Biotecnológico i Ibizaloe.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La especie está amenazada por la expansión de serpientes invasoras.",
+    "ca": "L'espècie està amenaçada per l'expansió de serps invasores.",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Una vecina se exponía a una multa de 6.000 euros por construir un refugio por su cuenta una semana antes.",
+    "ca": "Una veïna s'exposava a una multa de 6.000 euros per haver construït un refugi pel seu compte una setmana abans.",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-18T02:54:51.923Z",
+  "slug": "el-govern-incorpora-el-primer-refugio-privado-a-la-red-de-718db",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ac1774e2-e476-40e3-834f-9c87f6f50d28_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/17/autorizado-primer-refugio-privado-lagartijas-136531519.html"
+  },
+  "writeErrors": 1
+ },
+ {
+  "id": "st210f33577b",
+  "createdAt": "2026-11-16T18:55:21.797Z",
+  "firstPublished": "2026-11-16T13:51:00.000Z",
+  "articles": [
+   {
+    "id": "e1c55450523d",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/16/juez-da-razon-margalida-87-136508576.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El juez da la razón a Margalida, de 87 años, y rechaza desahuciarla de su casa en Palma",
+    "published": "2026-11-16T16:47:34.000Z"
+   },
+   {
+    "id": "b3dae118be41",
+    "url": "https://www.arabalears.cat/societat/atura-desnonament-d-dona-87-anys-cancer-mes-sis-decades-viu-pere-garau_1_5912509.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Els fons voltor no podran desnonar Margalida, malalta de càncer i veïna de Pere Garau des de fa 60 anys",
+    "published": "2026-11-16T16:17:53.000Z"
+   },
+   {
+    "id": "b563d7dea1c2",
+    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/un-juez-frena-el-desahucio-de-margalida-la-vecina-de-pere-garau-de-87-anos-con-cancer/",
+    "sourceId": "cronicabalear",
+    "lang": "es",
+    "title": "Un juez frena el desahucio de Margalida, la vecina de Pere Garau de 87 años con cáncer",
+    "published": "2026-11-16T16:05:00.000Z"
+   },
+   {
+    "id": "67905f4a91ea",
+    "url": "https://www.europapress.es/illes-balears/noticia-juzgado-palma-rechaza-desahuciar-anciana-87-anos-piso-lleva-seis-decadas-viviendo-20261116170321.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Un juzgado de Palma rechaza desahuciar a una anciana de 87 años del piso en el que lleva seis décadas viviendo",
+    "published": "2026-11-16T16:03:21.000Z"
+   },
+   {
+    "id": "b9df1e6a55dc",
+    "url": "https://www.menorca.info/balears/noticias/2026/11/16/2751129/juzgado-rechaza-desahuciar-maricarmen-mallorquina-porque-quiso-incumplir-contrato.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El juzgado rechaza desahuciar a la 'Maricarmen mallorquina' porque no quiso incumplir el contrato",
+    "published": "2026-11-16T13:51:00.000Z"
+   },
+   {
+    "id": "6ad411dc5e79",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/19/propiedad-edificio-margalida-quiere-desahuciar-136582789.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La propiedad del edificio de Margalida quiere desahuciar a otra vecina de más de 80 años en Palma",
+    "published": "2026-11-19T05:01:30.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T05:01:30.000Z",
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-16T19:10:27.660Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un juez de Palma rechaza desahuciar a una anciana de 87 años de edad",
+   "summary": "El tribunal de Palma ha decidido que Margalida, paciente oncológica de 87 años, no será desalojada de su vivienda en el barrio de Pere Garau, donde ha vivido más de seis décadas.",
+   "body": [
+    "El juzgado de Palma ha denegado la solicitud de desahucio presentada por dos fondos de inversión que buscaban extinguir el contrato de renta antigua de la mujer por retrasos en el pago de las mensualidades. Según los medios, Margalida, que lleva más de 60 años residiendo en el barrio de Pere Garau, es una paciente oncológica y la decisión del juez se basa en la gravedad de su estado de salud y en el hecho de que el retraso en los pagos no frustra el acuerdo.",
+    "El tribunal ha considerado que la situación de Margalida, que ha estado sometida a tratamientos por cáncer, justifica la suspensión del desahucio. La sentencia desestima íntegrament la demanda y permite que la anciana continúe viviendo en su casa. La decisión se ha tomado en el contexto de la normativa de protección a los inquilinos con dificultades económicas y de salud."
+   ]
+  },
+  "ca": {
+   "title": "Un jutjat de Palma rebutja desnonar a una anciana de 87 anys",
+   "summary": "El tribunal de Palma ha decidit que Margalida, pacient oncòlegica de 87 anys, no serà desnonada de la seva llar al barri de Pere Garau, on ha viscut més de sis dècades.",
+   "body": [
+    "El jutjat de Palma ha rebutjat la sol·licitud de desnonament presentada per dos fons d’inversió que volien extingir el contracte de lloguer de renda antiga de la dona per retards en el pagament de les mensualitats. Segons els mitjans, Margalida, que ha residit més de 60 anys al barri de Pere Garau, és una pacient oncòlegica i la decisió del jutge es basa en la gravetat del seu estat de salut i en el fet que el retard en els pagaments no frustra l’acord.",
+    "El jutjat ha considerat que la situació de Margalida, que ha estat sotmesa a tractaments per càncer, justifica la suspensió del desnonament. La sentència desestima íntegrament la demanda i permet que l’anciana continuï vivint a la seva casa. La decisió es pren dins del marc normatiu de protecció als llogaters amb dificultats econòmiques i de salut."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Margalida tiene 87 años y es paciente oncológica",
+    "ca": "Margalida té 87 anys i és pacient oncòlegica",
+    "sources": [
+     "europapress",
+     "cronicabalear",
+     "arabalears",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Vive en el barrio de Pere Garau en Palma, donde ha residido más de 60 años",
+    "ca": "Visita al barri de Pere Garau a Palma, on ha residit més de 60 anys",
+    "sources": [
+     "europapress",
+     "cronicabalear",
+     "arabalears",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El juzgado rechazó la solicitud de desahucio presentada por dos fondos de inversión",
+    "ca": "El jutjat rebutja la sol·licitud de desnonament presentada per dos fons d’inversió",
+    "sources": [
+     "europapress",
+     "cronicabalear",
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-16T19:10:27.660Z",
+  "slug": "un-juez-de-palma-rechaza-desahuciar-a-una-anciana-de-87-anos-de-edad-3577b",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4c0e0100-4d0e-41c7-b652-3818e0464974_16-9-aspect-ratio_default_0_x800y327.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/16/juez-da-razon-margalida-87-136508576.html"
+  },
+  "distinctFrom": [
+   "st237de9b4e3"
+  ]
+ },
+ {
+  "id": "st16752f3fad",
+  "createdAt": "2026-11-16T18:55:21.798Z",
+  "firstPublished": "2026-11-16T10:24:00.000Z",
+  "articles": [
+   {
+    "id": "aeb7f669ff92",
+    "url": "https://ib3.org/sant-antoni-anuncia-que-ses-variades-ha-de-quedar-buit-el-2-de-desembre",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Sant Antoni anuncia que Ses Variades ha de quedar buit el 2 de desembre",
+    "published": "2026-11-16T14:44:08.000Z"
+   },
+   {
+    "id": "1fa6f510ea3e",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/16/2750833/hay-fecha-para-cierre-definitivo-del-parking-ses-variades-sant-antoni.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Ya hay fecha para el cierre definitivo del parking de Ses Variades en Sant Antoni: esta es la alternativa propuesta",
+    "published": "2026-11-16T10:24:00.000Z"
+   },
+   {
+    "id": "3cba98034d28",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/19/cuenta-cierre-aparcamiento-ses-variades-136595873.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Cuenta atrás para el cierre del aparcamiento de ses Variades",
+    "published": "2026-11-19T05:01:19.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-19T05:01:19.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T09:33:29.477Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El Ayuntamiento de Sant Antoni cerrará el parking de Ses Variades el 2 de diciembre",
+   "summary": "El Consistorio ha anunciado el cierre definitivo del aparcamiento público de Ses Variades el próximo miércoles 2 de diciembre, tras la confirmación de las resoluciones judiciales y la inadmisión del recurso de casación.",
+   "body": [
+    "El Ayuntamiento de Sant Antoni de Portmany ha comunicado que el parking de Ses Variades, situado en la plaza de España, dejará de estar operativo el miércoles 2 de diciembre. La medida responde a las resoluciones judiciales dictadas en el procedimiento iniciado por Subsuelos Urbanos, S.L., antigua concesionaria del aparcamiento, y se consolidó tras la inadmisión del recurso de casación presentado por el Consistorio ante el Tribunal Supremo.",
+    "Los usuarios disponen de tiempo hasta esa fecha para retirar sus vehículos; quienes no lo hagan serán retirados por la grúa municipal. Como alternativa, el Consistorio propone el parking gratuito de ses Alameres, que cuenta con 600 plazas. La señalización ya está colocada en el solar de Ses Variades para avisar del cierre."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Sant Antoni tancarà el pàrquing de Ses Variades el 2 de desembre",
+   "summary": "El Consell ha anunciat el tancament definitiu del pàrquing públic de Ses Variades el proper dimecres 2 de desembre, després de la confirmació de les resolucions judicials i la inadmissió del recurs de cassació.",
+   "body": [
+    "L'Ajuntament de Sant Antoni de Portmany ha comunicat que el pàrquing de Ses Variades, situat a la plaça d'Espanya, deixarà d'estar operatiu el dimecres 2 de desembre. La mesura respon a les resolucions judicials dictades en el procediment iniciat per Subsuelos Urbanos, S.L., antiga concessionària del pàrquing, i es va consolidar després de la inadmissió del recurs de cassació presentat pel Consell davant del Tribunal Suprem.",
+    "Els usuaris disposen de temps fins a aquesta data per retirar els seus vehicles; qui no ho faci serà traslladat per la grua municipal. Com a alternativa, l'Ajuntament proposa el pàrquing gratuït de ses Alameres, que compta amb 600 places. La senyalització ja està col·locada al solar de Ses Variades per avisar del tancament."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cierre del parking de Ses Variades el 2 de diciembre",
+    "ca": "Tancament del pàrquing de Ses Variades el 2 de desembre",
+    "sources": [
+     "periodicodeibiza",
+     "ib3",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Los usuarios deben retirar sus vehículos antes de esa fecha o serán retirados por grúa",
+    "ca": "Els usuaris han de retirar els seus vehicles abans d'aquesta data o seran traslladats per la grua",
+    "sources": [
+     "ib3",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Alternativa propuesta: parking gratuito de ses Alameres con 600 plazas",
+    "ca": "Alternativa proposada: pàrquing gratuït de ses Alameres amb 600 places",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T09:33:29.477Z",
+  "slug": "el-ayuntamiento-de-sant-antoni-fija-el-2-de-diciembre-el-cierre-del-f3fad",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4850901.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/16/2750833/hay-fecha-para-cierre-definitivo-del-parking-ses-variades-sant-antoni.html"
+  }
  }
 ]
