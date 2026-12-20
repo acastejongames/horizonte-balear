@@ -24784,5 +24784,440 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/otros-deportes/2026/11/18/2752909/aina-bauza-300-millas-costas-guadalupe-completar-este-viernes-ruta-del-ron.html"
   }
+ },
+ {
+  "id": "st0e8062e317",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T21:52:21.000Z",
+  "articles": [
+   {
+    "id": "52bfdca2493e",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/20/mallorca-homenajea-jesus-miguel-llegar-136684907.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Mallorca homenajea a Jesús de Miguel al llegar a Tenerife",
+    "published": "2026-11-20T22:16:13.000Z"
+   },
+   {
+    "id": "a42b17cfc1a5",
+    "url": "https://www.diariodemallorca.es/videos/rcd-mallorca/2026/11/20/mallorca-realiza-ofrenda-floral-puerta-136685006.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Mallorca realiza una ofrenda floral en la puerta 9 del estadio Heliodoro Rodríguez López",
+    "published": "2026-11-20T22:08:05.000Z"
+   },
+   {
+    "id": "87d4259cd19b",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/11/20/2754569/real-mallorca-hace-ofrenda-jesus-miguel.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Real Mallorca hace una ofrenda a Jesús de Miguel",
+    "published": "2026-11-20T21:52:21.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T22:16:13.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:01:37.681Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Real Mallorca rinde homenaje floral a Jesús de Miguel en la puerta 9 del Heliodoro Rodríguez López",
+   "summary": "El viernes, el RCD Mallorca realizó una ofrenda floral y guardó un minuto de silencio en la puerta 9 del estadio Heliodoro Rodríguez López en memoria del futbolista Jesús de Miguel.",
+   "body": [
+    "El RCD Mallorca, representado por su presidente y máximo accionista Andy Kohlberg, el CEO corporativo Alfonso Díaz, el entrenador Luis García y los capitanes Antonio Raíllo y Martín Valjent, llevó a cabo una ofrenda floral en la puerta 9 del estadio Heliodoro Rodríguez López. La ceremonia tuvo lugar el viernes y estuvo seguida de un minuto de silencio para honrar la memoria de Jesús de Miguel, futbolista del CD Tenerife.",
+    "Según el Diario de Mallorca, la delegación mallorquina llegó al estadio directamente después de aterrizar en Tenerife y, al igual que la información de Última Hora, realizó la ofrenda floral y el minuto de silencio en el mismo punto del recinto. Ambas fuentes coinciden en los participantes, el lugar y el gesto de homenaje."
+   ]
+  },
+  "ca": {
+   "title": "El Real Mallorca rendeix un tribut floral a Jesús de Miguel a la porta 9 de l'Heliodoro Rodríguez López",
+   "summary": "Divendres, el RCD Mallorca va fer una ofrena floral i va guardar un minut de silenci a la porta 9 de l'estadi Heliodoro Rodríguez López en memòria del futbolista Jesús de Miguel.",
+   "body": [
+    "El RCD Mallorca, representat pel seu president i major accionista Andy Kohlberg, el CEO corporatiu Alfonso Díaz, l'entrenador Luis García i els caps d'equip Antonio Raíllo i Martín Valjent, va dur a terme una ofrena floral a la porta 9 de l'estadi Heliodoro Rodríguez López. La cerimònia es va celebrar divendres i va ser seguida d'un minut de silenci per honrar la memòria de Jesús de Miguel, futbolista del CD Tenerife.",
+    "Segons el Diario de Mallorca, la delegació mallorquina va arribar a l'estadi directament després d'aterrar a Tenerife i, com indica Última Hora, va realitzar l'ofrena floral i el minut de silenci al mateix punt del recinte. Les dues fonts coincideixen en els participants, el lloc i el gest d'homenatge."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El RCD Mallorca realizó una ofrenda floral y guardó un minuto de silencio en la puerta 9 del estadio Heliodoro Rodríguez López",
+    "ca": "El RCD Mallorca va fer una ofrena floral i va guardar un minut de silenci a la porta 9 de l'estadi Heliodoro Rodríguez López",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Participaron Andy Kohlberg, Alfonso Díaz, Luis García, Antonio Raíllo y Martín Valjent",
+    "ca": "Van participar Andy Kohlberg, Alfonso Díaz, Luis García, Antonio Raíllo i Martín Valjent",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El homenaje se realizó el viernes",
+    "ca": "L'homenatge es va realitzar el divendres",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:01:37.681Z",
+  "slug": "el-real-mallorca-rinde-homenaje-floral-a-jesus-de-miguel-en-la-puerta-2e317",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e640fe3e-65a7-4117-b261-6d395b394d8e_16-9-aspect-ratio_default_0_x960y426.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/20/mallorca-homenajea-jesus-miguel-llegar-136684907.html"
+  }
+ },
+ {
+  "id": "st7b61bbbb2d",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T21:21:28.000Z",
+  "articles": [
+   {
+    "id": "fbbb09a4334f",
+    "url": "https://www.arabalears.cat/societat/xarxa-illes-donar-mes-forca-veu-jovent_1_5917016.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Fer xarxa entre illes per donar més força a la veu del jovent",
+    "published": "2026-11-20T21:21:28.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T21:21:28.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:04:22.060Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Consell de la Joventut de les Illes Balears organiza la Trobada d'Entitats de Tardor",
+   "summary": "Del 6 al 8 de noviembre se celebró en el Alberg Sa Vinyeta de Ciutadella la Trobada d’Entitats de Tardor, impulsada por el Consell de la Joventut de les Illes Balears para fortalecer la participación juvenil.",
+   "body": [
+    "La Trobada d’Entitats de Tardor tuvo lugar del 6 al 8 de noviembre en el Alberg Sa Vinyeta, situado en la localidad de Ciutadella, Menorca. El evento fue organizado por el Consell de la Joventut de les Illes Balears (CJIB) con el objetivo de superar las barreras que impone la insularidad a las organizaciones juveniles y proporcionar herramientas para que los jóvenes hagan oír su voz.",
+    "Durante los tres días se llevaron a cabo mesas redondas, talleres y espacios de networking dirigidos a entidades juveniles de las Islas Baleares, con la intención de crear una red de colaboración entre ellas. La iniciativa forma parte de la agenda del CJIB para fomentar la participación activa de la juventud en la vida social y cultural de las islas."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de la Joventut de les Illes Balears organitza la Trobada d'Entitats de Tardor",
+   "summary": "Del 6 al 8 de novembre es va celebrar a l'Alberg Sa Vinyeta de Ciutadella la Trobada d’Entitats de Tardor, impulsada pel Consell de la Joventut de les Illes Balears per reforçar la participació juvenil.",
+   "body": [
+    "La Trobada d’Entitats de Tardor es va desenvolupar del 6 al 8 de novembre a l'Alberg Sa Vinyeta, situat a la localitat de Ciutadella, Menorca. L'esdeveniment va ser organitzat pel Consell de la Joventut de les Illes Balears (CJIB) amb la finalitat de superar les barreres que imposa la insularitat a les entitats juvenils i proporcionar eines perquè els joves facin sentir la seva veu.",
+    "Durant els tres dies es van dur a terme taules rodones, tallers i espais de networking dirigits a entitats juvenils de les Illes Balears, amb la intenció de crear una xarxa de col·laboració entre elles. La iniciativa forma part de l'agenda del CJIB per fomentar la participació activa de la joventut en la vida social i cultural de les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Trobada d’Entitats de Tardor se celebró del 6 al 8 de noviembre en el Alberg Sa Vinyeta de Ciutadella.",
+    "ca": "La Trobada d’Entitats de Tardor es va celebrar del 6 al 8 de novembre a l'Alberg Sa Vinyeta de Ciutadella.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El evento fue organizado por el Consell de la Joventut de les Illes Balears (CJIB).",
+    "ca": "L'esdeveniment va ser organitzat pel Consell de la Joventut de les Illes Balears (CJIB).",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:04:22.060Z",
+  "slug": "el-consell-de-la-joventut-de-les-illes-balears-organiza-la-trobada-d-bbb2d",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/9e1be04e-68d8-4c93-aff6-bd8e0e1792c4_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/xarxa-illes-donar-mes-forca-veu-jovent_1_5917016.html"
+  }
+ },
+ {
+  "id": "st4f6a2566bb",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T21:00:31.000Z",
+  "articles": [
+   {
+    "id": "9064298ddb80",
+    "url": "https://www.arabalears.cat/politica/veritable-invasio-illes-son-rics-compren-cases_128_5914826.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "“La veritable invasió de les Illes són els rics que compren cases”",
+    "published": "2026-11-20T21:00:31.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T21:00:31.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:04:29.257Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Una manifestante reclama mayor limpieza en la calle de Manacor a la presidenta del PSIB",
+   "summary": "Una vecina del barrio de Manacor de Palma se acercó a Francina Armengol para exigir una mejora en la limpieza del entorno mientras la presidenta asistía a un acto del PSIB.",
+   "body": [
+    "Francina Armengol, nacida en Inca en 1971, combinó sus compromisos como presidenta del Congreso con la asistencia a una reunión del PSIB en Palma. Durante su paso por la calle de Manacor, una manifestante le pidió que incrementara la limpieza del barrio, diciendo: \"Som del PSOE de toda la vida. ¿A quién le digo, si no?\".",
+    "Armengol aceptó trasladar la queja al equipo municipal de los socialistas, prometiendo que se revisará la situación. La intervención se produjo en el contexto de una jornada de campaña electoral en la que la presidenta también atendía a la prensa de ARA Balears."
+   ]
+  },
+  "ca": {
+   "title": "Una manifestant reclama més neteja al carrer de Manacor a la presidenta del PSIB",
+   "summary": "Una veïna del barri de Manacor de Palma s’acosta a Francina Armengol per exigir una millora en la neteja del entorn mentre la presidenta assistia a una reunió del PSIB.",
+   "body": [
+    "Francina Armengol, nascuda a Inca el 1971, combina les seves obligacions com a presidenta del Congrés amb la presència a una reunió del PSIB a Palma. Durant el seu pas pel carrer de Manacor, una manifestant li va demanar que incrementés la neteja del barri, dient: \"Som del PSOE de tota la vida. A qui li dic, si no?\".",
+    "Armengol va acceptar traslladar la queixa a l’equip municipal dels socialistes, prometent que es revisarà la situació. La intervenció s’ha produït en el marc d’una jornada de campanya electoral en què la presidenta també atenia la premsa d’ARA Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Francina Armengol, nacida en Inca en 1971, se reunió con el PSIB en Palma y recibió una queja sobre la limpieza del calle Manacor",
+    "ca": "Francina Armengol, nascuda a Inca el 1971, es va reunir amb el PSIB a Palma i va rebre una queixa sobre la neteja del carrer Manacor",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:04:29.257Z",
+  "slug": "una-manifestante-reclama-mayor-limpieza-en-la-calle-de-manacor-a-la-566bb",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/2bb38c17-d970-4700-9e87-141034ea2fc3_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/politica/veritable-invasio-illes-son-rics-compren-cases_128_5914826.html"
+  }
+ },
+ {
+  "id": "st229517763f",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T20:42:00.000Z",
+  "articles": [
+   {
+    "id": "91392050f1ed",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/20/2754551/acordonan-inspeccionan-edificio-sant-magi-por-maleta-sospechosa-ascensor.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Acordonan e inspeccionan un edificio en Sant Magí por una maleta sospechosa en un ascensor",
+    "published": "2026-11-20T20:42:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T20:42:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:04:40.192Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Acordonan e inspeccionan edificio en Sant Magí por una maleta sospechosa en el ascensor",
+   "summary": "La Policía Nacional acordonó ayer el portal de un edificio en la calle Monsenyor Palmer nº 5 de Sant Magí tras encontrar una maleta sospechosa en su ascensor.",
+   "body": [
+    "La entrada del edificio situado en la calle Monsenyor Palmer, a la altura del número cinco, fue acordonada por la Policía Nacional el pasado día 19 de noviembre. Los agentes detectaron una maleta que consideraron sospechosa dentro del ascensor y, como medida de precaución, establecieron un perímetro de seguridad alrededor del portal.",
+    "El operativo se desarrolló rápidamente: los agentes perimetraron la zona, controlaron el acceso y mantuvieron la zona bajo vigilancia mientras se procedía a la inspección de la maleta. Hasta el momento no se ha comunicado el contenido de la pieza ni se ha informado de heridos o detenidos."
+   ]
+  },
+  "ca": {
+   "title": "Acordonen i inspeccionen edifici a Sant Magí per una maleta sospitosa a l'ascensor",
+   "summary": "La Policia Nacional va acordonar ahir l'entrada d'un edifici a la carrer Monsenyor Palmer nº 5 de Sant Magí després de trobar una maleta sospitosa a l'ascensor.",
+   "body": [
+    "L'entrada de l'edifici situat a la carrer Monsenyor Palmer, a l'altura del número cinc, va ser acordonada per la Policia Nacional el passat dia 19 de novembre. Els agents van detectar una maleta que van considerar sospitosa dins l'ascensor i, com a mesura de precaució, van establir un radi de seguretat al voltant del portal.",
+    "L'operatiu es va desenvolupar ràpidament: els agents van perimetritzar la zona, van controlar l'accés i van mantenir l'àrea sota vigilància mentre es procedia a la inspecció de la maleta. Fins al moment no s'ha comunicat el contingut de la peça ni s'han informat ferits o detinguts."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El edificio está en la calle Monsenyor Palmer nº 5, Sant Magí (Mallorca)",
+    "ca": "L'edifici està a la carrer Monsenyor Palmer nº 5, Sant Magí (Mallorca)",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La Policía Nacional acordonó el portal y estableció un radio de seguridad",
+    "ca": "La Policia Nacional va acordonar el portal i va establir un radi de seguretat",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La maleta sospechosa fue encontrada en el ascensor del edificio",
+    "ca": "La maleta sospitosa va ser trobada a l'ascensor de l'edifici",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:04:40.192Z",
+  "slug": "acordonan-e-inspeccionan-edificio-en-sant-magi-por-una-maleta-7763f",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4857901.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/11/20/2754551/acordonan-inspeccionan-edificio-sant-magi-por-maleta-sospechosa-ascensor.html"
+  },
+  "distinctFrom": [
+   "st1cc8ece257"
+  ]
+ },
+ {
+  "id": "st2aa5c0189c",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T20:39:09.000Z",
+  "articles": [
+   {
+    "id": "8be2b46c9252",
+    "url": "https://www.diariodemallorca.es/sociedad/2026/11/20/sorteo-bonoloto-viernes-20-noviembre-136683268.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Sorteo Bonoloto del viernes 20 de noviembre de 2026",
+    "published": "2026-11-20T20:39:09.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T20:39:09.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:04:42.965Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Resultado de la Bonoloto del 20 de noviembre de 2026",
+   "summary": "La Bonoloto celebrada el viernes 20 de noviembre de 2026 ha quedado con los números 4, 11, 17, 25, 37 y 48, complementario 43 y reintegro 8.",
+   "body": [
+    "El sorteo de la Bonoloto del viernes 20 de noviembre de 2026, gestionado por Loterías y Apuestas del Estado, ha tenido como combinación ganadora los números 4, 11, 17, 25, 37 y 48. El número complementario ha sido el 43 y el reintegro el 8.",
+    "Los jugadores que no hayan obtenido premio pueden volver a intentarlo en el sorteo del sábado 21 de noviembre, cuando se celebrará una nueva extracción de la Bonoloto."
+   ]
+  },
+  "ca": {
+   "title": "Resultat de la Bonoloto del 20 de novembre de 2026",
+   "summary": "La Bonoloto celebrada el divendres 20 de novembre de 2026 ha quedat amb els números 4, 11, 17, 25, 37 i 48, complementari 43 i reintegrament 8.",
+   "body": [
+    "El sorteig de la Bonoloto del divendres 20 de novembre de 2026, gestionat per Loteries i Apostes de l'Estat, ha tingut com a combinació guanyadora els números 4, 11, 17, 25, 37 i 48. El número complementari ha estat el 43 i el reintegrament el 8.",
+    "Els jugadors que no hagin obtingut cap premi poden tornar a intentar-ho al sorteig del dissabte 21 de novembre, quan es celebrarà una nova extracció de la Bonoloto."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Números ganadores: 4, 11, 17, 25, 37, 48; complementario 43; reintegro 8",
+    "ca": "Números guanyadors: 4, 11, 17, 25, 37, 48; complementari 43; reintegrament 8",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:04:42.965Z",
+  "slug": "resultado-de-la-bonoloto-del-20-de-noviembre-de-2026-0189c",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9b886712-0ec5-4918-b7db-db54e79493d0_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sociedad/2026/11/20/sorteo-bonoloto-viernes-20-noviembre-136683268.html"
+  }
+ },
+ {
+  "id": "st8ddea77a96",
+  "createdAt": "2026-11-20T23:57:45.879Z",
+  "firstPublished": "2026-11-20T20:01:02.000Z",
+  "articles": [
+   {
+    "id": "def55fe4ea0c",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/20/2754523/solleric-homenajea-pep-pinya-historia-del-arte-pelaires.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Solleric homenajea a Pep Pinya y a la ‘historia del arte’ de la Pelaires",
+    "published": "2026-11-20T20:24:29.000Z"
+   },
+   {
+    "id": "c7378545aed4",
+    "url": "https://www.diariodemallorca.es/cultura/2026/11/20/pep-pinya-inaugura-pelaires-historia-136658537.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Pep Pinya inaugura ‘Pelaires. Una història de l’art’ entre muestras de cariño",
+    "published": "2026-11-20T20:01:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T20:24:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T00:01:40.213Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Casal Solleric inaugura la exposición “Pelaires. Una historia de arte”",
+   "summary": "La muestra, que recorre la trayectoria de la galería Pelaires, se abrió el viernes en el Casal Solleric de Palma y permanecerá abierta hasta el 21 de enero de 2027.",
+   "body": [
+    "El Casal Solleric de Palma inauguró este viernes la exposición “Pelaires. Una historia de arte”, una retrospectiva que recorre la trayectoria de la histórica galería de arte contemporáneo de la capital balear. La exposición permanecerá abierta al público hasta el 21 de enero de 2027.",
+    "En el acto asistieron el cofundador de la galería, Pep Pinya, quien junto a Nini Quetglas fundó Pelaires en julio de 1969, y la presidenta del Govern, Marga Prohens. La muestra está comisariada por el director del espacio, Fernando Gómez de la Cuesta, y el actual responsable de la galería, Frederic Pinya."
+   ]
+  },
+  "ca": {
+   "title": "El Casal Solleric inaugura l'exposició “Pelaires. Una història d'art”",
+   "summary": "La mostra, que recorre la trajectòria de la galeria Pelaires, s'obre divendres al Casal Solleric de Palma i romandrà oberta fins al 21 de gener de 2027.",
+   "body": [
+    "El Casal Solleric de Palma ha inaugurat aquest divendres l'exposició “Pelaires. Una història d'art”, una retrospectiva que recorre la trajectòria de la històrica galeria d'art contemporani de la capital balear. La mostra estarà oberta al públic fins al 21 de gener de 2027.",
+    "Al acte hi han assistit el cofundador de la galeria, Pep Pinya, que juntament amb Nini Quetglas va fundar Pelaires al juliol de 1969, i la presidenta del Govern, Marga Prohens. La mostra està comisariada per la directora de l'espai, Fernando Gómez de la Cuesta, i l'actual responsable de la galeria, Frederic Pinya."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La exposición “Pelaires. Una historia de arte” se inauguró el 20 de noviembre de 2026 en el Casal Solleric de Palma y estará abierta hasta el 21 de enero de 2027.",
+    "ca": "L'exposició “Pelaires. Una història d'art” s'ha inaugurat el 20‑11‑2026 al Casal Solleric de Palma i estarà oberta fins al 21 de gener de 2027.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La galería Pelaires fue fundada en julio de 1969 por Pep Pinya y Nini Quetglas.",
+    "ca": "La galeria Pelaires va ser fundada al juliol de 1969 per Pep Pinya i Nini Quetglas.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "En la inauguración asistieron Pep Pinya y la presidenta del Govern, Marga Prohens.",
+    "ca": "A la inauguració hi van assistir Pep Pinya i la presidenta del Govern, Marga Prohens.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La muestra está comisariada por Fernando Gómez de la Cuesta y Frederic Pinya es el responsable actual de la galería.",
+    "ca": "La mostra està comisariada per Fernando Gómez de la Cuesta i Frederic Pinya és l'actual responsable de la galeria.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:01:40.213Z",
+  "slug": "el-casal-solleric-inaugura-la-exposicion-pelaires-una-historia-de-arte-77a96",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/8b14ed05-fbb7-40e5-8d11-d25cdb1b6152_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/cultura/2026/11/20/pep-pinya-inaugura-pelaires-historia-136658537.html"
+  }
  }
 ]
