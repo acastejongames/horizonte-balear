@@ -20766,5 +20766,819 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/17/2752091/son-roca-protagoniza-nueva-exposicion-misericordia.html"
   }
+ },
+ {
+  "id": "stdcdea9e8ec",
+  "createdAt": "2026-11-20T09:10:30.807Z",
+  "firstPublished": "2026-11-20T03:48:00.000Z",
+  "articles": [
+   {
+    "id": "0252a382d8a7",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/20/condenado-tres-anos-prision-expulsion-136614953.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Condenado a tres años de prisión y a la expulsión de España por grabar con su móvil tocamientos a una mujer en su casa de Llucmajor y subirlos a su estado de Whatsapp",
+    "published": "2026-11-20T05:00:23.000Z"
+   },
+   {
+    "id": "91216dc0737f",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/20/2753303/condenado-por-difundir-estado-whatsapp-video-agresion-sexual-amiga.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Condenado por difundir en su estado de WhatsApp un vídeo de la agresión sexual a una amiga",
+    "published": "2026-11-20T03:48:01.000Z"
+   },
+   {
+    "id": "c53b305d6d98",
+    "url": "https://www.menorca.info/balears/noticias/2026/11/20/2753303/condenado-por-difundir-estado-whatsapp-video-agresion-sexual-amiga.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Condenado por difundir en su estado de WhatsApp un vídeo de la agresión sexual a una amiga",
+    "published": "2026-11-20T03:48:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T05:00:23.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T09:20:12.368Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Condenado a tres años de prisión por difundir vídeo de agresión sexual en WhatsApp",
+   "summary": "Un hombre marroquí fue sentenciado en Palma a tres años de cárcel y una multa de 2.700 euros por publicar en su estado de WhatsApp un vídeo en el que agredía sexualmente a una amiga en su domicilio de Llucmajor.",
+   "body": [
+    "Un hombre de nacionalidad marroquí, con una orden de expulsión de España vigente, fue condenado en Palma a tres años de prisión por delito de revelación de secretos y a una multa de 2.700 euros por la agresión sexual que se muestra en un vídeo publicado en su estado de WhatsApp. El hecho tuvo lugar en julio del presente año en la casa de la víctima, situada en Llucmajor.",
+    "Según el juzgado, el procesado grabó a la mujer mientras le realizaba tocamientos no consentidos y difundió el material. La sentencia, dictada 'in voce', establece que, al encontrarse en situación irregular, será expulsado de España una vez haya cumplido dos tercios de la condena, quedando 18 meses pendientes de cumplimiento."
+   ]
+  },
+  "ca": {
+   "title": "Condenat a tres anys de presó per difondre vídeo d'agressió sexual a WhatsApp",
+   "summary": "Un home marroquí ha estat condemnat a Palma a tres anys de presó i una multa de 2.700 euros per publicar a l'estat de WhatsApp un vídeo on agressava sexualment una amiga a la seva llar de Llucmajor.",
+   "body": [
+    "Un home de nacionalitat marroquina, amb una ordre d'expulsió d'Espanya vigent, ha estat condemnat a Palma a tres anys de presó per delicte de revelació de secrets i a una multa de 2.700 euros per l'agressió sexual que es mostra en un vídeo publicat a l'estat de WhatsApp. El fet va ocórrer al juliol d'aquest any a la casa de la víctima, situada a Llucmajor.",
+    "Segons el jutge, el processat va gravar la dona mentre li realitzava tocaments no consentits i va difondre el material. La sentència, dictada 'in voce', estableix que, en trobar-se en situació irregular, serà expulsat d'Espanya un cop hagi complert dos terços de la condemna, quedant 18 mesos pendents d'execució."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Condenado a tres años de prisión y multa de 2.700 euros",
+    "ca": "Condenat a tres anys de presó i multa de 2.700 euros",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Nacionalidad marroquí y orden de expulsión vigente",
+    "ca": "Nacionalitat marroquina i ordre d'expulsió vigent",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Hecho ocurrido en la casa de la víctima en Llucmajor en julio de 2026",
+    "ca": "Fet ocorregut a la casa de la víctima a Llucmajor al juliol de 2026",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T09:20:12.368Z",
+  "slug": "condenado-a-tres-anos-de-prision-por-difundir-video-de-agresion-9e8ec",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4399d2de-ccd4-4645-8fc8-8980a37bedbb_16-9-aspect-ratio_default_0_x350y175.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/20/condenado-tres-anos-prision-expulsion-136614953.html"
+  }
+ },
+ {
+  "id": "ste16471e9c0",
+  "createdAt": "2026-11-20T09:10:30.807Z",
+  "firstPublished": "2026-11-20T03:48:00.000Z",
+  "articles": [
+   {
+    "id": "e06aea04a5f5",
+    "url": "https://www.europapress.es/illes-balears/noticia-detenido-desembarcar-mallorca-dos-kilos-medio-cocaina-20261120094121.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detenido por desembarcar en Mallorca con dos kilos y medio de cocaína",
+    "published": "2026-11-20T08:41:21.000Z"
+   },
+   {
+    "id": "e0933de01565",
+    "url": "https://www.mallorcadiario.com/cazado-nada-mas-llegar-mallorca-dos-kilos-medio-cocaina-bajo-asiento-copiloto",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Cazado nada más llegar a Mallorca con dos kilos y medio de cocaína bajo el asiento del copiloto",
+    "published": "2026-11-20T07:52:21.000Z"
+   },
+   {
+    "id": "9da53a923db4",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/20/2753233/detenido-hombre-dos-kilos-cocaina-coche-puerto-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Detenido un hombre con dos kilos de cocaína en un coche en el puerto de Palma",
+    "published": "2026-11-20T03:48:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T08:41:21.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T09:13:19.360Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Detenido en Palma un hombre con entre dos y dos kilos y medio de cocaína",
+   "summary": "La Policía Nacional detuvo en Palma a un hombre procedente de la República Dominicana que llegó en barco y llevaba ocultos entre dos y dos kilos y medio de cocaína en su coche.",
+   "body": [
+    "La Policía Nacional informó que este martes detuvo a un hombre nacido en la República Dominicana al llegar a Palma en barco. El sospechoso fue interceptado en su vehículo, donde se halló una cantidad de cocaína cuyo peso varía según los medios: dos kilos según Última Hora y dos kilos y medio según Mallorcadiario y Europa Press Baleares. Tras la detención, el detenido fue trasladado a la Jefatura Superior para ser interrogado y se investigan el origen y el destino del alijo.",
+    "En el caso reportado por Mallorcadiario, además de la droga, se encontraron más de 1.000 euros en el coche. Las pesquisas continúan para esclarecer la red de tráfico implicada."
+   ]
+  },
+  "ca": {
+   "title": "Detingut a Palma un home amb entre dos i dos quilos i mig de cocaïna",
+   "summary": "La Policia Nacional va detenir a Palma un home nascut a la República Dominicana que va arribar en vaixell i portava ocults entre dos i dos quilos i mig de cocaïna al cotxe.",
+   "body": [
+    "La Policia Nacional va comunicar que aquest dimarts va detenir un home nascut a la República Dominicana en arribar a Palma en vaixell. El sospitós va ser interceptat al seu vehicle, on es va trobar una quantitat de cocaïna que varia segons les fonts: dos quilos segons Última Hora i dos quilos i mig segons Mallorcadiario i Europa Press Balears. Després de la detenció, el detingut va ser traslladat a la Jefatura Superior per ser interrogat i s’investiguen l’origen i la destinació del carregament.",
+    "Segons Mallorcadiario, a més de la droga, es van trobar més de 1.000 euros al cotxe. Les investigacions continuen per aclarir la xarxa de tràfic implicada."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El detenido es de la República Dominicana",
+    "ca": "El detingut és de la República Dominicana",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Llegó a Palma en barco y fue detenido en la ciudad",
+    "ca": "Va arribar a Palma en vaixell i va ser detingut a la ciutat",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Se hallaron entre dos y dos kilos y medio de cocaína en el coche",
+    "ca": "Es van trobar entre dos i dos quilos i mig de cocaïna al cotxe",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Mallorcadiario indica que también se encontraron más de 1.000 euros",
+    "ca": "Mallorcadiario indica que també es van trobar més de 1.000 euros",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-20T09:13:19.360Z",
+  "slug": "detenido-en-palma-un-hombre-con-entre-dos-y-dos-kilos-y-medio-de-1e9c0",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4855159.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/11/20/2753233/detenido-hombre-dos-kilos-cocaina-coche-puerto-palma.html"
+  },
+  "distinctFrom": [
+   "st5279e55bc2",
+   "st99d5c79950",
+   "stca4d614617",
+   "st20e00b11cf"
+  ]
+ },
+ {
+  "id": "sta24b7534d7",
+  "createdAt": "2026-11-19T18:42:41.898Z",
+  "firstPublished": "2026-11-19T17:27:00.000Z",
+  "articles": [
+   {
+    "id": "ebe05229d71d",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/19/2752061/gala-siurells-plata-2026-directo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La gala de los Siurells de Plata 2026, en directo",
+    "published": "2026-11-19T17:27:00.000Z"
+   },
+   {
+    "id": "9697405c23a0",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/19/2752825/emocion-valores-compromiso-siurells-plata-premian-dedicacion-sociedad-balear.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Emoción, valores y compromiso en unos Siurells de Plata que premian la dedicación a la sociedad balear",
+    "published": "2026-11-19T19:55:00.000Z"
+   },
+   {
+    "id": "0ecf6c4e6be0",
+    "url": "https://www.arabalears.cat/societat/siurells-plata-brillen-nit-d-emocio-talent-compromis_1_5916732.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Els Siurells de Plata brillen en una nit d’emoció, talent i compromís",
+    "published": "2026-11-20T06:27:10.000Z"
+   },
+   {
+    "id": "20ec0c242667",
+    "url": "https://www.ultimahora.es/opinion/editorial/2026/11/20/2753743/siurells-plata-valor-que-dejan-huella.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Siurells de Plata: el valor de los que dejan huella",
+    "published": "2026-11-20T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T06:27:10.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-20T09:17:41.656Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Son Termes acoge la gala de los Siurells de Plata 2026",
+   "summary": "Última Hora ha entregado sus distinciones anuales en Bunyola, reconociendo a nueve personas y entidades por su labor en Baleares.",
+   "body": [
+    "El recinto de Son Termes, en Bunyola, ha sido el escenario de la entrega de los Siurells de Plata 2026, los premios anuales de Última Hora. La ceremonia ha reunido a la sociedad balear para distinguir a figuras que han dejado huella en ámbitos como la cultura, la ciencia, el deporte, el medio ambiente y la acción social.",
+    "Los galardonados de este año son Dora Romaguera, Jaume Llabrés, Aina Pascual, ASNIMO, Montserrat Pons i Boscana, Úrsula Pueyo, la Federació de Futbol de les Illes Balears (FFIB), Joan Punyet Miró y José María Sevilla.",
+    "Según Ara Balears, la gala coincidió con el trigésimo aniversario del Club Última Hora-Valores. Estos galardones, que se otorgan desde 1965, reconocen la dedicación y las aportaciones de personas destacadas de las islas."
+   ]
+  },
+  "ca": {
+   "title": "Son Termes acull la gala dels Siurells de Plata 2026",
+   "summary": "Última Hora ha lliurat les seves distincions anuals a Bunyola, reconeixent nou persones i entitats per la seva feina a les Illes.",
+   "body": [
+    "El recinte de Son Termes, a Bunyola, ha acollit la entrega dels Siurells de Plata 2026, els premis anuals d'Última Hora. La cerimònia ha reunit la societat balear per distingir figures que han deixat empremta en àmbits com la cultura, la ciència, l'esport, el medi ambient i l'acció social.",
+    "Els guardonats d'enguany són Dora Romaguera, Jaume Llabrés, Aina Pascual, ASNIMO, Montserrat Pons i Boscana, Úrsula Pueyo, la Federació de Futbol de les Illes Balears (FFIB), Joan Punyet Miró i José María Sevilla.",
+    "Segons Ara Balears, la gala coincidia amb el 30è aniversari del Club Última Hora-Valores. Aquests premis, que s'atorguen des de 1965, reconeixen la dedicació i les aportacions de persones destacades de les Illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La gala se celebró en Son Termes, Bunyola.",
+    "ca": "La gala es va celebrar a Son Termes, Bunyola.",
+    "sources": [
+     "ultimahora",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Los premiados son Dora Romaguera, Jaume Llabrés, Aina Pascual, ASNIMO, Montserrat Pons i Boscana, Úrsula Pueyo, la FFIB, Joan Punyet Miró y José María Sevilla.",
+    "ca": "Els premiats són Dora Romaguera, Jaume Llabrés, Aina Pascual, ASNIMO, Montserrat Pons i Boscana, Úrsula Pueyo, la FFIB, Joan Punyet Miró i José María Sevilla.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Los premios se otorgan desde 1965.",
+    "ca": "Els premis s'atorguen des de 1965.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La gala coincidió con el 30.º aniversario del Club Última Hora-Valores.",
+    "ca": "La gala coincidia amb el 30è aniversari del Club Última Hora-Valores.",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T09:17:41.656Z",
+  "slug": "son-termes-acoge-la-gala-de-los-siurells-de-plata-2026-534d7",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4853035.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/19/2752061/gala-siurells-plata-2026-directo.html"
+  }
+ },
+ {
+  "id": "sta9193a8ab4",
+  "createdAt": "2026-11-19T18:42:41.898Z",
+  "firstPublished": "2026-11-19T16:09:27.000Z",
+  "articles": [
+   {
+    "id": "7b28fd78e1c7",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/19/proyecto-aemif-discapacidad-ibiza-formentera-136626586.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Volver a cocinar, vestirse o asearse: el proyecto de Aemif que ayuda a personas con discapacidad en Ibiza",
+    "published": "2026-11-19T16:09:27.000Z"
+   },
+   {
+    "id": "065b399a9eca",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/20/2753685/medio-centenar-personas-discapacidad-neurologica-recuperan-autonomia-gracias-proyecto-aemif.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Medio centenar de personas con discapacidad neurológica recuperan autonomía gracias a un proyecto de AEMIF",
+    "published": "2026-11-20T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T02:58:01.000Z",
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-22T01:21:38.742Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Más de medio centenar de personas con discapacidad neurológica recuperan autonomía en proyecto de AEMIF",
+   "summary": "Durante 2025, el proyecto de la Asociación Esclerosis Múltiple Ibiza y Formentera ayudó a más de medio centenar de residentes con discapacidad física de origen neurológico a recuperar habilidades cotidianas.",
+   "body": [
+    "El proyecto \"Las actividades de la vida diaria en la rehabilitación de los usuarios AEMIF\" se desarrolló en 2025 bajo la coordinación de la Asociación Esclerosis Múltiple Ibiza y Formentera (AEMIF). El objetivo era mejorar la autonomía personal de personas con enfermedades neurodegenerativas, daño cerebral adquirido y lesión medular, mediante la práctica de actividades como cocinar, vestirse o asearse.",
+    "Según los medios locales, más de medio centenar de personas con discapacidad física de origen neurológico, residentes en Ibiza y Formentera, se beneficiaron del programa durante el año mencionado. La iniciativa buscó que los participantes recuperaran habilidades necesarias para desenvolverse en su día a día, contribuyendo a su independencia y calidad de vida."
+   ]
+  },
+  "ca": {
+   "title": "Més de mig centenari de persones amb discapacitat neurològica recuperen autonomia en projecte d'AEMIF",
+   "summary": "Durant el 2025, el projecte de l'Associació Esclerosi Múltiple Eivissa i Formentera va ajudar més de mig centenari de residents amb discapacitat física d'origen neurològic a recuperar habilitats quotidianes.",
+   "body": [
+    "El projecte \"Les activitats de la vida diària en la rehabilitació dels usuaris AEMIF\" es va desenvolupar el 2025 amb la coordinació de l'Associació Esclerosi Múltiple Eivissa i Formentera (AEMIF). L'objectiu era millorar l'autonomia personal de persones amb malalties neurodegeneratives, dany cerebral adquirit i lesió medular, mitjançant la pràctica d'activitats com cuinar, vestir-se o netejar-se.",
+    "Segons els mitjans locals, més de mig centenari de persones amb discapacitat física d'origen neurològic, residents a Eivissa i Formentera, es van beneficiar del programa durant l'any esmentat. La iniciativa va pretendre que els participants recuperessin habilitats necessàries per desenvolupar-se en el seu dia a dia, contribuint a la seva independència i qualitat de vida."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Más de medio centenar de personas con discapacidad física de origen neurológico participaron en el proyecto durante 2025",
+    "ca": "Més de mig centenari de persones amb discapacitat física d'origen neurològic van participar al projecte durant el 2025",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-22T01:21:38.742Z",
+  "slug": "mas-de-medio-centenar-de-personas-con-discapacidad-neurologica-a8ab4",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/969cf08b-c25b-4909-9bf2-40dc7a2c0ef3_16-9-aspect-ratio_default_0_x666y666.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/19/proyecto-aemif-discapacidad-ibiza-formentera-136626586.html"
+  }
+ },
+ {
+  "id": "st96721ff58a",
+  "createdAt": "2026-11-20T01:13:38.188Z",
+  "firstPublished": "2026-11-19T11:18:14.000Z",
+  "articles": [
+   {
+    "id": "98eee09763c3",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/ara-mes-front-ampli-se-compromete-a-parar-la-ampliacion-del-aeropuerto-de-ibiza/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Ara Més–Front Ampli se compromete a parar la ampliación del aeropuerto de Ibiza",
+    "published": "2026-11-19T11:18:14.000Z"
+   },
+   {
+    "id": "1bab230f84cf",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/20/2753693/ara-mes-front-ampli-compromete-frenar-ampliacion-del-aeropuerto-poner-limites-masificacion-turistica-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Ara Més - Front Ampli se compromete a frenar la ampliación del aeropuerto y a poner límites a la masificación turística de Ibiza",
+    "published": "2026-11-20T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T02:58:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T21:10:56.859Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Ara Més‑Front Ampli se compromete a frenar la ampliación del aeropuerto de Ibiza",
+   "summary": "Carme Gomila, cabeza de lista de la coalición, anunció durante su visita a las Pitiusas que la ampliación del aeropuerto de Ibiza será detenida y se limitará la masificación turística.",
+   "body": [
+    "La candidata de Ara Més‑Front Ampli al Congreso por Baleares, Carme Gomila, declaró este jueves, durante una visita a las islas de Ibiza y Formentera, que la coalición mantendrá su compromiso de detener la ampliación del aeropuerto de Ibiza y de frenar la masificación turística en la zona.",
+    "Según el medio Noudiari, Aena tenía previsto invertir 230 millones de euros en el proyecto de ampliación, inversión que la coalición pretende bloquear. El Periódico de Ibiza y Formentera confirmó la presencia de Gomila en el acto central de campaña celebrado en Ibiza, coincidendo con su visita a las Pitiusas."
+   ]
+  },
+  "ca": {
+   "title": "Ara Més‑Front Ampli es compromet amb frenar l'ampliació de l'aeroport d'Eivissa",
+   "summary": "Carme Gomila, cap de llista de la coalició, va anunciar durant la seva visita a les Pitiüses que s'aturarà l'ampliació de l'aeroport d'Eivissa i es limitarà la massificació turística.",
+   "body": [
+    "La candidata d'Ara Més‑Front Ampli al Congrés per les Illes Balears, Carme Gomila, va declarar aquest dijous, durant una visita a les illes d'Eivissa i Formentera, que la coalició mantindrà el seu compromís d'aturar l'ampliació de l'aeroport d'Eivissa i de frenar la massificació turística a la zona.",
+    "Segons Noudiari, Aena preveia una inversió de 230 milions d'euros en el projecte d'ampliació, inversió que la coalició pretén bloquejar. El Periódico d'Eivissa i Formentera va confirmar la presència de Gomila a l'acte central de campanya celebrat a Eivissa, coincidint amb la seva visita a les Pitiüses."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Carme Gomila, candidata de Ara Més‑Front Ampli al Congreso por Baleares",
+    "ca": "Carme Gomila, candidata d'Ara Més‑Front Ampli al Congrés per les Illes Balears",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Compromiso de detener la ampliación del aeropuerto de Ibiza",
+    "ca": "Compromís d'aturar l'ampliació de l'aeroport d'Eivissa",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Inversión prevista de 230 millones de euros por parte de Aena",
+    "ca": "Inversió prevista de 230 milions d'euros per part d'Aena",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Acto central de campaña celebrado en Ibiza coincidiendo con la visita a las Pitiüses",
+    "ca": "Acte central de campanya celebrat a Eivissa coincidint amb la visita a les Pitiüses",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T21:10:56.859Z",
+  "slug": "ara-mes-front-ampli-se-compromete-a-frenar-la-ampliacion-del-ff58a",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4856171.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/20/2753693/ara-mes-front-ampli-compromete-frenar-ampliacion-del-aeropuerto-poner-limites-masificacion-turistica-ibiza.html"
+  },
+  "hidden": true,
+  "mergedInto": "st5164b06088"
+ },
+ {
+  "id": "stc116cbdb87",
+  "createdAt": "2026-11-19T01:28:17.705Z",
+  "firstPublished": "2026-11-18T11:27:00.000Z",
+  "articles": [
+   {
+    "id": "ae36cf4aefd0",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/18/2752425/noche-tropical-ibiza-formentera-minimas-grados-pleno-mes-noviembre.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Noche tropical en Ibiza y Formentera con mínimas de 20 grados en pleno mes de noviembre",
+    "published": "2026-11-18T11:27:00.000Z"
+   },
+   {
+    "id": "ca36205e7523",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/20/llama-atencion-ibiza-sant-antoni-136638068.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Llama la atención: que Ibiza y Sant Antoni registren noches tropicales en pleno noviembre",
+    "published": "2026-11-20T05:00:54.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T05:00:54.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T09:17:56.232Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Temperaturas nocturnas en Ibiza y Formentera no bajan de los 20 grados en noviembre",
+   "summary": "El miércoles 18 de noviembre se registró una noche tropical en las islas de Ibiza y Formentera, con mínimas que se mantuvieron por encima de los 20 grados.",
+   "body": [
+    "Una jornada meteorológica atípica se vivió el miércoles 18 de noviembre en Ibiza y Formentera, con una escasa oscilación térmica entre el día y la noche y un notable incremento del viento. Según el Periódico de Ibiza y Formentera, las temperaturas nocturnas no descendieron de los 20 grados y las máximas diurnas apenas superaron los 23 grados.",
+    "El Diario de Ibiza indica que en Ibiza la temperatura mínima alcanzó los 20,3 grados y en Sant Antoni los 21 grados, mientras que en Formentera los termómetros se quedaron a una décima de grado de ese umbral. La AEMET atribuye este fenómeno a los vientos de poniente y al relieve peninsular que favorecen la llegada de aire cálido a las Pitiusas."
+   ]
+  },
+  "ca": {
+   "title": "Temperatures nocturnes a Eivissa i Formentera no baixen dels 20 graus al novembre",
+   "summary": "El dimecres 18 de novembre es va registrar una nit tropical a les illes d'Eivissa i Formentera, amb mínimes que es van mantenir per sobre dels 20 graus.",
+   "body": [
+    "Una jornada meteorològica atípica es va viure el dimecres 18 de novembre a Eivissa i Formentera, amb una escassa oscil·lació tèrmica entre el dia i la nit i un notable increment del vent. Segons el Periódico de Ibiza y Formentera, les temperatures nocturnes no van baixar dels 20 graus i les màximes diurnes només van superar els 23 graus.",
+    "El Diario de Ibiza indica que a Eivissa la temperatura mínima va arribar a 20,3 graus i a Sant Antoni a 21 graus, mentre que a Formentera els termòmetres es van quedar a una dècima de grau d'aquest llindar. L'AEMET atribueix aquest fenomen als vents de ponent i al relleu peninsular que afavoreixen l'arribada d'aire càlid a les Pitiüses."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Temperaturas mínimas nocturnas de 20,3 °C en Ibiza y 21 °C en Sant Antoni",
+    "ca": "Temperatures mínimes nocturnes de 20,3 °C a Eivissa i 21 °C a Sant Antoni",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Temperaturas nocturnas no bajaron de 20 °C en Formentera, a una décima de grado del umbral",
+    "ca": "Temperatures nocturnes no van baixar de 20 °C a Formentera, a una dècima de grau del llindar",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Máximas diurnas de 23 °C en ambas islas",
+    "ca": "Màximes diurnes de 23 °C a ambdues illes",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T09:17:56.232Z",
+  "slug": "temperaturas-nocturnas-en-ibiza-y-formentera-no-bajan-de-los-20-bdb87",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/d462b2ea-7cae-4d3c-b00b-4c197eb1663f_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/20/llama-atencion-ibiza-sant-antoni-136638068.html"
+  },
+  "distinctFrom": [
+   "stf5996f5ecf"
+  ]
+ },
+ {
+  "id": "st57689bdb72",
+  "createdAt": "2026-11-17T20:48:35.402Z",
+  "firstPublished": "2026-11-17T19:51:03.000Z",
+  "articles": [
+   {
+    "id": "0f3ba602117a",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/17/kohlberg-homenaje-abonados-fieles-mallorca-136556822.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Kohlberg, en el homenaje a los abonados más fieles del Mallorca: «Nuestro compromiso es firme»",
+    "published": "2026-11-17T19:51:03.000Z"
+   },
+   {
+    "id": "ad5db04644c4",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/11/20/2753567/mensaje-kohlberg-puertas-para-dentro-mallorca-esta-venta.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El mensaje de Kohlberg de puertas para dentro: el Mallorca no está en venta",
+    "published": "2026-11-20T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-21T00:03:27.801Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Kohlberg asegura que el Mallorca no está en venta tras homenajear a sus abonados",
+   "summary": "El presidente del club ha reiterado su compromiso con el proyecto durante un acto en Son Moix.",
+   "body": [
+    "El Real Mallorca ha celebrado un acto institucional en el Estadi Son Moix para reconocer la fidelidad de los abonados que cumplen 25 y 50 años de vinculación ininterrumpida con la entidad. El evento, que tuvo lugar el martes por la noche, reunió a cerca de un centenar de asistentes.",
+    "Durante la ceremonia, el presidente y máximo accionista, Andy Kohlberg, ha insistido en la fortaleza del proyecto y ha afirmado que su compromiso es firme. Según ha informado Última Hora, el propietario estadounidense no contempla una posible venta del club y habría trasladado un mensaje similar a la plantilla días antes del acto.",
+    "En la cita también ha estado presente el CEO corporativo, Alfonso Díaz, quien ha acompañado a la dirección del club en este homenaje a los socios más fieles."
+   ]
+  },
+  "ca": {
+   "title": "Kohlberg assegura que el Mallorca no està en venda després d'homenatjar els seus abonats",
+   "summary": "El president del club ha reiterat el seu compromís amb el projecte durant un acte a Son Moix.",
+   "body": [
+    "El RCD Mallorca ha celebrat un acte institucional a l'Estadi Son Moix per reconèixer la fidelitat dels abonats que compleixen 25 i 50 anys de vinculació ininterrompuda amb l'entitat. L'esdeveniment, que va tenir lloc dimarts a la nit, va reunir prop d'una centena d'assistents.",
+    "Durant la cerimònia, el president i màxim accionista, Andy Kohlberg, ha insistit en la fortalesa del projecte i ha afirmat que el seu compromís és ferm. Segons ha informat Última Hora, el propietari nord-americà no contempla una possible venda del club i hauria traslladat un missatge similar a la plantilla dies abans de l'acte.",
+    "A la trobada també hi ha estat present el CEO corporatiu, Alfonso Díaz, qui ha acompanyat la direcció del club en aquest homenatge als socis més fidels."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El acto se celebró en el Estadi Son Moix el martes por la noche.",
+    "ca": "L'acte es va celebrar a l'Estadi Son Moix dimarts a la nit.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se homenajeó a abonados con 25 y 50 años de fidelidad ininterrumpida.",
+    "ca": "Es va homenatjar abonats amb 25 i 50 anys de fidelitat ininterrompuda.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Andy Kohlberg afirmó que su compromiso es firme y no contempla la venta del club.",
+    "ca": "Andy Kohlberg va afirmar que el seu compromís és ferm i no contempla la venda del club.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Asistieron cerca de un centenar de personas, incluido el CEO Alfonso Díaz.",
+    "ca": "Hi van assistir prop d'una centena de persones, incloent-hi el CEO Alfonso Díaz.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T00:03:27.801Z",
+  "slug": "el-real-mallorca-homenajea-a-abonados-con-25-y-50-anos-de-fidelidad-bdb72",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/a34e8beb-ae4f-4505-848f-977684921cd0_16-9-aspect-ratio_default_0_x834y828.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/17/kohlberg-homenaje-abonados-fieles-mallorca-136556822.html"
+  },
+  "distinctFrom": [
+   "st8df6a60b84",
+   "stb0b43ec403"
+  ],
+  "writeErrors": 1
+ },
+ {
+  "id": "st4a36bca5ca",
+  "createdAt": "2026-11-16T18:55:21.799Z",
+  "firstPublished": "2026-11-16T10:16:00.000Z",
+  "articles": [
+   {
+    "id": "72f7e6d57367",
+    "url": "https://www.mallorcadiario.com/encendido-luces-navidad-palma-2026-horario",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Palma espera 30.000 personas en el encendido de Navidad: horario y ubicación",
+    "published": "2026-11-16T10:39:46.000Z"
+   },
+   {
+    "id": "3e65f797dbd1",
+    "url": "https://www.cronicabalear.es/mallorca/2026-11-16/r-cort-preve-una-asistencia-de-hasta-30000-personas-en-el-encendido-de-luces-de-navidad-de-este-sabado-en-palma/",
+    "sourceId": "cronicabalear",
+    "lang": "es",
+    "title": "Se espera que hasta 30.000 personas acudan al encendido de las luces de Navidad este sábado en Palma",
+    "published": "2026-11-16T10:35:00.000Z"
+   },
+   {
+    "id": "58aa6dc8ea9e",
+    "url": "https://www.europapress.es/illes-balears/noticia-cort-preve-asistencia-30000-personas-encendido-luces-navidad-sabado-palma-20261116112026.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Encendido de luces de Navidad de Palma 2026: fecha, hora y novedades en el Parc de la Mar",
+    "published": "2026-11-16T10:20:26.000Z"
+   },
+   {
+    "id": "8ae1d6a5f03d",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/16/2750813/encendido-luces-navidad-palma-drones-proyecciones-seu-cortes-trafico-maritimo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Encendido de luces de Navidad en Palma: Drones, proyecciones en la Seu y cortes de tráfico en el Marítimo",
+    "published": "2026-11-16T10:16:00.000Z"
+   },
+   {
+    "id": "27c5cb8ee15d",
+    "url": "https://ib3.org/espectacle-de-drons-i-videomapatge-a-la-facana-de-la-seu-novetats-de-lencesa-dels-llums-de-nadal-a-palma",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Espectacle de drons i videomapatge a la façana de la Seu: novetats de l’encesa dels llums de Nadal a Palma",
+    "published": "2026-11-16T14:27:27.000Z"
+   },
+   {
+    "id": "4fab503be7fe",
+    "url": "https://www.arabalears.cat/societat/2-8-milions-d-euros-705-quilometres-garlandes-aixi-sera-l-encesa-dels-llums-nadal-palma_1_5912306.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "2,8 milions d’euros i 705 quilòmetres de garlandes: així serà l’encesa dels llums de Nadal de Palma",
+    "published": "2026-11-16T13:34:52.000Z"
+   },
+   {
+    "id": "d27481f509f8",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/18/2752723/cort-organiza-dispositivo-especial-movilidad-por-encendido-luces-navidad-del-parc-mar.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Cort organiza un dispositivo especial de movilidad por el encendido de luces de Navidad del Parc de la Mar",
+    "published": "2026-11-18T16:04:06.000Z"
+   },
+   {
+    "id": "db6ae3e20141",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/11/18/2752579/encendido-luces-navidad-palma-cortes-trafico-desvio-autobuses.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Encendido de luces de Navidad en Palma: cortes de tráfico y desvío de autobuses",
+    "published": "2026-11-18T13:31:00.000Z"
+   },
+   {
+    "id": "58f5d1e66c9e",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/11/19/2751739/encendido-luces-navidad-palma-dia-hora-localizaciones.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Encendido de luces de Navidad en Palma: día, hora y localizaciones",
+    "published": "2026-11-19T03:48:01.000Z"
+   },
+   {
+    "id": "4a9289d06e7b",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/20/2752671/palma-prepara-para-encendido-luces-navidenas-como-gran-plan-del-finde.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Palma se prepara para el encendido de las luces navideñas como gran plan del finde",
+    "published": "2026-11-20T03:48:01.000Z"
+   },
+   {
+    "id": "b4209df6b921",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/11/20/2751845/encendido-luces-navidad-palma-iluminacion-calle-calle-novedades-2026.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Encendido de luces de Navidad en Palma: iluminación calle a calle y novedades de 2026",
+    "published": "2026-11-20T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-20T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-16T19:50:39.966Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Palma encenderá las luces de Navidad el 21 de noviembre en el Parc de la Mar",
+   "summary": "El Ayuntamiento de Palma celebrará el encendido de luces de Navidad este sábado, 21 de noviembre, a las 19.30 horas en el Parc de la Mar. Se espera la asistencia de entre 20.000 y 30.000 personas para un espectáculo que incluye drones y videomapping en la Seu.",
+   "body": [
+    "El Parc de la Mar acogerá el próximo sábado, 21 de noviembre, el acto oficial de encendido de las luces de Navidad en Palma. La cita comenzará a las 19.30 horas y contará con un espectáculo de gran formato dedicado a la relación de la ciudad con el mar, que incluirá música, más de 170 artistas y un show de drones.",
+    "Entre las novedades destacadas se encuentra un videomapping monumental proyectado en la fachada de la Seu. Según Crónica Balear, se habilitarán 37.000 metros cuadrados para garantizar la seguridad, mientras que el Ayuntamiento cortará el Paseo Marítimo para ampliar el aforo. Las previsiones de asistencia oscilan entre 20.000 y 30.000 personas, según Última Hora, aunque otros medios como Crónica Balear y Mallorcadiario apuntan a un máximo de 30.000 asistentes."
+   ]
+  },
+  "ca": {
+   "title": "Palma encendrà els llums de Nadal el 21 de novembre al Parc de la Mar",
+   "summary": "L'Ajuntament de Palma celebrarà l'encesa dels llums de Nadal aquest dissabte, 21 de novembre, a les 19.30 h al Parc de la Mar. S'espera l'assistència d'entre 20.000 i 30.000 persones per a un espectacle que inclou drons i videomapping a la Seu.",
+   "body": [
+    "El Parc de la Mar acollirà el proper dissabte, 21 de novembre, l'acte oficial d'encesa dels llums de Nadal a Palma. La cita començarà a les 19.30 h i comptarà amb un espectacle de gran format dedicat a la relació de la ciutat amb la mar, que inclourà música, més de 170 artistes i un espectacle de drons.",
+    "Entre les novetats destacades hi ha un videomapping monumental projectat a la façana de la Seu. Segons Crónica Balear, s'habilitaran 37.000 metres quadrats per garantir la seguretat, mentre que l'Ajuntament tancarà el passeig marítim per ampliar l'aforament. Les previsions d'assistència oscil·len entre 20.000 i 30.000 persones, segons Última Hora, tot i que altres mitjans com Crónica Balear i Mallorcadiario apunten a un màxim de 30.000 assistents."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El evento se celebrará el sábado 21 de noviembre a las 19.30 horas en el Parc de la Mar.",
+    "ca": "L'esdeveniment se celebrarà el dissabte 21 de novembre a les 19.30 h al Parc de la Mar.",
+    "sources": [
+     "ultimahora",
+     "cronicabalear",
+     "arabalears",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Se espera una asistencia de entre 20.000 y 30.000 personas.",
+    "ca": "S'espera una assistència d'entre 20.000 i 30.000 persones.",
+    "sources": [
+     "ultimahora",
+     "cronicabalear",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El espectáculo incluirá más de 170 artistas, drones y videomapping en la Seu.",
+    "ca": "L'espectacle inclourà més de 170 artistes, drons i videomapping a la Seu.",
+    "sources": [
+     "ultimahora",
+     "arabalears",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Se habilitarán 37.000 metros cuadrados y se cortará el tráfico en el Paseo Marítimo.",
+    "ca": "S'habilitaran 37.000 metres quadrats i es tancarà el trànsit al passeig marítim.",
+    "sources": [
+     "ultimahora",
+     "cronicabalear",
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-16T19:50:39.966Z",
+  "slug": "el-encendido-de-luces-de-navidad-de-palma-se-celebrara-el-21-de-ca5ca",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4850889.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/16/2750813/encendido-luces-navidad-palma-drones-proyecciones-seu-cortes-trafico-maritimo.html"
+  }
  }
 ]
