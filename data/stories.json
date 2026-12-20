@@ -13,8 +13,49 @@
     "published": "2026-12-19T23:01:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T23:01:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T23:01:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:20:58.340Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "EspaiSalut ya cuenta con 161.365 usuarios en las Islas Baleares",
+   "summary": "La plataforma digital única para la salud en Baleares supera los 161 mil usuarios, consolidándose como el punto de acceso a información y gestiones sanitarias.",
+   "body": [
+    "EspaiSalut, la herramienta digital única que permite a los ciudadanos de las Islas Baleares acceder a servicios, trámites e información sanitaria, ha alcanzado ya los 161.365 usuarios registrados, según datos publicados por Última Hora el 19 de diciembre de 2026.",
+    "Con esta cifra, la plataforma se consolida como el punto de referencia digital para la gestión de la salud en la comunidad, facilitando la consulta de historiales médicos, la solicitud de citas y la obtención de información sobre prestaciones sanitarias."
+   ]
+  },
+  "ca": {
+   "title": "EspaiSalut ja compta amb 161.365 usuaris a les Illes Balears",
+   "summary": "La plataforma digital única per a la salut a les Balears supera els 161 mil usuaris, consolidant-se com el punt d'accés a informació i gestions sanitàries.",
+   "body": [
+    "EspaiSalut, l'eina digital única que permet als ciutadans de les Illes Balears accedir a serveis, tràmits i informació sanitària, ha arribat ja a 161.365 usuaris registrats, segons dades publicades per Última Hora el 19 de desembre de 2026.",
+    "Amb aquesta xifra, la plataforma es consolida com el punt de referència digital per a la gestió de la salut a la comunitat, facilitant la consulta d'historials mèdics, la sol·licitud de cites i l'obtenció d'informació sobre prestacions sanitàries."
+   ]
+  },
+  "facts": [
+   {
+    "es": "EspaiSalut ya es utilizada por 161.365 personas en las Islas Baleares",
+    "ca": "EspaiSalut ja és utilitzada per 161.365 persones a les Illes Balears",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:20:58.340Z",
+  "slug": "espaisalut-ya-cuenta-con-161-365-usuarios-en-las-islas-baleares-55404",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4894851.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/20/2772455/espaisalut-consolida-como-punto-digital-acceso-toda-informacion-gestiones-sanitarias-baleares.html"
+  }
  },
  {
   "id": "st479ca2c5ea",
@@ -523,7 +564,12 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4897003.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773431/rotary-club-mallorca-celebrando-cien-anos-solidaridad.html"
-  }
+  },
+  "distinctFrom": [
+   "stf61106f5c6",
+   "st0a50544716",
+   "staf8d6da58c"
+  ]
  },
  {
   "id": "sta53f8904ef",
@@ -581,7 +627,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/6d861de3-a632-404f-bfde-82c685e8325d_16-9-aspect-ratio_default_0_x942y664.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/taxi-solidario-ibiza-residencias-mayores-137673473.html"
-  }
+  },
+  "distinctFrom": [
+   "st6a65243a0c"
+  ]
  },
  {
   "id": "st07708506ce",
@@ -1744,7 +1793,8 @@
    "articleUrl": "https://www.ultimahora.es/deportes/futbol/2026/12/19/2773491/atletico-baleares-juega-ante-lider-poblense-mallorca-reciben-orihuela-castellonense.html"
   },
   "distinctFrom": [
-   "st3862112a87"
+   "st3862112a87",
+   "stb72ba8bb40"
   ]
  },
  {
@@ -1909,7 +1959,12 @@
    "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/actuacion-musical-publico-patio.jpg",
    "sourceId": "mallorcadiario",
    "articleUrl": "https://www.mallorcadiario.com/mas-de-400-personas-participan-en-el-encuentro-de-casas-regionales-en-palma"
-  }
+  },
+  "distinctFrom": [
+   "st46260e15cf",
+   "stf61106f5c6",
+   "st33173c8779"
+  ]
  },
  {
   "id": "st4bc25c4970",
@@ -1967,7 +2022,13 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/eca485cd-069d-41ee-b664-0230f9338dd5_16-9-aspect-ratio_default_0.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/prohens-galmes-rinden-palma-futsal-137670989.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st4cf70c134a",
+  "distinctFrom": [
+   "st12d57930d0",
+   "st2b20812a6d"
+  ]
  },
  {
   "id": "stc5c932138c",
@@ -2008,82 +2069,6 @@
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-19T23:30:35.803Z",
   "hidden": true
- },
- {
-  "id": "stf61106f5c6",
-  "createdAt": "2026-12-19T16:56:22.090Z",
-  "firstPublished": "2026-12-19T15:56:00.000Z",
-  "articles": [
-   {
-    "id": "67b176b8a206",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773461/marcando-ritmo-diada-baile-salon.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Marcando el ritmo en la Diada de Baile de Salón",
-    "published": "2026-12-19T15:56:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T15:56:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T17:03:35.394Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "El Consell de Mallorca celebra la segunda Diada de Baile de Salón con más de 1.000 asistentes",
-   "summary": "La segunda edición de la Diada de Baile de Salón reunió a más de mil personas mayores de distintos municipios en el polideportivo de Muro.",
-   "body": [
-    "El Consell de Mallorca organizó la segunda edición de la Diada de Baile de Salón, un evento dedicado al baile de salón que tuvo lugar en el polideportivo de Muro. Según Última Hora, la jornada contó con la participación de más de 1.000 personas mayores procedentes de varios municipios de la isla.",
-    "El programa incluyó clases, demostraciones y concursos, con el objetivo de fomentar la práctica del baile entre la población senior y promover la convivencia entre los vecinos de Mallorca."
-   ]
-  },
-  "ca": {
-   "title": "El Consell de Mallorca celebra la segona Diada de Ball de Saló amb més de 1.000 assistents",
-   "summary": "La segona edició de la Diada de Ball de Saló va reunir més d'un miler de persones majors de diferents municipis al poliesportiu de Muro.",
-   "body": [
-    "El Consell de Mallorca va organitzar la segona edició de la Diada de Ball de Saló, una jornada dedicada al ball de saló que es va celebrar al poliesportiu de Muro. D’acord amb Última Hora, l’esdeveniment va comptar amb la participació de més de 1.000 persones majors procedents de diversos municipis de l’illa.",
-    "El programa va incloure classes, demostracions i concursos, amb l’objectiu de fomentar la pràctica del ball entre la població senior i promoure la convivència entre els veïns de Mallorca."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Más de 1.000 personas mayores asistieron al evento",
-    "ca": "Més d'1.000 persones majors van assistir a l'esdeveniment",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "El evento tuvo lugar en el polideportivo de Muro",
-    "ca": "L'esdeveniment es va celebrar al poliesportiu de Muro",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Fue la segunda edición de la Diada de Baile de Salón organizada por el Consell de Mallorca",
-    "ca": "Va ser la segona edició de la Diada de Ball de Saló organitzada pel Consell de Mallorca",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-19T17:03:35.394Z",
-  "slug": "el-consell-de-mallorca-celebra-la-segunda-diada-de-baile-de-salon-con-6f5c6",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896791.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773461/marcando-ritmo-diada-baile-salon.html"
-  },
-  "distinctFrom": [
-   "st33173c8779",
-   "stbc36b7de31"
-  ]
  },
  {
   "id": "st41bc611ecf",
@@ -2515,7 +2500,8 @@
   },
   "distinctFrom": [
    "stcfc28cf028",
-   "st3862112a87"
+   "st3862112a87",
+   "stb72ba8bb40"
   ]
  },
  {
@@ -2990,6 +2976,92 @@
   }
  },
  {
+  "id": "stf61106f5c6",
+  "createdAt": "2026-12-19T16:56:22.090Z",
+  "firstPublished": "2026-12-19T12:49:50.000Z",
+  "articles": [
+   {
+    "id": "67b176b8a206",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773461/marcando-ritmo-diada-baile-salon.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Marcando el ritmo en la Diada de Baile de Salón",
+    "published": "2026-12-19T15:56:00.000Z"
+   },
+   {
+    "id": "16ad8e0c0dce",
+    "url": "https://www.mallorcadiario.com/mas-de-1-000-mayores-disfrutan-de-una-jornada-de-baile-de-salon-en-muro",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Más de 1.000 mayores disfrutan de una jornada de baile de salón en Muro",
+    "published": "2026-12-19T12:49:50.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T15:56:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:20:55.966Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Más de 1.000 mayores participan en la segunda Diada de Baile de Salón en Muro",
+   "summary": "El Consell de Mallorca organizó la segunda edición de la Diada de Baile de Salón, que reunió a más de mil personas mayores en el polideportivo de Muro.",
+   "body": [
+    "El Consell de Mallorca celebró este sábado la segunda Diada de Baile de Salón en el polideportivo de Muro, en la que participaron más de 1.000 personas mayores procedentes de distintos municipios de la isla.",
+    "El evento, destinado a fomentar la actividad física y el encuentro intergeneracional, contó con la presencia de asistentes de diversas localidades mallorquines, todos ellos mayores de edad y aficionados al baile de salón."
+   ]
+  },
+  "ca": {
+   "title": "Més de 1.000 majors participen a la segona Diada de Ball de Saló a Muro",
+   "summary": "El Consell de Mallorca va organitzar la segona edició de la Diada de Ball de Saló, que va reunir més d'un miler de majors al poliesportiu de Muro.",
+   "body": [
+    "El Consell de Mallorca va celebrar aquest dissabte la segona Diada de Ball de Saló al poliesportiu de Muro, amb la participació de més de 1.000 majors procedents de diferents municipis de l'illa.",
+    "L'esdeveniment, orientat a promoure l'activitat física i el trobament intergeneracional, va comptar amb assistents de diverses localitats mallorquines, tots majors d'edat i aficionats al ball de saló."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Més de 1.000 persones majors van participar",
+    "ca": "Més de 1.000 majors van participar",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Segona edició de la Diada de Baile de Salón",
+    "ca": "Segona edició de la Diada de Ball de Saló",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Lloc: polideportivo de Muro",
+    "ca": "Lloc: poliesportiu de Muro",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:20:55.966Z",
+  "slug": "el-consell-de-mallorca-celebra-la-segunda-diada-de-baile-de-salon-con-6f5c6",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896791.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/19/2773461/marcando-ritmo-diada-baile-salon.html"
+  },
+  "distinctFrom": [
+   "st33173c8779",
+   "stbc36b7de31"
+  ]
+ },
+ {
   "id": "st46260e15cf",
   "createdAt": "2026-12-19T16:56:22.090Z",
   "firstPublished": "2026-12-19T12:49:50.000Z",
@@ -3038,7 +3110,12 @@
   "contradiction": false,
   "updatedAt": "2026-12-19T23:30:56.887Z",
   "slug": "mas-de-1-000-mayores-participan-en-la-diada-de-baile-de-salon-en-muro-e15cf",
-  "status": "single"
+  "status": "single",
+  "hidden": true,
+  "mergedInto": "stf61106f5c6",
+  "distinctFrom": [
+   "stbc36b7de31"
+  ]
  },
  {
   "id": "stfce29b6509",
@@ -3116,7 +3193,10 @@
    "url": "https://men.gsstatic.es/sfAttachPlugin/4896431.webp",
    "sourceId": "menorcainfo",
    "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/12/19/2773325/accident-carretera.html"
-  }
+  },
+  "distinctFrom": [
+   "stae1a7e25f4"
+  ]
  },
  {
   "id": "sta6edcf08a8",
@@ -3411,7 +3491,9 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4896521.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773333/sueno-cumplido-3.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st4cf70c134a"
  },
  {
   "id": "st47b7affccc",
@@ -3768,7 +3850,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/e5d73a0b-04de-45ed-943a-36e42a3bd004_16-9-aspect-ratio_default_0_x960y395.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/19/albacete-mallorca-horario-ver-partido-137671148.html"
-  }
+  },
+  "distinctFrom": [
+   "stb72ba8bb40"
+  ]
  },
  {
   "id": "st0dd33112e1",
@@ -5197,7 +5282,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/069d2483-e5b0-4146-8855-487f67fb55ca_16-9-aspect-ratio_default_0_x600y225.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/juicio-joven-estafar-5-000-137362620.html"
-  }
+  },
+  "distinctFrom": [
+   "st37bb3d5248"
+  ]
  },
  {
   "id": "st54fc678ae7",
@@ -5625,9 +5713,64 @@
     "published": "2026-12-19T05:01:25.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-19T05:01:25.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:01.106Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Condenado a 6,5 años de cárcel por abusos sexuales a una niña vulnerable en Palma",
+   "summary": "Un hombre de 40 años ha sido sentenciado a seis años y medio de prisión por abusar sexualmente de una menor de 14 años en un poblado chabolista de Palma.",
+   "body": [
+    "El juzgado de Palma condenó ayer a un hombre de 40 años a seis años y medio de prisión por abusos sexuales a una niña de 14 años, aprovechando su extrema vulnerabilidad. La menor vivía en un poblado chabolista y sufría malos tratos familiares, lo que facilitó la relación abusiva.",
+    "Según la sentencia, la víctima se escapó de casa en varias ocasiones y dejó de asistir al colegio para estar con el procesado, quien la convencía de mantener relaciones sexuales completas de forma habitual, normalizando la situación para la menor. El caso fue detectado en el centro escolar y la niña quedó bajo la tutela del Institut Mallorquí d'Afers Socials (IMAS)."
+   ]
+  },
+  "ca": {
+   "title": "Condenat a 6,5 anys de presó per abusos sexuals a una nena vulnerable a Palma",
+   "summary": "Un home de 40 anys ha estat condemnat a sis anys i mig de presó per abusar sexualment d'una menor de 14 anys en un barri de xabals de Palma.",
+   "body": [
+    "El jutjat de Palma ha condemnat ahir un home de 40 anys a sis anys i mig de presó per abusos sexuals a una nena de 14 anys, aprofitant la seva extrema vulnerabilitat. La menor vivia en un barri de xabals i patia maltractaments familiars, factors que van facilitar la relació abusiva.",
+    "Segons la sentència, la víctima es fugia de casa diverses vegades i va deixar d'assistir a l'escola per estar amb el processat, que la convencia de mantenir relacions sexuals completes de forma habitual, normalitzant la situació per a la menor. El cas va ser detectat a l'escola i la nena va quedar sota la tutela de l'Institut Mallorquí d'Afers Socials (IMAS)."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Condenado a 6,5 años de cárcel",
+    "ca": "Condenat a 6,5 anys de presó",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Víctima de 14 años, vulnerabilidad por vivir en poblado chabolista",
+    "ca": "Nena de 14 anys, vulnerabilitat per viure en barri de xabals",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Sentencia dictada en Palma, procesado de 40 años",
+    "ca": "Sentència dictada a Palma, processat de 40 anys",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:01.106Z",
+  "slug": "condenado-a-6-5-anos-de-carcel-por-abusos-sexuales-a-una-nina-6b28d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/c94ae580-bbbf-4540-9f8b-c6cb5c58386e_16-9-aspect-ratio_default_0_x800y401.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/19/condenado-6-5-anos-carcel-137647964.html"
+  }
  },
  {
   "id": "sta26695f194",
@@ -5715,8 +5858,63 @@
     "published": "2026-12-19T05:01:12.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:12.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:12.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:03.676Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Prohens y Vox anticipaban una posible disolución del Parlament en 2025",
+   "summary": "Según el Diario de Mallorca, en los presupuestos de Vox de 2025 existía una partida para una campaña electoral en Baleares y se mencionaba la posibilidad de que la presidenta Marga Prohens considerara la disolución anticipada del Parlament.",
+   "body": [
+    "El Diario de Mallorca indica que los presupuestos de Vox para 2025 incluían una partida destinada a una campaña electoral en Baleares. En el mismo artículo se señala que, pese a los rumores, el Consell de Mallorca negaba que la presidenta del Govern, Marga Prohens, estuviera contemplando la disolución anticipada del Parlament.",
+    "Según el medio, la eventualidad de unas elecciones anticipadas en 2025 habría dependido de que el PP y Vox no alcanzaran un acuerdo para aprobar las cuentas autonómicas en julio de ese año, lo que habría llevado a la convocatoria de elecciones si la negociación presupuestaria fracasara."
+   ]
+  },
+  "ca": {
+   "title": "Prohens i Vox preveien una possible dissolució del Parlament el 2025",
+   "summary": "Segons el Diario de Mallorca, el pressupost de Vox del 2025 incloïa una partida per a una campanya electoral a les Illes Balears i es mencionava la possibilitat que la presidenta Marga Prohens considerés la dissolució anticipada del Parlament.",
+   "body": [
+    "El Diario de Mallorca indica que el pressupost de Vox per al 2025 contenia una partida destinada a una campanya electoral a les Illes Balears. En el mateix article es destaca que, malgrat els rumors, el Consell de Mallorca negava que la presidenta del Govern, Marga Prohens, estigués contemplant la dissolució anticipada del Parlament.",
+    "Segons el mitjà, la eventualitat d’una elecció anticipada el 2025 hauria depès que el PP i Vox no arribessin a un acord per aprovar les comptes autonòmiques al juliol d’aquell any, fet que hauria conduït a la convocatòria d’eleccions si la negociació pressupostària fracassés."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los presupuestos de Vox de 2025 incluían una partida para una campaña electoral en Baleares",
+    "ca": "El pressupost de Vox del 2025 contenia una partida per a una campanya electoral a les Illes Balears",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El Consell de Mallorca negó que Marga Prohens contemplara disolver anticipadamente el Parlament",
+    "ca": "El Consell de Mallorca negava que Marga Prohens contemplés la dissolució anticipada del Parlament",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las elecciones anticipadas en 2025 dependerían de que PP y Vox no aprobaran las cuentas autonómicas en julio",
+    "ca": "Les eleccions anticipades el 2025 dependreien que el PP i Vox no aprovaren les comptes autonòmiques al juliol",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:03.676Z",
+  "slug": "prohens-y-vox-anticipaban-una-posible-disolucion-del-parlament-en-2025-e3e5e",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/d71ace68-7756-4669-9741-3facef8ceb35_16-9-aspect-ratio_default_0_x800y355.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/farol-prohens-vox-preveian-adelanto-137643436.html"
+  }
  },
  {
   "id": "st1aaa6ad830",
@@ -5732,8 +5930,70 @@
     "published": "2026-12-19T05:01:10.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:10.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:10.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:06.206Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "La UIB espera peritaje de aseguradoras para reabrir el parking del Guillem Cifre",
+   "summary": "Tres meses después del temporal de septiembre, la Universidad de las Islas Baleares mantiene el aparcamiento del Guillem Cifre cerrado mientras aguarda el informe pericial de las compañías de seguros.",
+   "body": [
+    "Los estragos provocados por el temporal que azotó a la Universidad de las Islas Baleares (UIB) en septiembre siguen presentes en el aparcamiento del Guillem Cifre. Las placas solares que cubrían el techo permanecen apiladas en el suelo tras haber sido desprendidas por el viento.",
+    "Según indican Carles Mulet, vicerrector de Economía, Proyectos Institucionales y Campus, y Vicenç Canals, vicerrector de Infraestructuras y Transición Energética, los daños son mayores de lo que se percibe a simple vista. Ambos responsables afirman que la reapertura del parking dependerá del peritaje que realicen las aseguradoras."
+   ]
+  },
+  "ca": {
+   "title": "La UIB espera el peritatge de les asseguradores per reobrir el pàrquing del Guillem Cifre",
+   "summary": "Tres mesos després del temporal de setembre, la Universitat de les Illes Balears manté tancat el pàrquing del Guillem Cifre mentre espera l'informe pericial de les companyies d'assegurances.",
+   "body": [
+    "Els danys provocats pel temporal que va colpejar la Universitat de les Illes Balears (UIB) al setembre continuen visibles al pàrquing del Guillem Cifre. Les plaques solars que cobria el sostre es troben apilades al terra després d'haver estat arrossegades pel vent.",
+    "Carles Mulet, vicerector d'Economia, Projectes Institucionals i Campus, i Vicenç Canals, vicerector d'Infraestructures i Transició Energètica, asseguren que els danys són més greus del que es veu a primera vista. Ambdós responsables indiquen que la reobertura del pàrquing depèn del peritatge que realitzin les asseguradores."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El aparcamiento del Guillem Cifre sigue cerrado tres meses después del temporal de septiembre",
+    "ca": "El pàrquing del Guillem Cifre continua tancat tres mesos després del temporal de setembre",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las placas solares están apiladas en el suelo tras ser desprendidas por el viento",
+    "ca": "Les plaques solars estan apilades al terra després d'haver estat arrossegades pel vent",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Carles Mulet y Vicenç Canals son los vicerrectores que comentan los daños",
+    "ca": "Carles Mulet i Vicenç Canals són els vicerectors que comenten els danys",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La reapertura del parking depende del peritaje de las aseguradoras",
+    "ca": "La reobertura del pàrquing depèn del peritatge de les asseguradores",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:06.206Z",
+  "slug": "la-uib-espera-peritaje-de-aseguradoras-para-reabrir-el-parking-del-ad830",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/23f9eabf-dab3-4891-b415-9fd3c943ad41_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/uib-espera-peritaje-aseguradoras-reabrir-137639350.html"
+  }
  },
  {
   "id": "stf829f200aa",
@@ -5749,8 +6009,11 @@
     "published": "2026-12-19T05:01:06.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:06.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:06.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:12.942Z",
+  "hidden": true
  },
  {
   "id": "st57c5eec092",
@@ -5766,8 +6029,11 @@
     "published": "2026-12-19T05:01:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:01:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:01:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:22.944Z",
+  "hidden": true
  },
  {
   "id": "st3994079ca9",
@@ -5783,8 +6049,42 @@
     "published": "2026-12-19T05:00:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:00:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:00:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-20T02:21:25.970Z",
+  "islands": [
+   "mallorca",
+   "baleares"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "Nappo abre su sexta oficina en Santa Ponça y prevé una séptima en Jaume III",
+   "summary": "La inmobiliaria mallorquina alcanza los 75 M€ en ventas intermediadas en 2026 y supera las 600 operaciones desde su fundación.",
+   "body": [
+    "La empresa Nappo ha inaugurado su sexta oficina en Santa Ponça, consolidando su presencia en el mercado inmobiliario de Mallorca. Según el medio, la firma prevé abrir una séptima oficina en la avenida Jaume III durante 2027.",
+    "En 2026, la compañía ha intermediado ventas por valor de 75 M€ y ha superado las 600 compraventas desde su fundación. La empresa se situa entre las principales firmas del sector en la isla."
+   ]
+  },
+  "ca": {
+   "title": "Nappo obre la seva sisena oficina a Santa Ponça i preveu una setena a Jaume III",
+   "summary": "L'immobiliària mallorquina arriba als 75 M€ en vendes intermediades el 2026 i supera les 600 operacions des de la seva fundació.",
+   "body": [
+    "L'empresa Nappo ha inaugurat la seva sisena oficina a Santa Ponça, consolidant la seva presència al mercat immobiliari de Mallorca. Segons el mitjà, la firma preveu obrir una setena oficina a l'avinguda Jaume III durant el 2027.",
+    "El 2026, la companyia ha intermediat vendes per valor de 75 M€ i ha superat les 600 compravendes des de la seva fundació. L'empresa es situa entre les principales firmes del sector a la illa."
+   ]
+  },
+  "facts": [],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:25.970Z",
+  "slug": "nappo-abre-su-sexta-oficina-en-santa-ponca-y-preve-una-septima-en-79ca9",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/7f902c65-037a-4dc2-afd7-546b3166b8ac_16-9-aspect-ratio_default_0_x1024y512.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/19/nappo-inaugura-sexta-oficina-santa-ponca-137653988.html"
+  }
  },
  {
   "id": "stc664333846",
@@ -5800,8 +6100,65 @@
     "published": "2026-12-19T05:00:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T05:00:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T05:00:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-20T02:21:31.789Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El alcalde de Manacor prioriza la mejora de servicios frente al crecimiento demográfico",
+   "summary": "Ferran Montero aborda los últimos meses de legislatura centrado en la gestión de la transformación social y la tensión en las infraestructuras.",
+   "body": [
+    "El alcalde de Manacor, Ferran Montero, ha señalado que su prioridad no es aumentar el tamaño del municipio, sino mejorar la calidad de vida de sus habitantes. Esta declaración se produce mientras el gobierno municipal afronta los últimos meses de la legislatura, un periodo marcado por la necesidad de gestionar una transformación demográfica y social que ha tensionado las infraestructuras y los servicios públicos locales.",
+    "Entre las prioridades del equipo de gobierno destacan el acceso a la vivienda, la cohesión social y la defensa del catalán como herramienta de integración. Asimismo, se busca lograr un equilibrio territorial entre los diferentes núcleos de población del municipio.",
+    "Montero reivindica la necesidad de planificar a largo plazo, más allá de los calendarios electorales, para abordar estos retos estructurales que afectan a la organización del territorio y a la prestación de servicios en Manacor."
+   ]
+  },
+  "ca": {
+   "title": "L'alcalde de Manacor prioritza la millora dels serveis davant el creixement demogràfic",
+   "summary": "Ferran Montero afronta els últims mesos de legislatura centrat en la gestió de la transformació social i la tensió de les infraestructures.",
+   "body": [
+    "L'alcalde de Manacor, Ferran Montero, ha assenyalat que la seva prioritat no és augmentar la mida del municipi, sinó millorar la qualitat de vida dels seus habitants. Aquesta declaració es produeix mentre el govern municipal afronta els últims mesos de la legislatura, un període marcat per la necessitat de gestionar una transformació demogràfica i social que ha tensionat les infraestructures i els serveis públics locals.",
+    "Entre les prioritats de l'equip de govern destaquen l'accés a l'habitatge, la cohesió social i la defensa del català com a eina d'integració. A més, es busca aconseguir un equilibri territorial entre els diferents nuclis de població del municipi.",
+    "Montero reivindica la necessitat de planificar a llarg termini, més enllà dels calendaris electorals, per abordar aquests reptes estructurals que afecten l'organització del territori i la prestació de serveis a Manacor."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El alcalde de Manacor es Ferran Montero.",
+    "ca": "L'alcalde de Manacor és Ferran Montero.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las prioridades incluyen vivienda, cohesión social, defensa del catalán y equilibrio territorial.",
+    "ca": "Les prioritats inclouen l'habitatge, la cohesió social, la defensa del català i l'equilibri territorial.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El gobierno municipal defiende la planificación más allá de los calendarios electorales.",
+    "ca": "El govern municipal defensa la planificació més enllà dels calendaris electorals.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:31.789Z",
+  "slug": "el-alcalde-de-manacor-prioriza-la-mejora-de-servicios-frente-al-33846",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/6a911c4c-3077-4e85-9d46-cf166aabb200_16-9-aspect-ratio_default_0_x600y225.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/ideas/las-claves-las-voces-2026-2027/entrevista-ferran-montero.html"
+  }
  },
  {
   "id": "st2e7aaad6a1",
@@ -5981,9 +6338,64 @@
     "published": "2026-12-19T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-19T03:48:01.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:39.433Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Se celebra la vigésima edición de la Fira de la Llet d'ametla en Marratxí",
+   "summary": "El sábado 19 de diciembre se celebra en el Pla de Na Tesa, en Marratxí, la veinteava edición de la Fira de la Llet d'ametla, donde los visitantes podrán degustar y comprar la bebida típica navideña mallorquina.",
+   "body": [
+    "Este sábado tendrá lugar en el Pla de Na Tesa, en el municipio de Marratxí, la veinteava edición de la Fira de la Llet d'ametla. El evento está dedicado a la leche de almendra, una bebida tradicional de la Navidad en Mallorca, y está abierto al público para que pueda probarla y adquirirla.",
+    "Los asistentes podrán disfrutar de la bebida in situ y, si lo desean, comprarla para consumirla en sus hogares en cualquier momento. La feria forma parte de la oferta cultural y gastronómica de la isla durante la temporada navideña."
+   ]
+  },
+  "ca": {
+   "title": "Es celebra la vintena edició de la Fira de la Llet d'ametla a Marratxí",
+   "summary": "Dissabte 19 de desembre es celebra al Pla de Na Tesa, a Marratxí, la vintena edició de la Fira de la Llet d'ametla, on els visitants podran tastar i comprar la beguda típica nadalenca mallorquina.",
+   "body": [
+    "Aquest dissabte tindrà lloc al Pla de Na Tesa, al municipi de Marratxí, la vintena edició de la Fira de la Llet d'ametla. L'esdeveniment està dedicat a la llet d'ametlla, una beguda tradicional de la Nadal a Mallorca, i està obert al públic per a que la pugui tastar i adquirir.",
+    "Els assistents podran gaudir de la beguda in situ i, si ho desitgen, comprar-la per consumir-la a casa en qualsevol moment. La fira forma part de l'oferta cultural i gastronòmica de l'illa durant la temporada nadalenca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Vigésima edición de la Fira de la Llet d'ametla",
+    "ca": "Vintena edició de la Fira de la Llet d'ametla",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se celebra en el Pla de Na Tesa, Marratxí",
+    "ca": "Es celebra al Pla de Na Tesa, Marratxí",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Fecha: sábado 19 de diciembre de 2026",
+    "ca": "Data: dissabte 19 de desembre de 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:39.433Z",
+  "slug": "se-celebra-la-vigesima-edicion-de-la-fira-de-la-llet-d-ametla-en-b47c3",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4896085.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/xaloc/gastronomia/2026/12/19/2773127/llet-ametla-pla-tesa.html"
+  }
  },
  {
   "id": "ste76c0a2725",
@@ -6252,9 +6664,71 @@
     "published": "2026-12-19T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-19T03:48:01.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:21:43.285Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un nuevo socio gestiona el restaurante Pesquero en Palma tras 30 años",
+   "summary": "Tras tres décadas de la última etapa del emblemático restaurante Pesquero, una nueva sociedad ha asumido la gestión, sustituyendo a Llorenç Rus, quien lo dirigía tras el fallecimiento de su socio Miquel Dolç.",
+   "body": [
+    "El restaurante Pesquero, situado junto al pequeño puerto de pescadores de Palma y conocido por sus vistas a la Lonja, la Catedral, la Almudaina y el castillo de Bellver, celebra 30 años desde su última fase. Según Última Hora, una nueva sociedad ha tomado el relevo de Llorenç Rus, quien había gestionado el local en solitario después de la muerte de su socio, Miquel Dolç.",
+    "Dolç había sido reconocido por organizar veladas musicales y colaborar en proyectos altruistas. La transición de la gestión marca el inicio de una nueva etapa para el establecimiento, que sigue siendo un punto de referencia gastronómico y cultural en la ciudad."
+   ]
+  },
+  "ca": {
+   "title": "Una nova societat gestiona el restaurant Pesquero a Palma després de 30 anys",
+   "summary": "Després de tres dècades de l'última etapa del emblemàtic restaurant Pesquero, una nova societat ha assumit la gestió, substituint Llorenç Rus, qui el dirigia després del decés del seu soci Miquel Dolç.",
+   "body": [
+    "El restaurant Pesquero, situat al costat del petit port de pescadors de Palma i conegut per les seves vistes a la Llonja, la Catedral, l'Almudaina i el castell de Bellver, celebra 30 anys des de la seva última fase. Segons Última Hora, una nova societat ha pres el relleu de Llorenç Rus, que havia gestionat el local en solitari després de la mort del seu soci, Miquel Dolç.",
+    "Dolç havia estat reconegut per organitzar vetllades musicals i col·laborar en projectes altruistes. La transició de la gestió marca l'inici d'una nova etapa per a l'establiment, que continua sent un punt de referència gastronòmic i cultural a la ciutat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El restaurant Pesquero celebra 30 anys de la seva última etapa",
+    "ca": "El restaurant Pesquero celebra 30 anys de la seva última etapa",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Una nova societat ha pres el relleu de Llorenç Rus",
+    "ca": "Una nova societat ha pres el relleu de Llorenç Rus",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Llorenç Rus gestionava el local després del decés del seu soci Miquel Dolç",
+    "ca": "Llorenç Rus gestionava el local després del decés del seu soci Miquel Dolç",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Miquel Dolç va organitzar vetllades musicals i projectes altruistes",
+    "ca": "Miquel Dolç va organitzar vetllades musicals i projectes altruistes",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:21:43.285Z",
+  "slug": "un-nuevo-socio-gestiona-el-restaurante-pesquero-en-palma-tras-30-anos-8ee6a",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4895965.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/xaloc/gastronomia/2026/12/19/2773019/nueva-etapa-para-clasico-palmesano.html"
+  }
  },
  {
   "id": "ste2454068a5",
@@ -6737,7 +7211,7 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-19T03:48:01.000Z",
-  "writeErrors": 1
+  "writeErrors": 2
  },
  {
   "id": "st9aee021e57",
@@ -6773,9 +7247,50 @@
     "published": "2026-12-19T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-19T03:48:01.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:22:04.570Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Justin Kalumba busca salir del Real Mallorca antes del mercado de enero",
+   "summary": "El extremo francés de 21 años quiere abandonar el club balear en la próxima ventana de fichajes para conseguir mayor protagonismo y continuidad.",
+   "body": [
+    "Justin Kalumba, delantero extremo de 21 años, ha manifestado su intención de dejar el Real Mallorca antes de la ventana de transferencias de enero. Según informa Última Hora, el jugador considera que no ha conseguido la continuidad ni el protagonismo que busca desde su llegada al club, hace aproximadamente un año, en el complejo de Son Moix.",
+    "El futbolista está explorando alternativas para abandonar el conjunto bermellón en la próxima ventana, con el objetivo de encontrar un destino que le ofrezca más tiempo de juego y una posición más destacada en el once titular."
+   ]
+  },
+  "ca": {
+   "title": "Justin Kalumba busca sortir del Real Mallorca abans del mercat de gener",
+   "summary": "L'extrem francès de 21 anys vol abandonar el club balear a la propera finestra de fitxatges per aconseguir més protagonisme i continuïtat.",
+   "body": [
+    "Justin Kalumba, extrem francès de 21 anys, ha manifestat la seva intenció de deixar el Real Mallorca abans de la finestra de fitxatges de gener. Segons informa Última Hora, el jugador considera que no ha aconseguit la continuïtat ni el protagonisme que busca des de la seva arribada al club, fa aproximadament un any, al complex de Son Moix.",
+    "El futbolista està explorant alternatives per abandonar el conjunt vermelló a la propera finestra, amb l'objectiu de trobar una destinació que li ofereixi més temps de joc i una posició més destacada a la plantilla titular."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Justin Kalumba, extrem francés de 21 años, quiere abandonar el Real Mallorca antes de la ventana de enero",
+    "ca": "Justin Kalumba, extrem francès de 21 anys, vol abandonar el Real Mallorca abans de la finestra de gener",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:04.570Z",
+  "slug": "justin-kalumba-busca-salir-del-real-mallorca-antes-del-mercado-de-82416",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4895507.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/19/2772847/kalumba-trabaja-salida-del-real-mallorca.html"
+  }
  },
  {
   "id": "st0e186a38d2",
@@ -7111,8 +7626,63 @@
     "published": "2026-12-19T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:22:11.882Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Cierra Sandro Restaurante, emblemático de la cocina italiana en Mallorca",
+   "summary": "El restaurante Sandro, dirigido por el chef Sandro Putignano desde 2014, cierra sus puertas tras años de fama y visitas de celebridades como Morgan Freeman.",
+   "body": [
+    "El Sandro Restaurante, situado en Mallorca, ha anunciado su cierre. Desde que el chef italiano Sandro Putignano (nacido en Lecce, Puglia, en 1975) tomó el mando en 2014, el local se consolidó como una de las referencias de la cocina italiana en la isla, atrayendo a clientes de renombre internacional, entre ellos el actor Morgan Freeman, que elogió su boloñesa y el ambiente del establecimiento.",
+    "Según la información publicada por Última Hora, la decisión de clausurar el negocio responde a motivos internos del propietario, quien ha manifestado que “la cabeza me pide parar, pero volveremos”. La noticia subraya la trayectoria del restaurante, que había alcanzado una posición destacada en la oferta gastronómica mallorquina tras años de actividad."
+   ]
+  },
+  "ca": {
+   "title": "Tanca Sandro Restaurant, emblemàtic de la cuina italiana a Mallorca",
+   "summary": "El restaurant Sandro, dirigit pel xef Sandro Putignano des del 2014, tanca les seves portes després d'anys de fama i visites de celebritats com Morgan Freeman.",
+   "body": [
+    "El Sandro Restaurant, situat a Mallorca, ha anunciat el seu tancament. Des que el xef italià Sandro Putignano (nascut a Lecce, Puglia, el 1975) va assumir la direcció el 2014, el local es va consolidar com una de les referències de la cuina italiana a l'illa, atraient clients de renom internacional, entre ells l'actor Morgan Freeman, que va elogiar la seva boloñesa i l'ambient del local.",
+    "Segons la informació publicada per Última Hora, la decisió de clausurar el negoci respon a motius interns del propietari, que ha manifestat que “la cap em demana parar, però tornarem”. La notícia destaca la trajectòria del restaurant, que havia arribat a una posició destacada en l'oferta gastronòmica mallorquina després d'anys d'activitat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Sandro Putignano (nacido en Lecce, Puglia, 1975) dirige el restaurante desde 2014",
+    "ca": "Sandro Putignano (nascut a Lecce, Puglia, 1975) dirigeix el restaurant des del 2014",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El restaurante cerrará sus puertas tras años de actividad",
+    "ca": "El restaurant tancarà les seves portes després d'anys d'activitat",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Morgan Freeman visitó el local y elogió su boloñesa",
+    "ca": "Morgan Freeman va visitar el local i va elogiar la seva boloñesa",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:11.882Z",
+  "slug": "cierra-sandro-restaurante-emblematico-de-la-cocina-italiana-en-7218e",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4894221.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/19/2772197/cierra-sandro-restaurante-emblema-cocina-italiana-cabeza-pide-parar-pero-volveremos.html"
+  }
  },
  {
   "id": "st82c540cb22",
@@ -7413,8 +7983,70 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-20T02:22:25.833Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La asociación menorquina Acirkaos recibe el Premi Zirkólika 2026 de Circo Social",
+   "summary": "La entidad ha recogido en Barcelona un galardón que reconoce su trayectoria desde 2012 y su proyecto contra las violencias machistas y LGTBI+fóbicas.",
+   "body": [
+    "La asociación menorquina Acirkaos ha recogido en Barcelona el Premi Zirkólika 2026 de Circo Social. El galardón, entregado el jueves durante la Nit de Circ, distingue tanto la trayectoria de la entidad desde 2012 como su proyecto específico «Circ Lliure de Violències Masclistes i LGTBI+fòbiques».",
+    "La gala se celebró en la carpa de los Hermanos Rossi, situada en la Plataforma Marina del Fòrum Barcelona. El acto reunió a artistas, compañías y profesionales del sector circense, quienes pudieron disfrutar de diferentes números de circo, actuaciones de payasos y música en directo."
+   ]
+  },
+  "ca": {
+   "title": "L'associació menorquina Acirkaos rep el Premi Zirkólika 2026 de Circ Social",
+   "summary": "L'entitat ha recollit a Barcelona un guardó que reconeix la seva trajectòria des de 2012 i el seu projecte contra les violències masclistes i LGTBI+fòbiques.",
+   "body": [
+    "L'associació menorquina Acirkaos ha recollit a Barcelona el Premi Zirkólika 2026 de Circ Social. El guardó, entregat dijous durant la Nit de Circ, distingeix tant la trajectòria de l'entitat des de 2012 com el seu projecte específic «Circ Lliure de Violències Masclistes i LGTBI+fòbiques».",
+    "La gala va tenir lloc a la carpa dels Germans Rossi, situada a la Plataforma Marina del Fòrum Barcelona. L'acte va reunir artistes, companyies i professionals del sector circense, que van poder gaudir de diferents números de circ, actuacions de clowns i música en directe."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Acirkaos ha recibido el Premi Zirkólika 2026 de Circo Social.",
+    "ca": "Acirkaos ha rebut el Premi Zirkólika 2026 de Circ Social.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El premio reconoce el proyecto «Circ Lliure de Violències Masclistes i LGTBI+fòbiques» y la trayectoria desde 2012.",
+    "ca": "El premi reconeix el projecte «Circ Lliure de Violències Masclistes i LGTBI+fòbiques» i la trajectòria des de 2012.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La entrega tuvo lugar el jueves en la Nit de Circ en Barcelona.",
+    "ca": "La entrega va tenir lloc dijous a la Nit de Circ a Barcelona.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El acto se celebró en la carpa de los Hermanos Rossi en la Plataforma Marina del Fòrum.",
+    "ca": "L'acte va tenir lloc a la carpa dels Germans Rossi a la Plataforma Marina del Fòrum.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:25.833Z",
+  "slug": "la-asociacion-menorquina-acirkaos-recibe-el-premi-zirkolika-2026-de-47e8f",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896111.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/vivir-menorca/2026/12/19/2773147/acirkaos-recibe-premi-zirkolika-2026-circo-social-por-trayectoria-compromiso.html"
+  }
  },
  {
   "id": "st4db8f3e677",
@@ -7430,8 +8062,63 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:22:30.279Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El municipio de Ferreries conmemora su independencia",
+   "summary": "Ferreries celebró la efeméride de su independencia municipal con una conferencia del periodista Sebastià Rotger, bajo la presentación del alcalde Pedro Pons.",
+   "body": [
+    "El pasado viernes, el Auditori de Ferreries acogió la conmemoración de la independencia del municipio, un evento que recordó la fecha histórica del 18 de diciembre de 1836. La jornada contó con la intervención del periodista Sebastià Rotger, quien profundizó en los antecedentes y la relevancia del hecho para la comunidad local.",
+    "La presentación oficial del acto estuvo a cargo del alcalde, Pedro Pons, quien destacó la importancia de preservar la memoria histórica del municipio y de fomentar la participación ciudadana en la celebración."
+   ]
+  },
+  "ca": {
+   "title": "El municipi de Ferreries commemora la seva independència",
+   "summary": "Ferreries va celebrar l'efemèride de la seva independència municipal amb una conferència del periodista Sebastià Rotger, presentada per l'alcalde Pedro Pons.",
+   "body": [
+    "Divendres passat, l'Auditori de Ferreries va acollir la commemoració de la independència del municipi, recordant la data històrica del 18 de desembre de 1836. L'esdeveniment va comptar amb la intervenció del periodista Sebastià Rotger, que va aprofundir en els antecedents i la rellevància del fet per a la comunitat local.",
+    "La presentació oficial de la sessió va ser a càrrec de l'alcalde, Pedro Pons, que va subratllar la importància de preservar la memòria històrica del municipi i de fomentar la participació ciutadana en la celebració."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Ferreries celebró la efeméride de su independencia municipal el 18 de diciembre de 1836",
+    "ca": "Ferreries va celebrar l'efemèride de la seva independència municipal el 18 de desembre de 1836",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El ponente fue el periodista Sebastià Rotger",
+    "ca": "El ponent va ser el periodista Sebastià Rotger",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La presentación estuvo a cargo del alcalde Pedro Pons",
+    "ca": "La presentació va estar a càrrec de l'alcalde Pedro Pons",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:30.279Z",
+  "slug": "el-municipio-de-ferreries-conmemora-su-independencia-3e677",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896105.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/vivir-menorca/2026/12/19/2773145/municipio-ferreries-conmemora-independencia.html"
+  }
  },
  {
   "id": "stabe7af50ef",
@@ -7448,7 +8135,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "writeErrors": 1
  },
  {
   "id": "stbb3db9becd",
@@ -7464,8 +8152,63 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:22:47.398Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Teatre des Born presentará 48 funciones de ópera, teatro y música en la temporada 2027",
+   "summary": "La programación de enero a junio de 2027 del Teatre des Born de Ciutadella incluye 48 espectáculos, entre los que destaca la ópera «La traviata» y tres conciertos del 29è Menorca Jazz Festival.",
+   "body": [
+    "El Teatre des Born de Ciutadella ha anunciado su programación para la primera mitad de 2027, que comprenderá 48 funciones de ópera, teatro, música, danza, circo y propuestas familiares. La temporada se extenderá desde enero hasta junio y está diseñada para ofrecer una oferta cultural variada a la población menorquina.",
+    "Entre los eventos más destacados se encuentra la ópera «La traviata», presentada como producción propia del teatre, así como una obra teatral de origen menorquín y tres conciertos vinculados al 29è Menorca Jazz Festival."
+   ]
+  },
+  "ca": {
+   "title": "El Teatre des Born presentarà 48 funcions d'òpera, teatre i música a la temporada 2027",
+   "summary": "La programació de gener a juny de 2027 del Teatre des Born de Ciutadella inclou 48 espectacles, entre els quals destaca l'òpera «La traviata» i tres concerts del 29è Menorca Jazz Festival.",
+   "body": [
+    "El Teatre des Born de Ciutadella ha anunciat la seva programació per a la primera meitat de 2027, que comprendrà 48 funcions d'òpera, teatre, música, dansa, circ i propostes familiars. La temporada s'estendrà des de gener fins a juny i està pensada per oferir una oferta cultural diversa a la població menorquina.",
+    "Entre els esdeveniments més destacats hi ha l'òpera «La traviata», presentada com a producció pròpia del teatre, així com una obra teatral d'origen menorquí i tres concerts vinculats al 29è Menorca Jazz Festival."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La temporada de gener a juny de 2027 del Teatre des Born comptarà amb 48 funcions",
+    "ca": "La temporada de gener a juny de 2027 del Teatre des Born comptarà amb 48 funcions",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "L'òpera «La traviata» serà una producció pròpia del teatre",
+    "ca": "L'òpera «La traviata» serà una producció pròpia del teatre",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "S'inclouran tres concerts del 29è Menorca Jazz Festival",
+    "ca": "S'inclouran tres concerts del 29è Menorca Jazz Festival",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:47.398Z",
+  "slug": "el-teatre-des-born-presentara-48-funciones-de-opera-teatro-y-musica-9becd",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896253.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/cultura/2026/12/19/2773111/sis-mesos-musica-teatre-cinema-dansa-teatre-des-born.html"
+  }
  },
  {
   "id": "st38bb57a894",
@@ -7481,8 +8224,63 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:22:56.241Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Ayuntamiento de Es Castell aprueba un presupuesto de 18,73 millones para 2027",
+   "summary": "El pleno del consistorio aprobó ayer el presupuesto del próximo ejercicio con el apoyo del gobierno municipal y la abstención de la oposición.",
+   "body": [
+    "El Ayuntamiento de Es Castell gestionará en 2027 un presupuesto de 18,73 millones de euros, según la resolución aprobada ayer en pleno. La propuesta fue respaldada por los miembros del equipo de gobierno, integrados por el PP y IPEC, mientras que la oposición, representada por el PSOE y SOM Es Castell, se abstuvo de votar.",
+    "Con esta dotación, el 44 % del total se destinará a inversiones, según la información publicada por Es Diari de Menorca. La aprobación se produce tras el debate y la votación en el pleno municipal, sin que se registraran objeciones mayores por parte de los grupos opositores."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament d'Es Castell aprova un pressupost de 18,73 milions per al 2027",
+   "summary": "El ple del consistori va aprovar ahir el pressupost de l'exercici vinent amb el suport del govern municipal i l'abstenció de l'oposició.",
+   "body": [
+    "L'Ajuntament d'Es Castell gestionarà el 2027 un pressupost de 18,73 milions d'euros, segons la resolució aprovada ahir al ple. La proposta va ser recolzada pels membres de l'equip de govern, integrat pel PP i IPEC, mentre que l'oposició, representada per el PSOE i SOM Es Castell, es va abstindre de votar.",
+    "Amb aquesta dotació, el 44 % del total es destinarà a inversions, segons la informació publicada per Es Diari de Menorca. L'aprovació s'ha produït després del debat i la votació al ple municipal, sense que es registrin objeccions importants per part dels grups opositors."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Presupuesto aprobado: 18,73 millones de euros",
+    "ca": "Pressupost aprovat: 18,73 milions d'euros",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El 44 % del presupuesto se destinará a inversiones",
+    "ca": "El 44 % del pressupost es destinarà a inversions",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Votación: gobierno (PP e IPEC) a favor, oposición (PSOE i SOM Es Castell) se abstuvo",
+    "ca": "Votació: govern (PP i IPEC) a favor, oposició (PSOE i SOM Es Castell) es va abstindre",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:22:56.241Z",
+  "slug": "el-ayuntamiento-de-es-castell-aprueba-un-presupuesto-de-18-73-7a894",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896031.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/19/2773095/millones-presupuesto-para-castell-inversiones.html"
+  }
  },
  {
   "id": "st286b300658",
@@ -7498,8 +8296,56 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-20T02:23:38.978Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un hotel de Es Castell recauda fondos para Aspanob con la venta solidaria de su mobiliario",
+   "summary": "El establecimiento ARTIEM Carlos organizó una jornada de puertas abiertas para vender diversos artículos y muebles. El importe íntegro obtenido se ha destinado a la asociación de familias de menores con cáncer.",
+   "body": [
+    "El hotel ARTIEM Carlos, ubicado en Es Castell, llevó a cabo este viernes una jornada de puertas abiertas que contó con un mercado solidario. Durante el evento, el establecimiento puso a la venta parte de su mobiliario y otros artículos disponibles en sus instalaciones.",
+    "La totalidad del dinero recaudado a través de estas ventas se ha entregado a la Asociación de Padres de Niños con Cáncer de Baleares (Aspanob) para respaldar su labor con las familias afectadas."
+   ]
+  },
+  "ca": {
+   "title": "Un hotel d'Es Castell recapta fons per a Aspanob amb la venda solidària del seu mobiliari",
+   "summary": "L'establiment ARTIEM Carlos va organitzar una jornada de portes obertes per vendre diversos articles i mobles. L'import íntegre obtingut s'ha destinat a l'associació de famílies d'infants amb càncer.",
+   "body": [
+    "L'hotel ARTIEM Carlos, situat a Es Castell, va dur a terme aquest divendres una jornada de portes obertes que va incloure un mercat solidari. Durant l'esdeveniment, l'establiment va posar a la venda part del seu mobiliari i diversos articles de les seves instal·lacions.",
+    "La totalitat dels diners recaptats mitjançant aquestes vendes s'ha lliurat a l'Associació de Pares de Nins amb Càncer de Balears (Aspanob) per donar suport a la seva tasca amb les famílies afectades."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El hotel ARTIEM Carlos de Es Castell celebró una jornada de puertas abiertas con venta de mobiliario y artículos.",
+    "ca": "L'hotel ARTIEM Carlos d'Es Castell va celebrar una jornada de portes obertes amb venda de mobiliari i articles.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El 100% de la recaudación se destinó a la asociación Aspanob.",
+    "ca": "El 100% de la recaptació es va destinar a l'associació Aspanob.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:38.978Z",
+  "slug": "un-hotel-de-es-castell-recauda-fondos-para-aspanob-con-la-venta-00658",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896027.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/vivir-menorca/2026/12/19/2773091/mercado-solidario-del-artiem-carlos-para-aspanob.html"
+  }
  },
  {
   "id": "stc8f179861f",
@@ -7515,8 +8361,43 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-20T02:23:40.296Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Ayuntamiento de Alaior abre las puertas de su nuevo centro de día",
+   "summary": "Los vecinos de Alaior podrán visitar las instalaciones del nuevo centro de día este viernes por la tarde y el domingo por la mañana.",
+   "body": [
+    "El consistorio de Alaior ha organizado jornadas de puertas abiertas para que la ciudadanía conozca las instalaciones del nuevo centro de día antes de su puesta en marcha.",
+    "La visita está prevista para este viernes por la tarde y continuará el domingo por la mañana, en horario de 12:00 a 14:00 horas, según la información publicada por Es Diari.",
+    "El servicio, descrito como demandado y esperado por la población, se incorporará al funcionamiento habitual tras estas jornadas de presentación."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament d'Alaior obre les portes del seu nou centre de dia",
+   "summary": "Els veïns d'Alaior podran visitar les instal·lacions del nou centre de dia aquest divendres a la tarda i el diumenge al matí.",
+   "body": [
+    "El consistori d'Alaior ha organitzat portes obertes perquè la ciutadania conegui les instal·lacions del nou centre de dia abans de la seva posada en marxa.",
+    "La visita està prevista per aquest divendres a la tarda i es prolongarà el diumenge al matí, de 12:00 a 14:00 hores, segons la informació publicada per Es Diari.",
+    "El servei, descrit com a demandat i esperat per la població, s'incorporarà al funcionament habitual un cop finalitzades aquestes portes obertes."
+   ]
+  },
+  "facts": [],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:40.296Z",
+  "slug": "el-ayuntamiento-de-alaior-abre-las-puertas-de-su-nuevo-centro-de-dia-9861f",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896023.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/19/2773079/alaior-abre-puertas-nuevo-centro-dia-antes-puesta-marcha.html"
+  }
  },
  {
   "id": "st87d7548d83",
@@ -7532,8 +8413,63 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-20T02:23:50.960Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Consell de Menorca avala el estudio de detalle para 28 chalés en Cala Llonga",
+   "summary": "El Consell Insular de Menorca ha emitido un informe favorable sobre el estudio de detalle de la parcela del complejo residencial Aldea Turística de Cala Llonga, promovido por Metrovacesa. La propuesta se elevará al pleno tras el visto bueno técnico.",
+   "body": [
+    "El complejo residencial Aldea Turística de Cala Llonga, compuesto por 28 chalés y promovido por Metrovacesa desde 2019, ha recibido el informe favorable, con consideraciones, por parte del Consell Insular de Menorca. Este informe técnico, requerido a petición del Ayuntamiento de Maó, resulta necesario para tramitar la posterior licencia de obras.",
+    "El documento fue analizado por la Comisión Técnica Asesora de Urbanismo y Ordenación del Territorio, donde recabó 14 votos favorables y dos abstenciones, correspondientes al conseller socialista Josep Pastrana y a Miquel Camps. La resolución definitiva se someterá a votación el próximo lunes en la sesión plenaria de la institución insular."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Menorca avala l'estudi de detall per a 28 xalets a Cala Llonga",
+   "summary": "El Consell Insular de Menorca ha emès un informe favorable sobre l'estudi de detall de la parcel·la del complex residencial Aldea Turística de Cala Llonga, impulsat per Metrovacesa. La proposta s'elevarà al ple després del vistiplau tècnic.",
+   "body": [
+    "El complex residencial Aldea Turística de Cala Llonga, format per 28 xalets i promogut per Metrovacesa des de l'any 2019, ha rebut l'informe favorable, amb algunes consideracions, per part del Consell Insular de Menorca. Aquest informe tècnic, sol·licitat per l'Ajuntament de Maó, és un tràmit necessari per demanar la llicència d'obres.",
+    "El document es va tractar a la Comissió Tècnica Assessora d'Urbanisme i Ordenació del Territori, on va obtenir 14 vots a favor i dues abstencions, del conseller socialista Josep Pastrana i de Miquel Camps. La proposta s'aprovarà dilluns vinent durant la sessió plenària de la institució insular."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Consell de Menorca informa favorablemente sobre el estudio de detalle para 28 chalés en Cala Llonga promovidos por Metrovacesa.",
+    "ca": "El Consell de Menorca informa favorablement sobre l'estudi de detall per a 28 xalets a Cala Llonga promoguts per Metrovacesa.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La Comisión Técnica Asesora de Urbanismo avaló la propuesta con 14 votos a favor y dos abstenciones.",
+    "ca": "La Comissió Tècnica Assessora d'Urbanisme va avalar la proposta amb 14 vots a favor i dues abstencions.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El informe, tramitado a petición del Ayuntamiento de Maó, se votará en el pleno del Consell.",
+    "ca": "L'informe, tramitat a petició de l'Ajuntament de Maó, es votarà al ple del Consell.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:50.960Z",
+  "slug": "el-consell-de-menorca-avala-el-estudio-de-detalle-para-28-chales-en-48d83",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4896013.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/19/2773065/consell-luz-verde-chales-cala-llonga-mientras-crece-inquietud-vecinos.html"
+  }
  },
  {
   "id": "st14c8cb6e9f",
@@ -7549,8 +8485,49 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:23:52.128Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "La alcaldesa de Ciutadella impide voto erróneo en el pleno del jueves",
+   "summary": "Maria Jesús Bagur agarra del brazo al portavoz del PSOE para evitar que Llorenç Ferrer apoyara por error una moción del PP sobre transporte escolar.",
+   "body": [
+    "En el pleno del jueves, la alcaldesa de Ciutadella, Maria Jesús Bagur, intervino físicamente para impedir que el portavoz del PSOE, Llorenç Ferrer, levantara la mano a favor de una moción del Partido Popular relativa al transporte escolar. La acción quedó registrada en la retransmisión institucional del ayuntamiento.",
+    "Según el informe de Es Diari, Bagur tomó del brazo a Ferrer para evitar que su voto erróneo favoreciera la propuesta del PP, lo que habría alterado el resultado de la votación."
+   ]
+  },
+  "ca": {
+   "title": "L’alcaldessa de Ciutadella impedeix votació errònia al ple del dijous",
+   "summary": "Maria Jesús Bagur agafa del braç al portaveu del PSOE per evitar que Llorenç Ferrer donés per error suport a una moció del PP sobre transport escolar.",
+   "body": [
+    "Al ple del dijous, l’alcaldessa de Ciutadella, Maria Jesús Bagur, va intervenir físicament per impedir que el portaveu del PSOE, Llorenç Ferrer, aixecés la mà a favor d’una moció del Partit Popular relativa al transport escolar. L’actuació es va registrar en la retransmissió institucional de l’ajuntament.",
+    "Segons l’informe d’Es Diari, Bagur va agafar del braç a Ferrer per evitar que el seu vot erroni donés suport a la proposta del PP, la qual hauria pogut modificar el resultat de la votació."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La alcaldesa de Ciutadella, Maria Jesús Bagur, agarra del brazo al portavoz del PSOE, Llorenç Ferrer, para impedir que votara a favor de una moción del PP sobre transporte escolar",
+    "ca": "L’alcaldessa de Ciutadella, Maria Jesús Bagur, agafa del braç al portaveu del PSOE, Llorenç Ferrer, per impedir que donés suport a una moció del PP sobre transport escolar",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:52.128Z",
+  "slug": "la-alcaldesa-de-ciutadella-impide-voto-erroneo-en-el-pleno-del-jueves-b6e9f",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895989.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/19/2773037/alcaldesa-ciutadella-estuviera-rapida-pleno-del-jueves-para-evitar.html"
+  }
  },
  {
   "id": "st4a37bec436",
@@ -7566,8 +8543,49 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:23:54.508Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Ocho medallas para Pro-Box y Físics en el Campeonato de Balears de Jiu‑Jitsu",
+   "summary": "El Campeonato de Balears de Jiu‑Jitsu, celebrado el pasado fin de semana, entregó ocho medallas a los equipos Pro‑Box y Físics.",
+   "body": [
+    "El Campeonato de Balears de Jiu‑Jitsu, la cita anual que reúne a los clubes y mejores deportistas del archipiélago, se disputó el pasado fin de semana con una participación récord, convirtiéndose en una de las convocatorias más exigentes y concurridas hasta la fecha.",
+    "Según el informe de Es Diari, los equipos Pro‑Box y Físics fueron los más destacados, al conseguir un total de ocho medallas entre ambos, reflejando el nivel competitivo alcanzado por los atletas baleares."
+   ]
+  },
+  "ca": {
+   "title": "Vuit medalles per a Pro‑Box i Físics al Campionat de Balears de Jiu‑Jitsu",
+   "summary": "El Campionat de Balears de Jiu‑Jitsu, celebrat el cap de setmana passat, va atorgar vuit medalles als equips Pro‑Box i Físics.",
+   "body": [
+    "El Campionat de Balears de Jiu‑Jitsu, la cita anual que reuneix clubs i els millors esportistes de l’arxipèlag, es va disputar el cap de setmana passat amb una participació rècord, convertint‑se en una de les convocatòries més exigents i concurrides fins a la data.",
+    "Segons l’informe d’Es Diari, els equips Pro‑Box i Físics van ser els més destacats, aconseguint un total de vuit medalles entre ambdós, reflectint el nivell competitiu assolit pels atletes balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Ocho medallas para Pro‑Box y Físics",
+    "ca": "Vuit medalles per a Pro‑Box i Físics",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:54.508Z",
+  "slug": "ocho-medallas-para-pro-box-y-fisics-en-el-campeonato-de-balears-de-ec436",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895981.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/polideportivo/2026/12/19/2773033/ocho-medallas-para-pro-box-fisics-campeonato-balears-jiu-jitsu.html"
+  }
  },
  {
   "id": "st977472e141",
@@ -7583,8 +8601,56 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:23:57.139Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Avarca busca mantener su invicto con la 13ª victoria del año",
+   "summary": "El equipo de voleibol del Avarca de Menorca jugará este sábado a las 18 h con el objetivo de cerrar 2026 sin ninguna derrota, acumulando 13 triunfos.",
+   "body": [
+    "El Avarca de Menorca, tras una primera vuelta que el club describe como de \"ensueño\", se prepara para disputar su próximo partido el sábado 18 de diciembre a las 18 h en la isla. El objetivo es conseguir la última victoria del año y mantener su récord invicto.",
+    "Con 13 triunfos y ninguna derrota, el equipo alcanzaría un hito inédito en la historia del club bermellón, que busca cerrar la temporada 2026 con una racha perfecta."
+   ]
+  },
+  "ca": {
+   "title": "L'Avarca pretén mantenir l'invencible amb el 13è triomf de l'any",
+   "summary": "L'equip de voleibol de l'Avarca de Menorca jugarà aquest dissabte a les 18 h amb l'objectiu de tancar el 2026 sense cap derrota, acumulant 13 victòries.",
+   "body": [
+    "L'Avarca de Menorca, després d'una primera volta que el club descriu com un \"somni\", es prepara per disputar el proper partit el dissabte 18 de desembre a les 18 h a l'illa. L'objectiu és aconseguir l'última victòria de l'any i mantenir el seu rècord invicte.",
+    "Amb 13 victòries i cap derrota, l'equip assoliria un fet inèdit en la història del club vermell, que pretén tancar la temporada 2026 amb una ratxa perfecta."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Avarca de Menorca jugará el sábado 18 de diciembre a las 18 h en Menorca",
+    "ca": "L'Avarca de Menorca jugarà el dissabte 18 de desembre a les 18 h a Menorca",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El club apunta a cerrar 2026 con 13 triunfos y ninguna derrota",
+    "ca": "El club apunta a tancar el 2026 amb 13 victòries i cap derrota",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:23:57.139Z",
+  "slug": "el-avarca-busca-mantener-su-invicto-con-la-13-victoria-del-ano-2e141",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895977.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/voleibol/2026/12/19/2773031/avarca-mantener-invicto-hasta-final-ano.html"
+  }
  },
  {
   "id": "std25637c2e5",
@@ -7600,8 +8666,11 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:23:58.929Z",
+  "hidden": true
  },
  {
   "id": "st22950f7f2e",
@@ -7617,8 +8686,49 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:24:02.126Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Campus Cata Coll será el primer campus de fútbol femenino en Menorca",
+   "summary": "El Campus Cata Coll, impulsado por la portera mallorquina cuatro veces campeona de Europa, se celebrará del lunes 28 al jueves 31 en el Campo Municipal de San Carlos de Maó.",
+   "body": [
+    "El Campus Cata Coll, liderado por la portera mallorquina que ha ganado cuatro veces el Campeonato de Europa con el FC Barcelona y la Copa del Mundo con la selección española, será el primer campus de fútbol femenino que se organice en Menorca. La iniciativa cuenta con el apoyo de las áreas de Deportes e Igualdad del Ayuntamiento de Maó.",
+    "El evento tendrá lugar entre el lunes 28 y el jueves 31 de diciembre en el Campo Municipal de San Carlos, sede de la UD Mahón, y está destinado a fomentar la práctica del fútbol femenino en la isla."
+   ]
+  },
+  "ca": {
+   "title": "El Campus Cata Coll serà el primer campus de futbol femení a Menorca",
+   "summary": "El Campus Cata Coll, impulsat per la portereta mallorquina quatre vegades campiona d'Europa, es celebrarà del dilluns 28 al dijous 31 al Camp Municipal de Sant Carles de Maó.",
+   "body": [
+    "El Campus Cata Coll, liderat per la portereta mallorquina que ha guanyat quatre vegades el Campionat d'Europa amb el FC Barcelona i la Copa del Món amb la selecció espanyola, serà el primer campus de futbol femení que s'organitzi a Menorca. La iniciativa compta amb el suport de les àrees d'Esports i Igualtat de l'Ajuntament de Maó.",
+    "L'esdeveniment tindrà lloc entre el dilluns 28 i el dijous 31 de desembre al Camp Municipal de Sant Carles, seu de la UD Mahón, i té com a objectiu fomentar la pràctica del futbol femení a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Campus Cata Coll se celebrará del 28 al 31 de diciembre en el Campo Municipal de San Carlos de Maó",
+    "ca": "El Campus Cata Coll es celebrarà del 28 al 31 de desembre al Camp Municipal de Sant Carles de Maó",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:24:02.126Z",
+  "slug": "el-campus-cata-coll-sera-el-primer-campus-de-futbol-femenino-en-f7f2e",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895969.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/futbol/2026/12/19/2773023/san-carlos-acoge-primer-campus-futbol-femenino-menorca.html"
+  }
  },
  {
   "id": "stcac08f42b1",
@@ -7634,8 +8744,43 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-20T02:24:06.812Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Mercadal visita al Sineu en la penúltima jornada de Tercera RFEF",
+   "summary": "El club menorquín busca un triunfo a domicilio para cerrar el año en la zona media-alta de la clasificación.",
+   "body": [
+    "El CE Mercadal, que ocupa la decimotercera posición en la tabla de Tercera RFEF, se enfrenta este domingo al Sineu, decimosegundo, en un partido que se disputará a las 15:30 horas.",
+    "Según Es Diari, el conjunto de Maó tiene la oportunidad de dar un salto significativo en la clasificación si logra la victoria ante un rival directo.",
+    "Este encuentro supondrá la penúltima cita del año para el equipo menorquín, que aspira a finalizar la primera vuelta en una posición más favorable."
+   ]
+  },
+  "ca": {
+   "title": "El Mercadal visita el Sineu a la penúltima jornada de la Tercera RFEF",
+   "summary": "El club menorquí busca una victòria a domicili per tancar l'any a la zona mitjana-alta de la classificació.",
+   "body": [
+    "El CE Mercadal, que ocupa la tretena posició a la taula de la Tercera RFEF, s'enfrontarà aquest diumenge al Sineu, dotzè, en un partit que es disputarà a les 15:30 hores",
+    "Segons Es Diari, el conjunt de Maó té l'oportunitat de donar un salt significatiu a la classificació si aconsegueix la victòria davant un rival directe",
+    "Aquest encontre suposarà la penúltima cita de l'any per a l'equip menorquí, que aspira a finalitzar la primera volta en una posició més favorable."
+   ]
+  },
+  "facts": [],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:24:06.812Z",
+  "slug": "el-mercadal-visita-al-sineu-en-la-penultima-jornada-de-tercera-rfef-f42b1",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895967.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/futbol/2026/12/19/2773021/sineu-ultima-parada-del-ano-para-mercadal.html"
+  }
  },
  {
   "id": "sta1ec8ef89f",
@@ -7651,8 +8796,56 @@
     "published": "2026-12-19T02:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-19T02:59:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-19T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-20T02:24:10.444Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "La Policía Nacional renueva la Oficina Virtual de Denuncias en Menorca",
+   "summary": "Desde esta semana los residentes de Menorca pueden utilizar la nueva Oficina Virtual de Denuncias, una plataforma digital actualizada por la Policía Nacional.",
+   "body": [
+    "Los ciudadanos de Menorca ya pueden acceder a la renovada Oficina Virtual de Denuncias, puesta en marcha por la Policía Nacional. La herramienta permite realizar denuncias y otros trámites policiales a través de internet, simplificando los procesos para la población.",
+    "Según el anuncio, la Oficina Virtual se implantó por primera vez en 2001, se actualizó en 2012 y ahora cuenta con una versión más fiable y segura, disponible para todos los residentes de la isla."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional renova l'Oficina Virtual de Denúncies a Menorca",
+   "summary": "Des d'aquesta setmana els residents de Menorca poden utilitzar la nova Oficina Virtual de Denúncies, una plataforma digital actualitzada per la Policia Nacional.",
+   "body": [
+    "Els ciutadans de Menorca ja poden accedir a l'oficina virtual renovada, posada en marxa per la Policia Nacional. L'eina permet presentar denúncies i altres tràmits policials a través d'Internet, simplificant els processos per a la població.",
+    "Segons l'anunci, l'Oficina Virtual es va implantar per primera vegada el 2001, es va actualitzar el 2012 i ara disposa d'una versió més fiable i segura, disponible per a tots els residents de l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Oficina Virtual de Denuncias está disponible para los residentes de Menorca desde esta semana",
+    "ca": "L'Oficina Virtual de Denúncies està disponible per als residents de Menorca des d'aquesta setmana",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La plataforma digital se actualizó en 2012 y ahora cuenta con una versión más fiable",
+    "ca": "La plataforma digital es va actualitzar el 2012 i ara disposa d'una versió més fiable",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-20T02:24:10.444Z",
+  "slug": "la-policia-nacional-renueva-la-oficina-virtual-de-denuncias-en-menorca-ef89f",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4895961.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/12/19/2773017/policia-nacional-renueva-oficina-virtual-denuncias-disponible-para-ciudadanos-menorca.html"
+  }
  },
  {
   "id": "stfb62283209",
@@ -26350,7 +27543,12 @@
   "status": "single",
   "distinctFrom": [
    "st403e7b3747"
-  ]
+  ],
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/cuatro-personas-sala-exposiciones-e1797453399624.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/sa-refinadora-acoge-la-nueva-exposicion-individual-de-alejandro-javaloyas"
+  }
  },
  {
   "id": "stf04f02bfef",
@@ -26726,62 +27924,102 @@
     "lang": "es",
     "title": "José Tirado: «En esta vida hay que caerse y volverse a levantar para vivir momentos como este»",
     "published": "2026-12-19T12:52:00.000Z"
+   },
+   {
+    "id": "c41a9251acbd",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/19/prohens-galmes-rinden-palma-futsal-137670989.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Prohens y Galmés se rinden al Palma Futsal tras conquistar su primer título nacional: «¡Qué orgullo!»",
+    "published": "2026-12-19T15:58:46.000Z"
+   },
+   {
+    "id": "a3b1d88b1af0",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773333/sueno-cumplido-3.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Sueño cumplido",
+    "published": "2026-12-19T12:44:00.000Z"
+   },
+   {
+    "id": "8817ffea1326",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773121/sexta-llego-vencida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "A la sexta llegó la vencida",
+    "published": "2026-12-19T12:43:00.000Z"
+   },
+   {
+    "id": "ddd42353fc9b",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773347/antoni-vadillo-hacemos-quedara-para-historia.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Antonio Vadillo: «Lo que hacemos quedará para la historia»",
+    "published": "2026-12-19T12:35:00.000Z"
+   },
+   {
+    "id": "8c4b2e6ca5bf",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/19/2773339/palma-futsal-vence-jimbee-cartagena-campeon-del-torneo-apertura.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal vence al Jimbee Cartagena y toca el cielo con su primer título nacional",
+    "published": "2026-12-19T12:24:00.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-19T15:21:08.000Z",
+  "lastArticleAt": "2026-12-19T15:58:46.000Z",
   "writeErrors": 1,
   "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-19T20:13:45.946Z",
+  "writtenAt": "2026-12-20T02:20:52.317Z",
   "islands": [
    "mallorca",
    "baleares"
   ],
   "topic": "deportes",
   "es": {
-   "title": "El Palma Futsal se proclama campeón del Torneo Apertura tras ganar al Jimbee Cartagena",
-   "summary": "El Illes Balears Palma Futsal ha conseguido el primer título nacional de su historia al superar a domicilio al Jimbee Cartagena por 2-7. La presidenta balear, Marga Prohens, ha felicitado a la plantilla tras este logro.",
+   "title": "El Illes Balears Palma Futsal conquista el Torneo Apertura tras superar al Jimbee Cartagena",
+   "summary": "El equipo mallorquín logra el primer título nacional de su historia al vencer a domicilio por 2-7. La presidenta del Govern balear ha felicitado públicamente al club tras el triunfo.",
    "body": [
-    "El Illes Balears Palma Futsal ha conquistado el Torneo Apertura de la Liga Prime Futsal tras imponerse con un resultado de 2-7 en la pista del Jimbee Cartagena. Este triunfo representa el primer campeonato de ámbito estatal en la trayectoria del club mallorquín.",
-    "El equipo entrenado por Antonio Vadillo llegaba a esta decimotercera jornada con la opción de asegurar matemáticamente el título si lograba una victoria en cualquiera de sus tres últimos partidos, después de haber vencido en la jornada anterior al Barça por 6-2 en Son Moix.",
-    "Tras certificarse la victoria en Cartagena, la presidenta del Govern balear, Marga Prohens, ha trasladado su felicitación pública a la entidad deportiva por la consecución de este trofeo."
+    "El Illes Balears Palma Futsal se ha proclamado campeón del Torneo Apertura de la Liga Prime Futsal tras imponerse con un marcador de 2-7 en la pista del Jimbee Cartagena. Este triunfo representa el primer campeonato de ámbito estatal que ingresa en las vitrinas de la entidad deportiva.",
+    "El conjunto dirigido por Antonio Vadillo afrontaba la decimotercera jornada liguera en el Palacio de los Deportes de Cartagena con la posibilidad matemática de asegurar el liderato definitivo, después de haber derrotado al Barça por 6-2 en Son Moix y mantener un balance invicto de victorias.",
+    "Tras materializarse la victoria en el encuentro, la presidenta del Govern, Marga Prohens, ha trasladado su felicitación a la plantilla y al club por alcanzar este hito histórico para el deporte balear."
    ]
   },
   "ca": {
-   "title": "El Palma Futsal es proclama campió del Torneig Obertura després de guanyar el Jimbee Cartagena",
-   "summary": "L'Illes Balears Palma Futsal ha aconseguit el primer títol estatal de la seva història en superar a domicili el Jimbee Cartagena per 2-7. La presidenta balear, Marga Prohens, ha felicitat la plantilla per aquesta fita.",
+   "title": "L'Illes Balears Palma Futsal conquereix el Torneig Obertura després de superar el Jimbee Cartagena",
+   "summary": "L'equip mallorquí aconsegueix el primer títol nacional de la seva història en guanyar a domicili per 2-7. La presidenta del Govern balear ha felicitat el club després del triomf.",
    "body": [
-    "L'Illes Balears Palma Futsal ha conquerit el Torneig Obertura de la Lliga Prime Futsal després d'imposar-se amb un resultat de 2-7 a la pista del Jimbee Cartagena. Aquest triomf representa el primer campionat d'àmbit nacional en la trajectòria del club mallorquí.",
-    "L'equip entrenat per Antonio Vadillo arribava a aquesta tretzena jornada amb l'opció d'assegurar matemàticament el títol si aconseguia una victòria en qualsevol dels seus tres darrers partits, després d'haver vençut en la jornada anterior el Barça per 6-2 a Son Moix.",
-    "Després de certificar-se la victòria a Cartagena, la presidenta del Govern balear, Marga Prohens, ha traslladat la seva felicitació pública a l'entitat esportiva per la consecució d'aquest trofeu."
+    "L'Illes Balears Palma Futsal s'ha proclamat campió del Torneig Obertura de la Lliga Prime Futsal en imposar-se amb un resultat de 2-7 a la pista del Jimbee Cartagena. Aquest triomf suposa el primer campionat d'àmbit estatal que assoleix l'entitat mallorquina.",
+    "El bloc dirigit per Antonio Vadillo afrontava la tretzena jornada del campionat al Palacio de los Deportes de Cartagena amb l'opció matemàtica de certificar el títol, després d'haver vençut el Barça per 6-2 a Son Moix i mantenir una trajectòria de victòries consecutives.",
+    "En confirmar-se el resultat del partit, la presidenta del Govern, Marga Prohens, ha fet arribar la seva felicitació a la plantilla i al club per la consecució d'aquesta fita per a l'esport balear."
    ]
   },
   "facts": [
    {
-    "es": "El Palma Futsal venció al Jimbee Cartagena por 2-7 y se proclamó campeón del Torneo Apertura.",
-    "ca": "El Palma Futsal va vèncer el Jimbee Cartagena per 2-7 i es va proclamar campió del Torneig Obertura.",
+    "es": "El Palma Futsal se proclama campeón del Torneo Apertura al vencer 2-7 al Jimbee Cartagena",
+    "ca": "El Palma Futsal es proclama campió del Torneig Obertura en vèncer per 2-7 el Jimbee Cartagena",
     "sources": [
      "mallorcadiario"
     ]
    },
    {
-    "es": "Se trata del primer título nacional en la historia del club.",
-    "ca": "Es tracta del primer títol estatal en la història del club.",
+    "es": "Se trata del primer título nacional en la historia del club",
+    "ca": "Es tracta del primer títol nacional de la història del club",
     "sources": [
      "mallorcadiario",
      "europapress"
     ]
    },
    {
-    "es": "El equipo de Antonio Vadillo necesitaba una victoria en sus últimos tres encuentros para asegurarse el título.",
-    "ca": "L'equip d'Antonio Vadillo necessitava una victòria en els darrers tres partits per assegurar-se el títol.",
+    "es": "El equipo llegaba al encuentro tras ganar 6-2 al Barça en Son Moix bajo la dirección de Antonio Vadillo",
+    "ca": "L'equip arribava al partit després de guanyar 6-2 el Barça a Son Moix sota la direcció d'Antonio Vadillo",
     "sources": [
      "diariodemallorca"
     ]
    },
    {
-    "es": "La presidenta del Govern, Marga Prohens, felicitó públicamente al equipo.",
-    "ca": "La presidenta del Govern, Marga Prohens, va felicitar públicament l'equip.",
+    "es": "La presidenta del Govern, Marga Prohens, felicitó al equipo por la victoria",
+    "ca": "La presidenta del Govern, Marga Prohens, va felicitar l'equip per la victòria",
     "sources": [
      "europapress"
     ]
@@ -26789,7 +28027,7 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-19T20:13:45.946Z",
+  "updatedAt": "2026-12-20T02:20:52.317Z",
   "slug": "el-palma-futsal-busca-sentenciar-el-torneo-apertura-ante-el-jimbee-c134a",
   "status": "verified",
   "image": {
@@ -27795,57 +29033,6 @@
   }
  },
  {
-  "id": "st054693e308",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T15:29:06.000Z",
-  "articles": [
-   {
-    "id": "a00d79da74bd",
-    "url": "https://ib3.org/la-guardia-civil-rescata-dos-migrants-atrapats-en-un-penya-segat-a-100-metres-daltura",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "La Guàrdia Civil rescata dos migrants atrapats en un penya-segat a 100 metres d’altura",
-    "published": "2026-12-16T15:29:06.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:29:06.000Z"
- },
- {
-  "id": "stc19e557600",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T15:17:38.000Z",
-  "articles": [
-   {
-    "id": "445eb51684d3",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771303/mas-500-alumnos-participan-belen-viviente-centro-educativo-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Más de 500 alumnos participan en el Belén Viviente de un centro educativo de Ibiza",
-    "published": "2026-12-16T15:17:38.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:17:38.000Z"
- },
- {
-  "id": "stf7a54805a6",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T15:13:02.000Z",
-  "articles": [
-   {
-    "id": "95df1f4b988c",
-    "url": "https://www.mallorcadiario.com/adema-entrega-los-premios-de-su-tercer-nutriolympics",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Adema entrega los premios de su tercer NutriOlympics",
-    "published": "2026-12-16T15:13:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T15:13:02.000Z"
- },
- {
   "id": "stb8139f32bd",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T15:11:00.000Z",
@@ -27944,57 +29131,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/16/cala-millor-tendra-nuevo-centro-137565057.html"
   }
- },
- {
-  "id": "st7700b6823b",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T14:50:23.000Z",
-  "articles": [
-   {
-    "id": "be679e014b96",
-    "url": "https://www.diariodeibiza.es/formentera/2026/12/16/rescate-higueras-formentera-19-arboles-137560112.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Al rescate de las higueras de Formentera: 19 ejemplares y una tradición amenazada",
-    "published": "2026-12-16T14:50:23.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T14:50:23.000Z"
- },
- {
-  "id": "stfe0385598a",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T14:40:03.000Z",
-  "articles": [
-   {
-    "id": "f4fa4f6bb73f",
-    "url": "https://www.periodicodeibiza.es/cronica-negra/nacional/2026/12/16/2771279/disparan-mas-100-perdigones-gata-agoniza-hasta-morir-cuanto-habra-sufrido-este-animal.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Disparan más de 100 perdigones a una gata, que agoniza hasta morir: «¿Cuánto habrá sufrido este animal?»",
-    "published": "2026-12-16T14:40:03.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T14:40:03.000Z"
- },
- {
-  "id": "st301bc2343f",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T14:30:00.000Z",
-  "articles": [
-   {
-    "id": "cb283337667d",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771257/martinez-destaca-11000-viviendas-marcha-palma-mitad-algun-grado-proteccion.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Martínez destaca las 13.000 viviendas en marcha en Palma, la mitad con algún grado de protección",
-    "published": "2026-12-16T14:30:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T14:30:00.000Z"
  },
  {
   "id": "stbf88571776",
@@ -28427,23 +29563,6 @@
   "mergedInto": "st2e70dfc1c2"
  },
  {
-  "id": "st5ade6f3f2f",
-  "createdAt": "2026-12-17T02:18:47.646Z",
-  "firstPublished": "2026-12-16T14:05:00.000Z",
-  "articles": [
-   {
-    "id": "c297567274b0",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771245/luz-verde-contratacion-obras-del-casal-barri-pil-lari-presupuesto-millones.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Luz verde a la contratación de las obras del casal de barri de Es Pil•larí, con un presupuesto de 2,66 millones",
-    "published": "2026-12-16T14:05:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T14:05:00.000Z"
- },
- {
   "id": "st55819f225b",
   "createdAt": "2026-12-17T02:18:47.646Z",
   "firstPublished": "2026-12-16T14:03:48.000Z",
@@ -28527,40 +29646,6 @@
   "distinctFrom": [
    "st74b934af4a"
   ]
- },
- {
-  "id": "st4a0e4242b1",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T14:02:39.000Z",
-  "articles": [
-   {
-    "id": "9cbec20966f4",
-    "url": "https://www.arabalears.cat/politica/cort-exigeix-deu-anys-residencia-palma-accedir-als-nous-habitatges-lloguer-limitat_1_5945304.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Cort exigeix deu anys de residència a Palma per accedir als nous habitatges de lloguer limitat",
-    "published": "2026-12-16T14:02:39.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T14:02:39.000Z"
- },
- {
-  "id": "st1f2df99d15",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:46:03.000Z",
-  "articles": [
-   {
-    "id": "630c9812fee6",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/16/2771237/policia-local-sant-antoni-activa-plan-especial-seguridad-para-fiestas-navidad.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La Policía Local de Sant Antoni activa el plan especial de seguridad para las fiestas de Navidad",
-    "published": "2026-12-16T13:46:03.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:46:03.000Z"
  },
  {
   "id": "stbaef103738",
@@ -28652,125 +29737,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/16/avion-ruta-londres-palma-aterriza-137565899.html"
   }
- },
- {
-  "id": "stb5a044f39c",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:34:37.000Z",
-  "articles": [
-   {
-    "id": "185d2365a9f5",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/16/2771229/palma-lanza-nueva-campana-para-fomentar-adopcion-animales-navidad.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Palma lanza una nueva campaña para fomentar la adopción de animales en Navidad",
-    "published": "2026-12-16T13:34:37.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:34:37.000Z"
- },
- {
-  "id": "stc8f9746e5e",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:06:14.000Z",
-  "articles": [
-   {
-    "id": "56a920863be9",
-    "url": "https://www.noudiari.es/local-ibiza/ibiza-agota-el-69-y-le-pregunta-a-chatgpt-que-numero-se-llevara-el-gordo-de-navidad/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "Ibiza agota el 69 y le pregunta a ChatGPT qué número se llevará el Gordo de Navidad",
-    "published": "2026-12-16T13:06:14.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:06:14.000Z"
- },
- {
-  "id": "stb5857be0e2",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:02:26.000Z",
-  "articles": [
-   {
-    "id": "8a3bd5e1c1c4",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2769877/crisis-volotea-frustra-convenio-para-abrir-nueva-ruta-directa-entre-menorca-granada.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La crisis de Volotea frustra el convenio para abrir una nueva ruta directa entre Menorca y Granada",
-    "published": "2026-12-16T13:02:26.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:02:26.000Z"
- },
- {
-  "id": "st050e65e618",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:02:11.000Z",
-  "articles": [
-   {
-    "id": "051da99990b5",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2771209/ferreries-suma-dos-nuevos-comercios-emblematicos-alcanza-establecimientos-distinguidos.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ferreries suma dos nuevos comercios emblemáticos y alcanza los 11 establecimientos distinguidos",
-    "published": "2026-12-16T13:02:11.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:02:11.000Z"
- },
- {
-  "id": "sted66736bd7",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T13:02:00.000Z",
-  "articles": [
-   {
-    "id": "5356271eee11",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/16/2771197/psib-carga-contra-prohens-por-dos-anos-presupuestos-segun-programa-feijoo-deberia-adelantar-elecciones.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El PSIB carga contra Prohens por dos años sin presupuestos: según el programa de Feijóo debería adelantar elecciones",
-    "published": "2026-12-16T13:02:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T13:02:00.000Z"
- },
- {
-  "id": "st292d31f95c",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T12:52:28.000Z",
-  "articles": [
-   {
-    "id": "5952402061f2",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/16/2771205/suportant-paradis-documental-marga-melia-sobre-turistificacion-gentrificacion-llega-ibiza-este-jueves.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "'Suportant el paradís', el documental de Marga Melià sobre turistificación y gentrificación, llega a Ibiza este jueves",
-    "published": "2026-12-16T12:52:28.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T12:52:28.000Z"
- },
- {
-  "id": "st6e4082702c",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T12:48:54.000Z",
-  "articles": [
-   {
-    "id": "a1353d143986",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/16/2771203/papa-noel-visita-dalias-este-domingo-nueva-jornada-navidena-para-toda-familia.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Papá Noel visita Las Dalias este domingo en una nueva jornada navideña para toda la familia",
-    "published": "2026-12-16T12:48:54.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T12:48:54.000Z"
  },
  {
   "id": "st36d4fb71a9",
@@ -32018,159 +32984,6 @@
   }
  },
  {
-  "id": "std372861df5",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:01:02.000Z",
-  "articles": [
-   {
-    "id": "5e3b0e9475e3",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/16/pacientes-glaucoma-afectados-falta-colirios-137528182.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Los pacientes con glaucoma, entre los más afectados por la falta de colirios en las farmacias de Baleares",
-    "published": "2026-12-16T05:01:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:01:02.000Z"
- },
- {
-  "id": "stcdf41860ef",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:58.000Z",
-  "articles": [
-   {
-    "id": "8e9abbc8d1ab",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/16/deportan-delincuentes-suecia-extorsionar-amenazar-137525658.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Deportan a dos delincuentes a Suecia por extorsionar y amenazar a un hombre con matar a su familia en Palma",
-    "published": "2026-12-16T05:00:58.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:58.000Z"
- },
- {
-  "id": "st1a73fbe142",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:56.000Z",
-  "articles": [
-   {
-    "id": "9da278e146a0",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/16/vecinos-alertan-incremento-violencia-grupos-137526569.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Vecinos alertan del incremento de la violencia entre grupos de jóvenes en sa Pobla",
-    "published": "2026-12-16T05:00:56.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:56.000Z"
- },
- {
-  "id": "st7cdee850cf",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:52.000Z",
-  "articles": [
-   {
-    "id": "d8371b6f88e4",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/16/expertos-reclaman-estrategia-plazo-aprovechar-137521323.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Expertos reclaman una estrategia a largo plazo para aprovechar el subsuelo frente al cambio climático: “Se necesita un pacto de Estado entre los grandes partidos”",
-    "published": "2026-12-16T05:00:52.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:52.000Z"
- },
- {
-  "id": "st3d09c52d01",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:49.000Z",
-  "articles": [
-   {
-    "id": "5d19a33e3841",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/16/hotel-impide-vecinos-s-arenal-137522887.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Un hotel impide que los vecinos de s’Arenal duerman por culpa de una alarma: “Suena durante días sin que nadie la revise”",
-    "published": "2026-12-16T05:00:49.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:49.000Z"
- },
- {
-  "id": "st83bb981b10",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:47.000Z",
-  "articles": [
-   {
-    "id": "eb81119ad68b",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/16/comian-habitantes-mallorca-2-500-137519737.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "¿Qué comían los habitantes de Mallorca hace 2.500 años? Las cerámicas de s'Illot pueden dar la respuesta",
-    "published": "2026-12-16T05:00:47.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:47.000Z"
- },
- {
-  "id": "st1ce7b176c4",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:41.000Z",
-  "articles": [
-   {
-    "id": "0706b3a796ac",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/16/vecinos-banyalbufar-inician-recogida-firmas-137512501.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Los vecinos de Banyalbufar inician una recogida de firmas para exigir una solución urgente a las filtraciones de la iglesia",
-    "published": "2026-12-16T05:00:41.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:41.000Z"
- },
- {
-  "id": "sta9c0f491dd",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:35.000Z",
-  "articles": [
-   {
-    "id": "971a226ef1c6",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/16/peligro-amenaza-buitres-serra-tramuntana-137500413.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El peligro que amenaza a los buitres de la Serra de Tramuntana: el plomo de la munición de caza",
-    "published": "2026-12-16T05:00:35.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:35.000Z"
- },
- {
-  "id": "st07ac620f71",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T05:00:00.000Z",
-  "articles": [
-   {
-    "id": "48d0af00c42b",
-    "url": "https://www.noudiari.es/local-ibiza/una-inundacion-un-relleno-sin-permiso-y-la-realidad-un-camino-impracticable-en-el-parc-natural-de-ses-salines/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "Una inundación, un relleno sin permiso y la realidad: un camino impracticable en el Parc Natural de ses Salines",
-    "published": "2026-12-16T05:00:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T05:00:00.000Z"
- },
- {
   "id": "st45747f2ac6",
   "createdAt": "2026-12-16T21:43:13.136Z",
   "firstPublished": "2026-12-16T03:48:01.000Z",
@@ -32238,142 +33051,6 @@
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/politica/gomila-reuneix-front-ampli-madrid-pactar-l-adscripcio-grup-parlamentari_1_5945932.html"
   }
- },
- {
-  "id": "st251b0ae3b3",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "5b214cfe866d",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770749/relleu-generacional-administracio-caib.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El ‘relleu generacional’ a l’Administració de la CAIB",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "stcde14a4a2c",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "22511dc74f93",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770745/factura-2.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La factura",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "stc97e6bed25",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "d53e9548100c",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770741/politica-exterior-negocia.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La política exterior no se negocia",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "st1ff38465eb",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "2af56cef5e08",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/16/2770703/ademas-escuela-baile-sabroson-familia-cuando-solidaridad-esta-escalera.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Además de escuela de baile, Sabrosón es una familia l Cuando la solidaridad está en tu escalera",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "stdb13195f15",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "ad450115c90b",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770693/donde-esta-alternativa.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "¿Dónde está la alternativa?",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "stccf2ad9a11",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "d4af6b1c3b02",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770691/iniciativa-exitosa.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Una iniciativa exitosa",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "st93312d3404",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "f4b5af79f91c",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770689/llego-tarde-1.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Es que llego tarde",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
- },
- {
-  "id": "st735f59be66",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "910eac1ceac6",
-    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/16/2770681/indultos-2.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Indultos",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T03:48:01.000Z"
  },
  {
   "id": "st14db2c972d",
@@ -32481,278 +33158,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/16/2770737/plan-vivienda-preve-ayuda-15000-euros-para-comprar-pisos-municipios-baleares.html"
   }
- },
- {
-  "id": "stca9203b55f",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "3a2b79897e80",
-    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/16/2770817/vint-ciclistes-menorquins-recorren-350-quilometres-pel-marroc-sis-etapes.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Vint-i-un ciclistes menorquins recorren 350 quilòmetres pel Marroc en sis etapes",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st4fb3ea6179",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "fdc6e03f0a12",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2770811/recien-elegido-senador-por-menorca-ramon-sintes-recoge-acreditacion.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El recién elegido senador por Menorca Ramón Sintes recoge su acreditación",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stb6cc0a85aa",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "8214f65f3ad3",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2770809/psoe-acusa-incumplir-promesa-subir-ecotasa-renunciar-cuatro-millones-mas-para-menorca.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El PP vota 'no' a subir la ecotasa y el PSOE le acusa de renunciar a 4 millones para Menorca",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st93e2dffadf",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "0769daa9bd11",
-    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/16/2770793/todo-por-decidir-octava-ultima-ronda-del-campeonato-menorca-ajedrez.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Todo por decidir en la octava y última ronda del Campeonato de Menorca de ajedrez",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st6ca79ec635",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "43a7c516c4a8",
-    "url": "https://www.menorca.info/deportes/atletismo/2026/12/16/2770785/record-autonomico-sub18-para-insular-toni-scanlon.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Récord autonómico sub18 para el insular Toni Scanlon",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st808c1892f5",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "2f22f8a7299a",
-    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/16/2770783/consell-menorca-premiado-por-gestion-deportiva.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Consell de Menorca, premiado por su gestión deportiva",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st70c8f7a42b",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "253df97993dd",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2770781/devfest-menorca-2026-reunira-expertos-tecnologia-videojuegos-inteligencia-artificial.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "DevFest Menorca 2026 reunirá a expertos en tecnología, videojuegos e inteligencia artificial",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st90d2e6f170",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "2faf66cf5dc8",
-    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/16/2770773/basquet-per-tothom-estrena-bintalfa.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Bàsquet per Tothom se estrena en Bintalfa",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stbf748dedd1",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "61a4905c3c16",
-    "url": "https://www.menorca.info/menorca/cultura/2026/12/16/2770771/tercer-puesto-para-dancehall-menorca-valencia.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Tercer puesto para Dancehall Menorca en Valencia",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stb8e987ea4e",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "781162554b4d",
-    "url": "https://www.menorca.info/deportes/futbol/2026/12/16/2770753/andreu-hernandez-contra-renacido-valencia-aguirre.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Andreu Hernández, contra el renacido Valencia de Aguirre",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stf97befa76a",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "418f36ce9ed3",
-    "url": "https://www.menorca.info/menorca/sucesos/2026/12/16/2770739/piden-anos-carcel-reincidente-por-dos-robos-dos-chales-ciutadella.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Piden 5 años de cárcel a un reincidente por dos robos en dos chalés de Ciutadella",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stf1aa2a0f01",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "f806db89a47d",
-    "url": "https://www.menorca.info/menorca/sucesos/2026/12/16/2770735/nueva-coordinadora-provincial-isla.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Nueva coordinadora provincial de la Isla",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "ste7961ef370",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "557d7d076a36",
-    "url": "https://www.menorca.info/menorca/cultura/2026/12/16/2770729/programa-diverses-disciplines-qualitat-artistica-teatre-principal-mao.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Un programa de diverses disciplines i qualitat artística al Teatre Principal de Maó",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "stcffdea4f87",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "e78a10730006",
-    "url": "https://www.menorca.info/menorca/sucesos/2026/12/16/2770721/policia-local-inmoviliza-caballo-desbocado-corria-hacia-ronda-sur-ciutadella.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La Policía Local inmoviliza a un caballo desbocado que corría hacia la Ronda Sur en Ciutadella",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "ste5f34fd55b",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "1bc30e0a5140",
-    "url": "https://www.menorca.info/menorca/sucesos/2026/12/16/2770719/herida-motorista-menor-edad-rotonda-ronda-sur.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Herida una motorista menor de edad tras colisionar en una rotonda de la Ronda Sur",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
- },
- {
-  "id": "st84d5ceb7c8",
-  "createdAt": "2026-12-17T02:18:47.647Z",
-  "firstPublished": "2026-12-16T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "070fde264a85",
-    "url": "https://www.menorca.info/menorca/local/2026/12/16/2770713/fornells-sigue-adelante-proyecto-por-fondeos-estables.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Club Nàutic Fornells mantiene el plan para renovar sus fondeos y niega que los vaya a ampliar",
-    "published": "2026-12-16T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-16T02:59:02.000Z"
  },
  {
   "id": "st8f9330569d",
