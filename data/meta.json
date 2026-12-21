@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-12-21T02:05:40.972Z",
- "lastPublishAt": "2026-12-21T02:05:40.972Z",
+ "lastRun": "2026-12-21T08:58:40.630Z",
+ "lastPublishAt": "2026-12-21T08:58:40.630Z",
  "run": {
-  "fetched": 265,
-  "new": 2,
-  "clustered": 2,
-  "written": 25,
-  "archived": 0,
-  "minutes": 6.8
+  "fetched": 266,
+  "new": 142,
+  "clustered": 120,
+  "written": 8,
+  "archived": 22,
+  "minutes": 13.1
  },
  "sources": {
   "ultimahora": {
@@ -28,7 +28,7 @@
   "diariodeibiza": {
    "ok": 4,
    "failed": 0,
-   "items": 21
+   "items": 20
   },
   "periodicodeibiza": {
    "ok": 1,
@@ -43,7 +43,7 @@
   "arabalears": {
    "ok": 1,
    "failed": 0,
-   "items": 21
+   "items": 23
   },
   "dbalears": {
    "ok": 1,
@@ -78,20 +78,24 @@
  },
  "aiUsage": {
   "groq/openai/gpt-oss-120b": {
-   "calls": 24,
-   "tokens": 41731
+   "calls": 8,
+   "tokens": 20290
   },
   "groq/qwen/qwen3.8-27b": {
-   "calls": 4,
-   "tokens": 8789
+   "calls": 6,
+   "tokens": 14732
+  },
+  "groq/openai/gpt-oss-20b": {
+   "calls": 2,
+   "tokens": 8947
+  },
+  "gemini/gemini-flash-lite-latest": {
+   "calls": 1,
+   "tokens": 4952
   },
   "gemini/gemini-flash-latest": {
    "calls": 2,
-   "tokens": 3832
-  },
-  "groq/openai/gpt-oss-20b": {
-   "calls": 1,
-   "tokens": 1598
+   "tokens": 3353
   }
  }
 }
