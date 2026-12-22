@@ -30991,5 +30991,426 @@
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/21/amics-de-la-terra-associacio-de-joves-deivissa-ibiza-premio-136693445.html"
   }
+ },
+ {
+  "id": "stf2af5a1d4d",
+  "createdAt": "2026-11-22T08:50:22.057Z",
+  "firstPublished": "2026-11-22T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "839991549761",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/22/ilusion-panorama-pais-mal-viven-136580522.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "\"Tengo ilusión, pero el panorama del país está muy mal\": Así viven los jóvenes mallorquines su debut en las urnas del 29N",
+    "published": "2026-11-22T05:01:23.000Z"
+   },
+   {
+    "id": "e787131f3e83",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/22/batalla-consolat-empieza-elecciones-29n-136584574.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La batalla por el Consolat empieza en las elecciones del 29N",
+    "published": "2026-11-22T05:01:23.000Z"
+   },
+   {
+    "id": "d5be8a4c1153",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/22/psoe-debe-pasar-oposicion-temporada-136589468.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "\"El PSOE debe pasar por la oposición una temporada para que abandone el populismo bolivariano\"",
+    "published": "2026-11-22T05:01:07.000Z"
+   },
+   {
+    "id": "da733abce792",
+    "url": "https://www.ultimahora.es/opinion/tribuna/2026/11/22/2755045/irrupcion-redes-sociales-campana.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La irrupción de las redes sociales en campaña",
+    "published": "2026-11-22T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-22T05:01:23.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-22T08:58:14.113Z",
+  "islands": [
+   "mallorca",
+   "ibiza"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El impacto de las redes sociales y la IA en la campaña electoral balear",
+   "summary": "Las plataformas digitales están transformando la campaña electoral en Baleares, mientras los jóvenes se preparan para su primer voto en las elecciones del 29‑N.",
+   "body": [
+    "La actual campaña electoral en las Islas Baleares se caracteriza por una presencia sin precedentes de redes sociales y herramientas de inteligencia artificial, según informa Última Hora. Plataformas como YouTube, TikTok y otras están movilizando tanto a votantes jóvenes como mayores, creando una nueva dinámica de influencia política.",
+    "En el contexto de la campaña, José Vicente Marí Bosó, cabeza de lista popular por Balears al Congreso, ha advertido sobre la necesidad de que el PSOE pase por la oposición y ha planteado medidas como la paralización de la ampliación del aeropuerto de Ibiza y la derogación de la ley de vivienda, según Diario de Ibiza. Por otro lado, Diario de Mallorca destaca la ilusión y la incertidumbre de los jóvenes mallorquines que se acercan a su primer voto en las elecciones del 29‑N, tras el adelanto electoral decretado por el presidente Pedro Sánchez el 6 de octubre."
+   ]
+  },
+  "ca": {
+   "title": "L'impacte de les xarxes socials i la IA a la campanya electoral balear",
+   "summary": "Les plataformes digitals estan transformant la campanya electoral a les Illes Balears, mentre els joves es preparen per al seu primer vot a les eleccions del 29‑N.",
+   "body": [
+    "La campanya electoral actual a les Illes Balears es destaca per una presència sense precedents de xarxes socials i eines d'intel·ligència artificial, segons informa Última Hora. Plataformes com YouTube, TikTok i altres estan mobilitzant tant votants joves com majors, creant una nova dinàmica d'influència política.",
+    "En el marc de la campanya, José Vicente Marí Bosó, cap de llista popular per Balears al Congrés, ha advertit sobre la necessitat que el PSOE passi per l'oposició i ha proposat mesures com la paralització de l'ampliació de l'aeroport d'Eivissa i la derogació de la llei d'habitatge, segons el Diari d'Eivissa. D'altra banda, el Diari de Mallorca destaca la il·lusió i la incertesa dels joves mallorquins que s'acosten al seu primer vot a les eleccions del 29‑N, després de l'adiantament electoral decretat pel president Pedro Sánchez el 6 d'octubre."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las redes sociales y la IA están influyendo de forma masiva en la campaña electoral balear",
+    "ca": "Les xarxes socials i la IA estan influint de forma massiva en la campanya electoral balear",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "José Vicente Marí Bosó propone parar la ampliación del aeropuerto de Ibiza y derogar la ley de vivienda",
+    "ca": "José Vicente Marí Bosó proposa parar l'ampliació de l'aeroport d'Eivissa i derogar la llei d'habitatge",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Los jóvenes mallorquines se preparan para su primer voto en las elecciones del 29‑N tras el adelanto electoral del 6 de octubre",
+    "ca": "Els joves mallorquins es preparen per al seu primer vot a les eleccions del 29‑N després de l'adiantament electoral del 6 d'octubre",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-22T08:58:14.113Z",
+  "slug": "el-impacto-de-las-redes-sociales-y-la-ia-en-la-campana-electoral-a1d4d",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/aac425a4-9bbc-42c7-b30c-4807f2869bc3_16-9-aspect-ratio_default_0_x1000y443.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/22/ilusion-panorama-pais-mal-viven-136580522.html"
+  },
+  "distinctFrom": [
+   "st1dc9a273b9",
+   "st0f5ba1b554"
+  ]
+ },
+ {
+  "id": "st1dc9a273b9",
+  "createdAt": "2026-11-21T15:17:39.889Z",
+  "firstPublished": "2026-11-21T14:00:55.000Z",
+  "articles": [
+   {
+    "id": "f793d02b7536",
+    "url": "https://www.diariodemallorca.es/opinion/2026/11/21/elecciones-generales-baleares-vivienda-turismo-136697948.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Baleares ante el 29-N",
+    "published": "2026-11-21T14:00:55.000Z"
+   },
+   {
+    "id": "280e9832e98f",
+    "url": "https://www.diariodemallorca.es/opinion/2026/11/21/analisis-electoral-marisa-goni-136697902.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Análisis electoral de Marisa Goñi",
+    "published": "2026-11-21T14:00:55.000Z"
+   },
+   {
+    "id": "46ce38c274d2",
+    "url": "https://www.arabalears.cat/politica/l-esquerra-s-uneix-disputar-pp-senador-menorca_130_5917921.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "L’esquerra s’uneix per disputar al PP el senador de Menorca",
+    "published": "2026-11-21T15:41:05.000Z"
+   },
+   {
+    "id": "4b88fcb9b9e7",
+    "url": "https://www.mallorcadiario.com/programas-electorales-pp-psoe-vox-ara-mes-front-ampli-elecciones-generales-29n",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Las propuestas de PP, PSOE, Vox y Ara Més para Baleares ante el 29N",
+    "published": "2026-11-22T05:30:05.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-22T05:30:05.000Z",
+  "writeErrors": 2,
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-22T08:53:57.722Z",
+  "islands": [
+   "baleares",
+   "menorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Baleares se prepara para las elecciones al Senado del 29 de noviembre",
+   "summary": "El archipiélago afronta la cita electoral del próximo 29 de noviembre, que servirá como primer asalto antes de las elecciones autonómicas de 2027.",
+   "body": [
+    "Baleares se prepara para las elecciones al Senado del 29 de noviembre, una cita que, según coinciden la derecha y la izquierda, marcará el tono de los comicios autonómicos previstos para el próximo año. El Ejecutivo de Marga Prohens ha reconocido que, pese a la generación de riqueza y empleo, el archipiélago no logra trasladar ese bienestar a toda su población, siendo el único territorio de España donde la renta per cápita ha retrocedido.",
+    "En el ámbito político, la izquierda ha unificado candidaturas y discurso para evitar un gobierno de derechas. Esta estrategia se centra en la disputa por la única acta de senador, que por primera vez contendrá solo dos aspirantes: el Partido Popular y una coalición de izquierdas denominada 'Menorca al Senado'.",
+    "Además, los principales partidos discrepan en sus propuestas para la región. Según Mallorcadiario, el PP y Vox priorizan la oferta y el control en materia de vivienda e inmigración, mientras que el PSOE apuesta por la vivienda pública y Ara Més propone restricciones y una menor actividad turística."
+   ]
+  },
+  "ca": {
+   "title": "Les Illes Balears es preparen per a les eleccions al Senat del 29 de novembre",
+   "summary": "L'arxipèlag afronta la cita electoral del proper 29 de novembre, que servirà com a primer assalt abans de les eleccions autonòmiques de 2027.",
+   "body": [
+    "Les Illes Balears es preparen per a les eleccions al Senat del 29 de novembre, una cita que, segons coincideixen la dreta i l'esquerra, marcarà el to dels comicis autonòmics previstos per al proper any. L'Executiu de Marga Prohens ha reconegut que, malgrat la generació de riquesa i ocupació, l'arxipèlag no aconsegueix traslladar aquest benestar a tota la seva població, sent l'únic territori d'Espanya on la renda per càpita ha retrocedit.",
+    "En l'àmbit polític, l'esquerra ha unificat candidatures i discurs per evitar un govern de dretes. Aquesta estratègia se centra en la disputa per l'única acta de senador, que per primera vegada només tindrà dos aspirants: el Partit Popular i una coalició d'esquerres anomenada 'Menorca al Senat'.",
+    "A més, els principals partits discrepen en les seves propostes per a la regió. Segons Mallorcadiario, el PP i Vox prioritzen l'oferta i el control en matèria d'habitatge i immigració, mentre que el PSOE aposta per l'habitatge públic i Ara Més proposa restriccions i una menor activitat turística."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las elecciones al Senado se celebrarán el 29 de noviembre.",
+    "ca": "Les eleccions al Senat se celebraran el 29 de novembre.",
+    "sources": [
+     "diariodemallorca",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Baleares es el único territorio de España donde la renta per cápita ha retrocedido.",
+    "ca": "Les Illes Balears són l'únic territori d'Espanya on la renda per càpita ha retrocedit.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La única acta de senador la disputarán el PP y la coalición 'Menorca al Senado'.",
+    "ca": "L'única acta de senador la disputaran el PP i la coalició 'Menorca al Senat'.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "PP y Vox priorizan oferta y control; PSOE, vivienda pública; Ara Més, restricciones turísticas.",
+    "ca": "El PP i Vox prioritzen l'oferta i el control; el PSOE, l'habitatge públic; i Ara Més, les restriccions turístiques.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-22T08:53:57.722Z",
+  "slug": "baleares-se-prepara-para-las-elecciones-al-senado-del-29-de-noviembre-273b9",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/14958571-6350-481d-8cb4-69fe0a27d244_16-9-aspect-ratio_default_0_x960y360.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/opinion/2026/11/21/elecciones-generales-baleares-vivienda-turismo-136697948.html"
+  }
+ },
+ {
+  "id": "st6a1b946341",
+  "createdAt": "2026-11-20T18:00:23.664Z",
+  "firstPublished": "2026-11-20T15:49:56.000Z",
+  "articles": [
+   {
+    "id": "421866f01072",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/los-residentes-de-vara-de-rey-denuncian-vibraciones-y-ruido-por-los-eventos-musicales/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Los residentes de Vara de Rey denuncian vibraciones y ruido por los eventos musicales",
+    "published": "2026-11-20T17:23:56.000Z"
+   },
+   {
+    "id": "fb1ffba70b0c",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/20/vecinos-vara-rey-hartos-ruido-ibiza-136671136.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Los vecinos de Vara de Rey, hartos del ruido de las fiestas: «Las vibraciones llegan a las paredes, los suelos y los muebles de nuestras casas»",
+    "published": "2026-11-20T15:49:56.000Z"
+   },
+   {
+    "id": "397250a13b90",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/21/2754567/vecinos-vara-rey-piden-ayuntamiento-ibiza-medidas-para-controlar-ruido-eventos-publicos-varias-comunidades-propietarios-presentan-instancia-conjunta-para-conocer-limites-acusticos-controles-municipales-medid.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Los vecinos de Vara de Rey piden al Ayuntamiento de Ibiza medidas para controlar el ruido de los eventos públicos",
+    "published": "2026-11-21T02:58:01.000Z"
+   },
+   {
+    "id": "67cf8f8a6c49",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/22/2754989/vila-dice-buscara-equilibrio-entre-descanso-vecinal-actividades-dinamizacion.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Ayuntamiento de Ibiza buscará el equilibrio entre los eventos en Vara de Rey y el descanso vecinal",
+    "published": "2026-11-22T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-22T02:58:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T06:57:54.197Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los vecinos de Vara de Rey solicitan al Ayuntamiento medidas de control acústico",
+   "summary": "Varias comunidades de propietarios del paseo de Vara Rey presentaron una instancia conjunta para conocer los límites y horarios de ruido de los eventos públicos.",
+   "body": [
+    "Los residentes del paseo de Vara Rey, en el centro de Ibiza, han presentado este viernes 20 de noviembre una solicitud conjunta ante el Ayuntamiento para obtener información sobre las medidas de control acústico aplicables durante los eventos públicos, como conciertos y sesiones de DJ.",
+    "En la instancia reclaman conocer los límites de ruido, los horarios autorizados y los mecanismos de supervisión que garanticen el descanso de los vecinos, ante las vibraciones y el ruido que, según denuncian, llegan a las paredes, suelos y muebles de sus hogares."
+   ]
+  },
+  "ca": {
+   "title": "Els veïns de Vara de Rey demanen mesures de control acústic al Ajuntament",
+   "summary": "Diverses comunitats de propietaris del passeig de Vara Rey han presentat una sol·licitud conjunta per conèixer els límits i horaris de soroll dels esdeveniments públics.",
+   "body": [
+    "Els residents del passeig de Vara Rey, al centre d'Eivissa, han presentat aquest divendres 20 de novembre una sol·licitud conjunta davant l'Ajuntament per obtenir informació sobre les mesures de control acústic aplicables durant els esdeveniments públics, com concerts i sessions de DJ.",
+    "En la sol·licitud reclamen conèixer els límits de soroll, els horaris autoritzats i els mecanismes de supervisió que garanteixin el descans dels veïns, davant les vibracions i el soroll que, segons denuncien, arriben a les parets, sols i mobles de les seves llars."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los vecinos presentaron una instancia conjunta el 20 de noviembre ante el Ayuntamiento de Ibiza",
+    "ca": "Els veïns van presentar una sol·licitud conjunta el 20 de novembre davant l'Ajuntament d'Eivissa",
+    "sources": [
+     "diariodeibiza",
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Solicitan información sobre límites de ruido, horarios y mecanismos de supervisión",
+    "ca": "Demaneu informació sobre límits de soroll, horaris i mecanismes de supervisió",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Denuncian vibraciones y ruido que afectan paredes, suelos y muebles de sus casas",
+    "ca": "Denuncien vibracions i soroll que afecten parets, sols i mobles de les seves llars",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T06:57:54.197Z",
+  "slug": "los-vecinos-de-vara-de-rey-solicitan-al-ayuntamiento-informacion-46341",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/407a3b14-87b4-4a15-b2f5-85174adae06d_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/20/vecinos-vara-rey-hartos-ruido-ibiza-136671136.html"
+  }
+ },
+ {
+  "id": "st927ed3637c",
+  "createdAt": "2026-11-19T18:42:41.898Z",
+  "firstPublished": "2026-11-19T12:07:00.000Z",
+  "articles": [
+   {
+    "id": "b12f06aa5c2d",
+    "url": "https://www.europapress.es/illes-balears/noticia-eivissa-duplica-atencion-victimas-violencia-sexual-registra-12-agresiones-grupales-menos-ano-20261119141844.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Eivissa duplica la atención a víctimas de violencia sexual y registra 12 agresiones grupales en menos de un año",
+    "published": "2026-11-19T13:18:44.000Z"
+   },
+   {
+    "id": "346dedfb44a2",
+    "url": "https://www.noudiari.es/local-ibiza/se-duplican-las-victimas-de-violencia-sexual-atendidas-en-ibiza-82-mujeres-en-solo-siete-meses/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Se duplican las víctimas de violencia sexual atendidas en Ibiza: 82 mujeres en solo siete meses",
+    "published": "2026-11-19T12:07:00.000Z"
+   },
+   {
+    "id": "0264894861bf",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/21/llama-atencion-alarmante-cifra-12-136681884.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Llama la atención: La alarmante cifra de 12 agresiones sexuales grupales atendidas en Ibiza por el Espai Savina en apenas ocho meses",
+    "published": "2026-11-21T05:01:50.000Z"
+   },
+   {
+    "id": "c24a6d7d0f7e",
+    "url": "https://www.diariodeibiza.es/opinion/2026/11/22/disparan-alarmas-aumento-violencia-machista-136670815.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Se disparan las alarmas ante el aumento de la violencia machista en Ibiza",
+    "published": "2026-11-22T05:01:20.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-22T05:01:20.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-21T15:23:07.740Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "La Oficina de la Mujer de Ibiza atiende a 82 víctimas de violencia sexual en siete meses",
+   "summary": "El servicio insular ha duplicado la atención a víctimas de violencia sexual respecto al año anterior, registrando además 12 agresiones grupales.",
+   "body": [
+    "La Oficina de la Mujer del Consell Insular d'Eivissa ha atendido a un total de 763 personas entre noviembre de 2025 y octubre de 2026, una cifra ligeramente superior a las 751 registradas en el periodo anterior, lo que supone un incremento del 1,6 %.",
+    "Dentro de este balance, destaca el aumento de la atención a víctimas de violencia sexual, que ha alcanzado las 82 mujeres, el doble que hace un año. Según Europa Press, se han registrado 12 casos de agresiones sexuales en grupo cometidas por hombres en ocho meses.",
+    "El Diario de Ibiza añade que el Espai Savina ha atendido a estas 82 mujeres, de las cuales ocho han intentado suicidarse como consecuencia de las agresiones. La coordinadora del centro advierte de la normalización de estas prácticas entre algunos jóvenes por la influencia de la pornografía."
+   ]
+  },
+  "ca": {
+   "title": "L'Oficina de la Dona d'Eivissa atén 82 víctimes de violència sexual en set mesos",
+   "summary": "El servei insular ha duplicat l'atenció a víctimes de violència sexual respecte a l'any anterior, i ha registrat 12 agressions grupals.",
+   "body": [
+    "L'Oficina de la Dona del Consell Insular d'Eivissa ha atès un total de 763 persones entre novembre de 2025 i octubre de 2026, una xifra lleugerament superior a les 751 registrades en el període anterior, cosa que suposa un increment de l'1,6 %.",
+    "Dins d'aquest balanç, destaca l'augment de l'atenció a víctimes de violència sexual, que ha arribat a les 82 dones, el doble que fa un any. Segons Europa Press, s'han registrat 12 casos d'agressions sexuals en grup comeses per homes en vuit mesos.",
+    "El Diario de Ibiza afegeix que l'Espai Savina ha atès aquestes 82 dones, de les quals vuit han intentat suïcidar-se com a conseqüència de les agressions. La coordinadora del centre alerta de la normalització d'aquestes pràctiques entre alguns joves per la influència de la pornografia."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Oficina de la Mujer atendió a 763 personas entre noviembre de 2025 y octubre de 2026.",
+    "ca": "L'Oficina de la Dona va atendre 763 persones entre novembre de 2025 i octubre de 2026.",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Se atendieron a 82 víctimas de violencia sexual, el doble que el año anterior.",
+    "ca": "S'hi van atendre 82 víctimes de violència sexual, el doble que l'any anterior.",
+    "sources": [
+     "noudiari",
+     "europapress",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Se registraron 12 agresiones sexuales en grupo en ocho meses.",
+    "ca": "S'hi van registrar 12 agressions sexuals en grup en vuit mesos.",
+    "sources": [
+     "europapress",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Ocho de las víctimas atendidas por el Espai Savina intentaron suicidarse.",
+    "ca": "Vuit de les víctimes ateses per l'Espai Savina van intentar suïcidar-se.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T15:23:07.740Z",
+  "slug": "la-oficina-de-la-mujer-de-ibiza-atiende-a-82-victimas-de-violencia-3637c",
+  "status": "verified",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261119141844_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-eivissa-duplica-atencion-victimas-violencia-sexual-registra-12-agresiones-grupales-menos-ano-20261119141844.html"
+  },
+  "distinctFrom": [
+   "st745d120d9f",
+   "ste454e36105"
+  ]
  }
 ]
