@@ -1,5 +1,22 @@
 [
  {
+  "id": "st609a62d0b1",
+  "createdAt": "2026-12-23T01:42:55.726Z",
+  "firstPublished": "2026-12-23T01:42:35.685Z",
+  "articles": [
+   {
+    "id": "7ffc49216886",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/12/23/425141/diada-mallorca-conflicte-sense-resoldre-presenta-aquest-dimecres-palma.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "'La Diada de Mallorca. Un conflicte sense resoldre' es presenta aquest dimecres a Palma",
+    "published": "2026-12-23T01:42:35.685Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-23T01:42:35.685Z"
+ },
+ {
   "id": "st0ce0ff2b3b",
   "createdAt": "2026-12-22T21:26:13.676Z",
   "firstPublished": "2026-12-22T21:16:41.000Z",
@@ -13,8 +30,11 @@
     "published": "2026-12-22T21:16:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T21:16:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T21:16:41.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:44:20.677Z",
+  "hidden": true
  },
  {
   "id": "st5ae7deffad",
@@ -30,8 +50,51 @@
     "published": "2026-12-22T21:06:06.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T21:06:06.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T21:06:06.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:44:23.364Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Cajamar informa de una incidencia de seguridad sin afectar datos bancarios",
+   "summary": "El Grupo Cooperativo Cajamar ha comunicado una incidencia de seguridad que no ha comprometido la información de sus clientes.",
+   "body": [
+    "El Grupo Cooperativo Cajamar ha anunciado que ha sufrido una incidencia de seguridad en la que la información de sus clientes no se vio afectada. La entidad, que forma parte de la red de cooperativas de crédito en España, ha reforzado sus medidas de protección tras los recientes ataques informáticos que han afectado a varias organizaciones.",
+    "Según el comunicado, la incidencia se produjo en las últimas semanas y no ha tenido repercusión sobre los datos bancarios de los usuarios. La entidad ha señalado que la situación ha sido gestionada de forma adecuada y que se han tomado las medidas necesarias para evitar futuros incidentes.",
+    "El anuncio llega en un contexto de creciente actividad de ciberdelincuencia que ha puesto en alerta a empresas, instituciones y entidades financieras en todo el país. Cajamar ha reiterado su compromiso con la seguridad y la protección de la información de sus clientes."
+   ]
+  },
+  "ca": {
+   "title": "Cajamar informa d'una incidència de seguretat sense afectar dades bancàries",
+   "summary": "El Grup Cooperatiu Cajamar ha comunicat una incidència de seguretat que no ha compromès la informació dels seus clients.",
+   "body": [
+    "El Grup Cooperatiu Cajamar ha anunciat que ha patit una incidència de seguretat en la qual la informació dels seus clients no es va veure afectada. L'entitat, que forma part de la xarxa de cooperatives de crèdit a Espanya, ha reforçat les seves mesures de protecció després dels recents atacs informàtics que han afectat a diverses organitzacions.",
+    "Segons el comunicat, la incidència es va produir en les últimes setmanes i no ha tingut repercussió sobre les dades bancàries dels usuaris. L'entitat ha indicat que la situació s'ha gestionat de manera adequada i que s'han prenut les mesures necessàries per evitar futurs incidents.",
+    "L'anunci arriba en un context de creixent activitat de ciberdelinqüència que ha posat en alerta a empreses, institucions i entitats financeres a tot el país. Cajamar ha reiterat el seu compromís amb la seguretat i la protecció de la informació dels seus clients."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Incidencia de seguridad comunicada por Grupo Cooperativo Cajamar",
+    "ca": "Incidència de seguretat comunicada pel Grup Cooperatiu Cajamar",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:23.364Z",
+  "slug": "cajamar-informa-de-una-incidencia-de-seguridad-sin-afectar-datos-effad",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/fbd9321a-1303-49d7-a1b9-09d039ec7e08_16-9-aspect-ratio_default_0_x750y333.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/economia/2026/12/22/cajamar-comunica-incidencia-seguridad-afectado-137769082.html"
+  }
  },
  {
   "id": "st134cdea5e9",
@@ -55,8 +118,11 @@
     "published": "2026-12-22T20:48:23.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T20:48:52.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T20:48:52.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:44:25.240Z",
+  "hidden": true
  },
  {
   "id": "st04b3475c06",
@@ -72,8 +138,47 @@
     "published": "2026-12-22T20:45:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T20:45:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T20:45:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:44:28.275Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Spotify considera el catalán como un idioma no compatible con sus canales de monetización",
+   "summary": "La empresa de streaming ha declarado que el catalán no se ajusta a sus requisitos de monetización, según lo revelado por el podcast La Sotana.",
+   "body": [
+    "El 22 de diciembre, el podcast La Sotana informó que Spotify ha declarado que el catalán no es compatible con sus canales de monetización. La empresa de streaming sostiene que sus algoritmos y acuerdos de licencia no permiten la monetización de contenido en este idioma. La declaración se hizo pública durante una entrevista con los miembros del podcast, que han sido críticos de la política de Spotify respecto a los idiomas regionales. No se han proporcionado cifras sobre el impacto de esta decisión en los creadores de contenido de la región."
+   ]
+  },
+  "ca": {
+   "title": "Spotify considera el català com un idioma no compatible amb els seus canals de monetització",
+   "summary": "L’empresa de streaming ha declarat que el català no s’ajusta als requisits de monetització, segons el podcast La Sotana.",
+   "body": [
+    "El 22 de desembre, el podcast La Sotana va informar que Spotify ha declarat que el català no és compatible amb els seus canals de monetització. L’empresa de streaming sosté que els seus algoritmes i acords de llicència no permeten la monetització de contingut en aquest idioma. La declaració es va fer pública durant una entrevista amb els membres del podcast, que han estat crítics de la política de Spotify respecte als idiomes regionals. No s’han proporcionat dades sobre l’impacte d’aquesta decisió en els creadors de contingut de la regió."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Spotify considera el catalán como un idioma no compatible con sus canales de monetización",
+    "ca": "Spotify considera el català com un idioma no compatible amb els seus canals de monetització",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:28.275Z",
+  "slug": "spotify-considera-el-catalan-como-un-idioma-no-compatible-con-sus-75c06",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267371.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/llengua/2026/12/22/425139/spotify-considera-catala-com-idioma-compatible-amb-els-nostres-canals-monetitzacio.html"
+  }
  },
  {
   "id": "stcf2c97e936",
@@ -89,8 +194,11 @@
     "published": "2026-12-22T20:29:58.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T20:29:58.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T20:29:58.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:44:36.588Z",
+  "hidden": true
  },
  {
   "id": "st97937b16a5",
@@ -324,8 +432,49 @@
     "published": "2026-12-22T20:06:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T20:06:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T20:06:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:44:39.833Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los vecinos de Vara de Rey reclaman falta de respuesta del Ayuntamiento de Ibiza ante quejas por ruido",
+   "summary": "Los residentes del paseo de Vara de Rey denuncian que, tras más de un mes, el Ayuntamiento no ha contestado sus solicitudes sobre la contaminación acústica generada por la programación municipal.",
+   "body": [
+    "Los vecinos del paseo de Vara de Rey han presentado una queja formal al Ayuntamiento de Ibiza hace más de un mes, alegando molestias por la programación municipal de actividades en el espacio y la consiguiente contaminación acústica. En un comunicado remitido a los medios, los residentes afirman que, pese a haber solicitado información sobre los controles y medidas para garantizar la convivencia, no han recibido respuesta ni han observado actuaciones correctoras efectivas.",
+    "Según el mismo comunicado, la falta de contestación del consistorio se mantiene, lo que genera preocupación entre los vecinos, que consideran que la ausencia de medidas podría afectar la calidad de vida en la zona. La autoridad municipal no ha emitido pronunciamiento alguno al respecto hasta la fecha."
+   ]
+  },
+  "ca": {
+   "title": "Els veïns de Vara de Rey reclamen falta de resposta de l'Ajuntament d'Eivissa davant les queixes per soroll",
+   "summary": "Els residents del passeig de Vara de Rey denuncien que, després d'un mes, l'Ajuntament no ha contestat les seves sol·licituds sobre la contaminació acústica generada per la programació municipal.",
+   "body": [
+    "Els veïns del passeig de Vara de Rey van presentar una queixa formal a l'Ajuntament d'Eivissa fa més d'un mes, al·legant molèsties per la programació municipal d’activitats a l'espai i la consequent contaminació acústica. En un comunicat enviat als mitjans, els residents afirmen que, tot i haver sol·licitat informació sobre els controls i mesures per garantir la convivència, no han rebut resposta ni han observat actuacions correctores efectives.",
+    "Segons el mateix comunicat, la manca de contestació de l'ajuntament persisteix, generant preocupació entre els veïns, que consideren que l'absència de mesures podria afectar la qualitat de vida a la zona. L'autoritat municipal no ha emès cap pronunciment al respecte fins a la data."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los vecinos presentaron la queja hace más de un mes y no han recibido respuesta del Ayuntamiento",
+    "ca": "Els veïns van presentar la queixa fa més d'un mes i no han rebut resposta de l'Ajuntament",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:39.833Z",
+  "slug": "los-vecinos-de-vara-de-rey-reclaman-falta-de-respuesta-del-1e713",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4901103.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/22/2775605/vecinos-vara-rey-denuncian-mas-mes-respuesta-municipal-quejas-por-ruido.html"
+  }
  },
  {
   "id": "stb9670e2bdb",
@@ -341,8 +490,63 @@
     "published": "2026-12-22T19:53:57.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:53:57.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:53:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:44:46.900Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El pleno municipal de Manacor aprueba la moción para referéndum de autodeterminación de Portocristo",
+   "summary": "El pleno de Manacor aprobó el 14 de diciembre la moción presentada por la Agrupación Independent de Portocristo para solicitar a Madrid un referéndum de autodeterminación y convertirse en el municipio número 54 de Mallorca.",
+   "body": [
+    "El pasado lunes 14 de diciembre, el pleno municipal de Manacor votó a favor de la moción política impulsada por la Agrupación Independent de Portocristo (AIPC). La iniciativa tiene como objetivo solicitar a la administración central española la convocatoria de un referéndum de autodeterminación para Portocristo, con la intención de iniciar el proceso que le permita convertirse en el municipio número 54 de la isla de Mallorca.",
+    "\"Según el texto de la moción, una vez aprobado el referéndum, Portocristo tendría que definir sus nuevas competencias económicas y de servicios, así como la posible composición de su gobierno local, aunque estos detalles aún no están especificados. La medida fue aprobada por mayoría en el pleno, aunque no se han publicado los números exactos de votos."
+   ]
+  },
+  "ca": {
+   "title": "El ple municipal de Manacor aprova la moció per a referèndum d'autodeterminació de Portocristo",
+   "summary": "El ple de Manacor va aprovar el 14 de desembre la moció presentada per l'Agrupació Independent de Portocristo per sol·licitar a Madrid un referèndum d'autodeterminació i convertir-se en el municipi número 54 de Mallorca.",
+   "body": [
+    "Dilluns 14 de desembre, el ple municipal de Manacor va votar a favor de la moció política impulsada per l'Agrupació Independent de Portocristo (AIPC). La iniciativa té com a objectiu demanar a l'administració central espanyola la convocatòria d'un referèndum d'autodeterminació per a Portocristo, amb la intenció d'iniciar el procés que li permeti convertir-se en el municipi número 54 de l'illa de Mallorca.",
+    "\"Segons el text de la moció, un cop aprovat el referèndum, Portocristo hauria de definir les seves noves competències econòmiques i de serveis, així com la possible composició del seu govern local, encara que aquests detalls no estan especificats. La mesura va ser aprovada per majoria al ple, tot i que no s'han publicat les xifres exactes dels vots."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El ple municipal de Manacor aprobó la moción el 14 de diciembre",
+    "ca": "El ple municipal de Manacor va aprovar la moció el 14 de desembre",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La moción fue presentada por la Agrupación Independent de Portocristo (AIPC)",
+    "ca": "La moció va ser presentada per l'Agrupació Independent de Portocristo (AIPC)",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El objetivo es solicitar a Madrid un referéndum de autodeterminación para Portocristo",
+    "ca": "L'objectiu és sol·licitar a Madrid un referèndum d'autodeterminació per a Portocristo",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:46.900Z",
+  "slug": "el-pleno-municipal-de-manacor-aprueba-la-mocion-para-referendum-de-e2bdb",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/dcdfcf8e-0e00-4642-840b-bfb09ac7c3eb_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/politica/seria-portocristo-arribas-independent_130_5948302.html"
+  }
  },
  {
   "id": "stf2f8b30c51",
@@ -358,8 +562,63 @@
     "published": "2026-12-22T19:53:39.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:53:39.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:53:39.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-23T01:44:50.016Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "Los puertos de Pollença, Alcúdia y Sóller acumulan casi mil pisos turísticos",
+   "summary": "La oferta de alquiler vacacional en estos tres núcleos turísticos de Mallorca está dominada por los apartamentos, lo que ha disparado los precios del metro cuadrado.",
+   "body": [
+    "Según un informe de Ara Balears, el modelo de alquiler turístico en la Part Forana de Mallorca ha cambiado significativamente desde 2018. Mientras que antes predominaban las casas unifamiliares con piscina en zonas periurbanas, ahora los apartamentos son la mayoría en la oferta vacacional de los puertos de Pollença, Alcúdia y Sóller.",
+    "En estas tres localidades, el precio del metro cuadrado ha experimentado un aumento considerable. Esta situación genera dificultades crecientes para que los residentes accedan a la vivienda, ya sea en régimen de alquiler o compra, y aumenta la preocupación vecinal por las consecuencias de la presión turística sobre el mercado habitacional."
+   ]
+  },
+  "ca": {
+   "title": "Els ports de Pollença, Alcúdia i Sóller acumulen gairebé un miler de pisos turístics",
+   "summary": "L'oferta de lloguer vacacional en aquests tres nuclis turístics de Mallorca està dominada pels pisos, cosa que ha disparat el preu del metre quadrat.",
+   "body": [
+    "Segons un informe d'Ara Balears, el model de lloguer turístic a la Part Forana de Mallorca ha canviat de manera significativa des del 2018. Si abans predominaven els xalets amb piscina en zones periurbanes, ara els pisos són la majoria de l'oferta vacacional dels ports de Pollença, Alcúdia i Sóller.",
+    "En aquestes tres localitats, el preu del metre quadrat ha experimentat un augment considerable. Aquesta situació genera dificultats creixents perquè els residents accedeixin a l'habitatge, tant en règim de lloguer com de compra, i augmenta la preocupació veïnal per les conseqüències de la pressió turística sobre el mercat de l'habitatge."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los pisos son mayoritarios en la oferta de alquiler vacacional en los puertos de Pollença, Alcúdia y Sóller desde 2018.",
+    "ca": "Els pisos són majoritaris a l'oferta de lloguer vacacional als ports de Pollença, Alcúdia i Sóller des del 2018.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El precio del metro cuadrado se ha disparado en estas tres localidades.",
+    "ca": "El preu del metre quadrat s'ha disparat en aquestes tres localitats.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Los residentes tienen cada vez más dificultades para acceder a la vivienda en alquiler o compra.",
+    "ca": "Els residents tenen cada vegada més dificultats per accedir a l'habitatge, sigui de lloguer o de compra.",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:50.016Z",
+  "slug": "los-puertos-de-pollenca-alcudia-y-soller-acumulan-casi-mil-pisos-30c51",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/858b4c09-aced-47c7-af94-48679085da54_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/ports-pollenca-alcudia-soller-acumulen-gairebe-miler-pisos-turistics-plena-emergencia-l-habitatge_1_5951489.html"
+  }
  },
  {
   "id": "st0321cb7f1e",
@@ -376,7 +635,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:53:18.000Z"
+  "lastArticleAt": "2026-12-22T19:53:18.000Z",
+  "writeErrors": 1
  },
  {
   "id": "stab6353fa3e",
@@ -393,7 +653,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:42:28.000Z"
+  "lastArticleAt": "2026-12-22T19:42:28.000Z",
+  "writeErrors": 1
  },
  {
   "id": "st423415d09c",
@@ -409,8 +670,51 @@
     "published": "2026-12-22T19:30:52.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:30:52.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:30:52.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:45:25.803Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Álvaro Salazar, entre los 25 chefs más influyentes de la gastronomía española",
+   "summary": "El chef de VORO, Álvaro Salazar, ha sido incluido en la lista de los 25 cocineros más influyentes de España para 2027, según MERCA2, tres semanas después de obtener la primera tercera estrella Michelin de Baleares.",
+   "body": [
+    "Álvaro Salazar, chef del restaurante VORO en Mallorca, ha sido destacado en la lista de MERCA2 como uno de los 25 cocineros más influyentes de la gastronomía española en 2027. La publicación de Mallorcadiario.com señala que este reconocimiento llega poco después de que Salazar lograra la primera tercera estrella Michelin en la historia de las Islas Baleares.",
+    "El logro de la tercera estrella Michelin, conseguido tres semanas antes, marca un hito para la cocina balear y sitúa a Salazar como una figura de referencia a nivel nacional. La lista de MERCA2, que reúne a los profesionales más destacados del sector, incluye a Salazar entre los nombres más influyentes del año."
+   ]
+  },
+  "ca": {
+   "title": "Álvaro Salazar, entre els 25 xefs més influents de la gastronomia espanyola",
+   "summary": "El xef del VORO, Álvaro Salazar, ha estat inclòs a la llista dels 25 cuiners més influents d'Espanya per al 2027, segons MERCA2, tres setmanes després d'aconseguir la primera tercera estrella Michelin de les Balears.",
+   "body": [
+    "Álvaro Salazar, xef del restaurant VORO a Mallorca, ha estat destacat a la llista de MERCA2 com un dels 25 cuiners més influents de la gastronomia espanyola per al 2027. Mallorcadiario.com indica que aquest reconeixement arriba poc després que Salazar aconseguís la primera tercera estrella Michelin en la història de les Illes Balears.",
+    "L'assoliment de la tercera estrella Michelin, obtingut tres setmanes abans, representa un punt d'inflexió per a la cuina balear i situa Salazar com una figura de referència a nivell nacional. La llista de MERCA2, que reuneix els professionals més destacats del sector, inclou Salazar entre els noms més influents de l'any."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Álvaro Salazar, chef de VORO, figura entre los 25 cocineros más influyentes de la gastronomía española en 2027 según MERCA2",
+    "ca": "Álvaro Salazar, xef del VORO, figura entre els 25 cuiners més influents de la gastronomia espanyola en 2027 segons MERCA2",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Logró la primera tercera estrella Michelin de la historia de Baleares tres semanas antes",
+    "ca": "Va aconseguir la primera tercera estrella Michelin de la història de les Balears tres setmanes abans",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:45:25.803Z",
+  "slug": "alvaro-salazar-entre-los-25-chefs-mas-influyentes-de-la-gastronomia-5d09c",
+  "status": "single"
  },
  {
   "id": "stde2b3bb735",
@@ -426,8 +730,70 @@
     "published": "2026-12-22T19:21:03.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:21:03.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:21:03.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-23T01:45:28.958Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Patri Guijarro renueva con el FC Barcelona hasta 2029",
+   "summary": "La centrocampista mallorquina ha extendido su contrato con el club azulgrana hasta el 30 de junio de 2029.",
+   "body": [
+    "La futbolista mallorquina Patri Guijarro ha renovado su vinculación con el FC Barcelona. Según informa Mallorcadiario, la jugadora firmó un nuevo contrato que la mantendrá en el club hasta el 30 de junio de 2029.",
+    "Guijarro, quien llegó al Barça en 2015 procedente del Collerense, es la primera capitana de la historia del equipo. Su trayectoria en el club incluye la conquista de 25 títulos y la disputa de cerca de 400 partidos oficiales."
+   ]
+  },
+  "ca": {
+   "title": "Patri Guijarro renova amb el FC Barcelona fins al 2029",
+   "summary": "La mitjana mallorquina ha estès el seu contracte amb el club blaugrana fins al 30 de juny de 2029.",
+   "body": [
+    "La futbolista mallorquina Patri Guijarro ha renovat el seu vincle amb el FC Barcelona. Segons informa Mallorcadiario, la jugadora ha signat un nou contracte que la mantindrà al club fins al 30 de juny de 2029.",
+    "Guijarro, que va arribar al Barça el 2015 procedent del Collerense, és la primera capitana de la història de l'equip. La seva trajectòria al club inclou la conquesta de 25 títols i la disputa de prop de 400 partits oficials."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Patri Guijarro renueva con el FC Barcelona hasta el 30 de junio de 2029.",
+    "ca": "Patri Guijarro renova amb el FC Barcelona fins al 30 de juny de 2029.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Llegó al club en 2015 desde el Collerense.",
+    "ca": "Va arribar al club el 2015 des del Collerense.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Es la primera capitana del FC Barcelona.",
+    "ca": "És la primera capitana del FC Barcelona.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Suma 25 títulos y cerca de 400 partidos oficiales.",
+    "ca": "Suma 25 títols i prop de 400 partits oficials.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:45:28.958Z",
+  "slug": "patri-guijarro-renueva-con-el-fc-barcelona-hasta-2029-bb735",
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/patri-guijarro-barcelona-pantalla-estadio.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/patri-guijarro-renueva-barca-hasta-2029"
+  }
  },
  {
   "id": "stb67042730b",
@@ -443,8 +809,11 @@
     "published": "2026-12-22T19:00:54.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:00:54.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:00:54.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:45:37.068Z",
+  "hidden": true
  },
  {
   "id": "stae3cd7b9ad",
@@ -460,8 +829,11 @@
     "published": "2026-12-22T19:00:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T19:00:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T19:00:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:45:45.764Z",
+  "hidden": true
  },
  {
   "id": "std602d8c71b",
@@ -477,8 +849,56 @@
     "published": "2026-12-22T18:59:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:59:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:59:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:45:53.148Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "Los puntos de venta estiman un reparto superior a 1,7 millones de euros en el sorteo del Gordo",
+   "summary": "Los comercios de Menorca anticipan que el próximo sorteo del Gordo generará más de 1,7 millones de euros en premios, aunque esperan la confirmación oficial de los resultados.",
+   "body": [
+    "Según el diario Es Diari de Menorca, los puntos de venta de lotería calculan que el reparto total del próximo sorteo del Gordo superará los 1,7 millones de euros. Los datos se basan en la venta de décimos y en la distribución prevista de premios por municipios.",
+    "El anuncio destaca que la mayor parte del premio se concentrará en Ciutadella, donde se espera que cuatro décimos alcancen el quinto premio. Los organizadores aún deben confirmar los resultados definitivos una vez finalizado el sorteo."
+   ]
+  },
+  "ca": {
+   "title": "Els punts de venda preveuen una distribució superior a 1,7 milions d'euros al sorteig del Gordo",
+   "summary": "Els comerços de Menorca anticipen que el proper sorteig del Gordo generarà més de 1,7 milions d'euros en premis, tot i que esperen la confirmació oficial dels resultats.",
+   "body": [
+    "Segons el diari Es Diari de Menorca, els punts de venda de loteria calculen que la distribució total del proper sorteig del Gordo superarà els 1,7 milions d'euros. Les xifres es basen en la venda de dècims i en la repartició prevista de premis per municipis.",
+    "L’anunci destaca que la major part del premi es concentrarà a Ciutadella, on s’espera que quatre dècims arribin al cinquè premi. Els organitzadors encara han d’anunciar els resultats definitius un cop finalitzat el sorteig."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Reparto estimado superior a 1,7 millones de euros",
+    "ca": "Distribució estimada superior a 1,7 milions d'euros",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Cuatro décimos del quinto premio en Ciutadella",
+    "ca": "Quatre dècims del cinquè premi a Ciutadella",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:45:53.148Z",
+  "slug": "los-puntos-de-venta-estiman-un-reparto-superior-a-1-7-millones-de-8c71b",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4900989.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/22/2775565/pedreas-reintegros-consuelan-menorquines-tras-gordo-muy-esquivo-premios-pueblo-pueblo.html"
+  }
  },
  {
   "id": "st80e9616b6d",
@@ -494,8 +914,63 @@
     "published": "2026-12-22T18:58:08.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:58:08.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:58:08.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:46:04.216Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El IB‑Dona forma a 1.130 profesionales en igualdad y violencia machista en 2026",
+   "summary": "El Instituto Balear de la Mujer ha impartido 19 cursos y tres jornadas durante 2026, alcanzando a 1.130 profesionales en temas de igualdad y violencia machista.",
+   "body": [
+    "El Instituto Balear de la Mujer (IB‑Dona) ha concluido su programa formativo del año 2026, en el que ha formado a 1.130 profesionales. La acción formativa ha consistido en la organización de diecinueve cursos y tres jornadas centrados en la igualdad entre mujeres y hombres y en la prevención, detección y atención de las violencias machistas.",
+    "Según el propio instituto, estas actividades se han desarrollado a lo largo de todo el año y están dirigidas a personal que trabaja en ámbitos como la educación, la sanidad, los servicios sociales y la administración pública, con el objetivo de mejorar la respuesta institucional frente a la violencia de género."
+   ]
+  },
+  "ca": {
+   "title": "L'IB‑Dona forma 1.130 professionals en igualtat i violència machista el 2026",
+   "summary": "L'Institut Balear de la Dona ha impartit 19 cursos i tres jornades durant el 2026, arribant a 1.130 professionals en temes d'igualtat i violència machista.",
+   "body": [
+    "L'Institut Balear de la Dona (IB‑Dona) ha finalitzat el seu programa formatiu de l'any 2026, en el qual ha format 1.130 professionals. L'acció formativa ha consistit en la organització de dinou cursos i tres jornades centrades en la igualtat entre dones i homes i en la prevenció, detecció i atenció de les violències machistes.",
+    "Segons l'institut, aquestes activitats s'han desenvolupat al llarg de tot l'any i estan dirigides a personal que treballa en àmbits com l'educació, la sanitat, els serveis socials i l'administració pública, amb l'objectiu de millorar la resposta institucional davant la violència de gènere."
+   ]
+  },
+  "facts": [
+   {
+    "es": "1.130 professionals formados en 2026",
+    "ca": "1.130 professionals formats el 2026",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "19 cursos organizados",
+    "ca": "19 cursos organitzats",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "3 jornadas realizadas",
+    "ca": "3 jornades realitzades",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:46:04.216Z",
+  "slug": "el-ib-dona-forma-a-1-130-profesionales-en-igualdad-y-violencia-16b6d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/c5723d9d-f174-410e-8f85-c98936c9588f_16-9-aspect-ratio_default_0_x810y385.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/22/ib-dona-forma-1-130-137766176.html"
+  }
  },
  {
   "id": "st0e22a134e7",
@@ -511,8 +986,57 @@
     "published": "2026-12-22T18:52:03.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:52:03.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:52:03.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:46:15.957Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Milena Herrera integrará la coordinación de la conferencia autonómica del PSOE",
+   "summary": "La Comisión Gestora del PSOE aprobó la celebración de dos conferencias, una municipal y otra autonómica, para definir la estrategia electoral de mayo.",
+   "body": [
+    "La Comisión Gestora del PSOE ha autorizado la organización de dos encuentros políticos: uno de ámbito municipal y otro autonómico. El objetivo es establecer las líneas estratégicas y los documentos marco que servirán de base a los programas electorales de los comicios previstos para el próximo mes de mayo.",
+    "Milena Herrera formará parte del equipo de coordinación de la conferencia autonómica, según informó el periódico de Ibiza y Formentera. La iniciativa busca consolidar la propuesta del partido en las Islas Baleares de cara a las próximas elecciones."
+   ]
+  },
+  "ca": {
+   "title": "Milena Herrera integrarà la coordinació de la conferència autonòmica del PSC",
+   "summary": "La Comissió Gestora del PSC ha aprovat la celebració de dues conferències, una municipal i una autonòmica, per definir l'estratègia electoral de maig.",
+   "body": [
+    "La Comissió Gestora del PSC ha autoritzat l'organització de dos esdeveniments polítics: un d'àmbit municipal i un d'àmbit autonòmic. L'objectiu és establir les línies estratègiques i els documents marc que serviran de base als programes electorals de les eleccions previstes per al proper mes de maig.",
+    "Milena Herrera formarà part de l'equip de coordinació de la conferència autonòmica, segons informa el diari d'Eivissa i Formentera. La iniciativa pretén consolidar la proposta del partit a les Illes Balears d'ara a les properes eleccions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Milena Herrera formará parte de la coordinación de la conferencia autonómica del PSOE",
+    "ca": "Milena Herrera formarà part de l'equip de coordinació de la conferència autonòmica del PSC",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "La Comisión Gestora del PSOE aprobó dos conferencias: una municipal y otra autonómica",
+    "ca": "La Comissió Gestora del PSC va aprovar dues conferències: una municipal i una autonòmica",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:46:15.957Z",
+  "slug": "milena-herrera-integrara-la-coordinacion-de-la-conferencia-autonomica-134e7",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4901003.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/noticias/nacional/2026/12/22/2775573/milena-herrera-formara-parte-coordinacion-conferencia-autonomica-del-psoe-para-elecciones-mayo.html"
+  }
  },
  {
   "id": "stf3ec1c7eb8",
@@ -529,7 +1053,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:50:45.000Z"
+  "lastArticleAt": "2026-12-22T18:50:45.000Z",
+  "writeErrors": 1
  },
  {
   "id": "st0f79f9e3d9",
@@ -545,8 +1070,49 @@
     "published": "2026-12-22T18:45:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:45:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:45:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:46:36.712Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Policías locales de Mallorca intervienen en el Hospital d'Inca con apoyo a pacientes",
+   "summary": "Un grupo de agentes de distintas policías locales de Mallorca realizó una intervención en el Hospital d'Inca que, según los testigos, generó un ambiente de alegría y apoyo durante la Navidad.",
+   "body": [
+    "Una numerosa comitiva de agentes de varias policías locales de Mallorca acudió al Hospital d'Inca, donde su presencia fue percibida como un gesto de apoyo a los pacientes internados durante las fiestas navideñas. Según el informe de Última Hora, la actuación no estuvo relacionada con ningún incidente de seguridad, sino que buscó transmitir un mensaje de cercanía y solidaridad.",
+    "Los testigos describen la intervención como \"tierna\" y \"entrañable\", señalando que los agentes interactuaron con los pacientes y el personal sanitario, generando sonrisas y una sensación de acompañamiento que, según ellos, alivia el peso de pasar la Navidad hospitalizado."
+   ]
+  },
+  "ca": {
+   "title": "Policia local de Mallorca intervé al Hospital d'Inca amb suport als pacients",
+   "summary": "Una comitiva d'agents de diverses policies locals de Mallorca va realitzar una intervenció al Hospital d'Inca que, segons els testimonis, va crear un ambient d'alegria i suport durant la Nadal.",
+   "body": [
+    "Una numerosa comitiva d'agents de diverses policies locals de Mallorca es va presentar al Hospital d'Inca, on la seva presència va ser percebuda com un gest de suport als pacients ingressats durant les festes nadalenques. Segons l'informe d'Última Hora, l'actuació no estava vinculada a cap incident de seguretat, sinó que buscava transmetre un missatge de proximitat i solidaritat.",
+    "Els testimonis descriuen la intervenció com a \"tendra\" i \"entrañable\", assenyalant que els agents van interactuar amb els pacients i el personal sanitari, generant somriures i una sensació d'acompanyament que, segons ells, alleuja la dificultat de passar la Nadal ingressat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Una comitiva de agents de diverses policies locals de Mallorca intervé al Hospital d'Inca durante la Navidad",
+    "ca": "Una comitiva d'agents de diverses policies locals de Mallorca intervé al Hospital d'Inca durant la Nadal",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:46:36.712Z",
+  "slug": "policias-locales-de-mallorca-intervienen-en-el-hospital-d-inca-con-9e3d9",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4900931.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2775435/intervencion-policial-mas-tierna-entranable-hospital-inca.html"
+  }
  },
  {
   "id": "st58b2e369df",
@@ -562,8 +1128,11 @@
     "published": "2026-12-22T18:43:54.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:43:54.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:43:54.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:46:47.716Z",
+  "hidden": true
  },
  {
   "id": "stdb930af11a",
@@ -579,8 +1148,63 @@
     "published": "2026-12-22T18:37:30.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:37:30.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:37:30.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:46:53.499Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un conductor alemán queda atrapado tras chocar contra un muro de piedra en Santa Eulària",
+   "summary": "Un hombre de nacionalidad alemana se salió de la carretera, impactó contra un muro de piedra y volcó su coche en la zona de la rotonda de la lagartija, quedando atrapado dentro del vehículo.",
+   "body": [
+    "El accidente tuvo lugar el martes por la tarde, cuando el conductor perdió el control del vehículo y se salió de la carretera en el municipio de Santa Eulària, Ibiza. El coche impactó contra un muro de piedra y volcó, quedando el ocupante atrapado en el interior.",
+    "Según informa el Diario de Ibiza, los servicios de emergencia acudieron al lugar y trabajaron para liberar al conductor, cuya condición no ha sido especificada en la información disponible."
+   ]
+  },
+  "ca": {
+   "title": "Un conductor alemany queda atrapat després de xocar contra un mur de pedra a Santa Eulària",
+   "summary": "Un home d’origen alemany es va sortir de la carretera, va impactar contra un mur de pedra i va volcar el cotxe a la zona de la rotonda de la lagarta, quedant atrapat dins del vehicle.",
+   "body": [
+    "L’accident es va produir dimarts a la tarda, quan el conductor va perdre el control del vehicle i es va sortir de la carretera al municipi de Santa Eulària, Eivissa. El cotxe va xocar contra un mur de pedra i va volcar, deixant l’ocupant atrapat a l’interior.",
+    "Segons informa el Diario d’Eivissa, els serveis d’emergència van acudir al lloc i van treballar per alliberar el conductor, sense que s’hagi especificat l’estat de salut de la persona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Conductor de nacionalidad alemana",
+    "ca": "Conductor d’origen alemany",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Accidente ocurrido el martes por la tarde del 22 de diciembre de 2026",
+    "ca": "Accident produït dimarts a la tarda del 22 de desembre de 2026",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Lugar: municipio de Santa Eulària, cerca de la rotonda de la lagartija",
+    "ca": "Lloc: municipi de Santa Eulària, prop de la rotonda de la lagarta",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:46:53.499Z",
+  "slug": "un-conductor-aleman-queda-atrapado-tras-chocar-contra-un-muro-de-af11a",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/49c068c9-4664-40e6-ae74-fa10b4930bff_16-9-aspect-ratio_default_0_x800y246.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/22/conductor-queda-atrapado-coche-chocar-ibiza-137765664.html"
+  }
  },
  {
   "id": "st196912c2e1",
@@ -596,8 +1220,72 @@
     "published": "2026-12-22T18:30:21.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:30:21.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:30:21.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-23T01:46:56.402Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "La Gran Tómbola del Comercio de Mallorca reparte 476 premios en su segunda edición",
+   "summary": "La campaña de PIMECO ha concluido con la entrega de 476 premios, una cifra que supera en más de cuatro veces la de 2025. El premio principal fue un lingote de oro de 10 gramos.",
+   "body": [
+    "La Gran Tómbola del Comercio de Mallorca ha cerrado su segunda edición con la distribución de 476 premios entre los clientes de los establecimientos participantes. Según los datos de la organización, esta cifra representa más de cuatro veces el número de premios repartidos en la edición de 2025.",
+    "La iniciativa, impulsada por la patronal PIMECO, ha contado con la participación de 400 comercios ubicados en 23 municipios de la isla. El sorteo ha incluido como premio principal un lingote de oro de 10 gramos, entregado a uno de los afortunados participantes."
+   ]
+  },
+  "ca": {
+   "title": "La Gran Tómbola del Comerç de Mallorca reparte 476 premis en la seva segona edició",
+   "summary": "La campanya de PIMECO ha finalitzat amb la lliurament de 476 premis, una xifra que supera en més de quatre vegades la de 2025. El premi principal ha estat un lingot d'or de 10 grams.",
+   "body": [
+    "La Gran Tómbola del Comerç de Mallorca ha tancat la seva segona edició amb la distribució de 476 premis entre els clients dels establiments participants. Segons les dades de l'organització, aquesta xifra representa més de quatre vegades el nombre de premis repartits a l'edició de 2025.",
+    "La iniciativa, impulsada per la patronal PIMECO, ha comptat amb la participació de 400 comerços ubicats en 23 municipis de la illa. El sorteig ha inclòs com a premi principal un lingot d'or de 10 grams, lliurat a un dels participants afortunats."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se han repartido 476 premios en total.",
+    "ca": "S'han repartit 476 premis en total.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "La cifra de premios es más de cuatro veces superior a la de 2025.",
+    "ca": "La xifra de premis és més de quatre vegades superior a la de 2025.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Han participado 400 comercios de 23 municipios.",
+    "ca": "Hi han participat 400 comerços de 23 municipis.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El premio principal fue un lingote de oro de 10 gramos.",
+    "ca": "El premi principal va ser un lingot d'or de 10 grams.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "La campaña está organizada por PIMECO.",
+    "ca": "La campanya està organitzada per PIMECO.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:46:56.402Z",
+  "slug": "la-gran-tombola-del-comercio-de-mallorca-reparte-476-premios-en-su-2c2e1",
+  "status": "single"
  },
  {
   "id": "st44a8634e24",
@@ -613,8 +1301,11 @@
     "published": "2026-12-22T18:22:32.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:22:32.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:22:32.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:47:06.088Z",
+  "hidden": true
  },
  {
   "id": "st463ad61b2d",
@@ -630,8 +1321,49 @@
     "published": "2026-12-22T18:22:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T18:22:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T18:22:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:47:15.077Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Anna Musatova se ubica en el podio en la Christmas Race de Palamós",
+   "summary": "La navegante de la CV Port d'Andratx quedó tercera en la clase Europe durante la 50ª edición de la Christmas Race, celebrada en Palamós antes de las fiestas navideñas.",
+   "body": [
+    "La vela balear tuvo protagonismo en la edición número 50 de la emblemática Christmas Race, que volvió a reunir a centenares de tripulaciones de diferentes clases en Palamós, en los días previos a las fiestas navideñas. La competición se vio marcada por exigentes condiciones climatológicas, con fuertes rachas de viento que pusieron a prueba a los participantes.",
+    "Anna Musatova, integrante de la CV Port d'Andratx, logró el tercer puesto en la clase Europe, aprovechando la regata para celebrar su Campeonato de Europa."
+   ]
+  },
+  "ca": {
+   "title": "Anna Musatova ocupa el tercer lloc a la Christmas Race de Palamós",
+   "summary": "La navegant de la CV Port d'Andratx es va col·locar tercera a la classe Europe durant la cinquantesima edició de la Christmas Race, celebrada a Palamós abans de les festes nadalenques.",
+   "body": [
+    "La vela balear va tenir protagonisme a l’edició número 50 de la emblemàtica Christmas Race, que va tornar a reunir centenars d’equips de diferents classes a Palamós, en els dies previs a les festes nadalenques. La competició es va desenvolupar en condicions climàtiques exigents, amb fortes rales de vent que van posar a prova els participants.",
+    "Anna Musatova, de la CV Port d'Andratx, va aconseguir el tercer lloc a la classe Europe, aprofitant la regata per celebrar el seu Campionat d’Europa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Anna Musatova (CV Port d'Andratx) quedó tercera en la clase Europe",
+    "ca": "Anna Musatova (CV Port d'Andratx) va quedar tercera a la classe Europe",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:47:15.077Z",
+  "slug": "anna-musatova-se-ubica-en-el-podio-en-la-christmas-race-de-palamos-61b2d",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4900903.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/22/2775541/anna-musatova-bronce-europeo-disputado-christmas-race-palamos.html"
+  }
  },
  {
   "id": "stb97aaa4a19",
@@ -747,7 +1479,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/5570d244-06d0-4d69-abca-9f6f2e3e6b90_16-9-aspect-ratio_default_0_x619y275.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/22/ibiza-red-apoyo-salud-mental-137759707.html"
-  }
+  },
+  "distinctFrom": [
+   "stda73f795c4"
+  ]
  },
  {
   "id": "st7ee5b5cc2a",
@@ -805,9 +1540,59 @@
     "published": "2026-12-22T17:57:55.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-22T19:07:00.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:43:38.527Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "La ASM llama a participar en la manifestación de la Diada de Mallorca",
+   "summary": "La Assemblea Sobiranista de Mallorca (ASM) invita a los ciudadanos a unirse a la manifestación del 30 de diciembre en el Passeig del Born de Palma, bajo el lema 'Som Colònia. PP-VOX y PSOE nos matan. ¡Independencia!",
+   "body": [
+    "La Assemblea Sobiranista de Mallorca (ASM) ha hecho un llamamiento a participar en la manifestación convocada con motivo de la Diada de Mallorca, que se celebrará el próximo 30 de diciembre a las 18 horas en el Passeig del Born de Palma.",
+    "La convocatoria se presenta bajo el lema 'Som Colònia. PP-VOX y PSOE ens maten. Independència', con el que la entidad reivindica la independencia de Mallorca y denuncia la situación política, económica y social de las islas."
+   ]
+  },
+  "ca": {
+   "title": "L'ASM crida a participar a la manifestació de la Diada de Mallorca",
+   "summary": "La Assemblea Sobiranista de Mallorca (ASM) convida els ciutadans a unir-se a la manifestació del 30 de desembre al Passeig del Born de Palma, amb el lema 'Som Colònia. PP-VOX i PSOE ens maten. Independència'.",
+   "body": [
+    "L'ASM ha fet una crida a participar a la manifestació de la Diada de Mallorca, que es celebrarà el proper 30 de desembre a les 18 hores al Passeig del Born de Palma.",
+    "La convocatòria es presenta amb el lema 'Som Colònia. PP-VOX i PSOE ens maten. Independència', amb el que l'entitat reivindica la independència de Mallorca i denuncia la situació política, econòmica i social de les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La ASM llama a participar en la manifestación del 30 de diciembre a las 18 horas en el Passeig del Born de Palma",
+    "ca": "L'ASM crida a participar a la manifestació del 30 de desembre al Passeig del Born de Palma",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Lema: 'Som Colònia. PP-VOX y PSOE nos matan. ¡Independencia!'",
+    "ca": "Lema: 'Som Colònia. PP-VOX i PSOE ens maten. Independència'",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:43:38.527Z",
+  "slug": "la-asm-llama-a-participar-en-la-manifestacion-de-la-diada-de-mallorca-df1b2",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ad454b75-95c7-4e6f-9bcc-f07becde0d9c_16-9-aspect-ratio_default_0_x400y200.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/22/assemblea-sobiranista-mallorca-llama-participar-137764563.html"
+  }
  },
  {
   "id": "stcfa9c0bd94",
@@ -1249,7 +2034,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/fdafd581-924c-4661-aa0f-075d8aa1244a_16-9-aspect-ratio_default_0_x619y275.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/22/unidad-dolor-ibiza-fecha-apertura-137749105.html"
-  }
+  },
+  "distinctFrom": [
+   "stb84db3f68d"
+  ]
  },
  {
   "id": "st6788b5e3a4",
@@ -1698,66 +2486,61 @@
     "published": "2026-12-22T16:03:38.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-22T16:03:38.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-22T15:54:45.839Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:43:31.432Z",
   "islands": [
    "mallorca"
   ],
   "topic": "politica",
   "es": {
-   "title": "El alcalde de Palma celebra la aprobación de los presupuestos de 2027 en el brindis navideño",
-   "summary": "Jaime Martínez ha comparado la aprobación de las cuentas municipales con el Gordo de la Lotería de Navidad durante la copa de Navidad del Ajuntament.",
+   "title": "El alcalde de Palma celebra la aprobación de los presupuestos 2027 con brindis navideño",
+   "summary": "Jaime Martínez dio un brindis en el que aludió al sorteo de la Lotería de Navidad tras la aprobación de los presupuestos municipales de 2027.",
    "body": [
-    "El alcalde de Palma, Jaime Martínez, ha celebrado este martes la aprobación de los presupuestos municipales de 2027 durante el tradicional brindis navideño con los medios de comunicación. El acto se celebró en el edificio de Cort, poco después del pleno en el que el Partido Popular sacó adelante las cuentas con el apoyo de Vox.",
-    "Martínez ha aludido al sorteo de la Lotería de Navidad, que acababa de concluir, y ha definido la aprobación de las cuentas como su particular 'Gordo'. Según Diario de Mallorca, el primer edil ha expresado su satisfacción por este resultado político.",
-    "Por su parte, Última Hora recoge que Martínez ha valorado el año que termina como 'intenso y divertido', asegurando que ha consolidado el proyecto de ciudad en marcha. Para 2027, el alcalde ha deseado que el ejercicio sea 'aún más intenso' que el anterior."
+    "El Ayuntamiento de Palma aprobó el presupuesto municipal para 2027 con el apoyo de los partidos PP y Vox. El importe asciende a 670 millones de euros, el mayor de la historia del consistorio. El pleno se celebró el martes 22 de diciembre, justo después del tradicional brindis navideño con los medios.",
+    "Durante el brindis, el alcalde Jaime Martínez hizo referencia al reciente sorteo de la Lotería de Navidad, comentando que la aprobación de los presupuestos le había dado un “gordo” de la lotería. En declaraciones posteriores, el alcalde afirmó que el proyecto de ciudad que se ha puesto en marcha será aún más intenso y divertido en 2027.",
+    "El gobierno municipal sostiene que el presupuesto consolida el proyecto de transformación de la ciudad y que los fondos se destinarán a la mejora de la infraestructura y los servicios públicos. No se han señalado recortes significativos en los servicios esenciales.",
+    "El día del pleno, el edificio de Cort acogió la copa de Navidad del Ajuntament de Palma, donde el alcalde también hizo un llamado a la continuidad de las políticas de desarrollo urbano y social."
    ]
   },
   "ca": {
-   "title": "L'alcalde de Palma celebra l'aprovació dels pressupostos de 2027 al brindis de Nadal",
-   "summary": "Jaime Martínez ha comparat l'aprovació de les comptes municipals amb el Gordo de la Loteria de Nadal durant la copa de Nadal de l'Ajuntament.",
+   "title": "L’alcalde de Palma celebra l’aprovació del pressupost 2027 amb brindis navideño",
+   "summary": "Jaime Martínez va fer un brindis en què esmentava el sortej de la Loteria de Nadal després de l’aprovació del pressupost municipal de 2027.",
    "body": [
-    "L'alcalde de Palma, Jaime Martínez, ha celebrat aquest dimarts l'aprovació dels pressupostos municipals de 2027 durant el tradicional brindis de Nadal amb els mitjans de comunicació. L'acte s'ha celebrat a l'edifici de Cort, poc després del ple en què el Partit Popular ha aprovat les comptes amb el suport de Vox.",
-    "Martínez ha fet referència al sorteig de la Loteria de Nadal, que acabava de concloure, i ha definit l'aprovació de les comptes com el seu particular 'Gordo'. Segons el Diario de Mallorca, el primer edil ha expressat la seva satisfacció per aquest resultat polític.",
-    "Per la seva banda, Última Hora recull que Martínez ha valorat l'any que acaba com 'intens i divertit', assegurant que ha consolidat el projecte de ciutat en marxa. Per al 2027, l'alcalde ha desitjat que l'exercici sigui 'encara més intens' que l'anterior."
+    "L’Ajuntament de Palma va aprovar el pressupost municipal per a l’any 2027 amb el suport dels partits PP i Vox. L’import ascendeix a 670 milions d’euros, el més alt de la història del consistori. El plenari es va celebrar el dimarts 22 de desembre, just després del tradicional brindis navideño amb els mitjans.",
+    "Durant el brindis, l’alcalde Jaime Martínez va fer referència al recent sorteig de la Loteria de Nadal, comentant que l’aprovació del pressupost li havia donat un “gordo” de la loteria. En declaracions posteriors, l’alcalde va afirmar que el projecte de ciutat que s’ha posat en marxa serà encara més intens i divertit el 2027.",
+    "El govern municipal sosté que el pressupost consolida el projecte de transformació de la ciutat i que els fons es destinaran a la millora de la infraestructura i els serveis públics. No s’han indicat reduccions significatives en els serveis essencials.",
+    "El dia del plenari, l’edifici de Cort va acollir la copa de Nadal de l’Ajuntament de Palma, on l’alcalde també va fer una crida a la continuïtat de les polítiques de desenvolupament urbà i social."
    ]
   },
   "facts": [
    {
-    "es": "El alcalde Jaime Martínez celebró la aprobación de los presupuestos de 2027 en el brindis navideño.",
-    "ca": "L'alcalde Jaime Martínez va celebrar l'aprovació dels pressupostos de 2027 al brindis de Nadal.",
+    "es": "Presupuesto municipal 2027 aprobado con 670 millones de euros",
+    "ca": "Pressupost municipal 2027 aprovat amb 670 milions d’euros",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Alcalde Jaime Martínez celebró brindis navideño con referencia al sorteo de la Lotería de Navidad",
+    "ca": "Alcalde Jaime Martínez va celebrar brindis navideño amb referència al sorteig de la Loteria de Nadal",
     "sources": [
      "diariodemallorca",
      "ultimahora"
     ]
    },
    {
-    "es": "Los presupuestos fueron aprobados en el pleno con el apoyo de Vox al PP.",
-    "ca": "Els pressupostos van ser aprovats al ple amb el suport de Vox al PP.",
+    "es": "Apoyo de PP y Vox en la aprobación del presupuesto",
+    "ca": "Suport del PP i Vox en l’aprovació del pressupost",
     "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Martínez comparó la aprobación de las cuentas con el Gordo de la Lotería de Navidad.",
-    "ca": "Martínez va comparar l'aprovació de les comptes amb el Gordo de la Loteria de Nadal.",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El alcalde calificó el año 2026 como intenso y divertido y deseó lo mismo para 2027.",
-    "ca": "L'alcalde va qualificar l'any 2026 com a intens i divertit i va desitjar el mateix per al 2027.",
-    "sources": [
-     "ultimahora"
+     "ib3"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-22T15:54:45.839Z",
+  "updatedAt": "2026-12-23T01:43:31.432Z",
   "slug": "el-alcalde-de-palma-celebra-la-aprobacion-de-los-presupuestos-de-2027-ca69f",
   "status": "verified",
   "image": {
@@ -2177,7 +2960,9 @@
    "sta2f11b97fd",
    "st679b3e96f0",
    "st4f7a7ca4c9",
-   "st9f787a8164"
+   "st9f787a8164",
+   "st32a89e332f",
+   "stae925a3701"
   ]
  },
  {
@@ -2238,7 +3023,12 @@
   "contradiction": false,
   "updatedAt": "2026-12-22T15:56:10.835Z",
   "slug": "marratxi-amplia-su-flota-de-servicios-sociales-a-nueve-vehiculos-f0fec",
-  "status": "single"
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/personas-furgonetas-municipales-edificio-e1797949414652.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/marratxi-amplia-nueve-vehiculos-flota-servicios-sociales-incorporar-cinco-nuevas-furgonetas"
+  }
  },
  {
   "id": "stc1bd1daacd",
@@ -2376,7 +3166,8 @@
   "distinctFrom": [
    "st8a72caa8fd",
    "stf8c946bd55",
-   "st02aeef8c13"
+   "st02aeef8c13",
+   "st32a89e332f"
   ]
  },
  {
@@ -2828,89 +3619,6 @@
   }
  },
  {
-  "id": "st1c24fb141c",
-  "createdAt": "2026-12-22T15:48:44.089Z",
-  "firstPublished": "2026-12-22T13:41:08.000Z",
-  "articles": [
-   {
-    "id": "3ac5f1a56cad",
-    "url": "https://www.arabalears.cat/politica/aprovats-pressupostos-palma-despres-l-abstencio-quatre-dies-vox_1_5951492.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Aprovats els pressupostos de Palma, després de l’abstenció de fa quatre dies de Vox",
-    "published": "2026-12-22T14:11:05.000Z"
-   },
-   {
-    "id": "896eb3111d25",
-    "url": "https://ib3.org/pp-i-vox-aproven-els-comptes-de-lajuntament-de-palma-per-al-2027",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "PP i Vox aproven els comptes de l’Ajuntament de Palma per al 2027",
-    "published": "2026-12-22T13:41:08.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-22T14:11:05.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-22T15:55:21.997Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El Ayuntamiento de Palma aprueba el presupuesto 2027 con cifras discrepantes",
-   "summary": "El pleno municipal ha aprobado el presupuesto para 2027, pero los medios difieren en el importe total, el aumento interanual y la posición de Vox en la votación.",
-   "body": [
-    "El Ayuntamiento de Palma ha dado el visto bueno al presupuesto municipal para el ejercicio 2027. Según IB3 Notícies, el total asciende a 670 millones de euros, lo que representa un incremento cercano al 7% respecto al año anterior. Por su parte, Ara Balears informa que el presupuesto alcanza los 690 millones de euros, con un aumento interanual del 10,3%.",
-    "En cuanto a la participación de Vox, IB3 Notícies indica que el partido apoyó la aprobación del presupuesto, mientras que Ara Balears señala que Vox se abstuvo en la Comisión de Cuentas cuatro días antes de la votación definitiva, aunque sus votos formaron parte de la mayoría que aprobó el proyecto."
-   ]
-  },
-  "ca": {
-   "title": "L'Ajuntament de Palma aprova el pressupost 2027 amb xifres contradictòries",
-   "summary": "El ple municipal ha aprovat el pressupost per al 2027, però els mitjans difereixen en l'import total, l'augment interanual i la posició de Vox en la votació.",
-   "body": [
-    "L'Ajuntament de Palma ha donat el vistiplau al pressupost municipal per a l'exercici 2027. Segons IB3 Notícies, el total ascendeix a 670 milions d'euros, el que representa un increment proper al 7% respecte a l'any anterior. D'altra banda, Ara Balears informa que el pressupost arriba a 690 milions d'euros, amb un augment interanual del 10,3%.",
-    "Pel que fa a la participació de Vox, IB3 Notícies indica que el partit va donar suport a l'aprovació del pressupost, mentre que Ara Balears assenyala que Vox es va abstindre a la Comissió de Comptes quatre dies abans de la votació definitiva, tot i que els seus vots van formar part de la majoria que va aprovar el projecte."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Import total del pressupost: 670 milions d'euros (F1) i 690 milions d'euros (F2)",
-    "ca": "Import total del pressupost: 670 milions d'euros (F1) i 690 milions d'euros (F2)",
-    "sources": [
-     "ib3",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Increment interanual: gairebé el 7% (F1) i 10,3% (F2)",
-    "ca": "Increment interanual: gairebé el 7% (F1) i 10,3% (F2)",
-    "sources": [
-     "ib3",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Posició de Vox: suport a l'aprovació (F1) i abstenció a la Comissió de Comptes (F2)",
-    "ca": "Posició de Vox: suport a l'aprovació (F1) i abstenció a la Comissió de Comptes (F2)",
-    "sources": [
-     "ib3",
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-12-22T15:55:21.997Z",
-  "slug": "el-ayuntamiento-de-palma-aprueba-el-presupuesto-2027-con-cifras-b141c",
-  "status": "verified",
-  "image": {
-   "url": "https://static1.ara.cat/clip/29cd4bb1-9edf-4856-8225-d214063daae6_source-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/politica/aprovats-pressupostos-palma-despres-l-abstencio-quatre-dies-vox_1_5951492.html"
-  }
- },
- {
   "id": "st533c912c3a",
   "createdAt": "2026-12-22T15:48:44.089Z",
   "firstPublished": "2026-12-22T13:39:00.000Z",
@@ -3026,7 +3734,8 @@
   },
   "distinctFrom": [
    "st9f787a8164",
-   "stddc6af6e72"
+   "stddc6af6e72",
+   "st32a89e332f"
   ]
  },
  {
@@ -3399,97 +4108,6 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-22T12:23:08.000Z"
- },
- {
-  "id": "st679b3e96f0",
-  "createdAt": "2026-12-22T15:48:44.089Z",
-  "firstPublished": "2026-12-22T12:09:15.000Z",
-  "articles": [
-   {
-    "id": "10320cebe1de",
-    "url": "https://www.mallorcadiario.com/gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "'El Gordo' pasa de largo y el Sorteo de Navidad deja solo parte de un quinto en Ciutadella, Pollença y Palma",
-    "published": "2026-12-22T12:42:11.000Z"
-   },
-   {
-    "id": "970be71046d2",
-    "url": "https://www.europapress.es/illes-balears/noticia-gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma-20261222130915.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "'El Gordo' pasa de largo y el Sorteo de Navidad deja solo parte de un quinto en Ciutadella, Pollença y Palma",
-    "published": "2026-12-22T12:09:15.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-22T12:42:11.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-22T15:55:59.236Z",
-  "islands": [
-   "mallorca",
-   "menorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "El Gordo no llega a Baleares y solo se venden seis décimos del quinto premio",
-   "summary": "El Sorteo de Navidad no ha otorgado ningún décimo del primer premio en las Islas Baleares; solo se han vendido seis décimos del quinto premio, cada uno con 6.000 euros.",
-   "body": [
-    "El primer premio del Sorteo de Navidad, conocido como “El Gordo”, con una dotación de 4 millones de euros por serie, no ha sido asignado a ningún décimo vendido en Baleares. Según la información de Europa Press Baleares, el número premiado ha sido el 11.076, que no corresponde a ninguna venta en el archipiélago.",
-    "En su lugar, la suerte se ha limitado a la venta de seis décimos del quinto premio 09.445, con un valor de 6.000 euros cada uno, lo que supone un total de 36.000 euros. Los décimos fueron comercializados en Ciutadella (Menorca), Pollença y Palma (Can Pastilla) en Mallorca, según ambos medios.",
-    "Los grandes premios, incluido el primer premio, no dejaron ningún décimo en las Islas, de modo que la participación balear se ha reducido a esa pequeña parte del quinto premio."
-   ]
-  },
-  "ca": {
-   "title": "El Gordo no arriba a les Balears i només es venen sis dècims del cinquè premi",
-   "summary": "El Sorteig de Nadal no ha assignat cap dècim del primer premi a les Illes Balears; només s'han venut sis dècims del cinquè premi, cadascun amb 6.000 euros.",
-   "body": [
-    "El primer premi del Sorteig de Nadal, conegut com a “El Gordo”, amb una dotació de 4 milions d’euros per sèrie, no ha estat assignat a cap dècim venut a les Balears. Segons Europa Press Balears, el número premiat ha estat el 11.076, que no correspon a cap venda a l’arxipèlag.",
-    "En canvi, la sort s’ha limitat a la venda de sis dècims del cinquè premi 09.445, amb un valor de 6.000 euros cadascun, totalitzant 36.000 euros. Els dècims es van comercialitzar a Ciutadella (Menorca), Pollença i Palma (Can Pastilla) a Mallorca, segons ambdós mitjans.",
-    "Els grans premis, inclòs el primer premi, no van deixar cap dècim a les Illes, de manera que la participació balear es va reduir a aquesta petita part del cinquè premi."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Se vendieron seis décimos del quinto premio 09.445, cada uno con 6.000 euros, total 36.000 euros",
-    "ca": "Es van vendre sis dècims del cinquè premi 09.445, cadascun amb 6.000 euros, total 36.000 euros",
-    "sources": [
-     "europapress",
-     "mallorcadiario"
-    ]
-   },
-   {
-    "es": "El Gordo (primer premio) no tuvo décimos vendidos en Baleares",
-    "ca": "El Gordo (primer premi) no va tenir dècims venuts a les Balears",
-    "sources": [
-     "europapress",
-     "mallorcadiario"
-    ]
-   },
-   {
-    "es": "Los décimos se vendieron en Ciutadella, Pollença y Palma (Can Pastilla)",
-    "ca": "Els dècims es van vendre a Ciutadella, Pollença i Palma (Can Pastilla)",
-    "sources": [
-     "europapress",
-     "mallorcadiario"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-22T15:55:59.236Z",
-  "slug": "el-gordo-no-llega-a-baleares-y-solo-se-venden-seis-decimos-del-quinto-e96f0",
-  "status": "verified",
-  "image": {
-   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261222130915_800.jpg",
-   "sourceId": "europapress",
-   "articleUrl": "https://www.europapress.es/illes-balears/noticia-gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma-20261222130915.html"
-  },
-  "distinctFrom": [
-   "stddc6af6e72",
-   "sta2f11b97fd",
-   "st9f787a8164"
-  ]
  },
  {
   "id": "ste0571d16cc",
@@ -3883,7 +4501,9 @@
   },
   "distinctFrom": [
    "st6408832f4e",
-   "st1e60320514"
+   "st1e60320514",
+   "st72099b04cd",
+   "stde7645f596"
   ]
  },
  {
@@ -3976,7 +4596,11 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4900201.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/22/2775127/gasifred-reparte-108000-euros-ibiza-una-pedrea-loteria-navidad.html"
-  }
+  },
+  "distinctFrom": [
+   "stddc6af6e72",
+   "st32584daf88"
+  ]
  },
  {
   "id": "st420d8e8091",
@@ -4265,41 +4889,53 @@
     "published": "2026-12-22T11:21:18.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-22T17:15:36.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-22T15:51:45.715Z",
+  "writtenAt": "2026-12-23T01:43:26.915Z",
   "islands": [
    "ibiza"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "Can Sala reparte entre 84.000 y 400.000 euros en el Sorteo Extraordinario de la Lotería de Navidad",
-   "summary": "El bar Can Sala de Sant Jordi ha anunciado que ha distribuido premios tras la venta de décimos del número 64.276 en el sorteo de Navidad, aunque los medios citan cifras diferentes.",
+   "title": "Un bar de Ibiza reparte más de 84.000 euros en el Sorteo Extraordinario de Navidad",
+   "summary": "El establecimiento Can Sala, en la zona de Sant Jordi, ha entregado más de 84.000 euros a sus clientes tras la venta de 700 décimos del número 64.276 en el sorteo de Navidad.",
    "body": [
-    "El establecimiento Can Sala, situado en la zona de Sant Jordi de Ibiza, informó que sus clientes han recibido premios tras la venta de décimos del número 64.276 en el Sorteo Extraordinario de la Lotería de Navidad. Según el Diario de Ibiza, la cantidad repartida asciende a 84.000 euros.",
-    "Noudiari, por su parte, indica que la administración ha distribuido hasta 400.000 euros entre pedreas, reintegros y otros premios, sin precisar si la cifra corresponde exclusivamente al mismo bar. Última Hora menciona la venta de 700 décimos del número 64.276, pero no indica la cuantía exacta repartida."
+    "El martes 22 de diciembre, el bar Can Sala de Sant Jordi celebró la llegada del Sorteo Extraordinario de la Lotería de Navidad con cafés, tostadas y cava. Según varios medios, el local vendió 700 décimos del número 64.276 y, como resultado, repartió más de 84.000 euros entre sus clientes.",
+    "Los 84.000 euros incluyen premios menores, reintegros y otras recompensas vinculadas al número agraciado. La información proviene de los periódicos locales y de Última Hora, que describen la misma cifra y la cantidad de décimos vendidos.",
+    "Sin embargo, Noudiari indica que la administración de La Diosa de Ibiza, que incluye al bar Can Sala, ha distribuido hasta el momento unos 400.000 euros en premios entre pedreas, reintegros y otros conceptos, sin precisar cuántos de esos fondos corresponden al número 64.276."
    ]
   },
   "ca": {
-   "title": "Can Sala reparte entre 84.000 i 400.000 euros en el Sorteig Extraordinari de la Loteria de Nadal",
-   "summary": "El bar Can Sala de Sant Jordi ha anunciat que ha distribuït premis després de la venda de dècims del número 64.276 al sorteig de Nadal, tot i que els mitjans citen xifres diferents.",
+   "title": "Un bar d'Eivissa reparte més de 84.000 euros en el Sorteig Extraordinari de Nadal",
+   "summary": "L'establiment Can Sala, al barri de Sant Jordi, ha entregat més de 84.000 euros als seus clients després de la venda de 700 dècims del número 64.276 en el sorteig de Nadal.",
    "body": [
-    "L’establiment Can Sala, situat a la zona de Sant Jordi d’Eivissa, ha informat que els seus clients han rebut premis després de la venda de dècims del número 64.276 en el Sorteig Extraordinari de la Loteria de Nadal. Segons el Diario de Ibiza, la quantitat repartida ascendeix a 84.000 euros.",
-    "Noudiari, per altra banda, indica que l’administració ha distribuït fins a 400.000 euros entre pedres, reintegres i altres premis, sense precisar si la xifra correspon exclusivament al mateix bar. Última Hora menciona la venda de 700 dècims del número 64.276, però no indica la quantitat exacta repartida."
+    "Dimarts 22 de desembre, el bar Can Sala de Sant Jordi va celebrar l'arribada del Sorteig Extraordinari de la Loteria de Nadal amb cafès, torrades i cava. Segons diversos mitjans, el local va vendre 700 dècims del número 64.276 i, com a resultat, va repartir més de 84.000 euros entre els seus clients.",
+    "Els 84.000 euros inclouen premis menors, reintegres i altres recompenses vinculades al número premiat. La informació prové dels diaris locals i d'Última Hora, que descriuen la mateixa xifra i la quantitat de dècims venuts.",
+    "No obstant això, Noudiari indica que l'administració de La Diosa d'Eivissa, que inclou el bar Can Sala, ha distribuït fins al moment uns 400.000 euros en premis entre pedrees, reintegres i altres conceptes, sense precisar quants d'aquests fons corresponen al número 64.276."
    ]
   },
   "facts": [
    {
-    "es": "El bar Can Sala ha repartido 84.000 euros según Diario de Ibiza",
-    "ca": "El bar Can Sala ha repartit 84.000 euros segons Diario de Ibiza",
+    "es": "Más de 84.000 euros repartidos entre los clientes del bar Can Sala",
+    "ca": "Més de 84.000 euros repartits entre els clients del bar Can Sala",
     "sources": [
-     "diariodeibiza"
+     "periodicodeibiza",
+     "diariodeibiza",
+     "ultimahora"
     ]
    },
    {
-    "es": "Noudiari indica que se han repartido hasta 400.000 euros entre pedreas, reintegros y otros premios",
-    "ca": "Noudiari indica que s’han repartit fins a 400.000 euros entre pedres, reintegres i altres premis",
+    "es": "Se vendieron 700 décimos del número 64.276",
+    "ca": "Es van vendre 700 dècims del número 64.276",
+    "sources": [
+     "periodicodeibiza",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Noudiari informa que la administración ha repartido unos 400.000 euros en premios",
+    "ca": "Noudiari informa que l'administració ha repartit uns 400.000 euros en premis",
     "sources": [
      "noudiari"
     ]
@@ -4307,7 +4943,7 @@
   ],
   "discrepancies": [],
   "contradiction": true,
-  "updatedAt": "2026-12-22T15:51:45.715Z",
+  "updatedAt": "2026-12-23T01:43:26.915Z",
   "slug": "can-sala-reparte-entre-84-000-y-400-000-euros-en-el-sorteo-f6e72",
   "status": "verified",
   "image": {
@@ -4381,23 +5017,6 @@
   "lastArticleAt": "2026-12-22T11:10:00.000Z"
  },
  {
-  "id": "std0229572ff",
-  "createdAt": "2026-12-22T21:26:13.677Z",
-  "firstPublished": "2026-12-22T11:09:52.000Z",
-  "articles": [
-   {
-    "id": "d6b6bbb8d7d5",
-    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-consell-de-ibiza-destina-750-000-euros-a-renovar-las-aceras-del-nucleo-urbano-de-sant-antoni/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "El Consell destina 750.000 euros a renovar las aceras del núcleo urbano de Sant Antoni",
-    "published": "2026-12-22T11:09:52.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T11:09:52.000Z"
- },
- {
   "id": "st6f3e2de2fb",
   "createdAt": "2026-12-22T21:26:13.677Z",
   "firstPublished": "2026-12-22T11:04:25.000Z",
@@ -4413,95 +5032,6 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-22T11:04:25.000Z"
- },
- {
-  "id": "st91c8f62023",
-  "createdAt": "2026-12-22T15:48:44.089Z",
-  "firstPublished": "2026-12-22T11:03:33.000Z",
-  "articles": [
-   {
-    "id": "6a9b9cfa0cba",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2775265/detenidos-dos-hermanos-por-dar-paliza-robar-hombre-inmediaciones-discoteca-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Detenidos dos hermanos por dar una paliza y robar a un hombre en las inmediaciones de una discoteca de Palma",
-    "published": "2026-12-22T13:38:28.000Z"
-   },
-   {
-    "id": "a4c39250854e",
-    "url": "https://www.mallorcadiario.com/detenidos-dos-hermanos-apalizar-joven-puertas-discoteca-paseo-maritimo-palma",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Detenidos dos hermanos por apalizar a un joven a las puertas de una discoteca del Paseo Marítimo",
-    "published": "2026-12-22T11:03:33.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-22T13:38:28.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-22T21:30:44.726Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Detenidos dos hermanos por agredir y robar a un hombre cerca de una discoteca del Paseo Marítimo en Palma",
-   "summary": "La Policía Nacional arrestó a dos hermanos dominicanos tras una pelea en la que un joven resultó herido y le fueron sustraídos varios objetos cerca de una discoteca del Paseo Marítimo.",
-   "body": [
-    "La Policía Nacional detuvo en Palma a dos hermanos bajo sospecha de haber participado en una agresión a un hombre en las inmediaciones de una discoteca del Paseo Marítimo. Según la información disponible, los detenidos son de nacionalidad dominicana y se les investiga por los hechos ocurridos.",
-    "La víctima recibió un golpe con una botella en la cabeza, fue tirada al suelo y recibió patadas por todo el cuerpo. Tras la agresión, los sospechosos le sustrajeron un teléfono móvil, dos cadenas y un reloj. A los dos detenidos se les acusa de lesiones y a uno de ellos, además, de robo con violencia. La Policía continúa investigando para identificar quién causó la lesión al segundo detenido."
-   ]
-  },
-  "ca": {
-   "title": "Detenuts dos germans per agreujar i robar un home a prop d'una discoteca del Passeig Marítim a Palma",
-   "summary": "La Policia Nacional ha detingut dos germans dominicans després d'una baralla en la qual un jove ha resultat ferit i li han estat robats diversos objectes a les proximitats d'una discoteca del Passeig Marítim.",
-   "body": [
-    "La Policia Nacional ha detingut a Palma dos germans sospitosos d'haver participat en una agressió a un home a les immediacions d'una discoteca del Passeig Marítim. Segons les dades recollides, els detinguts són de nacionalitat dominicana i es troben investigats pels fets ocorreguts.",
-    "La víctima ha rebut un cop amb una ampolla al cap, ha estat tirada al terra i ha rebut copes per tot el cos. Després de l'agressió, els sospitosos li van treure un telèfon mòbil, dues cadenes i un rellotge. Els dos detinguts són acusats de lesions i un d'ells, a més, de robatori amb violència. La Policia continua investigant per identificar qui va causar la lesió al segon detingut."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Dos hermanos dominicanos fueron detenidos por la Policía Nacional en Palma",
-    "ca": "Dos germans dominicans van ser detinguts per la Policia Nacional a Palma",
-    "sources": [
-     "mallorcadiario",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Los hechos ocurrieron cerca de una discoteca del Paseo Marítimo",
-    "ca": "Els fets van ocórrer a prop d'una discoteca del Passeig Marítim",
-    "sources": [
-     "mallorcadiario",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "La víctima recibió un botellazo, fue tirada al suelo y pateada, y le robaron un móvil, dos cadenas y un reloj",
-    "ca": "La víctima va rebre un cop amb una ampolla, va ser tirada al terra i patejada, i li van robar un mòbil, dues cadenes i un rellotge",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Se les acusa de lesiones; a uno también de robo con violencia",
-    "ca": "Se'ls acusa de lesions; a un d'ells també de robatori amb violència",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-22T21:30:44.726Z",
-  "slug": "detenidos-dos-hermanos-por-agredir-y-robar-a-un-hombre-cerca-de-una-62023",
-  "status": "verified",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4900425.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2775265/detenidos-dos-hermanos-por-dar-paliza-robar-hombre-inmediaciones-discoteca-palma.html"
-  }
  },
  {
   "id": "st9d8eb27905",
@@ -4661,9 +5191,64 @@
     "published": "2026-12-22T10:43:00.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-22T15:20:57.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "gemini/gemini-flash-lite-latest",
+  "writtenAt": "2026-12-23T01:43:44.159Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Ayuntamiento de sa Pobla aprueba un presupuesto de 18,25 millones para 2027",
+   "summary": "El pleno municipal ha dado luz verde a unas cuentas centradas en la seguridad ciudadana y la mejora del alumbrado público.",
+   "body": [
+    "El Ayuntamiento de sa Pobla ha aprobado el proyecto de presupuestos municipales para 2027, que asciende a 18.250.996,75 euros. Las cuentas buscan permitir el desarrollo de proyectos estratégicos con financiación propia desde el inicio del ejercicio.",
+    "El concejal de Hacienda, Joan Pérez, mencionado por Última Hora, ha destacado como ejes principales la seguridad ciudadana, la renovación del alumbrado público y el refuerzo de los servicios municipales."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de sa Pobla aprova un pressupost de 18,25 milions per al 2027",
+   "summary": "El ple municipal ha donat llum verda a uns comptes centrats en la seguretat ciutadana i la millora de l'enllumenat públic.",
+   "body": [
+    "L'Ajuntament de sa Pobla ha aprovat el projecte de pressupostos municipals per al 2027, que ascendeix a 18.250.996,75 euros. Els comptes pretenen permetre el desenvolupament de projectes estratègics amb finançament propi des de l'inici de l'exercici.",
+    "El regidor d'Hisenda, Joan Pérez, esmentat per Última Hora, ha destacat com a eixos principals la seguretat ciutadana, la renovació de l'enllumenat públic i el reforç dels serveis municipals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El presupuesto municipal para 2027 asciende a 18.250.996,75 euros.",
+    "ca": "El pressupost municipal per al 2027 ascendeix a 18.250.996,75 euros.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El concejal de Hacienda es Joan Pérez.",
+    "ca": "El regidor d'Hisenda és Joan Pérez.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [
+   {
+    "es": "F1 indica que el presupuesto se aprobó 'este martes', mientras que F2 señala que fue 'este lunes'.",
+    "ca": "F1 indica que el pressupost es va aprovar 'aquest dimarts', mentre que F2 assenyala que va ser 'aquest dilluns'.",
+    "sources": []
+   }
+  ],
+  "contradiction": true,
+  "updatedAt": "2026-12-23T01:43:44.159Z",
+  "slug": "el-ayuntamiento-de-sa-pobla-aprueba-un-presupuesto-de-18-25-millones-ce0c2",
+  "status": "disputed",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9071d373-e3cb-42c1-8c0f-83cdfa87ef3b_16-9-aspect-ratio_default_0_x1024y462.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/22/sa-pobla-aprueba-presupuesto-18-137758577.html"
+  }
  },
  {
   "id": "st819cb6f7b9",
@@ -4741,7 +5326,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/1919295a-fdb4-4cd6-a264-d3de3476cabf_16-9-aspect-ratio_default_0_x1000y444.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/22/pacha-record-solidario-fiesta-ibiza-137761422.html"
-  }
+  },
+  "distinctFrom": [
+   "stb922f6b421"
+  ]
  },
  {
   "id": "st1963675852",
@@ -4759,6 +5347,128 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-22T10:38:00.000Z"
+ },
+ {
+  "id": "st91c8f62023",
+  "createdAt": "2026-12-22T15:48:44.089Z",
+  "firstPublished": "2026-12-22T10:24:02.000Z",
+  "articles": [
+   {
+    "id": "6a9b9cfa0cba",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2775265/detenidos-dos-hermanos-por-dar-paliza-robar-hombre-inmediaciones-discoteca-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Detenidos dos hermanos por dar una paliza y robar a un hombre en las inmediaciones de una discoteca de Palma",
+    "published": "2026-12-22T13:38:28.000Z"
+   },
+   {
+    "id": "a4c39250854e",
+    "url": "https://www.mallorcadiario.com/detenidos-dos-hermanos-apalizar-joven-puertas-discoteca-paseo-maritimo-palma",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Detenidos dos hermanos por apalizar a un joven a las puertas de una discoteca del Paseo Marítimo",
+    "published": "2026-12-22T11:03:33.000Z"
+   },
+   {
+    "id": "3bbaf779ea9e",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/22/detenidos-dar-paliza-hombre-robarle-137750777.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Dos detenidos por dar una paliza a un hombre y robarle en el Paseo Marítimo de Palma",
+    "published": "2026-12-22T12:28:49.000Z"
+   },
+   {
+    "id": "5844dab49d3a",
+    "url": "https://www.europapress.es/illes-balears/noticia-detienen-dos-hombres-dar-paliza-robar-hombre-salida-discoteca-palma-20261222112402.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Detienen a dos hombres por dar una paliza y robar a un hombre a la salida de una discoteca de Palma",
+    "published": "2026-12-22T10:24:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T13:38:28.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-23T01:43:10.621Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Detenidos dos hermanos por agredir y robar a un hombre en el Paseo Marítimo de Palma",
+   "summary": "La Policía Nacional ha arrestado a dos varones dominicanos por presuntamente golpear y sustraer pertenencias a un hombre tras una discusión en una discoteca.",
+   "body": [
+    "La Policía Nacional ha detenido en Palma a dos hermanos de nacionalidad dominicana por su presunta implicación en una agresión y un robo ocurridos en las inmediaciones de una discoteca del Paseo Marítimo. Según los hechos, los sospechosos se enzarzaron en una discusión con la víctima, a quien propinaron un golpe en la cabeza con una botella, tiraron al suelo y patearon por todo el cuerpo antes de sustraerle un teléfono móvil, un reloj y dos cadenas.",
+    "La víctima tuvo que ser hospitalizada a causa de las lesiones sufridas. La investigación, que continúa abierta, intenta determinar quién causó la herida al segundo de los detenidos, según informa Mallorcadiario. A los acusados se les imputan los delitos de lesiones, y a uno de ellos, además, el de robo con violencia."
+   ]
+  },
+  "ca": {
+   "title": "Detinguts dos germans per agredir i robar un home al Passeig Marítim de Palma",
+   "summary": "La Policia Nacional ha detingut dos homes dominicans per presumptament agredir i sustraure pertinences a un home després d'una discussió en una discoteca.",
+   "body": [
+    "La Policia Nacional ha detingut a Palma dos germans de nacionalitat dominica per la seva presumpta implicació en una agressió i un robatori ocorreguts a les immediacions d'una discoteca del Passeig Marítim. Segons els fets, els sospitosos es van enfrontar en una discussió amb la víctima, a qui van donar un cop al cap amb una ampolla, van tirar a terra i van patinar per tot el cos abans de sustraure-li un telèfon mòbil, un rellotge i dues cadenes.",
+    "La víctima va haver de ser hospitalitzada a causa de les lesions patides. La investigació, que continua oberta, intenta determinar qui va causar la ferida al segon dels detinguts, segons informa Mallorcadiario. Als acusats se'ls imputen els delictes de lesions, i a un d'ells, a més, el de robatori amb violència."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos hombres dominicanos, hermanos entre sí, han sido detenidos por la Policía Nacional.",
+    "ca": "Dos homes dominicans, germans entre si, han estat detinguts per la Policia Nacional.",
+    "sources": [
+     "mallorcadiario",
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La agresión y el robo ocurrieron cerca de una discoteca en el Paseo Marítimo de Palma.",
+    "ca": "L'agressió i el robatori van ocórrer a prop d'una discoteca al Passeig Marítim de Palma.",
+    "sources": [
+     "europapress",
+     "mallorcadiario",
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "A la víctima le sustrajeron un teléfono móvil, un reloj y dos cadenas.",
+    "ca": "A la víctima li van sustraure un telèfon mòbil, un rellotge i dues cadenes.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La víctima fue hospitalizada tras recibir un botellazo en la cabeza y patadas.",
+    "ca": "La víctima va haver de ser hospitalitzada després de rebre un cop d'ampolla al cap i patinades.",
+    "sources": [
+     "europapress",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se investiga quién hirió al segundo detenido.",
+    "ca": "S'investiga qui va ferir el segon detingut.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:43:10.621Z",
+  "slug": "detenidos-dos-hermanos-por-agredir-y-robar-a-un-hombre-cerca-de-una-62023",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4900425.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2775265/detenidos-dos-hermanos-por-dar-paliza-robar-hombre-inmediaciones-discoteca-palma.html"
+  },
+  "distinctFrom": [
+   "st1e60320514",
+   "st72099b04cd",
+   "stde7645f596"
+  ]
  },
  {
   "id": "stee54f78872",
@@ -4847,7 +5557,128 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/ff14597d-3cb7-4ca2-9a4f-cf02ae5cc3b5_16-9-aspect-ratio_default_0_x762y359.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/22/detenidos-dar-paliza-hombre-robarle-137750777.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st91c8f62023",
+  "distinctFrom": [
+   "st1e60320514",
+   "st72099b04cd",
+   "stde7645f596"
+  ]
+ },
+ {
+  "id": "st679b3e96f0",
+  "createdAt": "2026-12-22T15:48:44.089Z",
+  "firstPublished": "2026-12-22T10:24:00.000Z",
+  "articles": [
+   {
+    "id": "10320cebe1de",
+    "url": "https://www.mallorcadiario.com/gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "'El Gordo' pasa de largo y el Sorteo de Navidad deja solo parte de un quinto en Ciutadella, Pollença y Palma",
+    "published": "2026-12-22T12:42:11.000Z"
+   },
+   {
+    "id": "970be71046d2",
+    "url": "https://www.europapress.es/illes-balears/noticia-gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma-20261222130915.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "'El Gordo' pasa de largo y el Sorteo de Navidad deja solo parte de un quinto en Ciutadella, Pollença y Palma",
+    "published": "2026-12-22T12:09:15.000Z"
+   },
+   {
+    "id": "5dfd4b6511e7",
+    "url": "https://www.periodicodeibiza.es/noticias/nacional/2026/12/22/2775069/11076-gordo-loteria-navidad-2026.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El 11.076, el 'Gordo' de la Lotería de Navidad 2026",
+    "published": "2026-12-22T10:28:29.000Z"
+   },
+   {
+    "id": "c07c04dfc6ce",
+    "url": "https://www.noudiari.es/local-ibiza/el-gordo-de-navidad-el-11076-reparte-suerte-en-aranda-de-duero-cadiz-malaga-y-plasencia/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Gordo de Navidad, el 11076, reparte suerte en Aranda de Duero, Cádiz, Málaga y Plasencia",
+    "published": "2026-12-22T10:27:32.000Z"
+   },
+   {
+    "id": "eaaedaac3de5",
+    "url": "https://www.ultimahora.es/noticias/nacional/2026/12/22/2774905/11076-gordo-loteria-navidad-olvida-baleares.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "11.076, el Gordo de la Lotería de Navidad, se olvida de Baleares",
+    "published": "2026-12-22T10:24:00.000Z"
+   },
+   {
+    "id": "c9c391288c92",
+    "url": "https://www.menorca.info/actualidad/nacional/2026/12/22/2774905/11076-gordo-loteria-navidad-olvida-baleares.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "11.076, el Gordo de la Lotería de Navidad, se olvida de Baleares",
+    "published": "2026-12-22T10:24:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T12:42:11.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:43:18.812Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Gordo de la Lotería de Navidad 2026 no llega a Baleares",
+   "summary": "El número 11.076, que ganó el primer premio del sorteo, se vendió en Burgos, Cádiz, Cáceres y Málaga, mientras que en Baleares se comercializaron sólo seis décimos del quinto premio 09.445.",
+   "body": [
+    "El 22 de diciembre de 2026, el Gordo de la Lotería de Navidad, el número 11.076, se vendió en las provincias de Burgos, Cádiz, Cáceres y Málaga, según los medios Última Hora, Noudiari y Menorca · Es Diari. No se registró ningún décimo de este número en las Islas Baleares, ni en Ibiza ni Formentera.",
+    "En la propia isla, la única presencia del sorteo fue la venta de seis décimos del quinto premio 09.445, con un valor total de 36.000 euros, distribuidos en Ciutadella, Pollença y Palma (Can Pastilla), según Europa Press Baleares y mallorcadiario.com. No se vendieron décimos del Gordo ni de los grandes premios en las islas."
+   ]
+  },
+  "ca": {
+   "title": "El Gordo de la Loteria de Nadal 2026 no arriba a les Illes Balears",
+   "summary": "El número 11.076, que va a l’extrem premi del sorteig, es venut a Burgos, Cádiz, Cáceres i Màlaga, mentre que a les Illes Balears només es van vendre sis décims del cinquè premi 09.445.",
+   "body": [
+    "El 22 de desembre de 2026, el Gordo de la Loteria de Nadal, el número 11.076, es va vendre a les províncies de Burgos, Cádiz, Cáceres i Màlaga, segons els mitjans Última Hora, Noudiari i Menorca · Es Diari. No es va registrar cap décim d’aquest número a les Illes Balears, ni a Ibiza ni a Formentera.",
+    "A la pròpia illa, la única presència del sorteig va ser la venda de sis décims del cinquè premi 09.445, amb un valor total de 36.000 euros, distribuïts a Ciutadella, Pollença i Palma (Can Pastilla), segons Europa Press Baleares i mallorcadiario.com. No es van vendre décims del Gordo ni dels grans premis a les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El número 11.076 se vendió en Burgos, Cádiz, Cáceres y Málaga",
+    "ca": "El número 11.076 es va vendre a Burgos, Cádiz, Cáceres i Màlaga",
+    "sources": [
+     "ultimahora",
+     "noudiari",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "En Baleares se vendieron seis décimos del quinto premio 09.445",
+    "ca": "A les Illes Balears es van vendre sis décims del cinquè premi 09.445",
+    "sources": [
+     "europapress",
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:43:18.812Z",
+  "slug": "el-gordo-no-llega-a-baleares-y-solo-se-venden-seis-decimos-del-quinto-e96f0",
+  "status": "verified",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261222130915_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-gordo-pasa-largo-sorteo-navidad-deja-solo-parte-quinto-ciutadella-pollenca-palma-20261222130915.html"
+  },
+  "distinctFrom": [
+   "stddc6af6e72",
+   "sta2f11b97fd",
+   "st9f787a8164",
+   "st32a89e332f"
+  ]
  },
  {
   "id": "st071f9ef217",
@@ -4942,7 +5773,12 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4900303.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/nacional/2026/12/22/2774905/11076-gordo-loteria-navidad-olvida-baleares.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st679b3e96f0",
+  "distinctFrom": [
+   "sta2f11b97fd"
+  ]
  },
  {
   "id": "st7ccdb9e784",
@@ -5092,6 +5928,421 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-22T11:33:36.000Z"
+ },
+ {
+  "id": "st59bb88b788",
+  "createdAt": "2026-12-23T01:42:55.726Z",
+  "firstPublished": "2026-12-22T10:04:00.000Z",
+  "articles": [
+   {
+    "id": "c6100da9eac8",
+    "url": "https://www.menorca.info/menorca/local/2026/12/22/2774983/red-electrica-culmina-instalacion-baterias-mercadal-inicia-fase-pruebas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Red Eléctrica culmina la instalación de las baterías de Es Mercadal e inicia la fase de pruebas",
+    "published": "2026-12-22T10:04:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T10:04:00.000Z"
+ },
+ {
+  "id": "st1c24fb141c",
+  "createdAt": "2026-12-22T15:48:44.089Z",
+  "firstPublished": "2026-12-22T09:58:32.000Z",
+  "articles": [
+   {
+    "id": "3ac5f1a56cad",
+    "url": "https://www.arabalears.cat/politica/aprovats-pressupostos-palma-despres-l-abstencio-quatre-dies-vox_1_5951492.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Aprovats els pressupostos de Palma, després de l’abstenció de fa quatre dies de Vox",
+    "published": "2026-12-22T14:11:05.000Z"
+   },
+   {
+    "id": "896eb3111d25",
+    "url": "https://ib3.org/pp-i-vox-aproven-els-comptes-de-lajuntament-de-palma-per-al-2027",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "PP i Vox aproven els comptes de l’Ajuntament de Palma per al 2027",
+    "published": "2026-12-22T13:41:08.000Z"
+   },
+   {
+    "id": "82bb91ae600f",
+    "url": "https://www.europapress.es/illes-balears/noticia-palma-aprueba-cuartos-presupuestos-legislatura-votos-pp-vox-670-millones-euros-2027-20261222105832.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Palma aprueba sus cuartos presupuestos de la legislatura con los votos del PP y Vox: 691 millones de euros para 2027",
+    "published": "2026-12-22T09:58:32.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T14:11:05.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:43:36.244Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Ayuntamiento de Palma aprueba el presupuesto 2027 con 691 millones de euros",
+   "summary": "El pleno de Palma, con la mayoría del PP y Vox, aprobó el presupuesto municipal para 2027, que asciende a 691 millones de euros y supone un incremento interanual del 10,3 %.",
+   "body": [
+    "El pleno del Ayuntamiento de Palma, con los votos de la mayoría conformada por el PP y Vox, aprobó de forma definitiva el presupuesto municipal para 2027. Según Europa Press, el importe asciende a 691 millones de euros, con un incremento interanual del 10,3 %.",
+    "En contraste, IB3 Notícies indica que el presupuesto es de 670 millones de euros y que el incremento es de casi el 7 %. Además, Ara Balears menciona una cifra de 690 millones de euros, con el mismo incremento del 10,3 %. La votación se realizó en una sesión extraordinaria el martes, después de que Vox se abstuviera en la Comisión de Comptes cuatro días antes."
+   ]
+  },
+  "ca": {
+   "title": "L’Ajuntament de Palma aprova el pressupost 2027 amb 691 milions d’euros",
+   "summary": "El ple de Palma, amb la majoria del PP i Vox, aprovà el pressupost municipal per a 2027, que arriba a 691 milions d’euros i suposa un increment interanual del 10,3 %.",
+   "body": [
+    "El ple de l’Ajuntament de Palma, amb els vots de la majoria conformada pel PP i Vox, aprovà de manera definitiva el pressupost municipal per a 2027. Segons l’Europa Press, l’import és de 691 milions d’euros, amb un increment interanual del 10,3 %.",
+    "En canvi, IB3 Notícies informa que el pressupost és de 670 milions d’euros i que l’increment és d’aproximadament el 7 %. A més, Ara Balears menciona una cifra de 690 milions d’euros, amb el mateix increment del 10,3 %. La votació es va fer en una sessió extraordinària el dimarts, després que Vox s’abstigués a la Comissió de Comptes quatre dies abans."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Presupuesto 2027: 691 millones de euros, incremento 10,3 %",
+    "ca": "Pressupost 2027: 691 milions d’euros, increment 10,3 %",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "Presupuesto 2027: 670 millones de euros, incremento casi 7 %",
+    "ca": "Pressupost 2027: 670 milions d’euros, increment gairebé el 7 %",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Presupuesto 2027: 690 millones de euros, incremento 10,3 %",
+    "ca": "Pressupost 2027: 690 milions d’euros, increment 10,3 %",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-12-23T01:43:36.244Z",
+  "slug": "el-ayuntamiento-de-palma-aprueba-el-presupuesto-2027-con-cifras-b141c",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/29cd4bb1-9edf-4856-8225-d214063daae6_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/politica/aprovats-pressupostos-palma-despres-l-abstencio-quatre-dies-vox_1_5951492.html"
+  }
+ },
+ {
+  "id": "st178ad110c6",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T09:41:45.000Z",
+  "articles": [
+   {
+    "id": "7077cc190ca4",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/22/2774971/ibiza-impulsa-recuperacion-bahia-talamanca-mano-manu-sanfelix.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Ibiza impulsa la recuperación de la bahía de Talamanca de la mano de Manu Sanfélix",
+    "published": "2026-12-22T09:41:45.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T09:41:45.000Z"
+ },
+ {
+  "id": "std0229572ff",
+  "createdAt": "2026-12-22T21:26:13.677Z",
+  "firstPublished": "2026-12-22T09:40:55.000Z",
+  "articles": [
+   {
+    "id": "d6b6bbb8d7d5",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-consell-de-ibiza-destina-750-000-euros-a-renovar-las-aceras-del-nucleo-urbano-de-sant-antoni/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Consell destina 750.000 euros a renovar las aceras del núcleo urbano de Sant Antoni",
+    "published": "2026-12-22T11:09:52.000Z"
+   },
+   {
+    "id": "ab8bbc3c961b",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/22/2774973/consell-ibiza-destina-750000-euros-renovar-aceras-sant-antoni.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Consell de Ibiza destina 750.000 euros a renovar las aceras de Sant Antoni",
+    "published": "2026-12-22T09:40:55.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T11:09:52.000Z",
+  "writeErrors": 1
+ },
+ {
+  "id": "st172f4e3c02",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T09:29:00.000Z",
+  "articles": [
+   {
+    "id": "4398939234c5",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/22/loteria-navidad-deja-quinto-premio-137736140.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La Lotería de Navidad deja un quinto premio en Mallorca con el número 09445",
+    "published": "2026-12-22T09:32:24.000Z"
+   },
+   {
+    "id": "efa7df0013a2",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/22/2774965/9445-deja-quinto-premio-palma-pollenca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El 9.445 deja un quinto premio en Palma y Pollença",
+    "published": "2026-12-22T09:29:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T09:32:24.000Z",
+  "writeErrors": 1
+ },
+ {
+  "id": "st807076b4c4",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T09:27:53.000Z",
+  "articles": [
+   {
+    "id": "ce39e5bb9b50",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/22/2774949/fabinho-puede-salir-del-palma-futsal-este-invierno.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Fabinho puede salir del Palma Futsal este invierno",
+    "published": "2026-12-22T09:27:53.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T09:27:53.000Z"
+ },
+ {
+  "id": "st8d7c207c06",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T09:27:11.000Z",
+  "articles": [
+   {
+    "id": "716f93a555a1",
+    "url": "https://www.europapress.es/illes-balears/noticia-uib-dispondra-presupuesto-197-millones-euros-2027-casi-menos-ano-pasado-20261222102711.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "La UIB dispondrá de un presupuesto de unos 197 millones de euros para 2027, casi un 3% menos que el año pasado",
+    "published": "2026-12-22T09:27:11.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T09:27:11.000Z"
+ },
+ {
+  "id": "st27792a4d69",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T09:05:00.000Z",
+  "articles": [
+   {
+    "id": "5216935deca1",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/22/2774917/consternacion-porreres-por-fallecimiento-toni-martorell-gran-divulgador-del-mundo-agrario.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Consternación en Porreres por el fallecimiento de Toni Martorell, gran divulgador del mundo agrario",
+    "published": "2026-12-22T09:05:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T09:05:00.000Z"
+ },
+ {
+  "id": "st16cb324eae",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T08:49:53.000Z",
+  "articles": [
+   {
+    "id": "c00826cccdd7",
+    "url": "https://www.periodicodeibiza.es/noticias/te-puede-interesar/2026/12/22/2774903/once-normas-catorce-anos-presion-sobre-quien-alquila-casa-turistas-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Once normas en catorce años: la presión sobre quien alquila su casa a turistas en Ibiza",
+    "published": "2026-12-22T08:49:53.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T08:49:53.000Z"
+ },
+ {
+  "id": "st99f428bb1a",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T08:32:00.000Z",
+  "articles": [
+   {
+    "id": "ceb5cb41bc2e",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/22/hallan-sano-salvo-hombre-desaparecido-137739063.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Hallan sano y salvo al hombre desaparecido hace una semana en Lloret",
+    "published": "2026-12-22T09:22:39.000Z"
+   },
+   {
+    "id": "ad84ecb911ff",
+    "url": "https://www.arabalears.cat/societat/localitzen-santa-ponca-l-home-desaparegut-lloret-vistalegre-setmana_1_5951086.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Localitzen amb vida l’home desaparegut a Lloret de Vistalegre fa una setmana",
+    "published": "2026-12-22T08:58:29.000Z"
+   },
+   {
+    "id": "468b2755300d",
+    "url": "https://www.europapress.es/illes-balears/noticia-localizan-hombre-desaparecido-lloret-vistalegre-20261222093340.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Localizan con vida al hombre desaparecido en Lloret de Vistalegre",
+    "published": "2026-12-22T08:33:40.000Z"
+   },
+   {
+    "id": "ba2d3dfac35b",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/22/2774891/localizan-vida-bernat-vecino-lloret-desaparecido-hace-mas-semana.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Localizan con vida a Bernat R., el vecino de Lloret desaparecido hace más de una semana",
+    "published": "2026-12-22T08:32:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-22T09:22:39.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:43:24.386Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Localizan con vida al hombre desaparecido en Lloret de Vistalegre",
+   "summary": "La Guardia Civil encontró con vida a Bernat R., de 58 años, desaparecido desde la semana pasada en Lloret de Vistalegre, y lo trasladó al hospital Son Espases.",
+   "body": [
+    "La Guardia Civil localizó al hombre que había desaparecido en Lloret de Vistalegre la semana pasada. Según Última Hora, el varón fue detectado en la zona de Santa Ponça y fue ingresado en un centro hospitalario. Diario de Mallorca indica que el hallazgo se produjo en el término municipal de Calvià y que el detenido, identificado como Bernardo R.R., de 58 años, fue trasladado al hospital Son Espases en estado desorientado pero sano y salvo.",
+    "Ara Balears aporta más detalle sobre el momento y el lugar exactos: la búsqueda concluyó el lunes alrededor de las 21.45 horas en la zona del Caló d’en Pellicer, en Santa Ponça, según informó el Institut Armat. Europa Press Baleares confirma que la localización se dio el martes, sin precisar el lugar."
+   ]
+  },
+  "ca": {
+   "title": "Localitzen amb vida l’home desaparegut a Lloret de Vistalegre",
+   "summary": "La Guàrdia Civil ha trobat amb vida a Bernat R., de 58 anys, desaparegut des de fa una setmana a Lloret de Vistalegre, i l’ha traslladat a l’hospital Son Espases.",
+   "body": [
+    "La Guàrdia Civil ha localitzat l’home que havia desaparegut a Lloret de Vistalegre la setmana passada. Segons Última Hora, el varó va ser detectat a la zona de Santa Ponça i va ser ingressat en un centre hospitalari. El Diario de Mallorca indica que el troballa es va produir al terme municipal de Calvià i que l’individu, identificat com a Bernardo R.R., de 58 anys, va ser traslladat a l’hospital Son Espases en estat desorientat però en bon estat.",
+    "Ara Balears aporta més detalls sobre l’hora i el lloc exactes: la recerca va concloure aquest dilluns cap a les 21.45 hores a la zona del Caló d’en Pellicer, a Santa Ponça, segons informa l’Institut Armat. Europa Press Baleares confirma que la localització es va donar dimarts, sense precisar el lloc."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Nombre: Bernat R. / Bernardo R.R.",
+    "ca": "Nom: Bernat R. / Bernardo R.R.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Edad: 58 años",
+    "ca": "Edat: 58 anys",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Fecha de desaparición: 13 de diciembre (según Diario de Mallorca) y 14 de diciembre (según Europa Press)",
+    "ca": "Data de desaparició: 13 de desembre (segons Diario de Mallorca) i 14 de desembre (segons Europa Press)",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Lugar de localización: zona de Santa Ponça, Caló d’en Pellicer, Calvià",
+    "ca": "Lloc de localització: zona de Santa Ponça, Caló d’en Pellicer, Calvià",
+    "sources": [
+     "ultimahora",
+     "arabalears",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Hora de hallazgo: 21.45 horas (según Ara Balears)",
+    "ca": "Hora del troballa: 21.45 hores (segons Ara Balears)",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-12-23T01:43:24.386Z",
+  "slug": "localizan-con-vida-al-hombre-desaparecido-en-lloret-de-vistalegre-8bb1a",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e66161b6-48d2-440a-b7f6-1b2e7b7fa9be_16-9-aspect-ratio_default_0_x369y190.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/22/hallan-sano-salvo-hombre-desaparecido-137739063.html"
+  }
+ },
+ {
+  "id": "st0e4288f894",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T08:07:26.000Z",
+  "articles": [
+   {
+    "id": "5dde5e805f0a",
+    "url": "https://www.europapress.es/illes-balears/noticia-pernoctaciones-hoteleras-baleares-disminuyen-167-noviembre-20261222090726.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Las pernoctaciones hoteleras en Baleares disminuyen un 16,7% en noviembre",
+    "published": "2026-12-22T08:07:26.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T08:07:26.000Z"
+ },
+ {
+  "id": "ste36d3baeec",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T07:46:00.000Z",
+  "articles": [
+   {
+    "id": "18409e1aee21",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/22/2774875/como-cobrar-premios-loteria-navidad-2026-donde-hacerlo-cuando.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Cómo cobrar los premios de la Lotería de Navidad 2026: dónde hacerlo y cuándo",
+    "published": "2026-12-22T07:46:00.000Z"
+   },
+   {
+    "id": "af3a2f760491",
+    "url": "https://www.menorca.info/actualidad/nacional/2026/12/22/2774875/como-cobrar-premios-loteria-navidad-2026-donde-hacerlo-cuando.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cómo cobrar los premios de la Lotería de Navidad 2026: dónde hacerlo y cuándo",
+    "published": "2026-12-22T07:46:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T07:46:00.000Z"
+ },
+ {
+  "id": "st92ce2d58f8",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T07:46:00.000Z",
+  "articles": [
+   {
+    "id": "6c370e6a8b94",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/22/2774349/honeycomb-life-gana-impulsa-startup-cambra-mallorca-proyecto-innovacion-social-dirigido-ninos-discapacidad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "HoneyComb Life gana Impulsa Startup de Cambra Mallorca con un proyecto de innovación social dirigido a niños con discapacidad",
+    "published": "2026-12-22T07:46:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T07:46:00.000Z"
  },
  {
   "id": "st32584daf88",
@@ -7279,6 +8530,31 @@
   "lastArticleAt": "2026-12-22T02:58:01.000Z"
  },
  {
+  "id": "stb5593c135e",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-22T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "9a3a94696333",
+    "url": "https://www.periodicodeibiza.es/vips/quiosco-rosa/2026/12/22/2774237/aitana-paso-mas-relacion-baleares-compra-duplex-millon-euros.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Aitana da un paso más en su relación con Baleares y se compra un dúplex de un millón de euros",
+    "published": "2026-12-22T02:58:01.000Z"
+   },
+   {
+    "id": "a454d922df3e",
+    "url": "https://www.menorca.info/vips/quiosco-rosa/2026/12/22/2774237/aitana-paso-mas-relacion-baleares-compra-duplex-millon-euros.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Aitana da un paso más en su relación con Baleares y se compra un dúplex de un millón de euros",
+    "published": "2026-12-22T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-22T02:58:01.000Z"
+ },
+ {
   "id": "stbca1ad84a4",
   "createdAt": "2026-12-22T01:21:52.721Z",
   "firstPublished": "2026-12-21T22:31:45.000Z",
@@ -7750,6 +9026,23 @@
   "distinctFrom": [
    "stf087844f84"
   ]
+ },
+ {
+  "id": "stee24f1003b",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T19:09:03.000Z",
+  "articles": [
+   {
+    "id": "b9199fa025ed",
+    "url": "https://www.ara.cat/politica/armengol-fara-replica-feijoo-debat-d-investidura_1_5950599.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Armengol farà la rèplica a Feijóo al debat d’investidura",
+    "published": "2026-12-21T19:09:03.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T19:09:03.000Z"
  },
  {
   "id": "st75271d9ac2",
@@ -8793,6 +10086,23 @@
   }
  },
  {
+  "id": "st3548d37984",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T17:00:36.000Z",
+  "articles": [
+   {
+    "id": "7b294bd4f5a4",
+    "url": "https://www.ara.cat/societat/loteria-nadal-2026-directe_6_5917235.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "La grossa de Nadal esquiva Catalunya, que sí que rep part del segon premi i diversos cinquens",
+    "published": "2026-12-21T17:00:36.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T17:00:36.000Z"
+ },
+ {
   "id": "st34d7b127dc",
   "createdAt": "2026-12-21T18:52:25.923Z",
   "firstPublished": "2026-12-21T16:30:20.000Z",
@@ -9655,62 +10965,72 @@
     "lang": "es",
     "title": "Cort propone la proclamación de Rosa Bueno Castellanos como Hija Adoptiva de Palma",
     "published": "2026-12-21T13:46:00.000Z"
+   },
+   {
+    "id": "69beac36bf1f",
+    "url": "https://www.arabalears.cat/societat/palma-nomena-rosa-bueno-filla-adoptiva-concedeix-medalla-d-or-set-persones-entitats_1_5951115.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Palma nomena Rosa Bueno Filla Adoptiva i concedeix la Medalla d’Or a set persones i entitats",
+    "published": "2026-12-22T09:53:14.000Z"
+   },
+   {
+    "id": "40e196374260",
+    "url": "https://www.europapress.es/illes-balears/noticia-palma-aprueba-nombramiento-activista-social-dirigente-vecinal-rosa-bueno-castellanos-hija-adoptiva-20261222095847.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Palma aprueba el nombramiento de la activista social y dirigente vecinal Rosa Bueno Castellanos como Hija Adoptiva",
+    "published": "2026-12-22T08:58:47.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-21T18:21:12.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-21T18:54:49.911Z",
+  "lastArticleAt": "2026-12-22T09:53:14.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-23T01:43:21.315Z",
   "islands": [
    "mallorca"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "El Ayuntamiento de Palma propone a Rosa Bueno Castellanos como Hija Adoptiva a título póstumo",
-   "summary": "El Pleno municipal de Palma debatirá este martes la proclamación póstuma de Rosa Bueno Castellanos como Hija Adoptiva de la ciudad y la entrega de siete Medallas de Oro 2026.",
+   "title": "Palma propone la proclamación de Rosa Bueno Castellanos como Hija Adoptiva y la concesión de siete Medallas de Oro de la Ciudad",
+   "summary": "El Ayuntamiento de Palma presentará al Pleno la proclamación póstuma de Rosa Bueno Castellanos como Hija Adoptiva y la entrega de siete Medallas de Oro de la Ciudad correspondientes al año 2026.",
    "body": [
-    "El Ayuntamiento de Palma someterá a votación del Pleno, reunido en sesión extraordinaria este martes, la proclamación de Rosa Bueno Castellanos como Hija Adoptiva de la Ciudad a título póstumo. La iniciativa, anunciada por la corporación local, forma parte de los actos de reconocimiento institucional.",
-    "Asimismo, el Pleno aprobará la concesión de siete Medallas de Oro de la Ciudad correspondientes al año 2026 a los siguientes destinatarios: Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, la Federació de Futbol de les Illes Balears (FFIB), l’Escola Mata de Jonc y el Rotary Club de Mallorca."
+    "El Ayuntamiento de Palma ha decidido someter al Pleno municipal, en sesión extraordinaria del próximo martes, la proclamación de Rosa Bueno Castellanos como Hija Adoptiva de la Ciudad a título póstumo. La propuesta incluye también la concesión de siete Medallas de Oro de la Ciudad correspondientes al año 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, Federació de Futbol de les Illes Balears (FFIB), Escola Mata de Jonc y Rotary Club de Mallorca.",
+    "Según los medios Última Hora y Mallorcadiario.com, la propuesta se presentará el martes 22 de diciembre. Ara Balears y dBalears coinciden en los detalles de la propuesta, mientras que Europa Press Baleares menciona la entrega de la Medalla de Oro PALMA el 22 de diciembre, sin detallar los receptores. No se han encontrado contradicciones entre las fuentes."
    ]
   },
   "ca": {
-   "title": "L'Ajuntament de Palma proposa Rosa Bueno Castellanos com a Filla Adoptiva a títol pòstum",
-   "summary": "El Ple municipal de Palma debatrà aquest dimarts la proclamació pòstuma de Rosa Bueno Castellanos com a Filla Adoptiva de la ciutat i l'atorgament de set Medalles d'Or 2026.",
+   "title": "Palma proposa la proclamació de Rosa Bueno Castellanos com a Filla Adoptiva i la concessió de set Medalles d’Or de la Ciutat",
+   "summary": "L'Ajuntament de Palma presentarà al Ple la proclamació póstuma de Rosa Bueno Castellanos com a Filla Adoptiva i la entrega de set Medalles d’Or de la Ciutat corresponents a l'any 2026.",
    "body": [
-    "L'Ajuntament de Palma sotmetrà a l'aprovació del Ple, reunit en sessió extraordinària aquest dimarts, la proclamació de Rosa Bueno Castellanos com a Filla Adoptiva de la Ciutat a títol pòstum. La proposta, comunicada per l'entitat local, forma part dels actes de reconeixement institucional.",
-    "A més, el Ple aprovarà la concessió de set Medalles d'Or de la Ciutat corresponents a l'any 2026 a: Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, la Federació de Futbol de les Illes Balears (FFIB), l'Escola Mata de Jonc i el Rotary Club de Mallorca."
+    "L'Ajuntament de Palma ha decidit sotmetre al Ple municipal, en sessió extraordinària del proper dimarts, la proclamació de Rosa Bueno Castellanos com a Filla Adoptiva de la Ciutat a títol pòstum. La proposta inclou també la concessió de set Medalles d’Or de la Ciutat corresponents a l'any 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, Federació de Futbol de les Illes Balears (FFIB), Escola Mata de Jonc i Rotary Club de Mallorca.",
+    "Segons els mitjans Última Hora i Mallorcadiario.com, la proposta es presentarà el dimarts 22 de desembre. Ara Balears i dBalears coincideixen en els detalls de la proposta, mentre que Europa Press Baleares menciona la entrega de la Medalla d’Or PALMA el 22 de desembre, sense detallar els reben. No s'han trobat contradiccions entre les fonts."
    ]
   },
   "facts": [
    {
-    "es": "Rosa Bueno Castellanos será proclamada Hija Adoptiva de Palma a título póstumo",
-    "ca": "Rosa Bueno Castellanos serà proclamada Filla Adoptiva de Palma a títol pòstum",
+    "es": "Propuesta de proclamación póstuma de Rosa Bueno Castellanos como Hija Adoptiva de Palma",
+    "ca": "Proposta de proclamació pòstum de Rosa Bueno Castellanos com a Filla Adoptiva de Palma",
     "sources": [
      "ultimahora",
      "mallorcadiario",
-     "arabalears"
+     "arabalears",
+     "dbalears"
     ]
    },
    {
-    "es": "El Pleno municipal se reunirá este martes para aprobar la propuesta",
-    "ca": "El Ple municipal es reunirà aquest dimarts per aprovar la proposta",
+    "es": "Concesión de siete Medallas de Oro de la Ciudad de 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, FFIB, Escola Mata de Jonc y Rotary Club de Mallorca",
+    "ca": "Concessió de set Medalles d’Or de la Ciutat de 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, FFIB, Escola Mata de Jonc i Rotary Club de Mallorca",
     "sources": [
      "ultimahora",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Se concederán siete Medallas de Oro de la Ciudad 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, FFIB, Escola Mata de Jonc y Rotary Club de Mallorca",
-    "ca": "Es concediran set Medalles d'Or de la Ciutat 2026 a Carlos García‑Delgado, Elvira Jiménez, Art Palma Contemporani, Castellers de Mallorca, FFIB, Escola Mata de Jonc i Rotary Club de Mallorca",
-    "sources": [
-     "ultimahora",
-     "arabalears"
+     "arabalears",
+     "dbalears"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-21T18:54:49.911Z",
+  "updatedAt": "2026-12-23T01:43:21.315Z",
   "slug": "el-ayuntamiento-de-palma-propone-a-rosa-bueno-castellanos-como-hija-440c6",
   "status": "verified",
   "image": {
@@ -12221,6 +13541,23 @@
   "lastArticleAt": "2026-12-21T10:40:55.000Z"
  },
  {
+  "id": "st816ea03eb7",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T10:35:32.000Z",
+  "articles": [
+   {
+    "id": "8cc0b78ae942",
+    "url": "https://diumenge.ara.cat/diumenge/loteria-nadal-la-grossa-el-gordo-possibilitats_130_5945384.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Quines probabilitats hi ha que em toqui la loteria?",
+    "published": "2026-12-21T10:35:32.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T10:35:32.000Z"
+ },
+ {
   "id": "stb2750cb804",
   "createdAt": "2026-12-22T01:21:52.722Z",
   "firstPublished": "2026-12-21T10:34:24.000Z",
@@ -12450,10 +13787,76 @@
     "lang": "es",
     "title": "La joven de 16 años herida en el accidente del viernes evoluciona favorablemente en planta en Son Espases",
     "published": "2026-12-21T09:39:27.000Z"
+   },
+   {
+    "id": "f51f21bc2151",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/21/joven-16-anos-herida-accidente-137709479.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La joven de 16 años herida en el accidente del viernes evoluciona favorablemente en planta en Son Espases",
+    "published": "2026-12-21T11:49:24.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T09:39:27.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-21T11:49:24.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-23T01:44:08.664Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Joven de 16 años herida en accidente del viernes evoluciona favorablemente en Son Espases",
+   "summary": "Una menor de 16 años que resultó herida en el accidente del viernes en el que fallecieron dos jóvenes permanece ingresada en planta en el Hospital Son Espases y su estado es favorable, según fuentes hospitalarias.",
+   "body": [
+    "La joven de 16 años que resultó herida el pasado viernes en un accidente en el que murieron un chico de 18 años y una chica de 19 años sigue ingresada en planta del Hospital Son Espases, en Mallorca. Las fuentes hospitalarias confirmaron que su evolución es favorable y que continúa bajo observación médica.",
+    "El accidente, que tuvo lugar el viernes, dejó tres víctimas: dos fallecidos, de 18 y 19 años, y la menor herida. Hasta el momento no se han publicado detalles sobre la causa del siniestro ni sobre la identidad de los fallecidos."
+   ]
+  },
+  "ca": {
+   "title": "Jove de 16 anys ferida en accident del divendres evoluciona favorablement a Son Espases",
+   "summary": "Una menor de 16 anys que va resultar ferida en l'accident del divendres, en el qual van morir dos joves, continua ingressada a planta a l'Hospital Son Espases i el seu estat és favorable, segons fonts hospitalàries.",
+   "body": [
+    "La jove de 16 anys que va resultar ferida el passat divendres en un accident on van morir un noi de 18 anys i una noia de 19 anys continua ingressada a planta de l'Hospital Son Espases, a Mallorca. Les fonts hospitalàries han confirmat que la seva evolució és favorable i que es manté sota observació mèdica.",
+    "L'accident, que va tenir lloc el divendres, va deixar tres víctimes: dos defuncions, de 18 i 19 anys, i la menor ferida. Fins al moment no s'han publicat detalls sobre la causa del sinistre ni sobre la identitat dels defuncionats."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Joven de 16 años herida en accidente del viernes",
+    "ca": "Jove de 16 anys ferida en accident del divendres",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Dos fallecidos: chico de 18 y chica de 19 años",
+    "ca": "Dos defuncions: noi de 18 i noia de 19 anys",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La joven permanece ingresada en planta en el Hospital Son Espases y evoluciona favorablemente",
+    "ca": "La jove continua ingressada a planta a l'Hospital Son Espases i evoluciona favorablement",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-23T01:44:08.664Z",
+  "slug": "joven-de-16-anos-herida-en-accidente-del-viernes-evoluciona-91135",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/06358b42-5a51-451e-a5c8-e2b85c4df28b_16-9-aspect-ratio_default_0_x424y144.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/21/joven-16-anos-herida-accidente-137709479.html"
+  }
  },
  {
   "id": "st1d351b10f3",
@@ -13514,31 +14917,6 @@
   "lastArticleAt": "2026-12-21T02:59:01.000Z"
  },
  {
-  "id": "st66942b893b",
-  "createdAt": "2026-12-21T08:46:17.066Z",
-  "firstPublished": "2026-12-21T02:59:01.000Z",
-  "articles": [
-   {
-    "id": "a83a344d0340",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/21/2772963/baleares-atrae-interes-del-operadores-hoteleros-buscan-expandirse-1.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Baleares atrae el interés del 72 % de los operadores hoteleros que buscan expandirse",
-    "published": "2026-12-21T02:59:01.000Z"
-   },
-   {
-    "id": "685082d1347e",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/21/2772963/baleares-atrae-interes-del-operadores-hoteleros-buscan-expandirse-1.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Baleares atrae el interés del 72 % de los operadores hoteleros que buscan expandirse",
-    "published": "2026-12-21T02:59:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:59:01.000Z"
- },
- {
   "id": "st21c11af8f1",
   "createdAt": "2026-12-21T08:46:17.066Z",
   "firstPublished": "2026-12-21T02:59:01.000Z",
@@ -13801,6 +15179,39 @@
   "lastArticleAt": "2026-12-21T02:59:01.000Z"
  },
  {
+  "id": "st66942b893b",
+  "createdAt": "2026-12-21T08:46:17.066Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "a83a344d0340",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/21/2772963/baleares-atrae-interes-del-operadores-hoteleros-buscan-expandirse-1.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Baleares atrae el interés del 72 % de los operadores hoteleros que buscan expandirse",
+    "published": "2026-12-21T02:59:01.000Z"
+   },
+   {
+    "id": "685082d1347e",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/21/2772963/baleares-atrae-interes-del-operadores-hoteleros-buscan-expandirse-1.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Baleares atrae el interés del 72 % de los operadores hoteleros que buscan expandirse",
+    "published": "2026-12-21T02:59:01.000Z"
+   },
+   {
+    "id": "47fd3d14ac41",
+    "url": "https://www.periodicodeibiza.es/noticias/baleares/2026/12/21/2773933/baleares-atrae-interes-del-hoteleras-quieren-expandirse.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Baleares atrae el interés del 72 % de las hoteleras que quieren expandirse",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:59:01.000Z"
+ },
+ {
   "id": "sta5d609a3dc",
   "createdAt": "2026-12-22T01:21:52.722Z",
   "firstPublished": "2026-12-21T02:58:01.000Z",
@@ -13811,6 +15222,125 @@
     "sourceId": "periodicodeibiza",
     "lang": "es",
     "title": "La ibicenca Irene Colomar, mejor técnica en los Premis Esports IB",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "st23055a8f2d",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "77f2679f3f5a",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/21/2774069/borrasca-diane-deja-rachas-viento-mas-aeropuerto-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "La borrasca Diane deja rachas de viento de más de 80 km/h en el aeropuerto de Ibiza",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "stc4c5096b17",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "a2e235d7e866",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2774051/sant-josep-llena-envelat-los-populares-huevos-fritos-patatas.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sant Josep llena el ‘envelat’ con los populares huevos fritos con patatas",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "stc8f8f8d90a",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "1899bb6fae3b",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2774021/papa-noel-llena-ilusion-santa-gertrudis-puig-valls.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Papá Noel llena de ilusión Santa Gertrudis y Puig d’en Valls",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "stc6a8558ab9",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "879b8e05678e",
+    "url": "https://www.periodicodeibiza.es/opinion/gritos-susurros/2026/12/21/2773977/pedro-miguel-lopez-olvida-tradiciones-culinarias-tierra-ayer-cocino-salsa-nadal.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Pedro Miguel López no se olvida de las tradiciones culinarias de su tierra y ayer cocinó salsa de Nadal",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "st87d5c1622b",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "31afdd247ba0",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2773971/misa-baile-villancicos-para-mayores-can-bonet.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Misa, baile y villancicos para los mayores de Can Bonet",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "st180ec20a5a",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "cd9e21cb0ba4",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2773945/colla-labritja-presenta-libro-sobre-anos-historia.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sa Colla de Labritja presenta el libro sobre sus 40 años de historia",
+    "published": "2026-12-21T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-21T02:58:01.000Z"
+ },
+ {
+  "id": "st16b66e7273",
+  "createdAt": "2026-12-23T01:42:55.727Z",
+  "firstPublished": "2026-12-21T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "90ebae15f246",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/21/2773879/depuradora-coma-desaprovecha-millones-litros-agua-tratada-dia.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "La depuradora de sa Coma desaprovecha 25 millones de litros de agua tratada al día",
     "published": "2026-12-21T02:58:01.000Z"
    }
   ],
@@ -14332,60 +15862,69 @@
     "lang": "es",
     "title": "Jesús se vuelca en su belén viviente: meses de ensayos y más de medio centenar de vecinos implicados",
     "published": "2026-12-20T19:44:13.000Z"
+   },
+   {
+    "id": "b3fcd51148c7",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2774029/jesus-revive-nacimiento-cristo-tradicional-belen-viviente.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Jesús revive el nacimiento de Cristo con su tradicional belén viviente",
+    "published": "2026-12-21T02:58:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-20T19:44:13.000Z",
+  "lastArticleAt": "2026-12-21T02:58:01.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-20T22:49:25.860Z",
+  "writtenAt": "2026-12-23T01:44:16.312Z",
   "islands": [
    "ibiza"
   ],
   "topic": "cultura",
   "es": {
-   "title": "El belén viviente de Jesús reúne a más de medio centenar de vecinos",
-   "summary": "El pueblo de Jesús celebró este domingo su belén viviente, una representación teatral con música en directo que cuenta los episodios bíblicos de la Navidad y cuenta con la participación de casi toda la localidad desde su primera edición en 2023.",
+   "title": "El pueblo de Jesús celebra su belén viviente con la participación de cientos de vecinos",
+   "summary": "Este domingo, la localidad de Jesús volvió a montar su tradicional belén viviente, una representación teatral con música en directo que reúne a gran parte de la comunidad.",
    "body": [
-    "El pueblo de Jesús acogió este domingo el belén viviente, una iniciativa que lleva tres años en marcha y en la que participan directa o indirectamente casi todos los vecinos. Desde su primera edición en 2023, el evento ha registrado una asistencia y participación ciudadana muy alta.",
-    "La representación, que combina teatro y música en directo, narra los hechos bíblicos de la anunciación a María y a los pastores, el nacimiento de Jesús, la visitación a Santa Isabel y el conflicto entre los Reyes Magos y el rey Herodes. Según el Diario de Ibiza, más de medio centenar de vecinos están implicados en la organización y desarrollo del belén."
+    "El domingo 20 de diciembre, la localidad de Jesús organizó su belén viviente, una iniciativa que lleva vigente desde 2023 y en la que participan directa o indirectamente casi todos los habitantes. La representación, que combina teatro y música en directo, recrea los episodios bíblicos de la anunciación, el nacimiento de Jesús, la visita a Santa Isabel y el enfrentamiento entre los Reyes Magos y el rey Herodes.",
+    "Según el Diario de Ibiza, la edición de este año contó con la implicación de más de medio centenar de vecinos. El Periódico de Ibiza y Formentera indica que la actividad está impulsada por la parroquia local y que congregó tanto a residentes como a visitantes, consolidándose como una de las citas navideñas más populares de la zona."
    ]
   },
   "ca": {
-   "title": "El pessebre viu de Jesús reune més de mig centenari de veïns",
-   "summary": "El poble de Jesús va celebrar aquest diumenge el seu pessebre viu, una representació teatral amb música en directe que narra els episodis bíblics del Nadal i compta amb la participació de gairebé tota la localitat des de la seva primera edició el 2023.",
+   "title": "El poble de Jesús celebra el seu pessebre viu amb la participació de centenars de veïns",
+   "summary": "Aquest diumenge, la localitat de Jesús ha tornat a muntar el seu tradicional pessebre viu, una representació teatral amb música en directe que reuneix gran part de la comunitat.",
    "body": [
-    "El poble de Jesús va acollir aquest diumenge el pessebre viu, una iniciativa que porta tres anys en marxa i en la qual participen directa o indirectament gairebé tots els veïns. Des de la seva primera edició el 2023, l'esdeveniment ha registrat una assistència i participació ciutadana molt alta.",
-    "La representació, que combina teatre i música en directe, narra els fets bíblics de l'anunciació a Maria i als pastors, el naixement de Jesús, la visita a Santa Isabel i el conflicte entre els Reis Mags i el rei Herodes. Segons el Diario de Eivissa, més de mig centenari de veïns estan implicats en l'organització i desenvolupament del pessebre."
+    "Diumenge 20 de desembre, la localitat de Jesús va organitzar el seu pessebre viu, una iniciativa que es manté des del 2023 i en la qual participen directa o indirectament gairebé tots els habitants. La representació, que combina teatre i música en directe, recrea els esdeveniments bíblics de l’anunciació, el naixement de Jesús, la visita a Santa Isabel i el conflicte entre els Reis Mags i el rei Herodes.",
+    "Segons el Diario de Eivissa, l’edició d’aquest any va comptar amb la implicació de més de mig centenari de veïns. El Periòdic d’Eivissa i Formentera assenyala que l’activitat està impulsada per la parròquia local i que va congregar tant residents com visitants, consolidant-se com una de les cites nadalenques més populars de la zona."
    ]
   },
   "facts": [
    {
-    "es": "El belén viviente se celebró este domingo en Jesús",
-    "ca": "El pessebre viu es va celebrar aquest diumenge a Jesús",
+    "es": "El belén viviente se celebró el domingo 20 de diciembre de 2026",
+    "ca": "El pessebre viu es va celebrar el diumenge 20 de desembre de 2026",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Participan casi toda la localidad, con más de medio centenar de vecinos implicados",
+    "ca": "Participen gairebé tota la localitat, amb més de mig centenari de veïns implicats",
     "sources": [
      "diariodeibiza"
     ]
    },
    {
-    "es": "Participan casi toda la localidad, más de medio centenar de vecinos",
-    "ca": "Participen gairebé tota la localitat, més de mig centenari de veïns",
+    "es": "La iniciativa está impulsada por la parroquia local",
+    "ca": "La iniciativa està impulsada per la parròquia local",
     "sources": [
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "La iniciativa comenzó en 2023 y lleva tres años en marcha",
-    "ca": "La iniciativa va començar el 2023 i porta tres anys en marxa",
-    "sources": [
-     "diariodeibiza"
+     "periodicodeibiza"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-20T22:49:25.860Z",
+  "updatedAt": "2026-12-23T01:44:16.312Z",
   "slug": "el-belen-viviente-de-jesus-reune-a-mas-de-medio-centenar-de-vecinos-1bcc5",
-  "status": "single",
+  "status": "verified",
   "image": {
    "url": "https://estaticos-cdn.prensaiberica.es/clip/7d7b49ca-dee9-4235-945e-23c9741343e8_16-9-aspect-ratio_default_0_x1000y444.jpg",
    "sourceId": "diariodeibiza",
@@ -17758,6 +19297,14 @@
     "lang": "es",
     "title": "La nieve cubre la cima del Puig Major y el granizo barre la Serra de Tramuntana y de Mallorca",
     "published": "2026-12-22T17:00:00.000Z"
+   },
+   {
+    "id": "4a99b170f8d9",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/22/radar-meteorologico-directo-lluvias-posible-nieve-dvl-137736683.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Radar meteorológico en directo | Lluvias, posible nieve y alerta naranja por olas de hasta siete metros en Mallorca",
+    "published": "2026-12-22T08:39:35.000Z"
    }
   ],
   "needsWrite": false,
@@ -40698,10 +42245,18 @@
     "lang": "es",
     "title": "Sa Breix Mas llevará la fiesta de Nochebuena a Sant Jordi",
     "published": "2026-12-17T13:49:57.000Z"
+   },
+   {
+    "id": "a6be65356581",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/22/2774887/breix-vuelve-casa-por-navidad-musica-fiesta-sant-jordi-nochebuena.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sa Breix vuelve a casa por Navidad: música y fiesta en Sant Jordi en Nochebuena",
+    "published": "2026-12-22T08:21:48.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-17T14:41:19.000Z",
+  "lastArticleAt": "2026-12-22T08:21:48.000Z",
   "model": "groq/openai/gpt-oss-20b",
   "writtenAt": "2026-12-17T20:40:12.258Z",
   "islands": [
@@ -51740,42 +53295,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/16/palmer-basket-limites-carga-gran-137574036.html"
   }
- },
- {
-  "id": "staba5737dfe",
-  "createdAt": "2026-12-16T01:33:44.369Z",
-  "firstPublished": "2026-12-15T17:38:00.000Z",
-  "articles": [
-   {
-    "id": "3d39f616ba62",
-    "url": "https://ib3.org/laudiencia-nacional-condemna-jorge-fernandez-diaz-a-12-anys-i-tres-mesos-de-preso-pel-cas-kitchen",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "L’Audiència Nacional condemna Jorge Fernández Díaz a 12 anys i tres mesos de presó pel cas Kitchen",
-    "published": "2026-12-15T17:38:00.000Z"
-   },
-   {
-    "id": "70e04f990c0e",
-    "url": "https://www.ara.cat/politica/rajoy-desvincula-condemna-cas-kitchen-diu-respecta-sentencies-judicials_25_5945115.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Rajoy es desvincula de la condemna del cas Kitchen i diu que “respecta” les sentències judicials",
-    "published": "2026-12-16T11:31:00.000Z"
-   },
-   {
-    "id": "cdd5f1387dfb",
-    "url": "https://www.ultimahora.es/opinion/editorial/2026/12/16/2770875/sentencia-historica-contra-cloacas-del-poder.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Sentencia histórica contra las cloacas del poder",
-    "published": "2026-12-16T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-16T11:31:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-17T02:19:03.255Z",
-  "hidden": true
  },
  {
   "id": "stbf3769b17c",
@@ -129619,148 +131138,6 @@
    "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/22/2755373/palma-futsal-regresa-habitat.html"
   },
   "writeErrors": 1
- },
- {
-  "id": "stc9fa40ae77",
-  "createdAt": "2026-11-22T17:06:47.122Z",
-  "firstPublished": "2026-11-22T13:27:47.000Z",
-  "articles": [
-   {
-    "id": "b2d95fbd52a1",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/22/2755319/directo-psib-vox-ara-mes-enfrentan-nuevo-debate-electoral-baleares.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "PP, PSIB, Vox y Ara Més-Front Ampli se enfrentan en un nuevo debate electoral en Baleares",
-    "published": "2026-11-22T16:04:00.000Z"
-   },
-   {
-    "id": "70fe0b9b2d4b",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/22/2755319/directo-psib-vox-ara-mes-enfrentan-nuevo-debate-electoral-baleares.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "PP, PSIB, Vox y Ara Més-Front Ampli se enfrentan en un nuevo debate electoral en Baleares",
-    "published": "2026-11-22T16:04:00.000Z"
-   },
-   {
-    "id": "bef70e645e1f",
-    "url": "https://ib3.org/ib3-ofereix-el-debat-del-29n-dels-caps-de-llista-al-congres-per-les-balears",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "IB3 ofereix el debat del 29N dels caps de llista al Congrés per les Balears",
-    "published": "2026-11-22T13:27:47.000Z"
-   },
-   {
-    "id": "9e4ad7ff269e",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/22/2755525/debate-3.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El debate de los candidatos en IB3 deja un choque entre bloques con reproches mutuos por la vivienda",
-    "published": "2026-11-22T22:13:00.000Z"
-   },
-   {
-    "id": "35fae208e126",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/22/2755525/debate-3.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El debate de los candidatos en IB3 deja un choque entre bloques con reproches mutuos por la vivienda",
-    "published": "2026-11-22T22:13:00.000Z"
-   },
-   {
-    "id": "2673d9f06ef0",
-    "url": "https://ib3.org/el-29n-en-clau-balear",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El 29N, en clau balear",
-    "published": "2026-11-22T22:09:29.000Z"
-   },
-   {
-    "id": "6db6027d82bd",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/22/vox-mes-testigos-lujo-debate-136730808.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Vox y Més, testigos de lujo en el debate electoral de PP y PSOE por el 29N",
-    "published": "2026-11-22T21:57:16.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-22T22:13:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-22T22:27:11.129Z",
-  "islands": [
-   "baleares"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El debate electoral de Baleares se emitirá en IB3 a las 21:30 u 21:40 del domingo",
-   "summary": "Los candidatos del PP, PSIB, Vox y Ara Més-Front Ampli participarán en un debate televisado por IB3 el domingo 22 de noviembre, moderado por Martina Ramis, a una semana de las elecciones del 29N.",
-   "body": [
-    "El domingo 22 de noviembre los principales candidatos al Congreso por Baleares protagonizarán un debate electoral transmitido por IB3. Según la información de la cadena, la cita tendrá lugar a partir de las 21.30 h, mientras que otros medios indican que comenzará a las 21.40 h. La moderación estará a cargo de la periodista Martina Ramis.",
-    "Participarán los representantes del Partido Popular (PP), el Partido Socialista de Islas Baleares (PSIB), Vox y la coalición Ara Més-Front Ampli. El debate, que se celebra una semana antes de las elecciones generales del 29 de noviembre, servirá para que los candidatos expongan sus propuestas y respondan a los interrogantes de la ciudadanía."
-   ]
-  },
-  "ca": {
-   "title": "El debat electoral de les Balears es transmetrà a IB3 a les 21:30 o 21:40 del diumenge",
-   "summary": "Els candidats del PP, PSIB, Vox i Ara Més-Front Ampli participaran en un debat televisat per IB3 el diumenge 22 de novembre, moderat per Martina Ramis, a una setmana de les eleccions del 29N.",
-   "body": [
-    "El diumenge 22 de novembre els principals candidats al Congrés per les Balears protagonitzaran un debat electoral emès per IB3. Segons la informació de la cadena, la cita començarà a les 21.30 h, mentre que altres mitjans indiquen que iniciarà a les 21.40 h. La moderació estarà a càrrec de la periodista Martina Ramis.",
-    "Participaran els representants del Partit Popular (PP), del Partit Socialista d'Illes Balears (PSIB), de Vox i de la coalició Ara Més-Front Ampli. El debat, que es celebra una setmana abans de les eleccions generals del 29 de novembre, servirà perquè els candidats exposin les seves propostes i responguin a les preguntes de la ciutadania."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El debate se emitirá en IB3 el domingo 22 de noviembre",
-    "ca": "El debat es transmetrà a IB3 el diumenge 22 de novembre",
-    "sources": [
-     "ib3",
-     "ultimahora",
-     "diariodemallorca",
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Participan candidatos del PP, PSIB, Vox y Ara Més-Front Ampli",
-    "ca": "Participen candidats del PP, PSIB, Vox i Ara Més-Front Ampli",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca",
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "La moderadora será la periodista Martina Ramis",
-    "ca": "La moderadora serà la periodista Martina Ramis",
-    "sources": [
-     "ib3",
-     "ultimahora",
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "La hora de inicio se indica como 21:30 en una fuente y 21:40 en otras",
-    "ca": "L'hora d'inici es indica com a 21:30 en una font i 21:40 en altres",
-    "sources": [
-     "ib3",
-     "ultimahora",
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-11-22T22:27:11.129Z",
-  "slug": "el-debate-electoral-de-las-islas-baleares-se-emitira-en-ib3-el-22-de-0ae77",
-  "status": "verified",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4859297.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/22/2755319/directo-psib-vox-ara-mes-enfrentan-nuevo-debate-electoral-baleares.html"
-  },
-  "distinctFrom": [
-   "st0f5ba1b554",
-   "stee2db3b3bf",
-   "st1dc9a273b9",
-   "st500389b3cb"
-  ]
  },
  {
   "id": "st85955d9b27",
