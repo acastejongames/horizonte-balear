@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-12-23T16:38:51.939Z",
- "lastPublishAt": "2026-12-23T16:38:51.939Z",
+ "lastRun": "2026-12-23T21:37:27.421Z",
+ "lastPublishAt": "2026-12-23T21:37:27.421Z",
  "run": {
-  "fetched": 301,
-  "new": 177,
+  "fetched": 288,
+  "new": 47,
   "clustered": 120,
   "written": 25,
   "archived": 16,
-  "minutes": 9.1
+  "minutes": 6.1
  },
  "sources": {
   "ultimahora": {
@@ -18,7 +18,7 @@
   "diariodemallorca": {
    "ok": 4,
    "failed": 0,
-   "items": 39
+   "items": 36
   },
   "cronicabalear": {
    "ok": 0,
@@ -28,7 +28,7 @@
   "diariodeibiza": {
    "ok": 4,
    "failed": 0,
-   "items": 27
+   "items": 28
   },
   "periodicodeibiza": {
    "ok": 1,
@@ -43,12 +43,12 @@
   "arabalears": {
    "ok": 1,
    "failed": 0,
-   "items": 37
+   "items": 31
   },
   "dbalears": {
    "ok": 1,
    "failed": 0,
-   "items": 32
+   "items": 29
   },
   "ib3": {
    "ok": 1,
@@ -58,12 +58,12 @@
   "europapress": {
    "ok": 1,
    "failed": 0,
-   "items": 10
+   "items": 9
   },
   "elmundobaleares": {
    "ok": 1,
    "failed": 0,
-   "items": 2
+   "items": 1
   },
   "mallorcadiario": {
    "ok": 1,
@@ -78,20 +78,24 @@
  },
  "aiUsage": {
   "groq/openai/gpt-oss-120b": {
-   "calls": 22,
-   "tokens": 46502
+   "calls": 23,
+   "tokens": 48974
   },
   "groq/qwen/qwen3.8-27b": {
    "calls": 6,
-   "tokens": 15556
+   "tokens": 17881
   },
   "groq/openai/gpt-oss-20b": {
    "calls": 6,
-   "tokens": 18160
+   "tokens": 18656
   },
   "gemini/gemini-flash-lite-latest": {
    "calls": 1,
-   "tokens": 5730
+   "tokens": 3147
+  },
+  "gemini/gemini-flash-latest": {
+   "calls": 1,
+   "tokens": 1638
   }
  }
 }

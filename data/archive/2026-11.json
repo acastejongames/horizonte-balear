@@ -38266,5 +38266,1585 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/19/desplome-parte-falso-techo-oficina-136611655.html"
   }
+ },
+ {
+  "id": "st6561eada3a",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T19:23:56.000Z",
+  "articles": [
+   {
+    "id": "519a687bfe01",
+    "url": "https://www.noudiari.es/local-ibiza/formentera-concede-un-34-menos-de-autorizaciones-de-vehiculos-en-2026/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Formentera concede un 3,4% menos de autorizaciones de vehículos en 2026",
+    "published": "2026-11-23T19:39:43.000Z"
+   },
+   {
+    "id": "ec9a7419c71c",
+    "url": "https://www.periodicodeibiza.es/pitiusas/formentera/2026/11/23/2756237/cupo-diario-vehiculos-formentera-agoto-solo-durante-dias-pasado-verano.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El cupo diario de vehículos en Formentera se agotó solo durante 63 días el pasado verano",
+    "published": "2026-11-23T19:23:56.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T19:39:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:22:57.848Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El Consell de Formentera informa sobre la reducción de autorizaciones y el agotamiento del cupo diario de vehículos en 2026",
+   "summary": "El Consell d’Entitats ha revelado que el cupo diario de vehículos se agotó durante 63 días el verano pasado y que se concedieron 49.478 autorizaciones, un 3,4 % menos que en 2025.",
+   "body": [
+    "El Consell Insular de Formentera ha comunicado, en la sesión del Consell d’Entitats celebrada este lunes, que el cupo diario de vehículos disponible en la isla se agotó únicamente durante 63 días del verano pasado, según los datos presentados a las asociaciones locales.",
+    "Asimismo, el Consell ha informado que en la temporada 2026 de Formentera.eco se concedieron 49.478 autorizaciones para la entrada, circulación y estacionamiento de vehículos, lo que representa una disminución del 3,4 % respecto al año anterior."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Formentera informa sobre la reducció d'autoritzacions i l'esgotament del cup per diari de vehicles el 2026",
+   "summary": "El Consell d’Entitats ha revelat que el cup diari de vehicles es va esgotar durant 63 dies l’estiu passat i que es van concedir 49.478 autoritzacions, un 3,4 % menys que el 2025.",
+   "body": [
+    "El Consell Insular de Formentera ha comunicat, en la sessió del Consell d’Entitats celebrada aquest dilluns, que el cup diari de vehicles disponible a l’illa es va esgotar només durant 63 dies de l’estiu passat, segons les dades presentades a les associacions locals.",
+    "A més, el Consell ha informat que en la temporada 2026 de Formentera.eco es van concedir 49.478 autoritzacions per a l’entrada, circulació i estacionament de vehicles, una disminució del 3,4 % respecte a l’any anterior."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El cupo diario de vehículos se agotó durante 63 días el verano pasado (F1)",
+    "ca": "El cup diari de vehicles es va esgotar durant 63 dies l’estiu passat (F1)",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Se concedieron 49.478 autorizaciones, un 3,4 % menos que en 2025 (F2)",
+    "ca": "Es van concedir 49.478 autoritzacions, un 3,4 % menys que el 2025 (F2)",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:22:57.848Z",
+  "slug": "el-consell-de-formentera-informa-sobre-la-reduccion-de-autorizaciones-ada3a",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4861143.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/formentera/2026/11/23/2756237/cupo-diario-vehiculos-formentera-agoto-solo-durante-dias-pasado-verano.html"
+  }
+ },
+ {
+  "id": "st0e6242b514",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T17:38:00.000Z",
+  "articles": [
+   {
+    "id": "10a3ef4d498c",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/herido-grave-motorista-alcanzado-coche-136766106.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Herido grave un motorista al ser alcanzado por un coche en Son Servera",
+    "published": "2026-11-23T17:38:16.000Z"
+   },
+   {
+    "id": "bd0cd57e0fa4",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/23/2756107/motorista-anos-herido-grave-tras-ser-arrollado-por-coche-son-servera.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un motorista de 24 años herido grave tras ser arrollado por una furgoneta en Son Servera",
+    "published": "2026-11-23T17:38:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:38:16.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-24T00:23:20.095Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un motorista de 24 años, herido grave tras ser arrollado en Son Servera",
+   "summary": "Un joven de 24 años ha sufrido heridas graves este lunes al colisionar con un vehículo en la Avinguda Beat Ramon Llull de Son Servera.",
+   "body": [
+    "El accidente se produjo en la tarde de este lunes, 23 de noviembre. Según informa el Samu 061, el motorista resultó herido grave tras la colisión. La Policía Local de Son Servera acudió rápidamente al lugar para atender el siniestro y cortó temporalmente el tráfico en el tramo afectado mientras se realizaban las labores de emergencia, con seis efectivos municipales reorganizando la circulación.",
+    "Por su parte, el Diario de Mallorca señala que la víctima fue trasladada en una UVI móvil al hospital Son Espases para ser operada de urgencia. Asimismo, indica que agentes de la Guardia Civil de Tráfico han abierto una investigación para esclarecer las circunstancias del accidente."
+   ]
+  },
+  "ca": {
+   "title": "Un motorista de 24 anys, ferit greu després d'un xoc a Son Servera",
+   "summary": "Un jove de 24 anys ha patit ferides greus aquest dilluns en xocar amb un vehicle a l'Avinguda Beat Ramon Llull de Son Servera.",
+   "body": [
+    "L'accident es va produir a la tarda d'aquest dilluns, 23 de novembre. Segons informa el Samu 061, el motorista va resultar ferit greu després de la col·lisió. La Policia Local de Son Servera va acudir ràpidament al lloc per atendre el sinistre i va tallar temporalment el trànsit al tram afectat mentre es duien a terme les tasques d'emergència, amb sis efectius municipals reorganitzant la circulació.",
+    "Per la seva banda, el Diario de Mallorca assenyala que la víctima va ser traslladada en una UVI mòbil a l'hospital Son Espases per ser operada d'urgència. A més, indica que agents de la Guàrdia Civil de Trànsit han obert una investigació per esclarir les circumstàncies de l'accident."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Un motorista de 24 años resultó herido grave.",
+    "ca": "Un motorista de 24 anys va resultar ferit greu.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El accidente ocurrió el lunes 23 de noviembre de 2026 por la tarde en Son Servera.",
+    "ca": "L'accident va ocórrer el dilluns 23 de novembre de 2026 a la tarda a Son Servera.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La colisión tuvo lugar en la Avinguda Beat Ramon Llull.",
+    "ca": "La col·lisió va tenir lloc a l'Avinguda Beat Ramon Llull.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La víctima fue trasladada en UVI móvil a Son Espases para una operación de urgencia.",
+    "ca": "La víctima va ser traslladada en UVI mòbil a Son Espases per a una operació d'urgència.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La Guardia Civil de Tráfico ha abierto una investigación.",
+    "ca": "La Guàrdia Civil de Trànsit ha obert una investigació.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-24T00:23:20.095Z",
+  "slug": "un-motorista-de-24-anos-herido-grave-tras-ser-arrollado-en-son-servera-2b514",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/cc3691fb-0f5f-45fb-8f68-23f94d02ee63_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/herido-grave-motorista-alcanzado-coche-136766106.html"
+  },
+  "distinctFrom": [
+   "st09e84a0e26"
+  ]
+ },
+ {
+  "id": "st8453af695a",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T16:10:14.000Z",
+  "articles": [
+   {
+    "id": "573935fabb11",
+    "url": "https://www.arabalears.cat/politica/koldo-garcia-denuncia-govern-prohens-deixar-caducar-reclamacio-2-6-milions-mascaretes_1_5920628.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Koldo García denuncia el Govern de Prohens per deixar caducar la reclamació de 2,6 milions de les mascaretes",
+    "published": "2026-11-23T18:23:37.000Z"
+   },
+   {
+    "id": "8fca0e198e4b",
+    "url": "https://www.europapress.es/illes-balears/noticia-koldo-garcia-denuncia-govern-fiscalia-dejar-caducar-reclamacion-26-millones-mascarillas-20261123183658.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Koldo García denuncia al Govern ante la Fiscalía por dejar caducar la reclamación de 2,6 millones de las mascarillas",
+    "published": "2026-11-23T17:36:58.000Z"
+   },
+   {
+    "id": "a255f5359685",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/23/2756079/koldo-descuelga-una-denuncia-contra-govern-por-dejar-caducar-reclamacion-mascarillas.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Koldo se descuelga con una denuncia contra el Govern por dejar caducar la reclamación de las mascarillas",
+    "published": "2026-11-23T16:47:00.000Z"
+   },
+   {
+    "id": "8fea36857a05",
+    "url": "https://www.menorca.info/balears/noticias/2026/11/23/2756079/koldo-descuelga-una-denuncia-contra-govern-por-dejar-caducar-reclamacion-mascarillas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Koldo se descuelga con una denuncia contra el Govern por dejar caducar la reclamación de las mascarillas",
+    "published": "2026-11-23T16:47:00.000Z"
+   },
+   {
+    "id": "1c18ade4b145",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/23/koldo-denuncia-fiscalia-govern-prohens-136762044.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Koldo denuncia ante la Fiscalía que el Govern de Prohens dejó caducar la reclamación de 2,6 millones del 'caso mascarillas'",
+    "published": "2026-11-23T16:10:14.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T18:23:37.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-11-24T00:21:31.694Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Koldo García denuncia al Govern ante la Fiscalía por dejar caducar la reclamación de las mascarillas",
+   "summary": "El exasesor ministerial ha presentado un escrito ante la Fiscalía General del Estado para que se investigue si hubo prevaricación y malversación en la gestión del expediente de 2,6 millones de euros.",
+   "body": [
+    "Koldo García, exasesor del exministro José Luis Ábalos, ha presentado una denuncia ante la Fiscalía General del Estado contra el actual Govern de Marga Prohens. El denunciante pide investigar si cargos o funcionarios de la Conselleria de Salut y del IB-Salut incurrieron en presuntos delitos de prevaricación administrativa y malversación al dejar caducar la reclamación de 2,6 millones de euros dirigida a la empresa Soluciones de Gestión y Apoyo a Empresas.",
+    "Dicho expediente correspondía a una partida de mascarillas adquirida por la administración autonómica balear durante la pandemia de coronavirus. En la acción legal se retoma el informe de la Unidad Central Operativa (UCO) que recogía escuchas telefónicas entre los responsables de la compañía vinculada a Víctor de Aldama sobre supuestos contactos con el Ejecutivo balear. Según recogen varias fuentes, García cuenta con una condena previa del Tribunal Supremo a 19 años de prisión por el 'caso mascarillas'."
+   ]
+  },
+  "ca": {
+   "title": "Koldo García denuncia el Govern davant la Fiscalia per haver deixat caducar la reclamació de les mascaretes",
+   "summary": "L'exassessor ministerial ha presentat un escrit a la Fiscalia General de l'Estat per investigar si hi va haver prevaricació i malversació en la tramitació de l'expedient de 2,6 milions d'euros.",
+   "body": [
+    "Koldo García, exassessor de l'exministre José Luis Ábalos, ha presentat una denúncia davant la Fiscalia General de l'Estat contra l'actual Govern de Marga Prohens. El denunciant demana que s'investigui si responsables o funcionaris de la Conselleria de Salut i de l'IB-Salut van cometre presumptes delictes de prevaricació administrativa i malversació en deixar caducar la reclamació de 2,6 milions d'euros a l'empresa Soluciones de Gestión y Apoyo a Empresas.",
+    "Aquest expedient corresponia a una partida de mascaretes adquirida per l'administració balear durant la pandèmia de la covid-19. La denúncia recupera l'informe de la Unitat Central Operativa (UCO) que incloïa escoltes telefòniques als responsables de la societat vinculada a Víctor de Aldama sobre presumptes contactes amb l'executiu autonòmic. Segons recullen diversos mitjans, García té una condemna del Tribunal Suprem a 19 anys de presó pel conegut com a cas mascaretes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Koldo García ha denunciado al Govern ante la Fiscalía General del Estado por dejar caducar la reclamación de 2,6 millones de euros a Soluciones de Gestión.",
+    "ca": "Koldo García ha denunciat el Govern davant la Fiscalia General de l'Estat per haver deixat caducar la reclamació de 2,6 milions d'euros a Soluciones de Gestión.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora",
+     "europapress",
+     "arabalears",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La denuncia pide investigar presuntos delitos de prevaricación administrativa y malversación en la Conselleria de Salut y el IB-Salut.",
+    "ca": "La denúncia demana investigar presumptes delictes de prevaricació administrativa i malversació a la Conselleria de Salut i a l'IB-Salut.",
+    "sources": [
+     "diariodemallorca",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Koldo García fue condenado a 19 años de prisión por el Supremo en el marco del 'caso mascarillas'.",
+    "ca": "Koldo García va ser condemnat a 19 anys de presó pel Suprem en el marc del cas mascaretes.",
+    "sources": [
+     "ultimahora",
+     "europapress",
+     "arabalears",
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:21:31.694Z",
+  "slug": "koldo-garcia-denuncia-al-govern-ante-la-fiscalia-por-dejar-caducar-la-f695a",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/b033d95d-d038-49d4-af71-3ba4bfc9624b_16-9-aspect-ratio_default_0_x1200y534.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/23/koldo-denuncia-fiscalia-govern-prohens-136762044.html"
+  }
+ },
+ {
+  "id": "st09e84a0e26",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T15:53:29.000Z",
+  "articles": [
+   {
+    "id": "b021dff2e570",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/trabajador-42-anos-herido-grave-136768693.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un trabajador de 42 años herido grave al ser aplastado por un toro mecánico en Manacor",
+    "published": "2026-11-23T18:37:47.000Z"
+   },
+   {
+    "id": "fb049eed2476",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/23/2756027/accidente-laboral-grave-manacor-trabajador-resulta-herido-grave-tras-ser-aplastado-por-toro-mecanico.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un trabajador resulta herido grave tras ser aplastado por un toro mecánico en Manacor",
+    "published": "2026-11-23T16:18:00.000Z"
+   },
+   {
+    "id": "bfbc94ffe7c7",
+    "url": "https://www.arabalears.cat/societat/ferit-greu-treballador-42-anys-quedar-esclafat-toro-mecanic-manacor_1_5920476.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Ferit greu un treballador de 42 anys en quedar esclafat per un toro mecànic a Manacor",
+    "published": "2026-11-23T16:01:28.000Z"
+   },
+   {
+    "id": "df450b517738",
+    "url": "https://www.europapress.es/illes-balears/noticia-herido-grave-trabajador-ser-aplastado-toro-mecanico-manacor-20261123165329.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Herido grave un trabajador de una empresa cárnica de Manacor al ser aplastado por un toro mecánico",
+    "published": "2026-11-23T15:53:29.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T18:37:47.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-24T00:21:07.070Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un trabajador de 42 años, herido grave al ser aplastado por un toro mecánico en Manacor",
+   "summary": "Un empleado de una empresa cárnica ha sufrido un accidente laboral grave este lunes en Manacor al quedar atrapado por una máquina.",
+   "body": [
+    "Un trabajador de 42 años ha resultado herido de gravedad este lunes al ser aplastado por un toro mecánico mientras manipulaba la maquinaria en una empresa cárnica de Manacor. Según informa Ara Balears, el incidente se produjo alrededor de las 12:25 horas en un establecimiento situado en la carretera que conecta Manacor con Felanitx.",
+    "El Samu 061 ha confirmado el suceso y ha indicado que el varón fue trasladado de urgencia al Hospital de Manacor, donde ingresó directamente en la Unidad de Cuidados Intensivos (UCI) debido a la gravedad de sus lesiones. La víctima fue trasladada en una UVI móvil del Ib-salut.",
+    "Investigadores del Grupo de Homicidios de la Policía Nacional han abierto una investigación para reconstruir las circunstancias del accidente laboral, según ha detallado el Diario de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "Un treballador de 42 anys, ferit greu en quedar esclafat per un toro mecànic a Manacor",
+   "summary": "Un empleat d'una empresa càrnia ha patit un accident laboral greu aquest dilluns a Manacor en quedar atrapat per una màquina.",
+   "body": [
+    "Un treballador de 42 anys ha resultat ferit greu aquest dilluns en quedar esclafat per un toro mecànic mentre manipulava la maquinària en una empresa càrnia de Manacor. Segons informa Ara Balears, l'incident va tenir lloc al voltant de les 12.25 h en un establiment situat a la carretera que connecta Manacor amb Felanitx.",
+    "El Samu 061 ha confirmat el suïcidi i ha indicat que l'home va ser traslladat d'urgència a l'Hospital de Manacor, on va ingressar directament a la Unitat de Cures Intensives (UCI) a causa de la gravetat de les lesions. La víctima va ser traslladada en una UVI mòbil de l'Ib-salut.",
+    "Investigadors del Grup d'Homicidis de la Policia Nacional han obert una investigació per reconstruir les circumstàncies de l'accident laboral, segons ha detallat el Diario de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La víctima es un trabajador de 42 años de una empresa cárnica.",
+    "ca": "La víctima és un treballador de 42 anys d'una empresa càrnia.",
+    "sources": [
+     "europapress",
+     "arabalears",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El accidente ocurrió el lunes a las 12:25 horas en Manacor.",
+    "ca": "L'accident va tenir lloc el dilluns a les 12.25 h a Manacor.",
+    "sources": [
+     "arabalears",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El trabajador fue trasladado al Hospital de Manacor e ingresó en la UCI.",
+    "ca": "El treballador va ser traslladat a l'Hospital de Manacor i va ingressar a la UCI.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La Policía Nacional ha abierto una investigación sobre el accidente.",
+    "ca": "La Policia Nacional ha obert una investigació sobre l'accident.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-24T00:21:07.070Z",
+  "slug": "un-trabajador-de-42-anos-herido-grave-al-ser-aplastado-por-un-toro-a0e26",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/5b88d858-86ff-4458-a47d-b527bdd61bf2_16-9-aspect-ratio_default_0_x1020y510.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/trabajador-42-anos-herido-grave-136768693.html"
+  }
+ },
+ {
+  "id": "st8333cfa3b0",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T15:48:45.000Z",
+  "articles": [
+   {
+    "id": "401ddcd852d6",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/23/2756229/carmen-ferrer-defiende-menos-impuestos-burocracia-para-garantizar-futuro-del-campo-ibicenco.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Carmen Ferrer defiende menos impuestos y burocracia para garantizar el futuro del campo ibicenco",
+    "published": "2026-11-23T19:10:00.000Z"
+   },
+   {
+    "id": "6d62d27f3f24",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/23/impuestos-burocracia-facilitar-relevo-generacional-136761081.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Carmen Ferrer promete menos impuestos y burocracia para facilitar el relevo generacional en el campo de Ibiza",
+    "published": "2026-11-23T15:48:45.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T19:10:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:23:03.589Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Carmen Ferrer propone menos impuestos y burocracia para el campo ibicenco",
+   "summary": "La candidata del PP al Senado por Ibiza, Carmen Ferrer, ha presentado medidas para reducir costes y favorecer el relevo generacional en la agricultura de la isla.",
+   "body": [
+    "Carmen Ferrer, candidata del Partido Popular al Senado por Ibiza, ha defendido la necesidad de reducir los costes de producción en el sector agrario. Según sus declaraciones, una disminución de la carga fiscal y la eliminación de trabas administrativas son esenciales para mejorar la rentabilidad de las explotaciones y facilitar que los jóvenes asuman la gestión del campo ibicenco.",
+    "Además, Ferrer ha anunciado la intención de impulsar nuevas ayudas destinadas a compensar los gastos de producción, con el objetivo de garantizar la continuidad del sector primario y favorecer el relevo generacional en el ámbito rural de Ibiza."
+   ]
+  },
+  "ca": {
+   "title": "Carmen Ferrer proposa menys impostos i burocràcia per al camp ibicenc",
+   "summary": "La candidata del PP al Senat per Eivissa, Carmen Ferrer, ha presentat mesures per reduir costos i afavorir el relleu generacional en l'agricultura de l'illa.",
+   "body": [
+    "Carmen Ferrer, candidata del Partit Popular al Senat per Eivissa, ha defensat la necessitat de reduir els costos de producció en el sector agrari. Segons les seves declaracions, una disminució de la càrrega fiscal i l'eliminació de les barreres administratives són essencials per millorar la rendibilitat de les explotacions i facilitar que els joves assumeixin la gestió del camp ibicenc.",
+    "A més, Ferrer ha anunciat la intenció d'impulsar noves ajudes destinades a compensar les despeses de producció, amb l'objectiu de garantir la continuïtat del sector primari i afavorir el relleu generacional en l'àmbit rural d'Eivissa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Carmen Ferrer es candidata del PP al Senado por Ibiza",
+    "ca": "Carmen Ferrer és candidata del PP al Senat per Eivissa",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Propone reducir la carga fiscal y las trabas burocráticas",
+    "ca": "Proposa reduir la càrrega fiscal i les barreres burocràtiques",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Anuncia nuevas ayudas para compensar costes de producción",
+    "ca": "Anuncia noves ajudes per compensar els costos de producció",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:03.589Z",
+  "slug": "carmen-ferrer-propone-menos-impuestos-y-burocracia-para-el-campo-fa3b0",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/6bc60223-f592-4b60-9938-cecd7422da76_16-9-aspect-ratio_default_0_x368y538.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/23/impuestos-burocracia-facilitar-relevo-generacional-136761081.html"
+  },
+  "distinctFrom": [
+   "stfc886eedec"
+  ]
+ },
+ {
+  "id": "stdc6f47f8d1",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T15:22:08.000Z",
+  "articles": [
+   {
+    "id": "ca38096cd9a9",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-psoe-denuncia-que-sant-joan-pagara-850-000-euros-por-expropiar-una-parcela-de-500-m2/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El PSOE denuncia que Sant Joan pagará 850.000 euros por expropiar una parcela de 500 m2",
+    "published": "2026-11-23T19:20:34.000Z"
+   },
+   {
+    "id": "b5abf78c01b1",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/23/2756233/psoe-sant-joan-denuncia-expropiacion-parcela-500m-por-850000-euros.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El PSOE de Sant Joan denuncia la expropiación de una parcela de 500m² por 850.000 euros",
+    "published": "2026-11-23T19:15:47.000Z"
+   },
+   {
+    "id": "ba7cff49eb54",
+    "url": "https://www.arabalears.cat/societat/denuncien-sant-joan-labritja-destini-850-000-euros-expropiar-solar-500-metres_1_5920437.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Denuncien que Sant Joan de Labritja destinarà 850.000 euros a expropiar un solar de 500 metres",
+    "published": "2026-11-23T15:22:08.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T19:20:34.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:21:54.184Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El PSOE de Sant Joan de Labritja exige explicaciones por la expropiación de una parcela de 500 m² por 850 000 euros",
+   "summary": "El grupo municipal socialista ha pedido al gobierno municipal del PP que justifique la destinción de 850 000 euros de fondos públicos para expropiar una parcela de 500 metros cuadrados en Portinatx.",
+   "body": [
+    "El PSOE de Sant Joan de Labritja ha solicitado explicaciones urgentes al equipo de gobierno municipal del PP por la decisión de destinar 850 000 euros de fondos municipales a la expropiación de una parcela de 500 metros cuadrados situada en la zona de Portinatx, en la localidad de Sant Joan de Labritja.",
+    "Según los comunicados publicados por el PSOE, la operación se considera una muestra de falta de transparencia y de planificación urbanística por parte del gobierno municipal, que deberá justificar con claridad la utilización de recursos públicos en esta adquisición."
+   ]
+  },
+  "ca": {
+   "title": "El PSOE de Sant Joan de Labritja demana explicacions per l’expropiació d’una parcel·la de 500 m² per 850 000 euros",
+   "summary": "El grup municipal socialista ha sol·licitat al govern municipal del PP que justifiqui la destinació de 850 000 euros de fons públics per expropiar una parcel·la de 500 metres quadrats a Portinatx.",
+   "body": [
+    "El PSOE de Sant Joan de Labritja ha demanat explicacions urgents a l’equip de govern municipal del PP per la decisió de destinar 850 000 euros de fons municipals a l’expropiació d’una parcel·la de 500 metres quadrats situada a la zona de Portinatx, a la localitat de Sant Joan de Labritja.",
+    "Segons els comunicats del PSOE, l’operació es considera una mostra de manca de transparència i de planificació urbanística per part del govern municipal, que haurà de justificar clarament l’ús dels recursos públics en aquesta adquisició."
+   ]
+  },
+  "facts": [
+   {
+    "es": "850 000 euros destinats a l'expropiació",
+    "ca": "850 000 euros destinats a l'expropiació",
+    "sources": [
+     "arabalears",
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "parcel·la de 500 m² a Portinatx",
+    "ca": "parcel·la de 500 m² a Portinatx",
+    "sources": [
+     "arabalears",
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "el PSOE exigeix explicacions al govern del PP",
+    "ca": "el PSOE demana explicacions al govern del PP",
+    "sources": [
+     "arabalears",
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:21:54.184Z",
+  "slug": "el-psoe-de-sant-joan-de-labritja-exige-explicaciones-por-la-7f8d1",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/9dd4edb1-5ea5-4066-953d-92e0d161c98c_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/denuncien-sant-joan-labritja-destini-850-000-euros-expropiar-solar-500-metres_1_5920437.html"
+  }
+ },
+ {
+  "id": "st4565d1a7f8",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T14:46:37.000Z",
+  "articles": [
+   {
+    "id": "687066137fae",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/23/2756149/arca-reclama-proteccion-casas-son-mossenya-para-evitar-degradacion.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Arca reclama la protección de las casas de Son Mossenya para evitar su degradación",
+    "published": "2026-11-23T17:48:00.000Z"
+   },
+   {
+    "id": "9f0edbdc5d32",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/23/arca-pide-proteger-son-mossenya-136759056.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "ARCA pide proteger Son Mossenya, las casas de Valldemossa donde se alojó Jorge Luis Borges",
+    "published": "2026-11-23T14:46:37.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:48:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-24T00:23:13.340Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "ARCA solicita la protección de las casas de Son Mossenya en Valldemossa",
+   "summary": "La asociación conservacionista Arca pide al Ayuntamiento de Valldemossa y a las autoridades insulares que inspeccionen y protejan el caserón Son Mossenya, propiedad de una fundación cultural.",
+   "body": [
+    "ARCA ha solicitado al Ayuntamiento de Valldemossa que inspeccione las casas de Son Mossenya, un caserón que perteneció a la Cartoixa antes de la desamortización y que posteriormente fue residencia de veraneo de la familia Sureda. La asociación denuncia la falta de mantenimiento de la parte del edificio que está en manos de una fundación cultural y pide la intervención del Consell de Mallorca y del Protectorado de Fundaciones del Ministerio de Cultura para salvaguardar la propiedad, que ha albergado a políticos, intelectuales y artistas a lo largo de su historia.",
+    "Según el Diario de Mallorca, ARCA pide la protección de Son Mossenya para evitar su degradación, mientras que Última Hora destaca que la entidad reclama la intervención de las tres instituciones para evitar la degradación física de las casas. Ambas fuentes coinciden en la solicitud de inspección y protección, aunque difieren en la redacción de la petición."
+   ]
+  },
+  "ca": {
+   "title": "ARCA sol·licita la protecció de les cases de Son Mossenya a Valldemossa",
+   "summary": "L’associació conservacionista Arca demana a l’Ajuntament de Valldemossa i a les autoritats insulars que inspeccionin i protegeixin el caseró Son Mossenya, propietat d’una fundació cultural.",
+   "body": [
+    "ARCA ha demanat a l’Ajuntament de Valldemossa que inspecci les cases de Son Mossenya, un caseró que va pertànyer a la Cartoixa abans de la desamortització i que posteriorment va ser residència d’estiu de la família Sureda. L’associació denuncia la manca de manteniment de la part de l’edifici que es troba a les mans d’una fundació cultural i sol·licita la intervenció del Consell de Mallorca i del Protectorat de Fundacions del Ministeri de Cultura per salvaguardar la propietat, que ha allotjat polítics, intel·lectuals i artistes al llarg de la seva història.",
+    "Segons el Diari de Mallorca, ARCA sol·licita la protecció de Son Mossenya per evitar la seva degradació, mentre que Última Hora destaca que l’entitat reclama la intervenció de les tres institucions per evitar la degradació física de les cases. Ambdues fonts coincideixen en la sol·licitud d’inspecció i protecció, tot i que difereixen en la redacció de la petició."
+   ]
+  },
+  "facts": [
+   {
+    "es": "ARCA solicita la inspección de las casas de Son Mossenya en Valldemossa",
+    "ca": "ARCA sol·licita la inspecció de les cases de Son Mossenya a Valldemossa",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El caserón perteneció a la Cartoixa antes de la desamortización y fue residencia de veraneo de la familia Sureda",
+    "ca": "El caseró va pertànyer a la Cartoixa abans de la desamortització i va ser residència d’estiu de la família Sureda",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "ARCA denuncia falta de mantenimiento de la parte del edificio en manos de una fundación cultural",
+    "ca": "ARCA denuncia manca de manteniment de la part de l’edifici a les mans d’una fundació cultural",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "ARCA pide intervención del Consell de Mallorca y del Protectorado de Fundaciones del Ministerio de Cultura",
+    "ca": "ARCA sol·licita la intervenció del Consell de Mallorca i del Protectorat de Fundacions del Ministeri de Cultura",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "ARCA reclama que las tres instituciones tienen su parte de responsabilidad",
+    "ca": "ARCA reclama que les tres institucions tenen la seva part de responsabilitat",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:13.340Z",
+  "slug": "arca-solicita-la-proteccion-de-las-casas-de-son-mossenya-en-1a7f8",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e1a525b6-8e6e-4271-aab4-3582eed20ca5_16-9-aspect-ratio_default_0_x540y239.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/23/arca-pide-proteger-son-mossenya-136759056.html"
+  }
+ },
+ {
+  "id": "steed950d2b3",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T14:18:00.000Z",
+  "articles": [
+   {
+    "id": "4b0f37dffacb",
+    "url": "https://www.diariodeibiza.es/formentera/2026/11/23/fallece-juanito-can-pep-xumeu-136771058.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Formentera despide a Juanito de can Pep Xumeu, figura clave de la Fira Artesanal de la Mola, fallecido a los 88 años",
+    "published": "2026-11-23T19:37:12.000Z"
+   },
+   {
+    "id": "0d7b2da49d79",
+    "url": "https://ib3.org/formentera-acomiada-a-joan-mayans-mayans-referent-del-mercat-de-la-mola",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Formentera acomiada a Joan Mayans Mayans referent del Mercat de la Mola",
+    "published": "2026-11-23T18:56:46.000Z"
+   },
+   {
+    "id": "dcfcaf649913",
+    "url": "https://www.periodicodeibiza.es/pitiusas/formentera/2026/11/23/2755967/muere-juanito-can-pep-xumeu-medalla-sant-jaume-formentera.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Muere Juanito de can Pep Xumeu, Medalla d’Or de Formentera",
+    "published": "2026-11-23T14:18:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T19:37:12.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:21:51.628Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Formentera despide a Joan Mayans Mayans, “Juanito de can Pep Xumeu”, a los 88 años",
+   "summary": "El Consell Insular ha lamentado el fallecimiento de Joan Mayans Mayans, conocido como Juanito de can Pep Xumeu, quien murió el pasado sábado 21 de noviembre a los 88 años y fue propietario del terreno donde se celebra la Fira Artesanal de la Mola desde 1984.",
+   "body": [
+    "Formentera despide a Joan Mayans Mayans, popularmente llamado Juanito de can Pep Xumeu, fallecido el sábado 21 de noviembre a los 88 años. El Consell Insular de Formentera comunicó su muerte a través de sus redes sociales, resaltando su estrecha relación con la Fira Artesanal de la Mola, un evento cultural y artesanal que se celebra en su terreno desde 1984.",
+    "Juanito fue propietario del suelo donde se lleva a cabo la feria y su figura ha sido considerada clave en la consolidación del mercado como referente cultural de la isla. Diversos medios locales han destacado su contribución al desarrollo del sector artesanal formenterense y su legado en la vida comunitaria."
+   ]
+  },
+  "ca": {
+   "title": "Formentera acomiada Joan Mayans Mayans, “Juanito de can Pep Xumeu”, als 88 anys",
+   "summary": "El Consell Insular ha lamentat la mort de Joan Mayans Mayans, conegut com a Juanito de can Pep Xumeu, que va morir el dissabte 21 de novembre als 88 anys i era propietari del terreny on es celebra la Fira Artesanal de la Mola des de 1984.",
+   "body": [
+    "Formentera acomiada Joan Mayans Mayans, popularment anomenat Juanito de can Pep Xumeu, que va morir el dissabte 21 de novembre a l’edat de 88 anys. El Consell Insular de Formentera va comunicar la seva defunció a través de les xarxes socials, subratllant la seva estreta vinculació amb la Fira Artesanal de la Mola, un esdeveniment cultural i artesanal que es celebra al seu terreny des de 1984.",
+    "Juanito era propietari del sòl on es desenvolupa la fira i la seva figura ha estat considerada clau per a la consolidació del mercat com a referent cultural de l’illa. Diversos mitjans locals han destacat la seva aportació al desenvolupament del sector artesà formenterenc i el seu llegat en la vida comunitària."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Joan Mayans Mayans, conocido como Juanito de can Pep Xumeu, falleció el 21 de noviembre de 2026 a los 88 años",
+    "ca": "Joan Mayans Mayans, conegut com a Juanito de can Pep Xumeu, va morir el 21 de novembre de 2026 als 88 anys",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Fue propietario del terreno donde, desde 1984, se celebra la Fira Artesanal de la Mola",
+    "ca": "Era propietari del terreny on, des de 1984, es celebra la Fira Artesanal de la Mola",
+    "sources": [
+     "ib3",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:21:51.628Z",
+  "slug": "formentera-despide-a-joan-mayans-mayans-juanito-de-can-pep-xumeu-a-0d2b3",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/47d24802-7598-4158-bb88-ebedc1a9451c_16-9-aspect-ratio_default_0_x589y252.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/formentera/2026/11/23/fallece-juanito-can-pep-xumeu-136771058.html"
+  }
+ },
+ {
+  "id": "st54b43c90e3",
+  "createdAt": "2026-11-23T12:22:44.734Z",
+  "firstPublished": "2026-11-23T11:55:20.000Z",
+  "articles": [
+   {
+    "id": "f7be0a480bb8",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/formentera-amplia-las-citas-de-la-itv-por-las-mananas-y-las-tardes-para-reducir-esperas/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Formentera amplía las citas de la ITV por las mañanas y las tardes para reducir esperas",
+    "published": "2026-11-23T11:55:20.000Z"
+   },
+   {
+    "id": "bd8fb1852fa0",
+    "url": "https://ib3.org/el-consell-de-formentera-amplia-les-cites-disponibles-a-lestacio-de-la-itv-per-reduir-les-llistes-despera-abans-de-nadal",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Consell de Formentera amplia les cites disponibles a l’estació de la ITV per reduir les llistes d’espera abans de Nadal.",
+    "published": "2026-11-23T17:02:41.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:02:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:23:24.302Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El Consell de Formentera amplía citas de la ITV para reducir esperas antes de Navidad",
+   "summary": "El Consell, a través de la Conselleria de Movilidad, ha incrementado la disponibilidad de citas en la estación de ITV tanto por la mañana como por la tarde, con el objetivo de acortar la lista de espera previa a las fiestas navideñas.",
+   "body": [
+    "El Consell Insular de Formentera ha anunciado la ampliación de las citas disponibles en la estación de Inspección Técnica de Vehículos (ITV). La medida, impulsada por la Conselleria de Movilidad, busca reducir la larga lista de espera que se había generado antes de la temporada navideña.",
+    "Con el refuerzo del servicio se aumentan las plazas en horario de mañana y, por primera vez, se ponen a disposición citas en horario de tarde, que ya pueden ser reservadas por los usuarios. La iniciativa pretende facilitar el acceso a la ITV a quienes tienen dificultades para acudir en horarios matutinos.",
+    "Según los comunicados, la ampliación de horarios está pensada para que los residentes y visitantes de Formentera puedan realizar la inspección de sus vehículos con mayor rapidez, evitando retrasos que podrían afectar a la movilidad islandesa durante el periodo festivo."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Formentera amplia cites a la ITV per reduir esperes abans de Nadal",
+   "summary": "El Consell, a través de la Conselleria de Mobilitat, ha incrementat la disponibilitat de cites a l’estació d’ITV tant al matí com a la tarda, amb l’objectiu d’acortar la llista d’espera previ a les festes nadalenques.",
+   "body": [
+    "El Consell Insular de Formentera ha anunciat l’ampliació de les cites disponibles a l’estació d’Inspecció Tècnica de Vehicles (ITV). La mesura, impulsada per la Conselleria de Mobilitat, pretén reduir la llarga llista d’espera que s’havia generat abans de la temporada nadalenca.",
+    "Amb el reforç del servei s’augmenten les places en horari de matí i, per primera vegada, es posen a disposició cites en horari de tarda, que ja poden ser reservades pels usuaris. La iniciativa vol facilitar l’accés a la ITV a qui té dificultats per acudir en horaris matutins.",
+    "Segons els comunicats, l’ampliació d’horaris està pensada perquè els residents i visitants de Formentera puguin realitzar la inspecció dels seus vehicles amb més rapidesa, evitant retards que podrien afectar la mobilitat insular durant el període festiu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Consell Insular de Formentera amplía citas en la ITV en horarios de mañana y tarde para reducir esperas antes de Navidad",
+    "ca": "El Consell Insular de Formentera amplia cites a l’estació d’ITV en horaris de matí i tarda per reduir les esperes abans de Nadal",
+    "sources": [
+     "noudiari",
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:24.302Z",
+  "slug": "el-consell-de-formentera-amplia-citas-de-la-itv-para-reducir-esperas-c90e3",
+  "status": "verified",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/11/DSC01071.jpg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/formentera-amplia-las-citas-de-la-itv-por-las-mananas-y-las-tardes-para-reducir-esperas/"
+  }
+ },
+ {
+  "id": "st4717bde1b4",
+  "createdAt": "2026-11-23T12:22:44.734Z",
+  "firstPublished": "2026-11-23T11:43:06.000Z",
+  "articles": [
+   {
+    "id": "0af9bfa50b24",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/23/piden-ocho-anos-carcel-drogas-ibiza-136746492.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Piden ocho años de cárcel para tres acusados de recibir un paquete de éxtasis y almacenar drogas por 80.000 euros en Ibiza",
+    "published": "2026-11-23T11:43:06.000Z"
+   },
+   {
+    "id": "d6e0b7ef2664",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/23/2755935/piden-ocho-anos-carcel-para-tres-acusados-introducir-800-gramos-mdma-por-correo-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Piden ocho años de cárcel para tres acusados de introducir 800 gramos de MDMA por correo en Ibiza",
+    "published": "2026-11-23T17:28:03.000Z"
+   },
+   {
+    "id": "32ce335a80ab",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/piden-8-anos-para-tres-acusados-de-enviar-estupefacientes-por-paqueteria-a-ibiza/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Piden 8 años para tres acusados de enviar estupefacientes por paquetería a Ibiza",
+    "published": "2026-11-23T13:59:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:28:03.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:22:24.827Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Tres acusados enfrentarán juicio en Ibiza por presunto tráfico de MDMA",
+   "summary": "La Audiencia Provincial de Baleares juzgará el 25 de noviembre a tres personas a quienes la Fiscalía pide ocho años de prisión y una multa de 400.000 euros por la supuesta importación de 800 g de éxtasis.",
+   "body": [
+    "Tres personas comparecerán el viernes 25 de noviembre a las 10:00 horas ante la Audiencia Provincial de Baleares, acusadas de delito contra la salud pública por su presunta implicación en una operación de tráfico de drogas en Ibiza. La Fiscalía solicita ocho años de prisión para cada una y una multa de 400.000 euros por acusado, con base en hechos que se remontan a septiembre de 2022.",
+    "Según el escrito de acusación del Ministerio Público, los procesados habrían acordado recibir un envío postal con 800,83 gramos de MDMA, procedente de Guatemala y enviado mediante el servicio de mensajería internacional DHL, con la intención de vender la sustancia a terceros. La Audiencia Provincial juzgará el caso el mismo día, y la Fiscalía reclama también una multa conjunta de 400.000 euros en concepto de responsabilidad penal."
+   ]
+  },
+  "ca": {
+   "title": "Tres acusats s'enfrontaran al judici a Eivissa per presumpt tràfic de MDMA",
+   "summary": "L'Audiència Provincial de les Illes Balears jutjarà el 25 de novembre a tres persones a les quals la Fiscalia demana vuit anys de presó i una multa de 400.000 euros per la suposada importació de 800 g d'extasi.",
+   "body": [
+    "Tres persones compareixeran el divendres 25 de novembre a les 10:00 hores davant l'Audiència Provincial de les Illes Balears, acusades de delicte contra la salut pública per la seva presumpta implicació en una operació de tràfic de drogues a Eivissa. La Fiscalia sol·licita vuit anys de presó per a cada una i una multa de 400.000 euros per acusat, basant-se en fets que es remunten al setembre de 2022.",
+    "Segons l'escrit d'acusació del Ministeri Públic, els processats haurien acordat rebre un enviament postal amb 800,83 grams de MDMA, procedent de Guatemala i enviat mitjançant el servei de missatgeria internacional DHL, amb la intenció de vendre la substància a tercers. L'Audiència Provincial jutjarà el cas el mateix dia, i la Fiscalia reclama també una multa conjunta de 400.000 euros com a responsabilitat penal."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El juicio se celebrará el 25 de noviembre de 2026 a las 10 h en la Audiencia Provincial de Baleares",
+    "ca": "El judici es celebrarà el 25 de novembre de 2026 a les 10 h a l'Audiència Provincial de les Illes Balears",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "La Fiscalía pide ocho años de prisión y una multa de 400.000 euros por cada acusado",
+    "ca": "La Fiscalia demana vuit anys de presó i una multa de 400.000 euros per a cada acusat",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "Se habría recibido un paquete con 800,83 g de MDMA enviado desde Guatemala mediante DHL",
+    "ca": "S'hauria rebut un paquet amb 800,83 g de MDMA enviat des de Guatemala mitjançant DHL",
+    "sources": [
+     "diariodeibiza",
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:22:24.827Z",
+  "slug": "tres-acusados-enfrentaran-juicio-en-ibiza-por-presunto-trafico-de-mdma-de1b4",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/f6959a36-2aa5-4f60-a576-adc99fd7089e_16-9-aspect-ratio_default_0_x1020y512.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/23/piden-ocho-anos-carcel-drogas-ibiza-136746492.html"
+  },
+  "distinctFrom": [
+   "stb653c68656"
+  ]
+ },
+ {
+  "id": "stfa3fa74a63",
+  "createdAt": "2026-11-23T12:22:44.735Z",
+  "firstPublished": "2026-11-23T10:34:55.000Z",
+  "articles": [
+   {
+    "id": "b2c7165301ec",
+    "url": "https://www.europapress.es/illes-balears/noticia-oposicion-acusa-galmes-priorizar-vox-presupuestos-2027-pide-devolucion-cuentas-20261123113455.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "La oposición acusa a Galmés de \"priorizar\" a Vox en los presupuestos para 2027 y pide la devolución de las cuentas",
+    "published": "2026-11-23T10:34:55.000Z"
+   },
+   {
+    "id": "c294047c5d90",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/23/2756087/vox-aprueban-cuentas-del-consell-mallorca-rechazo-toda-oposicion.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "PP y Vox aprueban las cuentas del Consell de Mallorca con el rechazo de toda la oposición",
+    "published": "2026-11-23T16:50:24.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T16:50:24.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:23:33.269Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Consell de Mallorca aprueba los presupuestos 2027 pese al rechazo de la oposición",
+   "summary": "El PP y Vox impulsaron la aprobación de los presupuestos para 2027, mientras que PSIB, Més per Mallorca y la Coalición por Mallorca los denunciaron por priorizar a Vox.",
+   "body": [
+    "El pleno del Consell de Mallorca aprobó ayer los presupuestos para 2027, con el voto a favor del PP y Vox y el rechazo unánime de los grupos de la oposición (PSIB, Més per Mallorca y la Coalició per Mallorca). Según Última Hora, las cuentas ascienden a 827 millones de euros, lo que supone un incremento del 8,5 % respecto al ejercicio anterior.",
+    "Por su parte, Europa Press Baleares informa que los partidos de la oposición acusan al presidente del Consell, Llorenç Galmés, de haber elaborado los presupuestos “pensando y priorizando” a Vox, y solicitan la devolución de las cuentas. No se registran discrepancias en los datos cuantitativos entre ambas fuentes."
+   ]
+  },
+  "ca": {
+   "title": "El Consell de Mallorca aprova els pressupostos 2027 malgrat el rebuig de l'oposició",
+   "summary": "El PP i Vox van impulsar l'aprovació dels pressupostos per al 2027, mentre que PSIB, Més per Mallorca i la Coalició per Mallorca els van denunciar per prioritzar Vox.",
+   "body": [
+    "El ple del Consell de Mallorca va aprovar ahir els pressupostos per al 2027, amb el vot favorable del PP i Vox i el rebuig unànime dels grups d'oposició (PSIB, Més per Mallorca i la Coalició per Mallorca). D'acord amb Última Hora, les comptes ascendeixen a 827 milions d'euros, un increment del 8,5 % respecte a l'exercici anterior.",
+    "Segons Europa Press Balears, els partits d'oposició acusen el president del Consell, Llorenç Galmés, d'haver elaborat els pressupostos “pensant i prioritzant” Vox i demanen la devolució de les comptes. No hi ha discrepàncies en les xifres entre les dues fonts."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los presupuestos 2027 ascienden a 827 millones de euros, un 8,5 % más que el año anterior",
+    "ca": "Els pressupostos 2027 ascendeixen a 827 milions d'euros, un 8,5 % més que l'any anterior",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El PP y Vox aprobaron los presupuestos; PSIB, Més y Coalició per Mallorca los rechazaron",
+    "ca": "El PP i Vox van aprovar els pressupostos; PSIB, Més i Coalició per Mallorca els van rebutjar",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La oposición acusa a Llorenç Galmés de priorizar a Vox en los presupuestos",
+    "ca": "L'oposició acusa Llorenç Galmés de prioritzar Vox en els pressupostos",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:33.269Z",
+  "slug": "el-consell-de-mallorca-aprueba-los-presupuestos-2027-pese-al-rechazo-74a63",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4860869.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/23/2756087/vox-aprueban-cuentas-del-consell-mallorca-rechazo-toda-oposicion.html"
+  },
+  "distinctFrom": [
+   "steb4843a194"
+  ]
+ },
+ {
+  "id": "stf18c01aad6",
+  "createdAt": "2026-11-22T22:26:35.226Z",
+  "firstPublished": "2026-11-22T18:20:00.000Z",
+  "articles": [
+   {
+    "id": "f65dc938c6d8",
+    "url": "https://ib3.org/la-situacio-meteorologica-va-condicionar-la-mort-de-jaime-ferrer-al-puig-de-massanella",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "La situació meteorològica va condicionar la mort de Jaime Ferrer al Puig de Massanella",
+    "published": "2026-11-22T19:43:16.000Z"
+   },
+   {
+    "id": "21ecd2e9fc36",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/22/2755417/apfem-ibiza-despide-profundo-dolor-jaime-ferrer-figura-clave-defensa-personas-mas-vulnerables-hay-perdidas-desgarran.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "APFEM Ibiza despide con profundo dolor a Jaime Ferrer, figura clave en la defensa de las personas más vulnerables: «Hay pérdidas que desgarran»",
+    "published": "2026-11-22T18:20:00.000Z"
+   },
+   {
+    "id": "f61edca6ddf3",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/23/desgarrador-adios-apfem-ibiza-jaime-ferrer-136766501.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "El desgarrador adiós de Apfem Ibiza a Jaime Ferrer, fallecido en un accidente de montaña a los 53 años: “Nos cuidaste a todos”",
+    "published": "2026-11-23T17:34:50.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:34:50.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:22:10.734Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un accidente de montaña en el Puig de Massanella deja fallecido a Jaime Ferrer, de 53 años",
+   "summary": "Jaime Ferrer, gerente de la Fundación Aspas, murió el sábado en un accidente en el Puig de Massanella, provocando el pésame de varias asociaciones balearas.",
+   "body": [
+    "El pasado sábado, Jaime Ferrer, de 53 años y gerente de la Fundación Aspas, sufrió un accidente de montaña en el Puig de Massanella, en la Serra de Tramuntana de Mallorca. Según la Federació Balear de Muntanyisme i Escalada, Ferrer no estaba federado, aunque contaba con cierta experiencia en el montañismo. El caporal de los Bomberos de Mallorca indicó que la pareja de excursionistas estaba preparada para la ruta, pero las condiciones meteorológicas adversas influyeron en el desenlace.",
+    "Las asociaciones locales, entre ellas la Asociación Pro Salud Mental y Niños con Autismo de Ibiza (Apfem) y Foqua, expresaron su profundo dolor por la pérdida, describiéndolo como un compañero imprescindible y una persona comprometida con la defensa de los colectivos más vulnerables."
+   ]
+  },
+  "ca": {
+   "title": "Un accident de muntanya al Puig de Massanella deixa mort en Jaime Ferrer, de 53 anys",
+   "summary": "Jaime Ferrer, gerent de la Fundació Aspas, va morir dissabte en un accident al Puig de Massanella, provocant el condol de diverses associacions balears.",
+   "body": [
+    "Dissabte passat, Jaime Ferrer, de 53 anys i gerent de la Fundació Aspas, va patir un accident de muntanya al Puig de Massanella, a la Serra de Tramuntana de Mallorca. Segons la Federació Balear de Muntanyisme i Escalada, Ferrer no estava federat, tot i que tenia certa experiència en muntanyisme. El caporal dels Bombers de Mallorca va indicar que la parella d’excursionistes anava preparada, però les condicions meteorològiques adverses van influir en el desenllaç.",
+    "Les associacions locals, entre les quals l’Associació Pro Salut Mental i Nens amb Autisme d’Eivissa (Apfem) i Foqua, van expressar el seu profund dolor per la pèrdua, descrivint-lo com un company imprescindible i una persona compromesa amb la defensa dels col·lectius més vulnerables."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Jaime Ferrer, de 53 años, murió en un accidente de montaña en el Puig de Massanella",
+    "ca": "Jaime Ferrer, de 53 anys, va morir en un accident de muntanya al Puig de Massanella",
+    "sources": [
+     "diariodeibiza",
+     "ib3"
+    ]
+   },
+   {
+    "es": "No estaba federado en la Federació Balear de Muntanyisme i Escalada, aunque tenía experiencia",
+    "ca": "No estava federat a la Federació Balear de Muntanyisme i Escalada, tot i que tenia experiència",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Las asociaciones Apfem y Foqua expresaron su dolor por la muerte",
+    "ca": "Les associacions Apfem i Foqua van expressar el seu dolor per la mort",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:22:10.734Z",
+  "slug": "muerte-de-jaime-ferrer-en-el-puig-de-massanella-1aad6",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4859411.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/22/2755417/apfem-ibiza-despide-profundo-dolor-jaime-ferrer-figura-clave-defensa-personas-mas-vulnerables-hay-perdidas-desgarran.html"
+  },
+  "hidden": true,
+  "mergedInto": "st16a717e60c"
+ },
+ {
+  "id": "st4738748961",
+  "createdAt": "2026-11-22T17:06:47.122Z",
+  "firstPublished": "2026-11-22T10:18:03.000Z",
+  "articles": [
+   {
+    "id": "da4c309489b4",
+    "url": "https://www.dbalears.cat/balears/cultura/2026/11/22/424279/biblioteca-municipal-eivissa-can-ventosa-acull-presentacio-del-llibre-embadaliments-oracle-bartomeu-ribes.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "La Biblioteca Municipal d’Eivissa Can Ventosa acull la presentació del llibre ‘Embadaliments de l’oracle’ de Bartomeu Ribes",
+    "published": "2026-11-22T10:18:03.000Z"
+   },
+   {
+    "id": "067ca0d90203",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/11/23/2755757/bartomeu-ribes-presenta-embaladiments-oracle-noviembre-can-ventosa-cierra-zta-bes.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Bartomeu Ribes presenta «Embaladiments de l’oracle» el 24 de noviembre en Can Ventosa y cierra ZTA BES",
+    "published": "2026-11-23T11:12:28.000Z"
+   },
+   {
+    "id": "731d01e05c7a",
+    "url": "https://www.noudiari.es/cultura-ibiza/bartomeu-ribes-presenta-embaladiments-de-loracle-un-llibre-de-haikus-que-destil%c2%b7la-el-pensament-i-el-llenguatge/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Bartomeu Ribes presenta ‘Embaladiments de l’oracle’, un llibre de haikus que destil·la el pensament i el llenguatge",
+    "published": "2026-11-23T18:38:45.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T18:38:45.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-24T00:23:10.575Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El poeta Bartomeu Ribes presenta su libro de haikus en la Biblioteca Municipal de Can Ventosa",
+   "summary": "El poeta eivissenc Bartomeu Ribes dio a conocer su obra \"Embaladiments de l’oracle\" el 24 de noviembre a las 20:15 h en la Biblioteca Municipal de Can Ventosa.",
+   "body": [
+    "El 24 de noviembre, a las 20:15 h, la Biblioteca Municipal de Can Ventosa en Eivissa fue escenario de la presentación del libro de haikus de Bartomeu Ribes, \"Embaladiments de l’oracle\". Según los medios, la obra contiene 52 haikus y forma parte del volumen 21 de la colección Ones de Poesia de la editorial Ediciones Aïllades.",
+    "El acto contó con la presencia del poeta Pau Sarradell, quien actuó como presentador. La presentación se realizó en el marco de la iniciativa ZTA BES, que concluye con la entrega del libro. No se han reportado incidentes ni controversias durante el evento."
+   ]
+  },
+  "ca": {
+   "title": "El poeta Bartomeu Ribes presenta el seu llibre d'haikus a la Biblioteca Municipal de Can Ventosa",
+   "summary": "El poeta eivissenc Bartomeu Ribes va presentar la seva obra \"Embaladiments de l’oracle\" el 24 de novembre a les 20:15 h a la Biblioteca Municipal de Can Ventosa.",
+   "body": [
+    "El 24 de novembre, a les 20:15 h, la Biblioteca Municipal de Can Ventosa a Eivissa va ser l’escenari de la presentació del llibre d'haikus de Bartomeu Ribes, \"Embaladiments de l’oracle\". Segons les fonts, l’obra conté 52 haikus i forma part del volum 21 de la col·lecció Ones de Poesia de l’editorial Edicions Aïllades.",
+    "L’acte va comptar amb la presència del poeta Pau Sarradell, que va actuar com a presentador. La presentació es va realitzar dins del marc de la iniciativa ZTA BES, que conclou amb la lliurament del llibre. No s’han reportat incidents ni controvèrsies durant l’esdeveniment."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El libro \"Embaladiments de l’oracle\" contiene 52 haikus",
+    "ca": "El llibre \"Embaladiments de l’oracle\" conté 52 haikus",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La presentación tuvo lugar el 24 de noviembre a las 20:15 h",
+    "ca": "La presentació es va tenir el 24 de novembre a les 20:15 h",
+    "sources": [
+     "dbalears",
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El lugar fue la Biblioteca Municipal de Can Ventosa en Eivissa",
+    "ca": "El lloc va ser la Biblioteca Municipal de Can Ventosa a Eivissa",
+    "sources": [
+     "dbalears",
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El autor es Bartomeu Ribes, nacido en Eivissa en 1959",
+    "ca": "L’autor és Bartomeu Ribes, nascut a Eivissa el 1959",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El presentador fue el poeta Pau Sarradell",
+    "ca": "El presentador va ser el poeta Pau Sarradell",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:10.575Z",
+  "slug": "el-poeta-bartomeu-ribes-presenta-su-libro-de-haikus-en-la-biblioteca-48961",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4860343.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/11/23/2755757/bartomeu-ribes-presenta-embaladiments-oracle-noviembre-can-ventosa-cierra-zta-bes.html"
+  }
+ },
+ {
+  "id": "st6a330637e8",
+  "createdAt": "2026-11-21T21:05:32.939Z",
+  "firstPublished": "2026-11-21T19:42:59.000Z",
+  "articles": [
+   {
+    "id": "69eb9f80db5b",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/21/club-mar-mallorca-arranca-temporada-136705881.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Club de Mar-Mallorca arranca la temporada balear de kayak de mar",
+    "published": "2026-11-21T19:42:59.000Z"
+   },
+   {
+    "id": "4ad150bb32e5",
+    "url": "https://www.noudiari.es/deportes-ibiza/el-club-nautic-sant-antoni-logra-la-segunda-posicion-por-clubes-en-la-primera-copa-balear-de-kayak-de-mar/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Club Nàutic Sant Antoni logra la segunda posición por clubes en la Primera Copa Balear de Kayak de Mar",
+    "published": "2026-11-23T18:51:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T18:51:02.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-24T00:23:08.015Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Club de Mar-Mallorca abre la temporada 2026-2027 de kayak de mar con la Copa Balear",
+   "summary": "La primera edición de la Copa Balear de Kayak de Mar se celebró el 21 de noviembre en Mallorca, con más de 160 deportistas y el Club Nàutic Sant Antoni ocupando la segunda posición por clubes.",
+   "body": [
+    "El Club de Mar-Mallorca fue el escenario de la primera edición de la Copa Balear de Kayak de Mar, que marcó el inicio de la temporada 2026-2027 de esta disciplina en las Islas Baleares. La competición, organizada junto a la Federación Balear de Piragüismo, contó con la participación de más de 160 deportistas procedentes de distintos clubes del archipiélago.",
+    "En la clasificación por clubes, el Club Nàutic Sant Antoni (CNSA) consiguió la segunda posición, con 26 palistas en su delegación, quedando solo detrás del Real Club Náutico de Mallorca. El evento se celebró el pasado sábado, 21 de noviembre, en la isla de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "El Club de Mar-Mallorca obre la temporada 2026-2027 de kayak de mar amb la Copa Balear",
+   "summary": "La primera edició de la Copa Balear de Kayak de Mar es va celebrar el 21 de novembre a Mallorca, amb més de 160 esportistes i el Club Nàutic Sant Antoni ocupant la segona posició per clubs.",
+   "body": [
+    "El Club de Mar-Mallorca va ser l’escenari de la primera edició de la Copa Balear de Kayak de Mar, que va marcar l’inici de la temporada 2026-2027 d’aquesta disciplina a les Illes Balears. La competició, organitzada juntament amb la Federació Balear de Piragüisme, va comptar amb la participació de més de 160 esportistes procedents de diferents clubs de l’arxipèlag.",
+    "En la classificació per clubs, el Club Nàutic Sant Antoni (CNSA) va aconseguir la segona posició, amb 26 palistes a la seva delegació, quedant només darrere del Real Club Náutic de Mallorca. L’esdeveniment es va celebrar el passat dissabte, 21 de novembre, a l’illa de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La primera edición de la Copa Balear de Kayak de Mar se celebró el 21 de noviembre de 2026 en Mallorca con más de 160 deportistas.",
+    "ca": "La primera edició de la Copa Balear de Kayak de Mar es va celebrar el 21 de novembre de 2026 a Mallorca amb més de 160 esportistes.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El Club Nàutic Sant Antoni ocupó la segunda posición por clubes con 26 palistas.",
+    "ca": "El Club Nàutic Sant Antoni ocupà la segona posició per clubs amb 26 palistes.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:23:08.015Z",
+  "slug": "el-club-de-mar-mallorca-abre-la-temporada-2026-2027-de-kayak-de-mar-637e8",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/b7c766d5-2cb1-4afe-bfe5-5245f9291c41_16-9-aspect-ratio_default_0_x640y304.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/21/club-mar-mallorca-arranca-temporada-136705881.html"
+  },
+  "distinctFrom": [
+   "stf2b661d7a4"
+  ]
+ },
+ {
+  "id": "st1cc8ece257",
+  "createdAt": "2026-11-20T18:00:23.664Z",
+  "firstPublished": "2026-11-20T12:40:00.000Z",
+  "articles": [
+   {
+    "id": "9d7abf7fbbd3",
+    "url": "https://ib3.org/troben-unes-restes-ossies-en-un-edifici-de-sant-antoni",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Troben unes restes òssies en un edifici de Sant Antoni",
+    "published": "2026-11-20T15:20:41.000Z"
+   },
+   {
+    "id": "dcb20765781d",
+    "url": "https://www.noudiari.es/local-ibiza/investiga-el-hallazgo-de-un-craneo-humano-en-un-edificio-de-sant-antoni/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Investigan el hallazgo de un cráneo humano en un edificio de Sant Antoni",
+    "published": "2026-11-20T13:25:21.000Z"
+   },
+   {
+    "id": "ef9d6ac44bcf",
+    "url": "https://www.arabalears.cat/societat/guardia-civil-investiga-troballa-restes-humanes-buit-d-ascensor-sant-antoni-portmany_1_5917154.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "La Guàrdia Civil investiga la troballa de restes humanes al buit d’un ascensor a Sant Antoni de Portmany",
+    "published": "2026-11-20T13:18:34.000Z"
+   },
+   {
+    "id": "40a7859590f2",
+    "url": "https://www.europapress.es/illes-balears/noticia-investigan-hallazgo-hueco-ascensor-restos-humanos-edificio-sant-antoni-20261120134646.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Investigan el hallazgo en el hueco de un ascensor de unos restos humanos en un edificio de Sant Antoni",
+    "published": "2026-11-20T12:46:46.000Z"
+   },
+   {
+    "id": "6f55059152ee",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/11/20/2754093/hallan-craneo-pies-humanos-hueco-ascensor-sant-antoni.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Aparecen restos humanos en el hueco de un ascensor de un edificio en Ibiza",
+    "published": "2026-11-20T12:40:00.000Z"
+   },
+   {
+    "id": "3beac34f3e5a",
+    "url": "https://www.mallorcadiario.com/hallan-restos-de-un-cuerpo-humano-en-el-ascensor-de-un-edificio-de-sant-antoni",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Hallan restos de un cuerpo humano en el hueco de un ascensor en Sant Antoni",
+    "published": "2026-11-21T12:43:38.000Z"
+   },
+   {
+    "id": "75c03bfaaec6",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/20/horror-comerciante-sant-antoni-hallazgo-restos-humanos-136672188.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "\"¡Ay, qué horror!\": la reacción de un comerciante de Sant Antoni al hallazgo de restos humanos",
+    "published": "2026-11-20T17:50:45.000Z"
+   },
+   {
+    "id": "be639b1e227a",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/21/conmocion-sant-antoni-hallazgo-craneo-136679213.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Conmoción en Sant Antoni por el hallazgo de un cráneo y un pie humanos en un elevador",
+    "published": "2026-11-21T05:01:46.000Z"
+   },
+   {
+    "id": "4dc8560ed470",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/21/ibiza-sucesos-guardia-civil-restos-humanos-descomposicion-136695553.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Las primeras pesquisas apuntan a que el cráneo y el pie hallados en Sant Antoni son de un varón",
+    "published": "2026-11-21T14:18:52.000Z"
+   },
+   {
+    "id": "ac2c1c0440f1",
+    "url": "https://www.arabalears.cat/successos/confirmen-restes-trobades-forat-d-ascensor-sant-antoni-corresponen-cos-d-home_1_5918226.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Confirmen que les restes trobades al forat d’un ascensor de Sant Antoni corresponen al cos d’un home",
+    "published": "2026-11-21T10:21:40.000Z"
+   },
+   {
+    "id": "f223322d16a7",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/21/ibiza-sucesos-guardia-civil-restos-humanos-descomposicion-136690942.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Las primeras pesquisas apuntan a que el cráneo y el pie hallados en Sant Antoni son de un varón",
+    "published": "2026-11-21T09:28:25.000Z"
+   },
+   {
+    "id": "8f58706f4139",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/11/21/2754617/restos-humanos-hallados-ascensor-sant-antoni-corresponden-cuerpo-posible-varon.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Los restos humanos hallados en un ascensor de Sant Antoni son de un hombre",
+    "published": "2026-11-21T09:16:00.000Z"
+   },
+   {
+    "id": "6f83c1b6cead",
+    "url": "https://www.noudiari.es/local-ibiza/los-restos-humanos-hallados-en-un-edificio-de-sant-antoni-corresponden-a-un-cuerpo-en-avanzado-estado-de-descomposicion/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Los restos humanos hallados en un edificio de Sant Antoni corresponden a un cuerpo en avanzado estado de descomposición",
+    "published": "2026-11-21T09:14:35.000Z"
+   },
+   {
+    "id": "762049993455",
+    "url": "https://www.europapress.es/illes-balears/noticia-restos-hallados-hueco-ascensor-edificio-sant-antoni-corresponden-cuerpo-humano-20261121100915.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "El pie y el cráneo hallados en el hueco de un ascensor en Sant Antoni corresponden a un cuerpo humano",
+    "published": "2026-11-21T09:09:15.000Z"
+   },
+   {
+    "id": "069b5ec0531d",
+    "url": "https://ib3.org/les-restes-humanes-trobades-a-sant-antoni-podrien-ser-del-cos-dun-home",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Les restes humanes trobades a Sant Antoni podrien ser del cos d’un home",
+    "published": "2026-11-21T13:30:33.000Z"
+   },
+   {
+    "id": "06ae2fec2d65",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/11/22/2754897/macabro-hallazgo-violencia-inusitada.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Macabro hallazgo y violencia inusitada",
+    "published": "2026-11-22T02:58:01.000Z"
+   },
+   {
+    "id": "bbd35409a083",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/11/23/caso-restos-humanos-hallados-sant-136763943.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "El caso de los restos humanos hallados en Sant Antoni: ni un cráneo ni un pie, se trata de un esqueleto entero que lleva más de un año en el hueco del ascensor",
+    "published": "2026-11-23T19:30:28.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T19:30:28.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-21T15:19:54.571Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Guardia Civil investiga hallazgo de restos humanos en ascensor de edificio de Sant Antoni",
+   "summary": "La Policía Judicial ha intervenido en un edificio del centro de Sant Antoni tras encontrar un cráneo y un pie en el hueco de un ascensor.",
+   "body": [
+    "La Guardia Civil confirmó que este viernes por la mañana se hallaron restos óseos humanos, concretamente un cráneo y un pie, en el hueco de lo que parece ser un ascensor de un edificio situado en la zona del General Balanzat, en Sant Antoni de Portmany, Ibiza. La intervención se realizó tras la denuncia de un comerciante del mismo entorno, que describió el hallazgo como \"macabro\".",
+    "Según la Oficina Perifèrica de Comunicació de la Guardia Civil, la investigación está en curso y se están recabando pruebas para determinar el origen de los restos. Hasta el momento, las autoridades no han confirmado si los huesos pertenecen a una persona desaparecida ni han ofrecido información sobre posibles responsables."
+   ]
+  },
+  "ca": {
+   "title": "La Guàrdia Civil investiga el troballa de restes humanes a l'ascensor d'un edifici de Sant Antoni",
+   "summary": "La Policia Judicial ha intervençionat en un edifici del centre de Sant Antoni després de trobar un crani i un peu al buit d'un ascensor.",
+   "body": [
+    "La Guàrdia Civil ha confirmat que aquest divendres al matí es van trobar restes òssies humanes, concretament un crani i un peu, al buit d'un ascensor d'un edifici situat a la zona del General Balanzat, a Sant Antoni de Portmany, Eivissa. La intervenció es va produir després de la denúncia d'un comerciant del mateix entorn, que va descriure el troballa com a \"macabre\".",
+    "Segons l'Oficina Perifèrica de Comunicació de la Guàrdia Civil, la investigació continua i s'estan recollint proves per determinar l'origen de les restes. Fins al moment, les autoritats no han confirmat si els ossos pertanyen a una persona desapareguda ni han donat informació sobre possibles responsables."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Hallazgo de un cráneo y un pie humanos en el hueco de un ascensor",
+    "ca": "Troballa d'un crani i un peu humans al buit d'un ascensor",
+    "sources": [
+     "noudiari",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Investigación a cargo de la Guardia Civil",
+    "ca": "Investigació a càrrec de la Guàrdia Civil",
+    "sources": [
+     "periodicodeibiza",
+     "europapress",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Ubicación: edificio del General Balanzat, Sant Antoni de Portmany, Ibiza",
+    "ca": "Ubicació: edifici del General Balanzat, Sant Antoni de Portmany, Eivissa",
+    "sources": [
+     "arabalears",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-21T15:19:54.571Z",
+  "slug": "la-guardia-civil-investiga-el-hallazgo-de-restos-humanos-en-un-ce257",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/40f71756-6736-4f94-a38b-0b3935f0037d_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/guardia-civil-investiga-troballa-restes-humanes-buit-d-ascensor-sant-antoni-portmany_1_5917154.html"
+  },
+  "distinctFrom": [
+   "st977326eebd"
+  ]
+ },
+ {
+  "id": "sta211dd96dd",
+  "createdAt": "2026-11-19T18:42:41.898Z",
+  "firstPublished": "2026-11-19T15:57:33.000Z",
+  "articles": [
+   {
+    "id": "9535c8208941",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/19/2753513/gobierno-lleva-tribunales-mejora-salarial-policia-local-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Gobierno lleva a los tribunales la mejora salarial de la Policía Local de Palma y pide medidas cautelares",
+    "published": "2026-11-19T16:34:00.000Z"
+   },
+   {
+    "id": "5acc6d0b464a",
+    "url": "https://www.arabalears.cat/societat/cort-carrega-delegacio-govern-suspendre-pujada-salarial-policia-local_1_5916163.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Cort carrega contra la Delegació del govern per intentar suspendre la pujada salarial de la Policia Local",
+    "published": "2026-11-19T15:57:33.000Z"
+   },
+   {
+    "id": "54d97d50e661",
+    "url": "https://www.europapress.es/illes-balears/noticia-delegacion-gobierno-recurre-acuerdo-mejora-salarial-policia-local-palma-pide-medidas-cautelares-20261119171129.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "La Delegación del Gobierno recurre el acuerdo de mejora salarial de la Policía Local de Palma y pide medidas cautelares",
+    "published": "2026-11-19T16:11:29.000Z"
+   },
+   {
+    "id": "aae3d241082a",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/23/2756111/alcalde-denuncia-ataque-delegacion-gobierno-policia-local-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El alcalde denuncia el ataque de Delegación de Gobierno a la Policía Local de Palma",
+    "published": "2026-11-23T17:27:06.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-23T17:27:06.000Z",
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-20T01:14:12.942Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "El Govern de les Illes Balears recurre la mejora salarial de la Policía Local de Palma",
+   "summary": "La Delegación del Gobierno en Baleares ha presentado un recurso contencioso‑administrativo contra el acuerdo del Ayuntamiento de Palma que eleva el salario de la Policía Local y ha solicitado medidas cautelares para suspender su aplicación.",
+   "body": [
+    "El Consistori de Palma ha expresado su rechazo al recurso interpuesto por la Delegación del Gobierno en las Illes Balears contra la mejora salarial acordada con la Policía Local. El acuerdo, ratificado por la Junta de gobierno municipal el 12 de agosto, preveía una subida de las retribuciones de los agentes tras la negociación con los sindicatos.",
+    "Según la Abogacía General del Estado, el recurso contencioso‑administrativo incluye la petición de medidas cautelares para suspender la puesta en marcha de la mejora salarial. La Delegación del Gobierno argumenta que la medida vulnera la normativa estatal, aunque el Ayuntamiento la considera pactada y legítima."
+   ]
+  },
+  "ca": {
+   "title": "El Govern de les Illes Balears recorre la millora salarial de la Policia Local de Palma",
+   "summary": "La Delegació del Govern a les Balears ha presentat un recurs contenciós‑administratiu contra l’acord de l'Ajuntament de Palma que augmenta el salari de la Policia Local i ha sol·licitat mesures cautelars per suspendre'n l'aplicació.",
+   "body": [
+    "L'Ajuntament de Palma ha manifestat el seu rebuig al recurs interposat per la Delegació del Govern a les Illes Balears contra la millora salarial acordada amb la Policia Local. L'acord, ratificat per la Junta de govern municipal el 12 d'agost, preveia una pujada de les retribucions dels agents després de les negociacions amb els sindicats.",
+    "Segons l'Abogacía General de l'Estat, el recurs contenciós‑administratiu inclou la sol·licitud de mesures cautelars per suspendre l'aplicació de la millora salarial. La Delegació del Govern argumenta que la mesura vulnera la normativa estatal, mentre que l'Ajuntament la considera pactada i legítima."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El recurs contencioso‑administrativo fue presentado por la Delegación del Gobierno en Baleares contra el acuerdo del Ayuntamiento de Palma que mejora el salario de la Policía Local",
+    "ca": "El recurs contenciós‑administratiu va ser presentat per la Delegació del Govern a les Balears contra l'acord de l'Ajuntament de Palma que millora el salari de la Policia Local",
+    "sources": [
+     "arabalears",
+     "europapress",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se solicitaron medidas cautelares para suspender la aplicación de la mejora salarial",
+    "ca": "Es van sol·licitar mesures cautelars per suspendre l'aplicació de la millora salarial",
+    "sources": [
+     "arabalears",
+     "europapress",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El acuerdo de mejora salarial fue ratificado por la Junta de gobierno municipal el 12 de agosto",
+    "ca": "L'acord de millora salarial va ser ratificat per la Junta de govern municipal el 12 d'agost",
+    "sources": [
+     "arabalears",
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-20T01:14:12.942Z",
+  "slug": "el-govern-de-les-illes-balears-recurre-la-mejora-salarial-de-la-d96dd",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4855689.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/19/2753513/gobierno-lleva-tribunales-mejora-salarial-policia-local-palma.html"
+  }
  }
 ]
