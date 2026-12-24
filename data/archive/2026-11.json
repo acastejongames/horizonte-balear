@@ -40018,5 +40018,1236 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/23/puigdemont-recurre-poema-mallorquin-jaume-136759542.html"
   }
+ },
+ {
+  "id": "st6a98aa3835",
+  "createdAt": "2026-11-24T20:52:42.875Z",
+  "firstPublished": "2026-11-24T15:15:00.000Z",
+  "articles": [
+   {
+    "id": "c2a0ec66d02c",
+    "url": "https://www.arabalears.cat/cultura/mallorqui-miquel-barcelo-favorit-facana-gloria-sagrada-familia_1_5921583.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El mallorquí Miquel Barceló, el favorit per fer la façana de la Glòria de la Sagrada Família",
+    "published": "2026-11-24T15:37:18.000Z"
+   },
+   {
+    "id": "12854ef73074",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/11/24/2756759/barcelo-favorito-para-culminar-sagrada-familia-topa-veto-del-arzobispo-barcelona.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Barceló, favorito para culminar la Sagrada Família, se topa con el veto del arzobispo de Barcelona",
+    "published": "2026-11-24T15:15:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T15:37:18.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-24T20:55:08.453Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Miquel Barceló, favorito para la fachada de la Sagrada Família, se enfrenta al veto del arzobispo",
+   "summary": "El artista de Felanitx es la opción preferida de las comisiones artísticas y teológicas del templo, pero su nombramiento está bloqueado por las reticencias del arzobispo de Barcelona.",
+   "body": [
+    "El pintor y escultor Miquel Barceló, natural de Felanitx, se ha convertido en el favorito para diseñar la Fachada de la Gloria de la Sagrada Família de Barcelona. Esta obra, la última de las grandes fachadas ideadas por Antoni Gaudí, dará a la calle Mallorca y su diseño es una de las decisiones artísticas más relevantes pendientes para el templo.",
+    "Según adelantó RAC1, la elección de Barceló permanece bloqueada debido a las reticencias del actual arzobispo de Barcelona, Joan Josep Omella. Las comisiones artística y teológica del templo respaldan al artista mallorquín, pero la decisión final no se ha cerrado.",
+    "Por su parte, el futuro arzobispo de Barcelona y actual obispo de Girona, Octavi Vilà, ha advertido que el proceso de selección no será rápido. Vilà ha defendido que esta decisión debe tomarse con calma, de manera razonada y con una perspectiva de futuro, lo que implica que Barceló deberá esperar para conocer si será el encargado de la obra."
+   ]
+  },
+  "ca": {
+   "title": "Miquel Barceló, favorit per a la façana de la Sagrada Família, es topa amb el veto de l'arquebisbe",
+   "summary": "L'artista de Felanitx és l'opció preferida de les comissions artístiques i teològiques del temple, però el seu nomenament està bloquejat per les reticències de l'arquebisbe de Barcelona.",
+   "body": [
+    "El pintor i escultor Miquel Barceló, natural de Felanitx, s'ha convertit en el favorit per dissenyar la Façana de la Glòria de la Sagrada Família de Barcelona. Aquesta obra, l'última de les grans façanes ideades per Antoni Gaudí, donarà al carrer de Mallorca i el seu disseny és una de les decisions artístiques més rellevants pendents per al temple.",
+    "Segons va avançar RAC1, l'elecció de Barceló roman bloquejada a causa de les reticències de l'actual arquebisbe de Barcelona, Joan Josep Omella. Les comissions artística i teològica del temple respalden l'artista mallorquí, però la decisió final no s'ha tancat.",
+    "Per la seva banda, el futur arquebisbe de Barcelona i actual bisbe de Girona, Octavi Vilà, ha advertit que el procés de selecció no serà ràpid. Vilà ha defensat que aquesta decisió s'ha de prendre amb calma, de manera raonada i amb una perspectiva de futur, la qual cosa implica que Barceló haurà d'esperar per saber si serà l'encarregat de l'obra."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Miquel Barceló es el favorito de las comisiones artística y teológica para la Fachada de la Gloria.",
+    "ca": "Miquel Barceló és el favorit de les comissions artística i teològica per a la Façana de la Glòria.",
+    "sources": [
+     "ultimahora",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La elección está bloqueada por las reticencias del arzobispo Joan Josep Omella.",
+    "ca": "L'elecció està bloquejada per les reticències de l'arquebisbe Joan Josep Omella.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Octavi Vilà, futuro arzobispo, ha indicado que la decisión no será rápida y debe tomarse con calma.",
+    "ca": "Octavi Vilà, futur arquebisbe, ha indicat que la decisió no serà ràpida i s'ha de prendre amb calma.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La Fachada de la Gloria dará a la calle Mallorca y es la última de las grandes fachadas de Gaudí.",
+    "ca": "La Façana de la Glòria donarà al carrer de Mallorca i és l'última de les grans façanes de Gaudí.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T20:55:08.453Z",
+  "slug": "miquel-barcelo-favorito-para-la-fachada-de-la-sagrada-familia-se-a3835",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4862029.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/11/24/2756759/barcelo-favorito-para-culminar-sagrada-familia-topa-veto-del-arzobispo-barcelona.html"
+  }
+ },
+ {
+  "id": "st57e18866db",
+  "createdAt": "2026-11-24T20:52:42.875Z",
+  "firstPublished": "2026-11-24T14:03:51.000Z",
+  "articles": [
+   {
+    "id": "b1ef5dd2c598",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/24/2756775/gob-alerta-posible-dragado-irregular-puerto-can-picafort.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El GOB alerta de un posible dragado irregular en el puerto de Can Picafort",
+    "published": "2026-11-24T15:33:00.000Z"
+   },
+   {
+    "id": "a72a21b17cdd",
+    "url": "https://www.arabalears.cat/societat/gob-denuncia-aprofitar-autoritzacio-retirar-posidonia-extreure-sediments-contaminants-can-picafort_1_5921504.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El GOB denuncia que es va aprofitar una autorització per retirar posidònia per extreure sediments contaminants a Can Picafort",
+    "published": "2026-11-24T14:03:51.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T15:33:00.000Z",
+  "writeErrors": 1,
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-25T04:08:44.920Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El GOB denuncia la extracción de sedimentos en el puerto de Can Picafort",
+   "summary": "La entidad ecologista reclama una investigación al considerar que se aprovecharon permisos para retirar posidonia y extraer material contaminado.",
+   "body": [
+    "El Grupo de Ornitólogos de Baleares (GOB) ha solicitado a la Administración que investigue los trabajos realizados este año en el Club Nàutic de Can Picafort. La organización ecologista cuestiona que se hayan aprovechado autorizaciones destinadas a retirar restos de posidonia para extraer sedimentos portuarios potencialmente contaminados del fondo marino.",
+    "Según el GOB, las operaciones se llevaron a cabo sin inspecciones, muestreos ni análisis independientes que determinaran la composición del material retirado. La entidad alerta de la irregularidad de estos trabajos y exige una aclaración oficial sobre el destino y la naturaleza de los residuos extraídos.",
+    "Las cifras sobre la cantidad de material retirado varían según la fuente: mientras que el GOB, a través de Ara Balears, cifra la extracción en 390 metros cúbicos, Última Hora señala que se retiraron más de 622 toneladas de material de las aguas del puerto."
+   ]
+  },
+  "ca": {
+   "title": "El GOB denuncia l'extracció de sediments al port de Can Picafort",
+   "summary": "L'entitat ecologista reclama una investigació per considerar que s'han aprofitat permisos per retirar posidònia i extreure material contaminat.",
+   "body": [
+    "El Grup d'Ornitòlegs de les Illes Balears (GOB) ha demanat a l'Administració que investigui els treballs realitzats aquest any al Club Nàutic de Can Picafort. L'organització ecologista qüestiona que s'hagin aprofitat autoritzacions destinades a retirar restes de posidònia per extreure sediments portuaris potencialment contaminats del fons marí.",
+    "Segons el GOB, les operacions s'han dut a terme sense inspeccions, mostrejos ni anàlisis independents que determinessin la composició del material retirat. L'entitat alerta de la irregularitat d'aquests treballs i exigeix una aclaració oficial sobre el destí i la naturalesa dels residus extrets.",
+    "Les xifres sobre la quantitat de material retirat varien segons la font: mentre que el GOB, a través d'Ara Balears, xifa l'extracció en 390 metres cúbics, Última Hora assenyala que es van retirar més de 622 tones de material de les aigües del port."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El GOB reclama una investigación sobre los trabajos en el Club Nàutic de Can Picafort.",
+    "ca": "El GOB reclama una investigació sobre els treballs al Club Nàutic de Can Picafort.",
+    "sources": [
+     "arabalears",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se sospecha que se extrajeron sedimentos contaminados usando permisos para retirar posidonia.",
+    "ca": "Es sospita que s'extrengueren sediments contaminats utilitzant permisos per retirar posidònia.",
+    "sources": [
+     "arabalears",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Según el GOB, no se realizaron inspecciones ni análisis independientes del material.",
+    "ca": "Segons el GOB, no es van realitzar inspeccions ni anàlisis independents del material.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Ara Balears cifra la extracción en 390 metros cúbicos.",
+    "ca": "Ara Balears xifa l'extracció en 390 metres cúbics.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Última Hora cifra la extracción en más de 622 toneladas.",
+    "ca": "Última Hora xifa l'extracció en més de 622 tones.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-25T04:08:44.920Z",
+  "slug": "el-gob-denuncia-la-extraccion-de-sedimentos-en-el-puerto-de-can-866db",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4862055.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/11/24/2756775/gob-alerta-posible-dragado-irregular-puerto-can-picafort.html"
+  }
+ },
+ {
+  "id": "st414e9e4bdb",
+  "createdAt": "2026-11-24T20:52:42.875Z",
+  "firstPublished": "2026-11-24T12:57:00.000Z",
+  "articles": [
+   {
+    "id": "cbd4bd36e83c",
+    "url": "https://www.mallorcadiario.com/pega-hombre-toco-culo-novia-local-ocio-palma-acaban-ambos-detenidos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Pega a un hombre que tocó el culo a su novia en un local de ocio de Palma y acaban ambos detenidos",
+    "published": "2026-11-24T13:41:11.000Z"
+   },
+   {
+    "id": "30bd816480c5",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/24/2756633/hombre-manda-hospital-punetazo-otro-tras-sorprenderle-tocandole-culo-novia-discoteca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un hombre manda al hospital de un puñetazo a otro tras sorprenderle tocándole el culo a su novia en una discoteca",
+    "published": "2026-11-24T12:57:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T13:41:11.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-25T04:08:48.971Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos peruanos detenidos en Palma tras una pelea en una discoteca",
+   "summary": "La Policía Nacional arrestó a dos hombres de nacionalidad peruana en Palma después de que uno de ellos golpeara al otro tras sorprenderle tocando a su novia en un local nocturno.",
+   "body": [
+    "La Policía Nacional informó que, en un local de ocio nocturno de Palma, dos ciudadanos peruanos fueron detenidos. Uno de los hombres habría sorprendido al otro mientras le tocaba el trasero a su novia y, como reacción, le propinó un puñetazo que lo dejó hospitalizado.",
+    "Según la misma información, el agresor del puñetazo está acusado de lesiones, mientras que el otro detenido enfrenta una acusación de agresión sexual por los tocamientos sin consentimiento. Ambos permanecen bajo custodia mientras se investigan los hechos."
+   ]
+  },
+  "ca": {
+   "title": "Dos peruanos detinguts a Palma després d'una baralla a una discoteca",
+   "summary": "La Policia Nacional va arrestar dos homes de nacionalitat peruana a Palma després que un d'ells colpeés l'altre en sorprendre'l tocant la seva núvia a un local nocturn.",
+   "body": [
+    "La Policia Nacional va comunicar que, en un local d'oci nocturn de Palma, dos ciutadans peruanos van ser detinguts. Un dels homes hauria sorprès l'altre mentre li tocava el cul a la seva núvia i, com a reacció, li va donar un cop de puny que el va deixar ingressat a l'hospital.",
+    "Segons la mateixa informació, l'agressor del cop de puny està acusat de lesions, mentre que l'altre detingut s'enfronta a una acusació d'agressió sexual per haver realitzat tocaments sense consentiment. Els dos continuen sota custòdia mentre es duen a terme les investigacions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos hombres de nacionalidad peruana fueron detenidos en Palma",
+    "ca": "Dos homes de nacionalitat peruana van ser detinguts a Palma",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El incidente ocurrió en un local de ocio nocturno",
+    "ca": "L'incident va ocórrer en un local d'oci nocturn",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Uno golpeó al otro tras sorprenderle tocando a su novia",
+    "ca": "Un home va colpejar l'altre després de sorprendre'l tocant la seva núvia",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El agresor del puñetazo está acusado de lesiones; el otro de agresión sexual",
+    "ca": "L'agressor del cop de puny està acusat de lesions; l'altre d'agressió sexual",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-25T04:08:48.971Z",
+  "slug": "dos-peruanos-detenidos-en-palma-tras-una-pelea-en-una-discoteca-e4bdb",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4861857.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/11/24/2756633/hombre-manda-hospital-punetazo-otro-tras-sorprenderle-tocandole-culo-novia-discoteca.html"
+  }
+ },
+ {
+  "id": "st1fc2332797",
+  "createdAt": "2026-11-24T10:23:22.068Z",
+  "firstPublished": "2026-11-24T09:48:27.000Z",
+  "articles": [
+   {
+    "id": "d53f471eddb3",
+    "url": "https://www.menorca.info/menorca/local/2026/11/24/2756397/menorca-isla-mas-envejecida-baleares.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca, la isla más envejecida de Balears: «El proceso es espectacular, acelerado e intenso»",
+    "published": "2026-11-24T09:48:27.000Z"
+   },
+   {
+    "id": "a9325ec72912",
+    "url": "https://www.arabalears.cat/societat/meitat-dels-aliments-restaurants-balears-anuncien-locals-presenta-irregularitats_1_5921619.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "La meitat dels aliments que els restaurants de les Balears anuncien com a locals presenta irregularitats",
+    "published": "2026-11-24T16:18:45.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T16:18:45.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-24T20:54:52.942Z",
+  "islands": [
+   "menorca",
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Menorca supera la media balear en envejecimiento y la mitad de los alimentos de los restaurantes presentan irregularidades",
+   "summary": "Según el Anuario del envejecimiento 2026, Menorca cuenta con más de 21.400 personas mayores de 65 años, mientras que la Conselleria de Agricultura detectó que el 50,4 % de los productos analizados en restaurantes y hoteles de las Islas Balears presentan alguna disconformidad.",
+   "body": [
+    "El Anuario del envejecimiento 2026, publicado por la Universitat de les Illes Balears, indica que Menorca ya tiene más de 21.400 habitantes de 65 años o más, un 106,5 % más que al inicio del siglo, lo que la convierte en el territorio demográficamente más envejecido del archipiélago. Esta cifra refleja un ritmo de envejecimiento superior al promedio balear. Por otro lado, la Conselleria d’Agricultura, Pesca i Medi Natural informó que, tras inspecciones realizadas durante 2026, el 50,4 % de los productos analizados en cartas de restaurantes, hoteles y agroturismes de las Islas Balears presentan alguna irregularidad. Se trataron 264 productos, de los cuales 133 mostraron disconformidades, lo que supone un incremento de más de 14 puntos porcentuales respecto al 36 % registrado en 2025. Ambas cifras, aunque pertenecen a ámbitos distintos, ilustran la diversidad de retos que afrontan las Islas Balears en la actualidad."
+   ]
+  },
+  "ca": {
+   "title": "Menorca supera la mitjana balear en envejeciment i la meitat dels aliments dels restaurants presenten irregularitats",
+   "summary": "Segons l'Anuari de l'envejeciment 2026, Menorca compta amb més de 21.400 persones majors de 65 anys, mentre que la Conselleria d’Agricultura detecta que el 50,4 % dels productes analitzats a restaurants i hotels de les Illes Balears presenten alguna disconformitat.",
+   "body": [
+    "L'Anuari de l'envejeciment 2026, publicat per la Universitat de les Illes Balears, indica que Menorca ja té més de 21.400 habitants de 65 anys o més, un 106,5 % més que al principi del segle, cosa que la converteix en el territori demogràficament més envejecit de l'archipièlag. Aquesta xifra reflecteix un ritme d'envejeciment superior a la mitjana balear. D'altra banda, la Conselleria d’Agricultura, Pesca i Medi Natural ha informat que, després d’inspeccions realitzades durant 2026, el 50,4 % dels productes analitzats a cartes de restaurants, hotels i agroturismes de les Illes Balears presenten alguna irregularitat. Es van analitzar 264 productes, dels quals 133 mostraven disconformitats, cosa que suposa un augment de més de 14 punts percentius respecte al 36 % registrat el 2025. Aquestes dues xifres, tot i pertànyer a àmbits diferents, il·lustren la diversitat de reptes que afronten les Illes Balears en l’actualitat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Menorca cuenta con más de 21.400 habitantes de 65 años o más, un 106,5 % más que al inicio del siglo",
+    "ca": "Menorca compta amb més de 21.400 habitants de 65 anys o més, un 106,5 % més que al principi del segle",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El 50,4 % de los productos analizados en restaurantes, hoteles y agroturismes de las Islas Balears presentan alguna irregularidad",
+    "ca": "El 50,4 % dels productes analitzats a restaurants, hotels i agroturismes de les Illes Balears presenten alguna irregularitat",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T20:54:52.942Z",
+  "slug": "menorca-supera-la-media-balear-en-envejecimiento-y-la-mitad-de-los-32797",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/8acc2804-7bad-4d67-a682-5544bb43af20_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/meitat-dels-aliments-restaurants-balears-anuncien-locals-presenta-irregularitats_1_5921619.html"
+  },
+  "hidden": true,
+  "mergedInto": "stca83b03b8e"
+ },
+ {
+  "id": "st7c70bd1403",
+  "createdAt": "2026-11-24T10:23:22.068Z",
+  "firstPublished": "2026-11-24T09:34:37.000Z",
+  "articles": [
+   {
+    "id": "622699b40371",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-aumento-del-paro-juvenil-en-balears-se-debe-a-la-regularizacion-de-migrantes-dice-el-govern/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El aumento del paro juvenil en Balears «se debe a la regularización de migrantes», dice el Govern",
+    "published": "2026-11-24T09:34:37.000Z"
+   },
+   {
+    "id": "a96c9a9ed6c4",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/24/guardia-civil-esclarece-ciberestafa-18-136796555.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La Guardia Civil esclarece una ciberestafa de 18.000 euros a una empresa de Baleares y a otra de Tenerife",
+    "published": "2026-11-24T15:57:27.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T15:57:27.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-11-24T20:55:02.548Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Govern atribuye el aumento del paro juvenil a la regularización de migrantes y la Guardia Civil esclarece una ciberestafa de 18.000 euros",
+   "summary": "Catalina Cabrer explica que el incremento interanual del 21 % del paro juvenil se debe a la regularización de migrantes, mientras que la Guardia Civil ha investigado una estafa informática que causó un perjuicio de 18.000 €.",
+   "body": [
+    "La consellera de Trabajo, Función Pública y Diálogo Social, Catalina Cabrer, ha señalado que el aumento interanual del 21 % del paro entre menores de 25 años en las Islas Baleares se debe al proceso de regularización extraordinaria de migrantes impulsado por el Gobierno central. Durante el pleno del Parlament, la consellera explicó que la regularización ha generado una mayor oferta de empleo para los jóvenes, aunque también ha incrementado la demanda de plazas.",
+    "En otro ámbito, la Guardia Civil, a través de su CiberComandancia, ha esclarecido dos delitos de estafa informática cometidos mediante el método Business Email Compromise (BEC). Una empresa de Baleares y otra de Tenerife fueron víctimas de las operaciones fraudulentas, que causaron un perjuicio económico conjunto de 18.000 €, de los que se consiguieron bloquear 9.000 €. Tres personas han sido investigadas en Málaga por su presunta vinculación con el grupo criminal al que se atribuyen delitos de blanqueo de capitales y pertenencia a grupo criminal."
+   ]
+  },
+  "ca": {
+   "title": "El Govern atribueix l’augment del desocupat juvenil a la regularització de migrants i la Guardia Civil esclareix una ciberestafa de 18.000…",
+   "summary": "Catalina Cabrer explica que l’increment interanual del 21 % del desocupat juvenil es deu a la regularització de migrants, mentre que la Guardia Civil ha investigat una estafa informàtica que va causar un perjudici de 18.000 €.",
+   "body": [
+    "La conseller de Treball, Funció Pública i Diàleg Social, Catalina Cabrer, ha explicat que l’augment interanual del 21 % del desocupat entre menors de 25 anys a les Illes Balears es deu al procés de regularització extraordinària de migrants impulsat pel Govern central. Durant el plenari del Parlament, la conseller va aclarir que la regularització ha generat una major oferta d’ocupació per als joves, tot i que també ha incrementat la demanda de places.",
+    "En un altre àmbit, la Guardia Civil, a través de la seva CiberComandància, ha esclareït dos delictes d’estafa informàtica cometits mitjançant el mètode Business Email Compromise (BEC). Una empresa de Baleares i una de Tenerife van ser víctimes d’aquestes operacions fraudulentes, que van causar un perjudici econòmic conjunt de 18.000 €, dels quals s’han bloquejat 9.000 €. Tres persones han estat investigades a Màlaga per la seva presunta vinculació amb el grup criminal al qual s’atribueixen delictes de blanqueig de capitals i pertinença a grup criminal."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El paro juvenil en Baleares aumentó interanualmente un 21 %",
+    "ca": "El desocupat juvenil a les Balears augmenta interanualment un 21 %",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La regularización extraordinaria de migrantes es la causa del aumento del paro juvenil",
+    "ca": "La regularització extraordinària de migrants és la causa de l’augment del desocupat juvenil",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La Guardia Civil esclareció una ciberestafa que causó un perjuicio de 18.000 €",
+    "ca": "La Guardia Civil esclareix una ciberestafa que va causar un perjudici de 18.000 €",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se bloquearon 9.000 € de los 18.000 € perjudicados",
+    "ca": "S’han bloquejat 9.000 € dels 18.000 € perjudicats",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T20:55:02.548Z",
+  "slug": "el-govern-atribuye-el-aumento-del-paro-juvenil-a-la-regularizacion-de-d1403",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/3c970ae9-681a-4cde-ae41-a9f3c1060519_16-9-aspect-ratio_default_0_x720y360.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/24/guardia-civil-esclarece-ciberestafa-18-136796555.html"
+  },
+  "distinctFrom": [
+   "std12f7b154d"
+  ]
+ },
+ {
+  "id": "stbf4b643dda",
+  "createdAt": "2026-11-24T10:23:22.068Z",
+  "firstPublished": "2026-11-24T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "ef716f5cc7fd",
+    "url": "https://www.diariodemallorca.es/videos/part-forana/2026/11/24/video-polemicas-obras-poligono-llucmajor-136782071.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Vídeo | Las polémicas obras del polígono de Llucmajor sacan a la luz una cueva con restos humanos y de Myotragus",
+    "published": "2026-11-24T09:00:10.000Z"
+   },
+   {
+    "id": "0570df882d04",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/24/polemicas-obras-poligono-llucmajor-sacan-136758118.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Las polémicas obras del polígono de Llucmajor sacan a la luz una cueva con restos humanos y de Myotragus",
+    "published": "2026-11-24T05:01:05.000Z"
+   },
+   {
+    "id": "cce2ff689219",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/24/2756069/gran-hallazgo-bajo-tierra-llucmajor.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un gran hallazgo bajo tierra en Llucmajor",
+    "published": "2026-11-24T03:48:01.000Z"
+   },
+   {
+    "id": "5a45d95eec8b",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/24/2756581/consell-declarara-bic-cueva-son-fosquet-todos-hallazgos.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Consell protegerá la cueva de Son Fosquet y la declarará Bien de Interés Cultural",
+    "published": "2026-11-24T14:33:29.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T14:33:29.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-24T10:31:23.668Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Obras en el polígono de Son Noguera destapan la cueva de Son Fosquet",
+   "summary": "Las labores de ampliación del polígono industrial de Llucmajor han revelado una cavidad con restos humanos y fósiles de Myotragus balearicus.",
+   "body": [
+    "Las obras de ampliación del polígono de Son Noguera, en Llucmajor, han dejado al descubierto la cueva de Son Fosquet. Según los informes iniciales, esta cavidad habría permanecido sellada durante aproximadamente 800 años, conservando en su interior un conjunto de hallazgos de gran valor arqueológico y paleontológico.",
+    "Entre los restos localizados se encuentran huesos de Myotragus balearicus, cerámicas de distintas épocas y restos humanos. Diario de Mallorca precisa que estos últimos corresponden a al menos un adulto y un niño, posiblemente del Bronce Medio, hace unos 3.500 años. La aparición de estos materiales se ha producido sin necesidad de realizar excavaciones específicas, lo que abre la puerta a nuevas investigaciones sobre los usos históricos del espacio."
+   ]
+  },
+  "ca": {
+   "title": "Les obres al polígon de Son Noguera destapen la cova de Son Fosquet",
+   "summary": "Les tasques d'ampliació del polígon industrial de Llucmajor han revelat una cavitat amb restes humanes i fòssils de Myotragus balearicus.",
+   "body": [
+    "Les obres d'ampliació del polígon de Son Noguera, a Llucmajor, han deixat al descobert la cova de Son Fosquet. Segons els estudis inicials, aquesta cavitat hauria romàs tancada durant aproximadament 800 anys, conservant al seu interior un conjunt de troballes d'un gran valor arqueològic i paleontològic.",
+    "Entre les restes localitzades hi ha ossos de Myotragus balearicus, ceràmiques de diferents èpoques i restes humanes. El Diari de Mallorca precisa que aquestes últimes corresponen a com a mínim un adult i un nen, possiblement del Bronze Mitjà, fa uns 3.500 anys. L'aparició d'aquests materials s'ha produït sense necessitat de realitzar excavacions específiques, cosa que obre la porta a noves investigacions sobre els usos històrics d'aquest espai."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las obras de ampliación del polígono de Son Noguera en Llucmajor han descubierto la cueva de Son Fosquet.",
+    "ca": "Les obres d'ampliació del polígon de Son Noguera a Llucmajor han descobert la cova de Son Fosquet.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La cueva habría permanecido sellada durante cerca de 800 años.",
+    "ca": "La cova hauria romàs tancada durant gairebé 800 anys.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se han localizado restos de Myotragus balearicus y cerámicas de distintas épocas.",
+    "ca": "S'han localitzat restes de Myotragus balearicus i ceràmiques de diferents èpoques.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Según Diario de Mallorca, los restos humanos corresponden a un adulto y un niño del Bronce Medio (hace unos 3.500 años).",
+    "ca": "Segons el Diari de Mallorca, les restes humanes corresponen a un adult i un nen del Bronze Mitjà (fa uns 3.500 anys).",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T10:31:23.668Z",
+  "slug": "obras-en-el-poligono-de-son-noguera-destapan-la-cueva-de-son-fosquet-43dda",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/20f0e682-3e6f-47bb-8818-a1c5426d76a8_16-9-aspect-ratio_default_1535446.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/videos/part-forana/2026/11/24/video-polemicas-obras-poligono-llucmajor-136782071.html"
+  }
+ },
+ {
+  "id": "st5ead90865a",
+  "createdAt": "2026-11-24T00:18:53.345Z",
+  "firstPublished": "2026-11-23T14:46:24.000Z",
+  "articles": [
+   {
+    "id": "6e31c4366a6b",
+    "url": "https://ib3.org/un-home-senfronta-a-una-multa-de-367-500-euros-per-empadronar-irregularment-prop-de-140-persones-a-mallorca",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Un home s’enfronta a una multa de 367.500 euros per empadronar irregularment prop de 140 persones a Mallorca",
+    "published": "2026-11-23T20:01:04.000Z"
+   },
+   {
+    "id": "3fb55281655a",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/sancionado-empadronar-falso-140-extranjeros-136760053.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Sancionado por empadronar en falso a 140 extranjeros en sus domicilios en Mallorca",
+    "published": "2026-11-23T16:11:43.000Z"
+   },
+   {
+    "id": "68fd3dfeb07f",
+    "url": "https://www.arabalears.cat/societat/investiguen-home-lucrar-costa-persones-migrants-volien-empadronar-palma_1_5920409.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Investiguen un home per lucrar-se a costa de persones migrants que volien empadronar-se a Palma",
+    "published": "2026-11-23T14:46:24.000Z"
+   },
+   {
+    "id": "e3051718d327",
+    "url": "https://www.elmundo.es/baleares/2026/11/24/6b0558c821efa076178b45a0.html",
+    "sourceId": "elmundobaleares",
+    "lang": "es",
+    "title": "Un hombre se enfrenta a sanciones de más de 367.000 euros por empadronamientos irregulares en Mallorca",
+    "published": "2026-11-24T09:28:42.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T09:28:42.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T10:26:43.472Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un hombre enfrenta multas superiores a 367.000 euros por empadronamientos fraudulentos en Mallorca",
+   "summary": "La Policía Nacional investiga a un ciudadano que habría empadronado a cerca de 140 extranjeros en domicilios de Palma y Llucmajor a cambio de dinero, con posibles sanciones que superan los 367.000 euros.",
+   "body": [
+    "La Policía Nacional ha abierto un expediente contra un hombre que, según diversas fuentes, habría empadronado de forma fraudulenta a aproximadamente 140 personas extranjeras en varios inmuebles de Palma y Llucmajor. Las autoridades indican que el objetivo de los empadronamientos era facilitar la regularización de la situación de los afectados en España y el acceso a la tarjeta sanitaria.",
+    "El presunto responsable se enfrenta a sanciones que, según los medios, ascienden a 367.500 euros o a 367.000 euros, dependiendo de la fuente. Además, se menciona que con los ingresos obtenidos habría adquirido entre doce y veintiocho inmuebles en la isla. La investigación se enmarca dentro de las infracciones graves de la Ley de Extranjería."
+   ]
+  },
+  "ca": {
+   "title": "Un home s’enfronta a multes superiors a 367.000 euros per empadronaments fraudulents a Mallorca",
+   "summary": "La Policia Nacional investiga un ciutadà que hauria empadronat a prop de 140 estrangers en domicilis de Palma i Llucmajor a canvi de diners, amb possibles sancions que superen els 367.000 euros.",
+   "body": [
+    "La Policia Nacional ha obert un expedient contra un home que, segons diverses fonts, hauria empadronat de manera fraudulenta a unes 140 persones estrangeres en diversos immobles de Palma i Llucmajor. Les autoritats indiquen que l’objectiu dels empadronaments era facilitar la regularització de la situació dels afectats a Espanya i l’accés a la targeta sanitària.",
+    "El presumpte responsable s’enfronta a sancions que, segons els mitjans, ascendeixen a 367.500 euros o a 367.000 euros, segons la font. A més, es menciona que amb els ingressos obtinguts hauria adquirit entre dotze i vint‑i‑vuit immobles a l’illa. La investigació s’emmarca dins les infraccions greus de la Llei d’estrangeria."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Aproximadament 140 persones estrangeres empadronades de forma fraudulenta",
+    "ca": "Prop de 140 persones estrangeres empadronades de forma fraudulenta",
+    "sources": [
+     "arabalears",
+     "diariodemallorca",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Multa total estimada entre 367.000 y 367.500 euros",
+    "ca": "Multa total estimada entre 367.000 i 367.500 euros",
+    "sources": [
+     "arabalears",
+     "diariodemallorca",
+     "ib3",
+     "elmundobaleares"
+    ]
+   },
+   {
+    "es": "Inmuebles adquiridos: entre 12 y 28 según fuentes",
+    "ca": "Immobles adquirits: entre 12 i 28 segons les fonts",
+    "sources": [
+     "diariodemallorca",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Nacionalidad del investigado: ciudadano marroquí según Diario de Mallorca",
+    "ca": "Nacionalitat de l’investigat: ciutadà marroquí segons Diario de Mallorca",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-24T10:26:43.472Z",
+  "slug": "un-hombre-enfrenta-una-multa-de-hasta-367-500-euros-por-empadronar-0865a",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/c2f796de-2089-4116-96ba-f6e7856612a7_16-9-aspect-ratio_default_0_x445y220.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/sancionado-empadronar-falso-140-extranjeros-136760053.html"
+  },
+  "distinctFrom": [
+   "st80a2d3ac79",
+   "st8301f7d2f7"
+  ]
+ },
+ {
+  "id": "stca83b03b8e",
+  "createdAt": "2026-11-23T12:22:44.734Z",
+  "firstPublished": "2026-11-23T11:55:23.000Z",
+  "articles": [
+   {
+    "id": "7f52e70f5560",
+    "url": "https://www.europapress.es/illes-balears/noticia-tomates-menorquines-llegados-navarra-vinos-denominacion-mitad-restaurantes-engana-cartas-20261123125523.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Tomates menorquines llegados desde Navarra y vinos sin denominación: irregularidades en las cartas de los restaurantes",
+    "published": "2026-11-23T11:55:23.000Z"
+   },
+   {
+    "id": "54014a751d73",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/la-mitad-de-los-productos-inspeccionados-en-restaurantes-de-baleares-presenta-irregularidades/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "La mitad de los productos inspeccionados en restaurantes de Baleares presenta irregularidades",
+    "published": "2026-11-23T19:04:00.000Z"
+   },
+   {
+    "id": "98ca7ed2a70d",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/23/2756153/productos-cartas-hoteles-restaurantes-presentan-irregularidades.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El 50 % de los productos en cartas de hoteles y restaurantes presentan irregularidades",
+    "published": "2026-11-23T17:51:00.000Z"
+   },
+   {
+    "id": "45688cede333",
+    "url": "https://www.menorca.info/menorca/local/2026/11/23/2755999/engano-cartas-tomates-menorca-son-barcelona-queso-mahon-etiqueta.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Engaño en las cartas: tomates de Menorca que son de Barcelona y Queso Mahón sin la etiqueta",
+    "published": "2026-11-23T15:23:00.000Z"
+   },
+   {
+    "id": "d53f471eddb3",
+    "url": "https://www.menorca.info/menorca/local/2026/11/24/2756397/menorca-isla-mas-envejecida-baleares.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca, la isla más envejecida de Balears: «El proceso es espectacular, acelerado e intenso»",
+    "published": "2026-11-24T09:48:27.000Z"
+   },
+   {
+    "id": "a9325ec72912",
+    "url": "https://www.arabalears.cat/societat/meitat-dels-aliments-restaurants-balears-anuncien-locals-presenta-irregularitats_1_5921619.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "La meitat dels aliments que els restaurants de les Balears anuncien com a locals presenta irregularitats",
+    "published": "2026-11-24T16:18:45.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T16:18:45.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-25T04:07:36.789Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "La mitad de los productos inspeccionados en restaurantes de Baleares presenta irregularidades",
+   "summary": "La Conselleria de Agricultura ha detectado incumplimientos en el 50,4 % de los alimentos analizados en 2026, la cifra más alta desde 2021.",
+   "body": [
+    "La Conselleria de Agricultura, Pesca y Medio Natural ha revelado que 133 de los 264 productos inspeccionados en cartas de restaurantes, hoteles y agroturismos de Baleares durante 2026 presentan irregularidades. Este porcentaje, del 50,4 %, supone un aumento de más de 14 puntos respecto al 36 % registrado en 2025 y es el más elevado desde que se iniciaron estas inspecciones en 2021.",
+    "Los controles han detectado incumplimientos relacionados con la información comercial, el origen, la composición o la trazabilidad de los alimentos. Según Última Hora, entre los casos detectados figuran tomates de Menorca que proceden de Barcelona o Navarra, albaricoques de Porreres cultivados en Murcia, miel de las islas importada de China y cordero mallorquín que en realidad procede de Zamora.",
+    "Además, Es Diari señala que se han encontrado quesos Mahón sin la etiqueta de denominación de origen y otros quesos anunciados como autóctonos sin el sello correspondiente. Estas irregularidades afectan a la transparencia de la oferta gastronómica en los establecimientos turísticos de las islas."
+   ]
+  },
+  "ca": {
+   "title": "La meitat dels productes inspeccionats als restaurants de les Balears presenta irregularitats",
+   "summary": "La Conselleria d'Agricultura ha detectat incompliments en el 50,4 % dels aliments analitzats el 2026, la xifra més alta des del 2021.",
+   "body": [
+    "La Conselleria d'Agricultura, Pesca i Medi Natural ha revelat que 133 dels 264 productes inspeccionats a les cartes de restaurants, hotels i agroturismes de les Illes Balears durant el 2026 presenten irregularitats. Aquest percentatge, del 50,4 %, suposa un augment de més de 14 punts respecte al 36 % registrat el 2025 i és el més elevat des que es varen iniciar aquestes inspeccions el 2021.",
+    "Els controls han detectat incompliments relacionats amb la informació comercial, l'origen, la composició o la traçabilitat dels aliments. Segons Última Hora, entre els casos detectats hi ha tomàquets de Menorca que provenen de Barcelona o Navarra, albercocs de Porreres cultivats a Múrcia, mel de les illes importada de la Xina i xai mallorquí que en realitat prové de Zamora.",
+    "A més, Es Diari assenyala que s'han trobat formatges Mahó sense l'etiqueta de la denominació d'origen i altres formatges anunciats com a autòctons sense el segell corresponent. Aquestes irregularitats afecten la transparència de l'oferta gastronòmica als establiments turístics de les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "133 de 264 productos inspeccionados presentan irregularidades (50,4 %).",
+    "ca": "133 dels 264 productes inspeccionats presenten irregularitats (50,4 %).",
+    "sources": [
+     "noudiari",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El porcentaje es el más alto desde 2021 y supera en 14 puntos al de 2025 (36 %).",
+    "ca": "El percentatge és el més alt des del 2021 i supera en 14 punts el del 2025 (36 %).",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Se han detectado tomates de Menorca que proceden de Barcelona o Navarra.",
+    "ca": "S'han detectat tomàquets de Menorca que provenen de Barcelona o Navarra.",
+    "sources": [
+     "menorcainfo",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Última Hora cita albaricoques de Porreres de Murcia, miel de China y cordero de Zamora.",
+    "ca": "Última Hora cita albercocs de Porreres de Múrcia, mel de la Xina i xai de Zamora.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Es Diari menciona quesos Mahón sin etiqueta de denominación de origen.",
+    "ca": "Es Diari menciona formatges Mahó sense etiqueta de la denominació d'origen.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-25T04:07:36.789Z",
+  "slug": "la-mitad-de-los-productos-en-cartas-de-restaurantes-y-hoteles-de-03b8e",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4860977.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/11/23/2756153/productos-cartas-hoteles-restaurantes-presentan-irregularidades.html"
+  }
+ },
+ {
+  "id": "st97b4f7d63a",
+  "createdAt": "2026-11-23T12:22:44.734Z",
+  "firstPublished": "2026-11-23T11:09:00.000Z",
+  "articles": [
+   {
+    "id": "0b60647f212b",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/buscan-mujer-desaparecida-algaida-montuiri-136746601.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Buscan a una mujer desaparecida entre Algaida y Montuïri",
+    "published": "2026-11-23T11:59:31.000Z"
+   },
+   {
+    "id": "df1cdb4df445",
+    "url": "https://www.mallorcadiario.com/amplio-despliegue-emergencias-para-buscar-mujer-desaparecida-algaida",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Amplio despliegue de emergencias para buscar a una mujer desaparecida en Algaida",
+    "published": "2026-11-23T11:12:09.000Z"
+   },
+   {
+    "id": "d8a1c6917fdf",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/23/2755747/amplio-dispositivo-para-localizar-mujer-anos-desaparecida-algaida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Amplio dispositivo para localizar a una mujer de 76 años desaparecida en Algaida",
+    "published": "2026-11-23T11:09:00.000Z"
+   },
+   {
+    "id": "3ac4fd2c7eef",
+    "url": "https://ib3.org/suspenen-fins-dimarts-demati-la-recerca-de-la-dona-de-76-anys-desapareguda-a-algaida",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Suspenen fins dimarts al matí la recerca de la dona de 76 anys desapareguda a Algaida",
+    "published": "2026-11-23T19:25:15.000Z"
+   },
+   {
+    "id": "647c4c5a11ad",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/24/2756437/continua-busqueda-mujer-anos-desaparecida-algaida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Continúa la búsqueda de la mujer de 76 años desaparecida en Algaida",
+    "published": "2026-11-24T09:52:43.000Z"
+   },
+   {
+    "id": "fef237c4073e",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/11/24/2756833/conectabalear-busca-prolongar-racha.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El ConectaBalear busca prolongar su buena racha",
+    "published": "2026-11-24T16:26:42.000Z"
+   },
+   {
+    "id": "9eea10bfe551",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/24/2756751/asi-sido-momento-localizado-vecina-algaida-desaparecida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Así ha sido el momento en el que se ha localizado a la vecina de Algaida desaparecida",
+    "published": "2026-11-24T15:43:00.000Z"
+   },
+   {
+    "id": "b4cebb289c46",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/la-guardia-civil-localiza-con-vida-a-la-mujer-desaparecida-en-algaida-tras-40-horas-de-busqueda/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "La Guardia Civil localiza con vida a la mujer desaparecida en Algaida tras 40 horas de búsqueda",
+    "published": "2026-11-24T13:57:37.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T16:26:42.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T00:21:04.149Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Amplio operativo de emergencias busca a una mujer de 76 años desaparecida en Algaida",
+   "summary": "Decenas de agentes de la Guardia Civil, Policía Local, Protección Civil y Bomberos de Mallorca continúan la búsqueda de una septuagenaria desaparecida desde la noche del domingo en la zona boscosa de Algaida.",
+   "body": [
+    "El pasado domingo por la noche desapareció en Algaida una mujer de 76 años, identificada como María Carmen, que sufre demencia y podría estar desorientada. Desde la mañana del lunes, decenas de agentes de la Guardia Civil, la Policía Local, Protección Civil y los Bomberos de Mallorca han desplegado un amplio dispositivo de búsqueda en la zona boscosa cercana a su residencia.",
+    "El operativo cuenta también con la participación del Grupo de Rescate Canino y con efectivos procedentes de los municipios de Felanitx y Llucmajor, según informa mallorcadiario.com. El Ayuntamiento de Algaida ha solicitado la colaboración de la ciudadanía para localizar a la desaparecida, que lleva desaparecida desde anoche.",
+    "Los equipos de búsqueda permanecerán activos hasta que se suspenda la operación el lunes por la noche; IB3 Notícies indica que la búsqueda se reanudará el martes a las ocho de la mañana."
+   ]
+  },
+  "ca": {
+   "title": "Amplia operació d'emergències busca una dona de 76 anys desapareguda a Algaida",
+   "summary": "Decenes d'agents de la Guàrdia Civil, Policia Local, Protecció Civil i Bombers de Mallorca continuen la recerca d'una septuagenària desapareguda des de la nit del diumenge a la zona boscosa d'Algaida.",
+   "body": [
+    "Dissabte a la nit va desaparèixer a Algaida una dona de 76 anys, identificada com a Maria Carmen, que pateix demència i podria estar desorientada. Des de dilluns al matí, decenes d'agents de la Guàrdia Civil, la Policia Local, Protecció Civil i els Bombers de Mallorca han desplegat un ampli dispositiu de recerca a la zona boscosa propera a la seva residència.",
+    "L'operació compta també amb la participació del Grup de Rescat Caní i amb efectius procedents dels municipis de Felanitx i Llucmajor, segons informa mallorcadiario.com. L'Ajuntament d'Algaida ha sol·licitat la col·laboració de la ciutadania per localitzar la desapareguda, que porta desapareguda des de la nit anterior.",
+    "Els equips de recerca romandran actius fins que es suspendi l'operació dilluns a la nit; IB3 Notícies indica que la recerca es reprendrà dimarts a les vuit del matí."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Mujer de 76 años desaparecida desde la noche del domingo en Algaida",
+    "ca": "Dona de 76 anys desapareguda des de la nit del diumenge a Algaida",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Nombre de la desaparecida: María Carmen",
+    "ca": "Nom de la desapareguda: Maria Carmen",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Participan la Guardia Civil, Policía Local, Protección Civil, Bombers de Mallorca y el Grupo de Rescate Canino, además de efectivos de Felanitx y Llucmajor",
+    "ca": "Participen la Guàrdia Civil, Policia Local, Protecció Civil, Bombers de Mallorca i el Grup de Rescat Caní, a més d'efectius de Felanitx i Llucmajor",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "La búsqueda se suspendió el lunes por la noche y se reanudará el martes a las ocho de la mañana",
+    "ca": "La recerca es va suspendre dilluns a la nit i es reprendrà dimarts a les vuit del matí",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T00:21:04.149Z",
+  "slug": "decenas-de-agentes-buscan-a-una-mujer-de-76-anos-desaparecida-en-7d63a",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/d07c15d6-945e-46ff-b060-cc5e865c90c5_16-9-aspect-ratio_default_0_x263y233.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/23/buscan-mujer-desaparecida-algaida-montuiri-136746601.html"
+  },
+  "distinctFrom": [
+   "st3ccc9b63cd"
+  ]
+ },
+ {
+  "id": "st89da6d6364",
+  "createdAt": "2026-11-23T12:22:44.735Z",
+  "firstPublished": "2026-11-23T08:01:24.000Z",
+  "articles": [
+   {
+    "id": "563e3d3476a9",
+    "url": "https://www.europapress.es/illes-balears/noticia-cortan-suministro-agua-varias-calles-palma-fuga-20261123090325.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Fuga de agua en Foners (Palma): 350 abonados afectados y calles cortadas",
+    "published": "2026-11-23T08:03:25.000Z"
+   },
+   {
+    "id": "a238abf32582",
+    "url": "https://www.mallorcadiario.com/fuga-agua-foners-palma-23-noviembre",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Una fuga de agua deja sin suministro a diez calles del barrio de Foners",
+    "published": "2026-11-23T08:01:24.000Z"
+   },
+   {
+    "id": "55126b90e05a",
+    "url": "https://www.europapress.es/illes-balears/noticia-averia-tuberias-calle-servet-deja-agua-5000-abonados-20261124162722.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Una avería en las tuberías de la calle Servet deja sin agua a unos 5.000 abonados",
+    "published": "2026-11-24T15:27:22.000Z"
+   },
+   {
+    "id": "5d6ccfd47261",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/11/24/2756771/rotura-tuberia-deja-agua-5000-vecinos-santa-catalina-jonquet-son-armadans.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La rotura de una tubería deja sin agua a unos 5.000 vecinos de Santa Catalina, Es Jonquet y Son Armadans",
+    "published": "2026-11-24T15:27:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T15:27:22.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-24T20:53:56.937Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Roturas de tuberías en Palma dejan sin agua a Foners y a zonas del sur de la ciudad",
+   "summary": "Dos incidencias en la red de abastecimiento han afectado al suministro en el barrio de Foners y en las zonas de Santa Catalina, Es Jonquet y Son Armadans.",
+   "body": [
+    "Una fuga de agua interrumpió el suministro en diez calles del barrio palmesano de Foners durante la mañana del 23 de noviembre. Según el Ayuntamiento de Palma, los trabajadores de Emaya están ejecutando las labores de reparación. El corte afecta a las vías Caracas, Manuel Azaña, México, Cigne, Pérez Galdós, de les Finestres Verdes, Lima, Ciudad de Querétaro, Montevideo y Callao.",
+    "Además, la rotura de otra tubería ha dejado sin agua a unos 5.000 vecinos de Santa Catalina, Es Jonquet y Son Armadans desde el mediodía del martes 24 de noviembre. Desde Emaya han precisado que, además de los residentes, se han visto afectadas tiendas, negocios y otros equipamientos de estas zonas."
+   ]
+  },
+  "ca": {
+   "title": "Ruptures de canonades a Palma deixen sense aigua el barri de Foners i zones del sud de la ciutat",
+   "summary": "Dues incidències a la xarxa d'abastiment han afectat el subministrament al barri de Foners i a les zones de Santa Catalina, Es Jonquet i Son Armadans.",
+   "body": [
+    "Una fuga d'aigua va interrompre el subministrament a deu carrers del barri palmesà de Foners durant la matinada del 23 de novembre. Segons l'Ajuntament de Palma, els treballadors d'Emaya estan executant les tasques de reparació. El tall afecta els carrers Caracas, Manuel Azaña, Mèxic, Cigne, Pérez Galdós, de les Finestres Verdes, Lima, Ciutat de Querétaro, Montevideo i Callao.",
+    "A més, la ruptura d'una altra canonada ha deixat sense aigua uns 5.000 veïns de Santa Catalina, Es Jonquet i Son Armadans des del migdia del dimarts 24 de novembre. Des d'Emaya han precisat que, a més dels residents, s'han vist afectats botigues, negocis i altres equipaments d'aquestes zones."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Una fuga afectó a diez calles del barrio de Foners en Palma.",
+    "ca": "Una fuga va afectar deu carrers del barri de Foners a Palma.",
+    "sources": [
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Emaya está reparando la avería en Foners.",
+    "ca": "Emaya està reparant l'avaria a Foners.",
+    "sources": [
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Una rotura de tubería afectó a unos 5.000 vecinos de Santa Catalina, Es Jonquet y Son Armadans.",
+    "ca": "Una ruptura de canonada va afectar uns 5.000 veïns de Santa Catalina, Es Jonquet i Son Armadans.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La incidencia en el sur de Palma ocurrió el martes 24 de noviembre a mediodía.",
+    "ca": "L'incidència al sud de Palma va ocórrer el dimarts 24 de novembre a migdia.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T20:53:56.937Z",
+  "slug": "roturas-de-tuberias-en-palma-dejan-sin-agua-a-foners-y-a-zonas-del-d6364",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4862051.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/24/2756771/rotura-tuberia-deja-agua-5000-vecinos-santa-catalina-jonquet-son-armadans.html"
+  }
+ },
+ {
+  "id": "st06c25e4aaf",
+  "createdAt": "2026-11-22T22:26:35.227Z",
+  "firstPublished": "2026-11-22T17:33:32.000Z",
+  "articles": [
+   {
+    "id": "d2c24b576ab3",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/22/2755373/palma-futsal-regresa-habitat.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal regresa a su hábitat",
+    "published": "2026-11-22T17:33:32.000Z"
+   },
+   {
+    "id": "a77209848ae9",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/23/dennis-lidera-gran-victoria-lider-136773376.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Dennis lidera una gran victoria del líder Palma Futsal ante el Inter",
+    "published": "2026-11-23T21:26:53.000Z"
+   },
+   {
+    "id": "7c4d361d7c78",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/23/2756283/dennis-sostiene-palma-futsal-cuspide.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Dennis sostiene al Palma Futsal en la cúspide",
+    "published": "2026-11-23T21:19:00.000Z"
+   },
+   {
+    "id": "a5a79beb29cd",
+    "url": "https://www.mallorcadiario.com/palma-futsal-golea-inter-novena-victoria-liga",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Palma Futsal se sacude el golpe de la Intercontinental y arrolla al Inter",
+    "published": "2026-11-24T09:50:44.000Z"
+   },
+   {
+    "id": "3a55efec4a7c",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/11/24/catalogan-especies-peligro-extincion-lagartijas-136803105.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Catalogan como especies en peligro de extinción las lagartijas pitiusa y balear",
+    "published": "2026-11-24T16:21:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T16:21:46.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T20:53:48.893Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palma Futsal vence al Inter JP Financial 5-2 y lidera la Liga Prime",
+   "summary": "El Illes Balears Palma Futsal derrotó 5-2 al Inter JP Financial en Son Moix, consolidando su posición de líder en la Liga Prime Futsal.",
+   "body": [
+    "El Illes Balears Palma Futsal volvió a la competición doméstica el lunes, disputando la jornada 9 de la Liga Prime Futsal contra el Inter JP Financial en el pabellón Son Moix. Según Última Hora, el encuentro se jugó a las 20:30 y fue transmitido por DAZN. El equipo, dirigido por Antonio Vadillo, superó al Inter con un marcador de 5-2, según Diario de Mallorca y mallorcadiario.com.",
+    "El triunfo supone el tercer triunfo consecutivo tras el subcampeonato de la Copa Intercontinental, donde el club cayó por la mínima frente al Sporting CP. En cuanto a la clasificación, Última Hora indica que Palma Futsal lidera con 24 puntos tras ocho jornadas, mientras que mallorcadiario.com informa que el equipo suma 27 puntos y mantiene un récord de nueve victorias en nueve jornadas."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal venç l'Inter JP Financial 5-2 i lidera la Lliga Prime",
+   "summary": "L'Illes Balears Palma Futsal va superar 5-2 l'Inter JP Financial a Son Moix, consolidant la seva posició de líder a la Lliga Prime Futsal.",
+   "body": [
+    "L'Illes Balears Palma Futsal va tornar a la competició domèstica el dilluns, disputant la jornada 9 de la Lliga Prime Futsal contra l'Inter JP Financial al pavelló Son Moix. Segons Última Hora, el partit es va jugar a les 20:30 i va ser retransmès per DAZN. L'equip, dirigit per Antonio Vadillo, va superar l'Inter amb un marcador de 5-2, d'acord amb Diario de Mallorca i mallorcadiario.com.",
+    "La victòria suposa el tercer triomf consecutiu després del subcampionat de la Copa Intercontinental, on el club va caure per la mínima davant del Sporting CP. Pel que fa a la classificació, Última Hora indica que el Palma Futsal lidera amb 24 punts després de vuit jornades, mentre que mallorcadiario.com informa que l'equip acumula 27 punts i manté un rècord de nou victòries en nou jornades."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Palma Futsal venció 5-2 al Inter JP Financial",
+    "ca": "El Palma Futsal va guanyar 5-2 a l'Inter JP Financial",
+    "sources": [
+     "diariodemallorca",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El partido se jugó el lunes a las 20:30 y fue transmitido por DAZN",
+    "ca": "El partit es va jugar dilluns a les 20:30 i va ser retransmès per DAZN",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Según F1, el equipo lidera con 24 puntos tras ocho jornadas; según F3, lidera con 27 puntos tras nueve jornadas",
+    "ca": "Segons F1, l'equip lidera amb 24 punts després de vuit jornades; segons F3, lidera amb 27 punts després de nou jornades",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-24T20:53:48.893Z",
+  "slug": "el-palma-futsal-retoma-la-liga-prime-recibiendo-al-inter-jp-financial-e4aaf",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4859369.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/22/2755373/palma-futsal-regresa-habitat.html"
+  },
+  "writeErrors": 1
+ },
+ {
+  "id": "stb06f068bc5",
+  "createdAt": "2026-11-19T01:28:17.704Z",
+  "firstPublished": "2026-11-18T21:49:21.000Z",
+  "articles": [
+   {
+    "id": "b9578b5e9e8d",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/18/2752983/historico-class-accede-por-primera-vez-cuartos-copa-espana.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Un histórico Class accede por primera vez a los cuartos de la Copa de España",
+    "published": "2026-11-18T21:49:21.000Z"
+   },
+   {
+    "id": "6709aa941834",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/24/2756779/class-sant-antoni-hla-alicante-copa-diciembre-siroko-pedrera.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Class Sant Antoni - HLA Alicante de Copa, el 15 de diciembre en el Siroko Sa Pedrera",
+    "published": "2026-11-24T15:42:15.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T15:42:15.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-19T01:32:37.281Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Class Bàsquet Sant Antoni accede por primera vez a los cuartos de la Copa de España",
+   "summary": "El equipo de baloncesto de Sant Antoni se clasificó para los cuartos de final tras vencer a la Cultural y Deportiva Leonesa (79-104) y se medirá contra el HLA Alicante.",
+   "body": [
+    "El Class Bàsquet Sant Antoni hizo historia el miércoles al clasificarse por primera vez para los cuartos de final de la Copa de España, tras superar a la Cultural y Deportiva Leonesa con un marcador de 104-79. La victoria se logró en un último cuarto decisivo que dejó al equipo portmanyí como protagonista del torneo.",
+    "En la siguiente fase, los isleños se enfrentarán al HLA Alicante, líder de la Primera FEB y con experiencia en la ACB, que había vencido al Melilla Ciudad del Deporte por 80-70. El partido se disputará el 15 o 16 de diciembre en el Pabellón Siroko Sa Pedrera, a partido único."
+   ]
+  },
+  "ca": {
+   "title": "El Class Bàsquet Sant Antoni accede per primera vegada a la fase de quarts de la Copa d'Espanya",
+   "summary": "L'equip de bàsquet de Sant Antoni es classifica per primera vegada a la fase de quarts després de vèncer la Cultural i Deportiva Leonesa (79-104) i s'enfrontarà al HLA Alacant.",
+   "body": [
+    "El Class Bàsquet Sant Antoni ha fet història aquest dimecres en classificar-se per primera vegada a la fase de quarts de la Copa d'Espanya, després d'abarir la Cultural i Deportiva Leonesa amb un marcador de 104-79. La victòria s'aconseguí en un quart final memorable que va deixar l'equip portmanyí com a protagonista del torneig.",
+    "En la següent fase, els insulars s'enfrontaran al HLA Alacant, líder de la Primera FEB i amb experiència a l'ACB, que havia superat el Melilla Ciutat del Deporte per 80-70. El partit es jugarà el 15 o 16 de desembre al Pavelló Siroko Sa Pedrera, a partit únic."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Class Bàsquet Sant Antoni venció a la Cultural y Deportiva Leonesa 104-79",
+    "ca": "El Class Bàsquet Sant Antoni va superar la Cultural i Deportiva Leonesa 104-79",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El próximo rival será el HLA Alicante, líder de la Primera FEB",
+    "ca": "El proper rival serà el HLA Alacant, líder de la Primera FEB",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El partido se jugará el 15 o 16 de diciembre en el Pabellón Siroko Sa Pedrera",
+    "ca": "El partit es jugarà el 15 o 16 de desembre al Pavelló Siroko Sa Pedrera",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-19T01:32:37.281Z",
+  "slug": "el-class-basquet-sant-antoni-accede-por-primera-vez-a-los-cuartos-de-68bc5",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4854743.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/18/2752983/historico-class-accede-por-primera-vez-cuartos-copa-espana.html"
+  },
+  "distinctFrom": [
+   "st58dd75b486"
+  ]
  }
 ]
