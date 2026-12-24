@@ -39846,5 +39846,177 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/19/2753513/gobierno-lleva-tribunales-mejora-salarial-policia-local-palma.html"
   }
+ },
+ {
+  "id": "st4f512e5445",
+  "createdAt": "2026-11-24T10:23:22.068Z",
+  "firstPublished": "2026-11-24T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "886e5a45d3cf",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/24/mallorca-prepara-restringir-entrada-vehiculos-136744940.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Mallorca se prepara para restringir la entrada de vehículos: límites, tasas y multas de hasta 30.000 euros",
+    "published": "2026-11-24T05:01:18.000Z"
+   },
+   {
+    "id": "aef81a430eaa",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/24/2756083/navieras-podran-quedarse-parte-tasas-por-controlar-entrada-coches-mallorca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Las navieras podrán quedarse una parte de las tasas por controlar la entrada de coches en Mallorca",
+    "published": "2026-11-24T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T05:01:18.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T10:32:13.924Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "El Parlament aprueba la ley que regula la entrada de vehículos a Mallorca",
+   "summary": "El Parlament votará este martes la normativa que establecerá un techo de coches, tasas y multas para controlar el acceso de vehículos a la isla.",
+   "body": [
+    "El Parlament de Mallorca debatirá este martes la ley impulsada por el Consell que introduce un sistema de control de la entrada de vehículos. La normativa permitirá fijar anualmente o cada dos años el número máximo de coches que podrán acceder a la isla durante los periodos de control y establecerá diferentes cuotas según el tipo de vehículo y su impacto ambiental. Los vehículos eléctricos tendrán preferencia, aunque tampoco contarán con acceso ilimitado.",
+    "Según la propuesta, las navieras podrán quedarse una parte de la recaudación fiscal asociada al control de la entrada de vehículos como compensación por las obligaciones que les impondrá la regulación. Además, se contemplan sanciones de hasta 30.000 euros para quienes incumplan los límites establecidos. El PP ha asegurado que el sistema estará operativo el próximo verano."
+   ]
+  },
+  "ca": {
+   "title": "El Parlament aprova la llei que regula l'entrada de vehicles a Mallorca",
+   "summary": "El Parlament votarà aquest dimarts la normativa que establirà un límit de cotxes, taxes i multes per controlar l'accés de vehicles a l'illa.",
+   "body": [
+    "El Parlament de Mallorca debatrà aquest dimarts la llei impulsada pel Consell que introdueix un sistema de control de l'entrada de vehicles. La normativa permetrà fixar anualment o cada dos anys el nombre màxim de cotxes que podran accedir a l'illa durant els períodes de control i establirà diferents quotes segons el tipus de vehicle i el seu impacte ambiental. Els vehicles elèctrics tindran preferència, encara que tampoc disposaran d'accés il·limitat.",
+    "Segons la proposta, les navileres podran quedar-se una part de la recaptació fiscal associada al control de l'entrada de vehicles com a compensació per les obligacions que els imposarà la regulació. A més, es preveuen sancions de fins a 30.000 euros per a qui incompleixi els límits establerts. El PP ha assegurat que el sistema estarà operatiu l'estiu vinent."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Parlament votará la ley este martes",
+    "ca": "El Parlament votarà aquesta llei aquest dimarts",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se establecerá un techo de coches y cuotas según tipo y impacto ambiental",
+    "ca": "Es fixarà un límit de cotxes i quotes segons el tipus i impacte ambiental",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las navieras podrán quedarse parte de la recaudación fiscal como compensación",
+    "ca": "Les navileres podran quedar-se una part de la recaptació fiscal com a compensació",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Las multas pueden llegar hasta 30.000 euros",
+    "ca": "Les multes poden arribar fins a 30.000 euros",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T10:32:13.924Z",
+  "slug": "el-parlament-aprueba-la-ley-que-regula-la-entrada-de-vehiculos-a-e5445",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/fc467eae-4603-4b93-b45e-32fcd36e7727_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/24/mallorca-prepara-restringir-entrada-vehiculos-136744940.html"
+  },
+  "hidden": true,
+  "mergedInto": "st3f5a1e028a"
+ },
+ {
+  "id": "st7cd65293a6",
+  "createdAt": "2026-11-24T00:18:53.346Z",
+  "firstPublished": "2026-11-23T15:13:30.000Z",
+  "articles": [
+   {
+    "id": "7e8cb8afd468",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/23/puigdemont-recurre-poema-mallorquin-jaume-136759542.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Puigdemont recurre a un poema del mallorquín Jaume C. Pons Alorda para celebrar la amnistía: \"Gracias por estas razones que me regaláis para que me muera de ganas de daros por culo\"",
+    "published": "2026-11-23T15:13:30.000Z"
+   },
+   {
+    "id": "fb7c0119066d",
+    "url": "https://www.dbalears.cat/balears/politica/2026/11/24/424319/puigdemont-celebra-aplicacio-amnistia-amb-poema-jaume-pons-alorda.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Puigdemont celebra l'aplicació de l'amnistia amb un poema de Jaume C. Pons Alorda",
+    "published": "2026-11-24T07:40:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-24T07:40:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-24T10:31:46.301Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Puigdemont celebra la amnistía con un poema de Jaume C. Pons Alorda",
+   "summary": "El expresidente de la Generalitat compartió en X un poema del escritor mallorquín para conmemorar la aplicación de la amnistía por el Tribunal Supremo.",
+   "body": [
+    "Carles Puigdemont ha publicado en su cuenta de X un poema del escritor mallorquín Jaume C. Pons Alorda, como reacción al archivo definitivo de la causa penal del procés y a la aplicación de la amnistía por parte del Tribunal Supremo español. El texto del poema está dirigido a sus adversarios, a quienes el autor desea que sean cada vez más numerosos, inteligentes y poderosos, y finaliza con una expresión contundente del político.",
+    "Según el medio dBalears, la amnistía fue concedida por el Tribunal Supremo, lo que permite a Puigdemont celebrar el hecho mediante la composición poética. Ambas fuentes coinciden en que el poema fue elegido por el expresidente para marcar este momento."
+   ]
+  },
+  "ca": {
+   "title": "Puigdemont celebra l'amnistia amb un poema de Jaume C. Pons Alorda",
+   "summary": "L'expresident de la Generalitat ha compartit a X un poema del escriptor mallorquí per commemorar l'aplicació de l'amnistia per part del Tribunal Suprem.",
+   "body": [
+    "Carles Puigdemont ha publicat al seu compte de X un poema del escriptor mallorquí Jaume C. Pons Alorda, com a reacció a l'arxiu definitiu de la causa penal del procés i a l'aplicació de l'amnistia per part del Tribunal Suprem espanyol. El text del poema està dirigit als seus adversaris, a qui l'autor desitja que siguin cada cop més nombrosos, intel·ligents i poderosos, i conclou amb una expressió contundent del polític.",
+    "Segons el mitjà dBalears, l'amnistia va ser concedida pel Tribunal Suprem, fet que permet a Puigdemont celebrar aquest esdeveniment mitjançant la composició poètica. Les dues fonts coincideixen que el poema va ser triat per l'expresident per marcar aquest moment."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Puigdemont compartió en X un poema de Jaume C. Pons Alorda",
+    "ca": "Puigdemont va compartir a X un poema de Jaume C. Pons Alorda",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "El poema celebra la amnistía tras el archivo definitivo de la causa penal del procés",
+    "ca": "El poema celebra l'amnistia després de l'arxiu definitiu de la causa penal del procés",
+    "sources": [
+     "diariodemallorca",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "El Tribunal Supremo aplicó la amnistía",
+    "ca": "El Tribunal Suprem va aplicar l'amnistia",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-24T10:31:46.301Z",
+  "slug": "puigdemont-celebra-la-amnistia-con-un-poema-de-jaume-c-pons-alorda-293a6",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/68c613a5-89f5-43b4-9d34-5679e2fd073b_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/23/puigdemont-recurre-poema-mallorquin-jaume-136759542.html"
+  }
  }
 ]
