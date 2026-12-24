@@ -1,5 +1,63 @@
 [
  {
+  "id": "sted6bd6ed5c",
+  "createdAt": "2026-12-24T01:49:53.027Z",
+  "firstPublished": "2026-12-23T21:30:00.000Z",
+  "articles": [
+   {
+    "id": "6e29b8e8c647",
+    "url": "https://www.dbalears.cat/balears/politica/2026/12/23/425173/vox-volen-imposar-castella-com-llengua-unica-les-corts-generen-discordia.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "PP-Vox volen imposar el castellà com a llengua única a les Corts i generen discòrdia",
+    "published": "2026-12-23T21:30:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T21:30:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:15.782Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "PP y Vox proponen el castellano como única lengua en las Cortes de Baleares",
+   "summary": "Los partidos PP y Vox han presentado una iniciativa para que el castellano sea la única lengua de trabajo en el Parlamento balear, generando polémica y división entre los representantes.",
+   "body": [
+    "Según informa dBalears, los partidos PP y Vox han presentado una propuesta para que el castellano sea la única lengua oficial de trabajo en las Cortes de Baleares. La iniciativa ha provocado una fuerte reacción entre los demás grupos parlamentarios, que la consideran una medida que fomenta la división lingüística.",
+    "El debate ha puesto de relieve la tensión existente entre las distintas sensibilidades lingüísticas de la comunidad autónoma, con varios diputados defendiendo la necesidad de mantener el uso del catalán junto al castellano en el ámbito institucional."
+   ]
+  },
+  "ca": {
+   "title": "PP i Vox proposen el castellà com a única llengua a les Corts de les Balears",
+   "summary": "Els partits PP i Vox han presentat una iniciativa perquè el castellà sigui l’única llengua de treball al Parlament balear, generant polèmica i divisió entre els representants.",
+   "body": [
+    "Segons informa dBalears, els partits PP i Vox han presentat una proposta perquè el castellà sigui l’única llengua oficial de treball a les Corts de les Balears. La iniciativa ha provocat una forta reacció entre la resta de grups parlamentaris, que la consideren una mesura que fomenta la divisió lingüística.",
+    "El debat ha posat de relleu la tensió existent entre les diferents sensibilitats lingüístiques de la comunitat autònoma, amb diversos diputats defensant la necessitat de mantenir l’ús del català juntament amb el castellà en l’àmbit institucional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "PP y Vox proponen el castellano como única lengua de trabajo en las Cortes de Baleares",
+    "ca": "PP i Vox proposen el castellà com a única llengua de treball a les Corts de les Balears",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:15.782Z",
+  "slug": "pp-y-vox-proponen-el-castellano-como-unica-lengua-en-las-cortes-de-6ed5c",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267409.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/politica/2026/12/23/425173/vox-volen-imposar-castella-com-llengua-unica-les-corts-generen-discordia.html"
+  }
+ },
+ {
   "id": "stb98b52948a",
   "createdAt": "2026-12-23T21:32:03.082Z",
   "firstPublished": "2026-12-23T20:29:24.000Z",
@@ -107,7 +165,7 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-23T20:03:04.000Z",
-  "writeErrors": 1
+  "writeErrors": 2
  },
  {
   "id": "st1bfd628668",
@@ -390,7 +448,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4902393.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/23/2776287/can-coix-acoge-mini-maraton-sant-bartomeu.html"
-  }
+  },
+  "distinctFrom": [
+   "ste6e76b9e0e"
+  ]
  },
  {
   "id": "st259208e596",
@@ -406,8 +467,49 @@
     "published": "2026-12-23T18:50:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T18:50:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:50:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:33.458Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Bloc Juvenil invita a la manifestación del 30D en Mallorca",
+   "summary": "El Bloc Juvenil ha convocado a sus entidades a participar en la manifestación del 30 de diciembre, defendiendo el catalán como lengua propia de la isla y de los Països Catalans.",
+   "body": [
+    "Las organizaciones que integran el Bloc Juvenil han hecho un llamamiento a la ciudadanía para que se sumen a la manifestación prevista para el 30 de diciembre en Mallorca. En su comunicado destacan la importancia del catalán como lengua propia de la isla y de los Països Catalans, y lo describen como la puerta de entrada para los visitantes extranjeros.",
+    "El mensaje, publicado por dBalears el 23 de diciembre de 2026, no menciona otros detalles sobre la organización del acto ni sobre la participación esperada, limitándose a la invitación y al argumento lingüístico que sustenta la convocatoria."
+   ]
+  },
+  "ca": {
+   "title": "El Bloc Juvenil convida a la manifestació del 30D a Mallorca",
+   "summary": "El Bloc Juvenil ha fet una crida a les seves entitats per participar a la manifestació del 30 de desembre, defensant el català com a llengua pròpia de l'illa i dels Països Catalans.",
+   "body": [
+    "Les entitats que formen part del Bloc Juvenil han fet una invitació a la ciutadania perquè s'uneixi a la manifestació prevista per al 30 de desembre a Mallorca. En el seu comunicat subratllen la importància del català com a llengua pròpia de l'illa i dels Països Catalans, i el presenten com la porta d'entrada per als visitants estrangers.",
+    "El missatge, publicat per dBalears el 23 de desembre de 2026, no aporta més detalls sobre l'organització de l'esdeveniment ni sobre la participació esperada, limitant-se a la crida i a l'argument lingüístic que sustenta la convocatòria."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Bloc Juvenil ha convocat a la manifestació del 30 de diciembre en Mallorca",
+    "ca": "El Bloc Juvenil ha convingut a la manifestació del 30 de desembre a Mallorca",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:33.458Z",
+  "slug": "el-bloc-juvenil-invita-a-la-manifestacion-del-30d-en-mallorca-8e596",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267399.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/23/425169/bloc-juvenil-crida-participar-manifestacio-del-30d-catala-llengua-propia-mallorca-dels-paisos-catalans-porta-entrada-dels-venguts-fora.html"
+  }
  },
  {
   "id": "st7f50e8d944",
@@ -423,8 +525,49 @@
     "published": "2026-12-23T18:30:54.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T18:30:54.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:30:54.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:45.320Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Dieciséis estudiantes de ADEMA exponen su obra \"Placentadas\" en Son Puigdorfila Vell",
+   "summary": "Los alumnos de cuarto de Bellas Artes de la escuela ADEMA presentan una muestra multidisciplinar inspirada en la arquitectura y la memoria de la antigua posesión de Palma.",
+   "body": [
+    "Dieciséis estudiantes de cuarto de Bellas Artes de ADEMA han montado la exposición \"Placentadas\" en la finca histórica de Son Puigdorfila Vell, en Palma. La muestra reúne pintura, escultura, cerámica, grabado textil y videoarte, todos ellos inspirados en la arquitectura y la memoria del edificio, que fue una antigua posesión de la ciudad.",
+    "Según el artículo de Mallorcadiario.com, la exposición busca crear un diálogo entre el patrimonio arquitectónico y la creación artística contemporánea, ofreciendo al público una visión múltiple de la historia del lugar a través de diferentes lenguajes visuales."
+   ]
+  },
+  "ca": {
+   "title": "Dissètz estudiants d'ADEMA exposen \"Placentades\" a Son Puigdorfila Vell",
+   "summary": "Els alumnes de quart de Belles Arts de l'escola ADEMA presenten una mostra multidisciplinària inspirada en l'arquitectura i la memòria de l'antiga possessió de Palma.",
+   "body": [
+    "Dissètz estudiants de quart de Belles Arts d'ADEMA han muntat l'exposició \"Placentades\" a la finca històrica de Son Puigdorfila Vell, a Palma. La mostra reuneix pintura, escultura, ceràmica, gravat tèxtil i videoart, tots inspirats en l'arquitectura i la memòria de l'edifici, que fou una antiga possessió de la ciutat.",
+    "Segons l'article de Mallorcadiario.com, l'exposició pretén crear un diàleg entre el patrimoni arquitectònic i la creació artística contemporània, oferint al públic una visió múltiple de la història del lloc a través de diferents llenguatges visuals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dieciséis estudiantes de cuarto de Bellas Artes de ADEMA exponen \"Placentadas\" en Son Puigdorfila Vell, Palma",
+    "ca": "Dissètz estudiants de quart de Belles Arts d'ADEMA exposen \"Placentades\" a Son Puigdorfila Vell, Palma",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:45.320Z",
+  "slug": "dieciseis-estudiantes-de-adema-exponen-su-obra-placentadas-en-son-8d944",
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/grupo-ante-pintura-en-sala-de-piedra-e1798044075590.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/placentadas-estudiantes-adema-son-puigdorfila-vell-palma"
+  }
  },
  {
   "id": "st277976bf00",
@@ -440,8 +583,49 @@
     "published": "2026-12-23T18:29:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T18:29:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:29:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:58.272Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Més per Mallorca invita a enviar cartas para defender el catalán en el Congreso",
+   "summary": "El partido Més per Mallorca propone a la ciudadanía que remita cartas al Congreso de Diputados para impedir la supuesta eliminación del catalán, iniciativa que responde a la postura de PP y Vox.",
+   "body": [
+    "Més per Mallorca ha lanzado una campaña dirigida a los ciudadanos mallorquines para que envíen cartas al Congreso de Diputados con el objetivo de defender la presencia del catalán en la Cámara. La medida surge como respuesta a la intención declarada por los partidos PP y Vox de eliminar el uso del catalán en el ámbito parlamentario.",
+    "Según el propio partido, la recogida de cartas pretende demostrar el apoyo popular al catalán y ejercer presión sobre los legisladores para que mantengan la lengua en los debates y documentos oficiales del Congreso."
+   ]
+  },
+  "ca": {
+   "title": "Més per Mallorca convida a enviar cartes per defensar el català al Congrés",
+   "summary": "El partit Més per Mallorca proposa a la ciutadania que remitixi cartes al Congrés de Diputats per impedir l’eliminació del català, iniciativa que respon a la postura de PP i Vox.",
+   "body": [
+    "Més per Mallorca ha llançat una campanya dirigida a la ciutadania mallorquina perquè enviï cartes al Congrés de Diputats amb l’objectiu de defensar la presència del català a la Cambra. La mesura sorgeix com a resposta a la intenció declarada pels partits PP i Vox d’eliminar l’ús del català en l’àmbit parlamentari.",
+    "Segons el propi partit, la recollida de cartes pretén demostrar el suport popular al català i exercir pressió sobre els legisladors perquè mantinguin la llengua en els debats i documents oficials del Congrés."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Més per Mallorca invita a los ciudadanos a enviar cartas al Congreso para defender el catalán",
+    "ca": "Més per Mallorca convida a la ciutadania a enviar cartes al Congrés per defensar el català",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:58.272Z",
+  "slug": "mes-per-mallorca-invita-a-enviar-cartas-para-defender-el-catalan-en-6bf00",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267397.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/politica/2026/12/23/425167/mes-per-mallorca-proposa-als-ciutadans-enviin-cartes-per-defensar-catala-congres-diputats.html"
+  }
  },
  {
   "id": "st1149d3ad60",
@@ -457,8 +641,63 @@
     "published": "2026-12-23T18:16:52.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T18:16:52.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:16:52.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:53:08.104Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Presentan el proyecto Galeig, que revitaliza las tonadas del campo mallorquín con electrónica",
+   "summary": "El Estudi General Lul·lià acogió la presentación del proyecto Galeig, iniciativa del dramaturgo Pau Pascual que combina tonadas tradicionales con sonido electrónico y guitarras eléctricas.",
+   "body": [
+    "El miércoles, el Estudi General Lul·lià fue el escenario de la presentación del proyecto Galeig, ganador de la primera beca internacional de creación artística sobre cultura popular de Baleares desde la visión contemporánea, convocada por la institución. El autor del proyecto es el dramaturgo, director y creador Pau Pascual.",
+    "El proyecto recoge las tonadas de trabajo del campo mallorquín, que el musicólogo Rafel Ginard dejó escritas, y las vuelve a sonar en la actualidad mediante voces, electrónica y guitarras eléctricas, ofreciendo una continuidad al legado sonoro de la zona."
+   ]
+  },
+  "ca": {
+   "title": "Presenten el projecte Galeig, que revitalitza les tonades del camp mallorquí amb electrònica",
+   "summary": "L'Estudi General Lul·lià va acollir la presentació del projecte Galeig, iniciativa del dramaturg Pau Pascual que combina tonades tradicionals amb so electrònic i guitars elèctriques.",
+   "body": [
+    "Dimecres, l'Estudi General Lul·lià va ser l'escenari de la presentació del projecte Galeig, guanyador de la primera beca internacional de creació artística sobre cultura popular de les Balears des de la visió contemporània, convocada per la institució. L'autor del projecte és el dramaturg, director i creador Pau Pascual.",
+    "El projecte recull les tonades de treball del camp mallorquí, que el musicòleg Rafel Ginard va deixar escrites, i les torna a fer sonar en l'actualitat mitjançant veus, electrònica i guitars elèctriques, oferint una continuïtat al llegat sonor de la zona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El proyecto Galeig fue presentado en el Estudi General Lul·lià el 23 de diciembre de 2026",
+    "ca": "El projecte Galeig es va presentar a l'Estudi General Lul·lià el 23 de desembre de 2026",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Autor del proyecto: dramaturgo, director y creador Pau Pascual",
+    "ca": "Autor del projecte: dramaturg, director i creador Pau Pascual",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las tonadas fueron recopiladas por Rafel Ginard",
+    "ca": "Les tonades van ser recopilades per Rafel Ginard",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:53:08.104Z",
+  "slug": "presentan-el-proyecto-galeig-que-revitaliza-las-tonadas-del-campo-3ad60",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/791f3adf-3e03-4cc7-a91a-671ed0d6a0b3_16-9-aspect-ratio_default_0_x720y360.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/cultura/2026/12/23/presentan-proyecto-galeig-tonadas-campo-137788170.html"
+  }
  },
  {
   "id": "stf0781e0187",
@@ -474,8 +713,49 @@
     "published": "2026-12-23T18:03:45.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T18:03:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:03:45.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:53:22.117Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Salvem sa Badia pide controles sanitarios en playas de s’Estanyol y Punta Xinxó",
+   "summary": "La asociación solicita al Govern balear que incluya las playas de s’Estanyol y Punta Xinxó en los análisis de calidad del agua durante la primavera y el verano, alegando contaminación fecal persistente en invierno.",
+   "body": [
+    "Salvem sa Badia ha anunciado que presentará una solicitud al Govern balear para que las playas eivissenques de s’Estanyol y Punta Xinxó se incorporen a los enclavaments donde se controla, mediante análisis, la calidad del agua de baño en primavera y verano. La entidad argumenta que la contaminación por fecales en esas playas de la Badia de Portmany continúa durante el invierno, lo que representa un riesgo sanitario para los usuarios.",
+    "Según la propia asociación, la falta de control en esas zonas permite que la presencia de bacterias fecales persista más allá de la temporada alta, incrementando el peligro para la salud pública. La petición busca que las autoridades amplíen el programa de vigilancia sanitaria para cubrir todo el año en los enclavaments mencionados."
+   ]
+  },
+  "ca": {
+   "title": "Salvem sa Badia reclama controls sanitaris a les platges de s’Estanyol i Punta Xinxó",
+   "summary": "L’associació sol·licitarà al Govern balear que inclogui les platges de s’Estanyol i Punta Xinxó en els anàlisis de qualitat de l’aigua durant la primavera i l’estiu, alegant contaminació fecal persistent a l’hivern.",
+   "body": [
+    "Salvem sa Badia ha anunciat que presentarà una sol·licitud al Govern balear perquè les platges eivissenques de s’Estanyol i Punta Xinxó s’incorporin als enclavaments on es controla, mitjançant anàlisis, la qualitat de l’aigua de bany en primavera i estiu. L’entitat argumenta que la contaminació per fecals en aquestes platges de la Badia de Portmany continua durant l’hivern, representant un risc sanitari per als usuaris.",
+    "Segons l’associació, la manca de control en aquestes zones permet que la presència de bacteris fecals persisteixi més enllà de la temporada alta, incrementant el perill per a la salut pública. La petició busca que les autoritats ampliïn el programa de vigilància sanitària per cobrir tot l’any en els enclavaments esmentats."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Salvem sa Badia solicita al Govern balear que incluya s’Estanyol y Punta Xinxó en los controles de calidad del agua de baño",
+    "ca": "Salvem sa Badia sol·licita al Govern balear que inclogui s’Estanyol i Punta Xinxó en els controls de qualitat de l’aigua de bany",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:53:22.117Z",
+  "slug": "salvem-sa-badia-pide-controles-sanitarios-en-playas-de-s-estanyol-y-e0187",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/51482-xinxo.png",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/salvem-sa-badia-reclama-controls-sanitaris-a-les-platges"
+  }
  },
  {
   "id": "st95ee317d30",
@@ -491,8 +771,11 @@
     "published": "2026-12-23T17:49:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:49:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:49:41.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:53:25.115Z",
+  "hidden": true
  },
  {
   "id": "ste9c4f3df08",
@@ -508,8 +791,11 @@
     "published": "2026-12-23T17:30:51.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:30:51.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:30:51.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:53:33.099Z",
+  "hidden": true
  },
  {
   "id": "st92635e3544",
@@ -608,8 +894,63 @@
     "published": "2026-12-23T17:14:45.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:14:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:14:45.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:53:42.646Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "Los farmacéuticos de Baleares podrán contactar directamente con centros de salud",
+   "summary": "A partir de ahora los farmacéuticos podrán alertar a los médicos sobre problemas de suministro o interacciones de medicamentos sin que el paciente actúe como intermediario.",
+   "body": [
+    "Los farmacéuticos de las Islas Baleares podrán comunicarse directamente con los profesionales de los centros de salud para resolver incidencias relacionadas con la medicación de pacientes crónicos polimedicados. La medida elimina la necesidad de que los propios pacientes actúen como intermediarios entre la farmacia y el médico.",
+    "Con esta nueva normativa, el farmacéutico podrá avisar al médico de problemas de suministro de un fármaco o advertir de posibles interacciones entre un medicamento recetado en el hospital y el tratamiento habitual del paciente, facilitando una atención más coordinada y segura."
+   ]
+  },
+  "ca": {
+   "title": "Els farmacèutics de les Balears podran contactar directament amb centres de salut",
+   "summary": "A partir d'ara els farmacèutics podran alertar els metges sobre problemes d'abastiment o interaccions de medicaments sense que el pacient actuï com a intermediari.",
+   "body": [
+    "Els farmacèutics de les Illes Balears podran comunicar‑se directament amb els professionals dels centres de salut per resoldre incidències relacionades amb la medicació de pacients crònics polimedicats. La mesura elimina la necessitat que els propis pacients actuïn com a intermediaris entre la farmàcia i el metge.",
+    "Amb aquesta nova normativa, el farmacèutic podrà avisar el metge de problemes d'abastiment d'un fàrmac o advertir de possibles interaccions entre un medicament recetat a l'hospital i el tractament habitual del pacient, facilitant una atenció més coordinada i segura."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los farmacéuticos podrán contactar directamente con profesionales de centros de salud",
+    "ca": "Els farmacèutics podran comunicar‑se directament amb professionals dels centres de salut",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se dirige a pacientes crónicos polimedicados",
+    "ca": "Es dirigeix a pacients crònics polimedicats",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Permite alertar sobre problemas de suministro o interacciones de fármacos",
+    "ca": "Permet alertar sobre problemes d'abastiment o interaccions de fàrmacs",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:53:42.646Z",
+  "slug": "los-farmaceuticos-de-baleares-podran-contactar-directamente-con-69857",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/7b33a18f-653a-4722-9134-f40d1010a208_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/farmacias-baleares-podran-avisar-centros-137798811.html"
+  }
  },
  {
   "id": "st8de222c66d",
@@ -625,8 +966,49 @@
     "published": "2026-12-23T17:11:45.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:11:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:11:45.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:53:54.399Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "La Audiencia confirma la condena de los cómplices de la madre en el caso del menor retenido en Bélgica",
+   "summary": "La Audiencia Provincial ha confirmado la sentencia contra el abogado de la madre y una amiga que ayudaron a ocultar al menor de Ciutadella en Bélgica durante el verano de 2023.",
+   "body": [
+    "La Audiencia Provincial ha confirmado la condena del abogado de la mujer y de una amiga que colaboraron para mantener oculto al menor de Ciutadella, retenido ilegalmente en Bélgica el verano de 2023. Según IB3 Notícies, ambos fueron sentenciados por su participación en el encubrimiento del menor.",
+    "El fallo se produce tras la reapertura del caso, que había generado gran expectación en las Islas Baleares. La sentencia confirma la responsabilidad penal de los dos acusados por facilitar la permanencia del menor fuera del territorio español sin la autorización correspondiente."
+   ]
+  },
+  "ca": {
+   "title": "L'Audiència confirma la condemna dels còmplices de la mare en el cas del menor retingut a Bèlgica",
+   "summary": "L'Audiència Provincial ha confirmat la sentència contra l'advocat de la mare i una amiga que van ajudar a ocultar el menor de Ciutadella a Bèlgica durant l'estiu de 2023.",
+   "body": [
+    "L'Audiència Provincial ha confirmat la condemna de l'advocat de la dona i d'una amiga que van col·laborar per mantenir ocult el menor de Ciutadella, retingut il·legalment a Bèlgica l'estiu del 2023. Segons IB3 Notícies, ambdós van ser condemnats per la seva participació en l'encobriment del menor.",
+    "La resolució es produeix després de la reobertura del cas, que havia generat gran expectació a les Illes Balears. La sentència confirma la responsabilitat penal dels dos acusats per facilitar la permanència del menor fora del territori espanyol sense l'autorització corresponent."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Audiencia Provincial confirmó la condena del abogado de la madre y de una amiga que ayudaron a ocultar al menor de Ciutadella en Bélgica",
+    "ca": "L'Audiència Provincial ha confirmat la condemna de l'advocat de la mare i d'una amiga que van ajudar a ocultar el menor de Ciutadella a Bèlgica",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:53:54.399Z",
+  "slug": "la-audiencia-confirma-la-condena-de-los-complices-de-la-madre-en-el-2c66d",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20699843_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/laudiencia-confirma-la-condemna-dels-dos-complices-de-la-mare-en-el-cas-del-menor-de-ciutadella-retingut-el-2023-a-belgica"
+  }
  },
  {
   "id": "ste83201c9e3",
@@ -642,8 +1024,11 @@
     "published": "2026-12-23T17:03:38.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:03:38.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:03:38.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:54:05.685Z",
+  "hidden": true
  },
  {
   "id": "st2b27e3f96f",
@@ -667,8 +1052,11 @@
     "published": "2026-12-23T17:02:57.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:02:57.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:02:57.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:54:09.838Z",
+  "hidden": true
  },
  {
   "id": "st319ac3b22c",
@@ -684,8 +1072,58 @@
     "published": "2026-12-23T17:00:30.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:00:30.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:00:30.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:54:16.437Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Más de 200 voluntarios entregan 577 postales navideñas a residencias de mayores en Mallorca",
+   "summary": "Un total de 446 residentes de siete centros del IMAS recibieron felicitaciones escritas a mano, gracias a la iniciativa de CaixaBank y colaboradores.",
+   "body": [
+    "Un total de 446 mayores de siete residencias y centros de día gestionados por el IMAS de Mallorca recibieron una felicitación navideña escrita a mano. La acción, anunciada por Mallorcadiario.com, contó con la participación de más de 200 voluntarios de CaixaBank y otros colaboradores que prepararon 577 postales personalizadas.",
+    "Los voluntarios, organizados en equipos, visitaron los centros para entregar las tarjetas, con el objetivo de acercar el espíritu festivo a las personas mayores durante la temporada navideña. La iniciativa se enmarca dentro de las actividades de responsabilidad social del banco y de los programas de apoyo al tercer edad en la isla."
+   ]
+  },
+  "ca": {
+   "title": "Més de 200 voluntaris entreguen 577 targetes de Nadal a residències de grans a Mallorca",
+   "summary": "Un total de 446 residents de set centres de l'IMAS van rebre felicitacions manuscrites, gràcies a la iniciativa de CaixaBank i col·laboradors.",
+   "body": [
+    "Un total de 446 grans de set residències i centres de dia gestionats per l'IMAS de Mallorca van rebre una felicitació nadalenca escrita a mà. L'acció, anunciada per Mallorcadiario.com, va comptar amb la participació de més de 200 voluntaris de CaixaBank i altres col·laboradors que van preparar 577 targetes personalitzades.",
+    "Els voluntaris, organitzats en equips, van visitar els centres per entregar les targetes, amb l'objectiu d'acostar l'esperit festiu a les persones grans durant la temporada nadalenca. La iniciativa s'emmarca dins les activitats de responsabilitat social del banc i dels programes de suport a la tercera edat a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "446 mayores recibieron felicitaciones",
+    "ca": "446 grans van rebre felicitacions",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "577 postales fueron preparadas",
+    "ca": "577 targetes van ser preparades",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Más de 200 voluntarios de CaixaBank participaron",
+    "ca": "Més de 200 voluntaris de CaixaBank van participar",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:54:16.437Z",
+  "slug": "mas-de-200-voluntarios-entregan-577-postales-navidenas-a-residencias-3b22c",
+  "status": "single"
  },
  {
   "id": "ste3cdbbe7d4",
@@ -701,8 +1139,50 @@
     "published": "2026-12-23T17:00:22.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T17:00:22.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T17:00:22.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:54:27.196Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un vecino de Sa Caleta denuncia la aparición de un montón de cañas en Sant Josep",
+   "summary": "Un residente de Sa Caleta, en Sant Josep, ha alertado sobre un gran acumulado de cañas y restos de suciedad junto a los contenedores municipales, ocurrido el 23 de diciembre.",
+   "body": [
+    "Un vecino de Sa Caleta, en el municipio de Sant Josep, contactó con el Periódico de Ibiza y Formentera para denunciar la aparición de un voluminoso montón de cañas y restos de suciedad junto a los contenedores de la zona. El hallazgo se produjo el miércoles 23 de diciembre mientras el residente realizaba un paseo por el entorno.",
+    "Según el denunciante, este tipo de acumulación no tiene precedentes en el enclave y considera que se trata de un acto de incivismo que afecta la limpieza y el orden del barrio."
+   ]
+  },
+  "ca": {
+   "title": "Un veí de Sa Caleta denuncia l’aparició d’un munt de canyes a Sant Josep",
+   "summary": "Un resident de Sa Caleta, a Sant Josep, ha alertat sobre una gran acumulació de canyes i restes de brutícia al costat dels contenidors municipals, detectada el 23 de desembre.",
+   "body": [
+    "Un veí de Sa Caleta, al municipi de Sant Josep, ha contactat amb el Periódic d’Eivissa i Formentera per denunciar la presència d’un voluminos munt de canyes i restes de brutícia al costat dels contenidors de la zona. El fet es va constatar el dimecres 23 de desembre mentre el resident feia un passeig per l’entorn.",
+    "Segons el denunciante, aquest tipus d’acumulació no té precedents en l’enclavament i considera que es tracta d’un acte d’incivisme que afecta la neteja i l’ordre del barri."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Aparició d’un munt de canyes i restes de suciedad junto a los contenedores en Sant Josep",
+    "ca": "Aparició d’un munt de canyes i restes de brutícia al costat dels contenidors a Sant Josep",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:54:27.196Z",
+  "slug": "un-vecino-de-sa-caleta-denuncia-la-aparicion-de-un-monton-de-canas-en-be7d4",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4902211.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2776193/vecino-caleta-denuncia-incivismo-tras-aparicion-voluminoso-monton-canas-sant-josep.html"
+  }
  },
  {
   "id": "st42047e4df8",
@@ -718,8 +1198,70 @@
     "published": "2026-12-23T16:47:53.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:47:53.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:47:53.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:54:38.254Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos chicas hospitalizadas tras accidente en la carretera Campos-Porreres evolucionan bien",
+   "summary": "Tras el siniestro de viernes en la carretera de Campos a Porreres, en el que fallecieron dos jóvenes, las dos chicas que permanecen ingresadas se encuentran en buen estado y la tercera dio el alta la misma noche.",
+   "body": [
+    "Dos jóvenes perdieron la vida en el accidente de tráfico ocurrido el pasado viernes en la carretera que une Campos y Porreres. Las dos chicas que resultaron heridas y siguen hospitalizadas se encuentran en planta y, según el informe médico, evolucionan bien.",
+    "La tercera chica que también fue evacuada del lugar recibió el alta esa misma noche, sin que se indiquen complicaciones adicionales. No se han publicado más detalles sobre la causa del accidente ni sobre la identidad de los fallecidos."
+   ]
+  },
+  "ca": {
+   "title": "Dues noies hospitalitzades després de l'accident a la carretera Campos-Porreres evolucionen bé",
+   "summary": "Després del sinistre de divendres a la carretera de Campos a Porreres, on van morir dos joves, les dues noies que continuen ingressades es troben en bon estat i la tercera va ser donada d'alta la mateixa nit.",
+   "body": [
+    "Dos joves van perdre la vida en l'accident de trànsit ocorregut el passat divendres a la carretera que uneix Campos i Porreres. Les dues noies que van resultar ferides i encara estan hospitalitzades es troben a planta i, segons l'informe mèdic, evolucionen bé.",
+    "La tercera noia que també va ser evacuada del lloc va rebre l'alta aquella mateixa nit, sense que s'indiquin complicacions addicionals. No s'han publicat més detalls sobre la causa de l'accident ni sobre la identitat dels defuncions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos chicas hospitalizadas evolucionan bien",
+    "ca": "Dues noies hospitalitzades evolucionen bé",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Tercera chica dio el alta la misma noche",
+    "ca": "Tercera noia va ser donada d'alta la mateixa nit",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Accidente ocurrió en la carretera Campos-Porreres el viernes",
+    "ca": "Accident va ocórrer a la carretera Campos-Porreres el divendres",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Dos jóvenes fallecieron en el siniestro",
+    "ca": "Dos joves van morir en el sinistre",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:54:38.254Z",
+  "slug": "dos-chicas-hospitalizadas-tras-accidente-en-la-carretera-campos-e4df8",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9c652ffb-dcc7-4b8e-af0b-6f42e28883f0_16-9-aspect-ratio_default_0_x750y333.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/23/chicas-hospitalizadas-accidente-carretera-porrere-137798311.html"
+  }
  },
  {
   "id": "st001c55f42f",
@@ -735,8 +1277,11 @@
     "published": "2026-12-23T16:45:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:45:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:45:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:54:49.258Z",
+  "hidden": true
  },
  {
   "id": "st9be03e084b",
@@ -753,7 +1298,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:35:00.000Z"
+  "lastArticleAt": "2026-12-23T16:35:00.000Z",
+  "writeErrors": 1
  },
  {
   "id": "st96d49432ca",
@@ -769,8 +1315,70 @@
     "published": "2026-12-23T16:30:59.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:30:59.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:30:59.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:55:09.666Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Alaró inaugura la calle Joan Alcover con nuevas tuberías para reducir fugas",
+   "summary": "La renovación integral de la calle Joan Alcover y otras tres vías en Alaró ha concluido, con una inversión superior al millón de euros en redes de agua, pavimento y aceras.",
+   "body": [
+    "Alaró ha finalizado la renovación integral de la calle Joan Alcover y de tres vías adicionales, según informa Mallorcadiario.com. Las obras, que superan el millón de euros, han supuesto la sustitución completa de la red de agua, el pavimento y las aceras de los tramos intervenidos.",
+    "Con la puesta en marcha de nuevas tuberías, el objetivo principal es frenar las fugas que afectaban a la zona. La actuación forma parte de un programa de mejora de la infraestructura urbana del municipio, aunque el artículo no detalla otras posibles mejoras asociadas."
+   ]
+  },
+  "ca": {
+   "title": "Alaró inaugura el carrer Joan Alcover amb noves canonades per reduir les fuites",
+   "summary": "La renovació integral del carrer Joan Alcover i altres tres vies a Alaró ha finalitzat, amb una inversió superior al milió d'euros en xarxes d'aigua, paviment i voreres.",
+   "body": [
+    "Alaró ha acabat la renovació integral del carrer Joan Alcover i de tres vies addicionals, segons informa Mallorcadiario.com. Les obres, que superen el milió d'euros, han comportat la substitució completa de la xarxa d'aigua, el paviment i les voreres dels trams intervenits.",
+    "Amb la posada en marxa de noves canonades, l'objectiu principal és frenar les fuites que afectaven la zona. L'actuació forma part d'un programa de millora de la infraestructura urbana del municipi, encara que l'article no detalla altres possibles millores associades."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Renovación integral de la calle Joan Alcover y tres vías más",
+    "ca": "Renovació integral del carrer Joan Alcover i tres vies més",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Inversión superior al millón de euros",
+    "ca": "Inversió superior al milió d'euros",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Sustitución de redes de agua, pavimento y aceras",
+    "ca": "Substitució de xarxes d'aigua, paviment i voreres",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Objetivo de frenar las fugas con nuevas tuberías",
+    "ca": "Objectiu de frenar les fuites amb noves canonades",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:09.666Z",
+  "slug": "alaro-inaugura-la-calle-joan-alcover-con-nuevas-tuberias-para-reducir-432ca",
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/calle-asfaltada-con-vallas-de-obra-e1798036718604.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/alaro-termina-reforma-calle-joan-alcover"
+  }
  },
  {
   "id": "st2ac8072ea6",
@@ -786,8 +1394,11 @@
     "published": "2026-12-23T16:08:02.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:08:02.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:08:02.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:55:12.590Z",
+  "hidden": true
  },
  {
   "id": "stdf808f2f91",
@@ -803,8 +1414,70 @@
     "published": "2026-12-23T16:07:55.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:07:55.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:07:55.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:55:19.685Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "La Junta de Govern adjudica 1,4 millones para renovar la red de caminos interiores de Es Carnatge",
+   "summary": "La empresa Melchor Mascaró ha ganado la licitación para ejecutar obras de mejora de la red de caminos interiores de Es Carnatge, con un presupuesto de 1.409.363,92 euros y un plazo de seis meses.",
+   "body": [
+    "La Junta de Govern aprobó el miércoles la adjudicación de las obras de renovación y mejora de la red de caminos interiores de Es Carnatge a la empresa Melchor Mascaró. El contrato asciende a 1.409.363,92 euros y contempla la ejecución de los trabajos en un plazo de seis meses, según informó Última Hora el 23 de diciembre de 2026.",
+    "Con esta inversión se pretende modernizar la infraestructura vial interior del municipio, garantizando una mayor seguridad y eficiencia en el tránsito local. La decisión forma parte del plan de la administración balear de reforzar la movilidad y el mantenimiento de las vías menores en la isla."
+   ]
+  },
+  "ca": {
+   "title": "La Junta de Govern adjudica 1,4 milions per renovar la xarxa de camins interiors d'Es Carnatge",
+   "summary": "L'empresa Melchor Mascaró ha guanyat la licitació per executar obres de millora de la xarxa de camins interiors d'Es Carnatge, amb un pressupost de 1.409.363,92 euros i un termini de sis mesos.",
+   "body": [
+    "La Junta de Govern va aprovar el dimecres l'adjudicació de les obres de renovació i millora de la xarxa de camins interiors d'Es Carnatge a l'empresa Melchor Mascaró. El contracte ascendeix a 1.409.363,92 euros i contempla l'execució dels treballs en un termini de sis mesos, segons informa Última Hora el 23 de desembre de 2026.",
+    "Amb aquesta inversió es pretén modernitzar la infraestructura vial interior del municipi, garantint una major seguretat i eficiència en el trànsit local. La decisió forma part del pla de l'administració balear de reforçar la mobilitat i el manteniment de les vies menors a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Importe del contrato: 1.409.363,92 euros",
+    "ca": "Import del contracte: 1.409.363,92 euros",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Empresa adjudicatària: Melchor Mascaró",
+    "ca": "Empresa adjudicatària: Melchor Mascaró",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Plazo de ejecución: seis meses",
+    "ca": "Termini d'execució: sis mesos",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Fecha de adjudicación: 23 de diciembre de 2026",
+    "ca": "Data d'adjudicació: 23 de desembre de 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:19.685Z",
+  "slug": "la-junta-de-govern-adjudica-1-4-millones-para-renovar-la-red-de-f2f91",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902159.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/23/2776151/cort-adjudica-por-mas-millones-obras-renovacion-mejora-red-caminos-interiores-carnatge.html"
+  }
  },
  {
   "id": "st4aac8b807a",
@@ -820,8 +1493,56 @@
     "published": "2026-12-23T16:06:46.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:06:46.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:06:46.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:55:34.464Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Armengol asume la vicepresidencia segunda del Congreso tras la constitución de las Cortes",
+   "summary": "Francina Armengol deja la presidencia del Congreso y pasa a la vicepresidencia segunda en la sesión constitutiva de las Cortes Generales, donde también tomaron posesión los representantes baleares.",
+   "body": [
+    "Francina Armengol ha dejado, este miércoles, el cargo de presidenta del Congreso de los Diputados para ocupar la vicepresidencia segunda de la Cámara Baja. La transición se produjo durante la sesión constitutiva de las Cortes Generales, celebrada el 23 de diciembre de 2026.",
+    "En la misma sesión tomaron posesión sus escaños los ocho diputados y los seis senadores elegidos por Baleares en las elecciones del pasado 29 de noviembre. Armengol, socialista, pasa de ser la tercera autoridad del Estado a ejercer la vicepresidencia segunda, manteniendo una presencia destacada en la Cámara."
+   ]
+  },
+  "ca": {
+   "title": "Armengol assume la vicepresidència segona del Congrés després de la constitució de les Corts",
+   "summary": "Francina Armengol deixa la presidència del Congrés i passa a la vicepresidència segona en la sessió constitutiva de les Corts Generals, on també van prendre possessió els representants balears.",
+   "body": [
+    "Francina Armengol ha deixat, aquest dimecres, el càrrec de presidenta del Congrés dels Diputats per ocupar la vicepresidència segona de la Cambra Baixa. La transició es va produir durant la sessió constitutiva de les Corts Generals, celebrada el 23 de desembre de 2026.",
+    "En la mateixa sessió van prendre possessió els seus escons els vuit diputats i els sis senadors elegits per les Illes Balears a les eleccions del passat 29 de novembre. Armengol, socialista, passa de ser la tercera autoritat de l'Estat a exercir la vicepresidència segona, mantenint una presència destacada a la Cambra."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Armengol asume la vicepresidencia segunda del Congreso el 23‑12‑2026",
+    "ca": "Armengol assumeix la vicepresidència segona del Congrés el 23‑12‑2026",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "En la sesión constitutiva tomaron posesión ocho diputados y seis senadores elegidos por Baleares",
+    "ca": "A la sessió constitutiva van prendre possessió vuit diputats i sis senadors elegits per les Illes Balears",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:34.464Z",
+  "slug": "armengol-asume-la-vicepresidencia-segunda-del-congreso-tras-la-b807a",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/d526f413-4860-4b4a-8158-61312e0d8c50_16-9-aspect-ratio_default_0_x1022y452.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/armengol-asume-vicepresidencia-segunda-congreso-137794044.html"
+  }
  },
  {
   "id": "staa4031bf12",
@@ -837,8 +1558,63 @@
     "published": "2026-12-23T16:04:24.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:04:24.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T16:04:24.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:55:44.465Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Jeu pide un cambio político para 2027 y convoca a la juventud balear a organizarse",
+   "summary": "Joves d'Esquerra Unida ha anunciado, durante las fiestas navideñas, la necesidad de un cambio político en 2027 y ha llamado a los jóvenes de las Islas Baleares a organizarse para conquistar su futuro.",
+   "body": [
+    "Joves d'Esquerra Unida (Jeu) ha publicado un comunicado en el que insta a la juventud de las Islas Baleares a \"organizarse para conquistar su futuro\" y a exigir un cambio político de cara a las elecciones de 2027. El mensaje se ha difundido coincidiendo con las celebraciones de Navidad y la llegada de la nueva agenda del partido.",
+    "Según el propio comunicado, la iniciativa busca movilizar a los jóvenes baleares para que participen activamente en la vida política y contribuyan a la transformación del modelo de gobierno actual. El partido no ha especificado medidas concretas, limitándose a lanzar un llamado a la acción y a la reflexión sobre el futuro político de la región."
+   ]
+  },
+  "ca": {
+   "title": "Jeu demana un canvi polític el 2027 i convoca la joventut balear a organitzar-se",
+   "summary": "Joves d'Esquerra Unida ha anunciat, durant les festes nadalenques, la necessitat d'un canvi polític el 2027 i ha fet una crida a la joventut de les Illes Balears per organitzar-se i conquerir el seu futur.",
+   "body": [
+    "Joves d'Esquerra Unida (Jeu) ha publicat un comunicat en el qual insta la joventut de les Illes Balears a \"organitzar-se per conquerir el seu futur\" i a exigir un canvi polític d'arreu de les eleccions del 2027. El missatge s'ha difós coincidint amb les celebracions de Nadal i l'arribada de la nova agenda del partit.",
+    "Segons el propi comunicat, la iniciativa pretén mobilitzar els joves balears perquè participin activament en la vida política i contribueixin a la transformació del model de govern actual. El partit no ha detallat mesures concretes, limitant-se a fer una crida a l'acció i a la reflexió sobre el futur polític de la regió."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Jeu ha publicat un comunicat durant les festes de Nadal",
+    "ca": "Jeu ha publicat un comunicat durant les festes de Nadal",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "El missatge demana un canvi polític per al 2027",
+    "ca": "El missatge demana un canvi polític per al 2027",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Crida la joventut de les Illes Balears a organitzar-se per conquerir el seu futur",
+    "ca": "Crida la joventut de les Illes Balears a organitzar-se per conquerir el seu futur",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:44.465Z",
+  "slug": "jeu-pide-un-cambio-politico-para-2027-y-convoca-a-la-juventud-balear-1bf12",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267395.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/politica/2026/12/23/425165/jeu-demana-canvi-politic-2027-crida-joventut-les-illes-balears-organitzar-per-conquerir-seu-futur.html"
+  }
  },
  {
   "id": "st4482705f95",
@@ -854,8 +1630,63 @@
     "published": "2026-12-23T15:59:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T15:59:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T15:59:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:55:47.640Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "La mallorquina WDNA, seleccionada para el Pabellón de España en el MWC 2027",
+   "summary": "La empresa tecnológica WDNA, con sede en Mallorca y dirigida por José Mañas, ha sido elegida por Red.es para exponer en la próxima edición de la Mobile World Congress.",
+   "body": [
+    "La compañía mallorquina WDNA participará como expositora en el Pabellón de España de la Mobile World Congress (MWC) 2027. La selección ha sido realizada por Red.es, entidad adscrita al Ministerio para la Transformación Digital y de la Función Pública, que ha elegido a WDNA entre 50 empresas de base tecnológica para representar a España en el evento.",
+    "Según informa Última Hora, el CEO de la empresa es José Mañas. La feria se celebrará del 1 al 4 de marzo en la Fira Barcelona Gran Via. Esta participación permitirá a la firma mallorquina dar a conocer sus soluciones tecnológicas en uno de los principales congresos mundiales del sector de la telefonía móvil y las comunicaciones."
+   ]
+  },
+  "ca": {
+   "title": "La mallorquina WDNA, seleccionada per al Pavelló d'Espanya al MWC 2027",
+   "summary": "L'empresa tecnològica WDNA, amb seu a Mallorca i dirigida per José Mañas, ha estat triada per Red.es per exposar a la propera edició de la Mobile World Congress.",
+   "body": [
+    "L'empresa mallorquina WDNA participarà com a expositora al Pavelló d'Espanya de la Mobile World Congress (MWC) 2027. La selecció ha estat feta per Red.es, entitat adscrita al Ministeri per a la Transformació Digital i de la Funció Pública, que ha triat WDNA entre 50 empreses de base tecnològica per representar Espanya a l'esdeveniment.",
+    "Segons informa Última Hora, el CEO de l'empresa és José Mañas. La fira se celebrarà de l'1 al 4 de març a la Fira Barcelona Gran Via. Aquesta participació permetrà a la firma mallorquina donar a conèixer les seves solucions tecnològiques en un dels principals congressos mundials del sector de la telefonia mòbil i les comunicacions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "WDNA es una empresa mallorquina con José Mañas como CEO.",
+    "ca": "WDNA és una empresa mallorquina amb José Mañas com a CEO.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Red.es ha seleccionado a WDNA entre 50 empresas tecnológicas para el Pabellón de España.",
+    "ca": "Red.es ha seleccionat WDNA entre 50 empreses tecnològiques per al Pavelló d'Espanya.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El MWC 2027 se celebrará del 1 al 4 de marzo en Fira Barcelona Gran Via.",
+    "ca": "El MWC 2027 se celebrarà de l'1 al 4 de març a la Fira Barcelona Gran Via.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:47.640Z",
+  "slug": "la-mallorquina-wdna-seleccionada-para-el-pabellon-de-espana-en-el-mwc-05f95",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902151.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/23/2776147/empresa-mallorquina-wdna-seleccionada-para-participar-pabellon-espana-mobile-world-congress-barcelona.html"
+  }
  },
  {
   "id": "std63c436a04",
@@ -871,8 +1702,56 @@
     "published": "2026-12-23T15:55:31.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T15:55:31.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T15:55:31.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:55:57.078Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Més per Alaró propone nombrar a Francesc Vallcaneras como Hijo Adoptivo a título póstumo",
+   "summary": "El grupo municipal de Més per Alaró ha presentado una moción para iniciar el expediente de honores y conceder a título póstumo el nombramiento de Hijo Adoptivo de la Vila a Francesc Vallcaneras i Jaume, fallecido el 14 de diciembre.",
+   "body": [
+    "El grupo municipal de Més per Alaró ha presentado una moción ante el Ayuntamiento con el objetivo de iniciar el expediente de honores y distinciones. La iniciativa busca conceder, a título póstumo, el nombramiento de Hijo Adoptivo de la Vila a Francesc Vallcaneras i Jaume, quien falleció el pasado 14 de diciembre.",
+    "Según la formación, el municipio mantiene una deuda histórica de reconocimiento y agradecimiento con el folklorista, investigador y etnomusicólogo por su contribución a la recuperación y dignificación de la cultura popular mallorquina."
+   ]
+  },
+  "ca": {
+   "title": "Més per Alaró proposa nomenar Francesc Vallcaneras com a Fill Adoptiu a títol pòstum",
+   "summary": "El grup municipal de Més per Alaró ha presentat una moció per iniciar l'expedient d'honors i concedir a títol pòstum el nomenament de Fill Adoptiu de la Vila a Francesc Vallcaneras i Jaume, difunt el 14 de desembre.",
+   "body": [
+    "El grup municipal de Més per Alaró ha presentat una moció davant l'Ajuntament amb l'objectiu d'iniciar l'expedient d'honors i distincions. La iniciativa pretén concedir, a títol pòstum, el nomenament de Fill Adoptiu de la Vila a Francesc Vallcaneras i Jaume, que va morir el passat 14 de desembre.",
+    "Segons la formació, el municipi manté una deute històrica de reconeixement i agraïment amb el folklorista, investigador i etnomusicòleg per la seva contribució a la recuperació i dignificació de la cultura popular mallorquina."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Francesc Vallcaneras i Jaume falleció el 14 de diciembre de 2026",
+    "ca": "Francesc Vallcaneras i Jaume va morir el 14 de desembre de 2026",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Més per Alaró propone iniciar expediente de honores para nombrarlo Hijo Adoptivo a título póstumo",
+    "ca": "Més per Alaró proposa iniciar l'expedient d'honors per nomenar-lo Fill Adoptiu a títol pòstum",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:55:57.078Z",
+  "slug": "mes-per-alaro-propone-nombrar-a-francesc-vallcaneras-como-hijo-36a04",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/95ae5afd-cdb4-4617-af45-dff9c1f1010d_16-9-aspect-ratio_default_0_x338y169.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/23/mes-per-alaro-propone-nombrar-137796520.html"
+  }
  },
  {
   "id": "std25c4bce20",
@@ -888,8 +1767,64 @@
     "published": "2026-12-23T15:55:12.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T15:55:12.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T15:55:12.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:56:07.260Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "El Govern destina 56,4 M€ a centros educativos de Ibiza y Formentera",
+   "summary": "Desde agosto 2023, el Govern balear ha invertido 56,4 millones de euros en la construcción, ampliación, rehabilitación y mantenimiento de los centros educativos de Ibiza y Formentera, lo que supone el 32 % del total archipelágico.",
+   "body": [
+    "El Govern balear ha asignado, a partir de agosto de 2023, alrededor de 56,4 millones de euros a proyectos de construcción, ampliación, rehabilitación y mantenimiento de los centros educativos situados en Ibiza y Formentera. Según el Diario de Ibiza, esta partida representa cerca del 32 % de la inversión total destinada a la educación en todo el archipiélago durante el mismo periodo.",
+    "De los 56,4 millones, 53 millones corresponden a Ibiza y 3,4 millones a Formentera, según la misma fuente. La distribución refleja la prioridad que el Govern otorga a la mejora de la infraestructura escolar en estas islas, aunque no se detallan los proyectos concretos ni los plazos de ejecución."
+   ]
+  },
+  "ca": {
+   "title": "El Govern destina 56,4 M€ a centres educatius d'Eivissa i Formentera",
+   "summary": "Des d'agost de 2023, el Govern balear ha invertit 56,4 milions d'euros en la construcció, ampliació, rehabilitació i manteniment dels centres educatius d'Eivissa i Formentera, representant el 32 % de la inversió total de l'arxipèlag.",
+   "body": [
+    "El Govern balear ha assignat, a partir d'agost de 2023, uns 56,4 milions d'euros a projectes de construcció, ampliació, rehabilitació i manteniment dels centres educatius situats a Eivissa i Formentera. Segons el Diario d'Eivissa, aquesta partida representa prop del 32 % de la inversió total destinada a l'educació a tot l'arxipèlag durant el mateix període.",
+    "Dels 56,4 milions, 53 milions corresponen a Eivissa i 3,4 milions a Formentera, indica la mateixa font. La distribució reflecteix la prioritat que el Govern atorga a la millora de la infraestructura escolar en aquestes illes, tot i que no es detallen els projectes concrets ni els terminis d'execució."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Govern ha invertido 56,4 millones de euros en centros educativos de Ibiza y Formentera desde agosto de 2023",
+    "ca": "El Govern ha invertit 56,4 milions d'euros en centres educatius d'Eivissa i Formentera des d'agost de 2023",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Esta inversión representa cerca del 32 % del total archipiélago",
+    "ca": "Aquesta inversió representa prop del 32 % del total de l'arxipèlag",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "De los 56,4 M€, 53 M€ corresponden a Ibiza y 3,4 M€ a Formentera",
+    "ca": "Dels 56,4 M€, 53 M€ corresponen a Eivissa i 3,4 M€ a Formentera",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:56:07.260Z",
+  "slug": "el-govern-destina-56-4-m-a-centros-educativos-de-ibiza-y-formentera-bce20",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9f574400-ee5a-4bc9-867f-5b5dfabff5dc_16-9-aspect-ratio_default_0_x619y275.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/23/ibiza-formentera-concentran-tercio-inversion-137796632.html"
+  }
  },
  {
   "id": "st1fe3be46e2",
@@ -1542,7 +2477,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/fbdb8517-56a7-4a70-a4e4-f84169ae301e_16-9-aspect-ratio_default_0_x529y387.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/23/manacor-consell-firman-convenio-cuatro-137799862.html"
-  }
+  },
+  "distinctFrom": [
+   "std0229572ff"
+  ]
  },
  {
   "id": "stf798461e84",
@@ -1781,7 +2719,10 @@
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20697873_1.webp",
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/emocio-infantil-per-rebre-el-pare-noel-a-eivissa"
-  }
+  },
+  "distinctFrom": [
+   "st956f61e713"
+  ]
  },
  {
   "id": "stba3174921e",
@@ -2508,7 +3449,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/69d9c0e4-6cf9-4b69-932d-f0c5dfaf8309_16-9-aspect-ratio_default_0_x1000y498.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/23/policias-libres-servicio-interceptan-quitan-137799219.html"
-  }
+  },
+  "distinctFrom": [
+   "stcbfcdee706",
+   "st7498445828"
+  ]
  },
  {
   "id": "stb39206d364",
@@ -2574,9 +3519,78 @@
     "published": "2026-12-23T12:17:06.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-23T14:10:51.000Z",
-  "writeErrors": 2
+  "writeErrors": 2,
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:52:04.532Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Consell de Ibiza programa 18 actuaciones de Caramelles de Nadal en los cinco municipios",
+   "summary": "La institución insular ha presentado la programación de la tradición navideña, que se extenderá desde el 24 de diciembre hasta el 9 de enero de 2027.",
+   "body": [
+    "El Consell de Ibiza ha organizado un total de 18 actuaciones de Caramelles de Nadal que recorrerán las iglesias de los cinco municipios de la isla. Esta programación, que mantiene viva una de las tradiciones navideñas más arraigadas del archipiélago, se desarrollará entre el 24 de diciembre de 2026 y el 9 de enero de 2027.",
+    "Según los datos facilitados por los medios, participarán cuatro agrupaciones de caramellers en estas veladas musicales. Las fuentes consultadas coinciden en el número de actuaciones, la duración del evento y la participación de cuatro grupos, aunque no se especifican en los textos proporcionados los nombres concretos de las agrupaciones ni el calendario detallado de cada municipio."
+   ]
+  },
+  "ca": {
+   "title": "El Consell d'Eivissa programa 18 actuacions de Caramelles de Nadal als cinc municipis",
+   "summary": "L'entitat insular ha presentat la programació de la tradició nadalenca, que s'allargarà des del 24 de desembre fins al 9 de gener de 2027.",
+   "body": [
+    "El Consell d'Eivissa ha organitzat un total de 18 actuacions de Caramelles de Nadal que recorreran les esglésies dels cinc municipis de l'illa. Aquesta programació, que manté viva una de les tradicions nadalenques més arrelades de l'arxipèlag, es desenvoluparà entre el 24 de desembre de 2026 i el 9 de gener de 2027.",
+    "Segons les dades facilitades pels mitjans, hi participaran quatre agrupacions de caramellers en aquestes vetlades musicals. Les fonts consultades coincideixen en el nombre d'actuacions, la durada de l'esdeveniment i la participació de quatre grups, tot i que no s'especifiquen en els textos proporcionats els noms concrets de les agrupacions ni el calendari detallat de cada municipi."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se han programado 18 actuaciones de Caramelles de Nadal.",
+    "ca": "S'han programat 18 actuacions de Caramelles de Nadal.",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Las actuaciones se celebrarán en los cinco municipios de Ibiza.",
+    "ca": "Les actuacions se celebraran als cinc municipis d'Eivissa.",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "El periodo de celebración es del 24 de diciembre de 2026 al 9 de enero de 2027.",
+    "ca": "El període de celebració és del 24 de desembre de 2026 al 9 de gener de 2027.",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Participarán cuatro agrupaciones de caramellers.",
+    "ca": "Hi participaran quatre agrupacions de caramellers.",
+    "sources": [
+     "noudiari",
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:04.532Z",
+  "slug": "el-consell-de-ibiza-programa-18-actuaciones-de-caramelles-de-nadal-en-0108d",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ff1c794e-3d31-4581-bf61-8cd637213e43_16-9-aspect-ratio_default_0_x274y495.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/23/caramelles-nadal-recorreran-cinco-municipios-ibiza-137792939.html"
+  }
  },
  {
   "id": "st9674e33429",
@@ -3351,7 +4365,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/1e65c4f2-2e64-489d-9f07-141b18389a1d_16-9-aspect-ratio_default_0.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/23/consell-ibiza-reparte-euros-ayudas-cultura-137785626.html"
-  }
+  },
+  "distinctFrom": [
+   "std0229572ff",
+   "stae925a3701"
+  ]
  },
  {
   "id": "st56744630a1",
@@ -3405,105 +4423,6 @@
   "lastArticleAt": "2026-12-23T11:20:20.000Z"
  },
  {
-  "id": "st64c1d2ccd7",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:20:11.000Z",
-  "articles": [
-   {
-    "id": "f307383f81fa",
-    "url": "https://ib3.org/les-illes-balears-redueixen-la-sinistralitat-laboral-prop-dun-5-en-els-primers-10-mesos-de-lany-respecte-als-mateixos-mesos-del-2025",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Les Illes Balears redueixen la sinistralitat laboral prop d’un 5% en els primers 10 mesos de l’any, respecte als mateixos mesos del 2025",
-    "published": "2026-12-23T18:10:26.000Z"
-   },
-   {
-    "id": "9c6b1ea7f667",
-    "url": "https://www.arabalears.cat/societat/accidents-laborals-mortals-redueixen-meitat-tres-anys-balears_1_5952272.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Els accidents laborals mortals es redueixen a la meitat en tres anys a les Balears",
-    "published": "2026-12-23T11:28:42.000Z"
-   },
-   {
-    "id": "a0a1f642e9e0",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/baleares-reduce-4-8-siniestralidad-137781884.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Baleares reduce un 4,8% la siniestralidad laboral y registra ocho accidentes mortales en 2026",
-    "published": "2026-12-23T11:20:11.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T18:10:26.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-23T21:32:41.588Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Baleares registra ocho accidentes laborales mortales en 2026 y reduce la siniestralidad en un 4,8 %",
-   "summary": "En lo que va de 2026, la Comunidad Autónoma de Baleares ha registrado ocho accidentes laborales mortales, cifra que representa la mitad de la de 2023 y la reducción del 4,8 % respecto al año anterior.",
-   "body": [
-    "El balance provisional de siniestralidad laboral, presentado por la consellera de Trabajo, Función Pública y Diálogo Social, Catalina Cabrer, y la directora del Instituto Balear de Seguridad y Salud Laboral (IBASSAL), Coloma Capó, indica que en 2026 se han producido ocho accidentes mortales en jornada de trabajo. Esta cifra es la mitad de la de 2023, cuando se registraron 16, y también inferior a la de 2025, con 13 incidentes.",
-    "El índice de siniestralidad laboral se ha reducido en un 4,8 % en los primeros diez meses de 2026, situando a Baleares como la tercera comunidad autónoma con mayor número de accidentes, después de Castilla-La Mancha y Canarias. El descenso se ha producido en todos los sectores, aunque la construcción sigue siendo el ámbito con mayor incidencia."
-   ]
-  },
-  "ca": {
-   "title": "Les Illes Balears registren vuit accidents laborals mortals en 2026 i redueixen la sinistralitat en un 4,8 %",
-   "summary": "En el que va de 2026, la Comunitat Autònoma de les Illes Balears ha registrat vuit accidents laborals mortals, xifra que representa la meitat de la de 2023 i la reducció del 4,8 % respecte a l’any anterior.",
-   "body": [
-    "El balanç provisional de sinistralitat laboral, presentat per la conseller de Treball, Funció Pública i Diàleg Social, Catalina Cabrer, i la directora de l’Institut Balear de Seguretat i Salut Laboral (IBASSAL), Coloma Capó, indica que en 2026 s’han produït vuit accidents mortals en jornada de treball. Aquesta xifra és la meitat de la de 2023, quan es van registrar 16, i també inferior a la de 2025, amb 13 incidents.",
-    "L’índex de sinistralitat laboral s’ha reduït en un 4,8 % en els primers deu mesos de 2026, situant les Illes Balears com la tercera comunitat autònoma amb més accidents, després de la Castella-La Manxa i les Illes Canàries. La reducció es ha produït en tots els sectors, tot i que la construcció continua sent el àmbit amb major incidència."
-   ]
-  },
-  "facts": [
-   {
-    "es": "8 accidentes laborales mortales en 2026",
-    "ca": "8 accidents laborals mortals en 2026",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Reducción del 4,8 % en siniestralidad laboral",
-    "ca": "Reducció del 4,8 % en sinistralitat laboral",
-    "sources": [
-     "diariodemallorca",
-     "ib3"
-    ]
-   },
-   {
-    "es": "16 accidentes en 2023",
-    "ca": "16 accidents en 2023",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "13 accidentes en 2025",
-    "ca": "13 accidents en 2025",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-23T21:32:41.588Z",
-  "slug": "baleares-registra-ocho-accidentes-laborales-mortales-en-2026-y-reduce-2ccd7",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/e950fb70-737d-4745-9c65-5eeeecc29638_16-9-aspect-ratio_default_0_x609y270.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/baleares-reduce-4-8-siniestralidad-137781884.html"
-  }
- },
- {
   "id": "st0ed1e14708",
   "createdAt": "2026-12-23T21:32:03.083Z",
   "firstPublished": "2026-12-23T11:17:36.000Z",
@@ -3542,9 +4461,68 @@
     "published": "2026-12-23T11:04:00.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-23T12:37:54.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:10.726Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "La Conselleria de Educación invierte 179 millones en 1.679 intervenciones en Baleares desde 2023",
+   "summary": "Desde el inicio de la legislatura en 2023, la Conselleria de Educación y Universidades ha destinado cerca de 179 millones de euros a la construcción, ampliación, reforma y mantenimiento de centros públicos, con 1 679 actuaciones en las cuatro islas.",
+   "body": [
+    "La Conselleria de Educación y Universidades ha invertido aproximadamente 179 millones de euros en la mejora de la infraestructura educativa pública de Baleares desde 2023, abarcando obras de construcción, ampliación, reforma y mantenimiento.",
+    "Según los datos publicados, se han llevado a cabo 1 679 intervenciones en los centros educativos de Mallorca, Menorca, Ibiza y Formentera, lo que equivale a una media de 41 actuaciones al mes, superando una intervención diaria.",
+    "El balance incluye la puesta en marcha de ocho nuevos centros educativos en todo el archipiélago, además de decenas de ampliaciones y reformas, según la información de la Conselleria."
+   ]
+  },
+  "ca": {
+   "title": "La Conselleria d'Educació inverteix 179 milions en 1.679 intervencions a les Illes Balears des del 2023",
+   "summary": "Des del començament de la legislatura el 2023, la Conselleria d'Educació i Universitats ha destinat prop de 179 milions d'euros a la construcció, ampliació, reforma i manteniment dels centres públics, amb 1 679 actuacions a les quatre illes.",
+   "body": [
+    "La Conselleria d'Educació i Universitats ha invertit al voltant de 179 milions d'euros en la millora de les infraestructures educatives públiques de les Illes Balears des del 2023, incloent obres de construcció, ampliació, reforma i manteniment.",
+    "Segons les dades publicades, s'han realitzat 1 679 intervencions en els centres educatius de Mallorca, Menorca, Eivissa i Formentera, una mitjana de 41 actuacions al mes, superant una intervenció diària.",
+    "El balanç inclou l'obertura de vuit nous centres educatius a tot l'arxipèlag, a més de desenes d'ampliacions i reformes, segons la informació de la Conselleria."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Inversió aproximada de 179 millones de euros desde 2023",
+    "ca": "Inversió aproximada de 179 milions d'euros des del 2023",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "1.679 intervenciones en total",
+    "ca": "1.679 intervencions en total",
+    "sources": [
+     "ultimahora",
+     "europapress"
+    ]
+   },
+   {
+    "es": "Ocho nuevos centros educativos inaugurados",
+    "ca": "Ocho nous centres educatius inaugurats",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:10.726Z",
+  "slug": "la-conselleria-de-educacion-invierte-179-millones-en-1-679-8dbae",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4901533.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/23/2775813/ocho-centros-educativos-nuevos-decenas-ampliaciones-reformas-desde-2023-balance-educativo-baleares.html"
+  }
  },
  {
   "id": "stc1fba4968d",
@@ -3732,7 +4710,9 @@
   "distinctFrom": [
    "st91c8f62023",
    "stde7645f596",
-   "st7498445828"
+   "st7498445828",
+   "st72099b04cd",
+   "stcbfcdee706"
   ]
  },
  {
@@ -4167,6 +5147,138 @@
   "lastArticleAt": "2026-12-23T10:08:50.000Z"
  },
  {
+  "id": "st64c1d2ccd7",
+  "createdAt": "2026-12-23T21:32:03.083Z",
+  "firstPublished": "2026-12-23T10:07:48.000Z",
+  "articles": [
+   {
+    "id": "f307383f81fa",
+    "url": "https://ib3.org/les-illes-balears-redueixen-la-sinistralitat-laboral-prop-dun-5-en-els-primers-10-mesos-de-lany-respecte-als-mateixos-mesos-del-2025",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Les Illes Balears redueixen la sinistralitat laboral prop d’un 5% en els primers 10 mesos de l’any, respecte als mateixos mesos del 2025",
+    "published": "2026-12-23T18:10:26.000Z"
+   },
+   {
+    "id": "9c6b1ea7f667",
+    "url": "https://www.arabalears.cat/societat/accidents-laborals-mortals-redueixen-meitat-tres-anys-balears_1_5952272.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Els accidents laborals mortals es redueixen a la meitat en tres anys a les Balears",
+    "published": "2026-12-23T11:28:42.000Z"
+   },
+   {
+    "id": "a0a1f642e9e0",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/baleares-reduce-4-8-siniestralidad-137781884.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Baleares reduce un 4,8% la siniestralidad laboral y registra ocho accidentes mortales en 2026",
+    "published": "2026-12-23T11:20:11.000Z"
+   },
+   {
+    "id": "5c7a12dab8fd",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775789/balears-reduce-mitad-muertos-accidente-laboral-aunque-segunda-comunidad-mas-accidentes.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Baleares reduce a ocho los muertos en accidente laboral aunque es la segunda comunidad con más siniestros",
+    "published": "2026-12-23T10:21:00.000Z"
+   },
+   {
+    "id": "68bc3383cbb2",
+    "url": "https://www.europapress.es/illes-balears/noticia-baleares-registra-ocho-accidentes-trabajo-mortales-2026-mitad-hace-tres-anos-20261223110748.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Baleares registra ocho accidentes de trabajo mortales en 2026, la mitad que hace tres años",
+    "published": "2026-12-23T10:07:48.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T18:10:26.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-24T01:49:59.488Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Baleares registra ocho accidentes laborales mortales en 2026, la mitad que en 2023",
+   "summary": "El Govern ha presentado el balance provisional de siniestralidad laboral, que muestra una reducción del 4,8% en los primeros diez meses del año.",
+   "body": [
+    "Baleares ha registrado ocho accidentes de trabajo mortales en jornada laboral durante lo que va de 2026, según el informe del Instituto Balear de Seguridad y Salud Laboral (Ibassal). Esta cifra representa la mitad de los 16 casos registrados en 2023 y cinco menos que los 13 ocurridos en 2025.",
+    "La consellera de Trabajo, Función Pública y Diálogo Social, Catalina Cabrer, y la directora del Ibassal, Coloma Capó, han presentado este miércoles los datos. Según IB3, las islas han reducido la siniestralidad laboral un 4,8% en los primeros diez meses del año respecto al mismo periodo de 2025, situándose como la tercera comunidad autónoma con mayor descenso, tras Castilla-La Mancha y Canarias.",
+    "Catalina Cabrer ha defendido que los indicadores son correctos, aunque ha advertido de que nunca es un buen dato registrar fallecimientos. El informe destaca también que el archipiélago ha dejado de ser líder en siniestralidad en el sector de la construcción, una posición que ocupaba el año pasado."
+   ]
+  },
+  "ca": {
+   "title": "Les Balears registren vuit accidents laborals mortals el 2026, la meitat que el 2023",
+   "summary": "El Govern ha presentat el balanç provisional de sinistralitat laboral, que mostra una reducció del 4,8% en els primers deu mesos de l'any.",
+   "body": [
+    "Les Balears han registrat vuit accidents de treball mortals en jornada laboral durant el que va de l'any 2026, segons l'informe de l'Institut Balear de Seguretat i Salut Laboral (Ibassal). Aquesta xifra representa la meitat dels 16 casos registrats el 2023 i cinc menys que els 13 ocorreguts el 2025.",
+    "La consellera de Treball, Funció Pública i Diàleg Social, Catalina Cabrer, i la directora de l'Ibassal, Coloma Capó, han presentat aquest dimecres les dades. Segons IB3, les illes han reduït la sinistralitat laboral un 4,8% en els primers deu mesos de l'any respecte al mateix període del 2025, situant-se com la tercera comunitat autònoma amb major descens, després de Castella la Manxa i Canàries.",
+    "Catalina Cabrer ha defensat que els indicadors són correctes, tot i que ha advertit que mai és una bona dada registrar morts. L'informe destaca també que l'arxipèlag ha deixat de ser líder en sinistralitat al sector de la construcció, una posició que ocupava l'any passat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se han registrado 8 accidentes laborales mortales en 2026.",
+    "ca": "S'han registrat 8 accidents laborals mortals el 2026.",
+    "sources": [
+     "europapress",
+     "ultimahora",
+     "diariodemallorca",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La cifra es la mitad que en 2023 (16 casos) y 5 menos que en 2025 (13 casos).",
+    "ca": "La xifra és la meitat que el 2023 (16 casos) i 5 menys que el 2025 (13 casos).",
+    "sources": [
+     "europapress",
+     "ultimahora",
+     "diariodemallorca",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La siniestralidad se ha reducido un 4,8% en los primeros 10 meses de 2026.",
+    "ca": "La sinistralitat s'ha reduït un 4,8% en els primers 10 mesos del 2026.",
+    "sources": [
+     "diariodemallorca",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Baleares es la tercera comunidad con mayor descenso de accidentes, tras Castilla-La Mancha y Canarias.",
+    "ca": "Les Balears són la tercera comunitat amb major descens d'accidents, després de Castella la Manxa i Canàries.",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "El informe fue presentado por la consellera Catalina Cabrer y la directora del Ibassal, Coloma Capó.",
+    "ca": "L'informe el van presentar la consellera Catalina Cabrer i la directora de l'Ibassal, Coloma Capó.",
+    "sources": [
+     "europapress",
+     "diariodemallorca",
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:49:59.488Z",
+  "slug": "baleares-registra-ocho-accidentes-laborales-mortales-en-2026-y-reduce-2ccd7",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e950fb70-737d-4745-9c65-5eeeecc29638_16-9-aspect-ratio_default_0_x609y270.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/baleares-reduce-4-8-siniestralidad-137781884.html"
+  },
+  "distinctFrom": [
+   "sta2f11b97fd"
+  ]
+ },
+ {
   "id": "stc3bd679c22",
   "createdAt": "2026-12-23T21:32:03.083Z",
   "firstPublished": "2026-12-23T10:07:48.000Z",
@@ -4254,7 +5366,9 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4901427.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/23/2775789/balears-reduce-mitad-muertos-accidente-laboral-aunque-segunda-comunidad-mas-accidentes.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st64c1d2ccd7"
  },
  {
   "id": "st88db2d9d0a",
@@ -4448,7 +5562,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4901361.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775737/abaqua-aprueba-propuesta-adjudicacion-contratos-para-ampliar-desaladora-santa-eularia-por-millones-euros.html"
-  }
+  },
+  "distinctFrom": [
+   "st1c24fb141c"
+  ]
  },
  {
   "id": "ste6e76b9e0e",
@@ -4538,7 +5655,11 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4901291.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/23/2775703/ibiza-estrena-rapido-circuito-para-comenzar-ano-toda-velocidad.html"
-  }
+  },
+  "distinctFrom": [
+   "st657fc8a3b9",
+   "st520267038c"
+  ]
  },
  {
   "id": "st03c872ac02",
@@ -4596,9 +5717,58 @@
     "published": "2026-12-23T08:45:23.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-23T09:50:20.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:52:13.554Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "El Servicio de Salud de Baleares licita la construcción de la nueva UBS de Puig d'en Valls por 1,44 millones de euros",
+   "summary": "El Servicio de Salud de Baleares ha publicado la licitación para la obra de la nueva Unidad Básica de Salud de Puig d'en Valls, con un presupuesto cercano a los 1,5 millones de euros y plazo de presentación de ofertas hasta el 11 de enero de 2027.",
+   "body": [
+    "El Servicio de Salud de las Islas Baleares ha anunciado en la Plataforma de Contratación del sector público la licitación de la obra de construcción de la nueva Unidad Básica de Salud (UBS) de Puig d'en Valls, en Ibiza. La convocatoria indica un presupuesto de 1.447.922,16 euros, IVA incluido, lo que se aproxima a los 1,5 millones de euros citados por otros medios.",
+    "Las empresas interesadas podrán presentar sus ofertas hasta el próximo 11 de enero de 2027. La licitación forma parte del plan de ampliación de la red sanitaria de la isla, cuyo objetivo es dotar de un centro de atención primaria moderno a la población de Puig d'en Valls."
+   ]
+  },
+  "ca": {
+   "title": "El Servei de Salut de les Illes Balears licita la construcció de la nova UBS de Puig d'en Valls per 1,44 milions d'euros",
+   "summary": "El Servei de Salut de les Illes Balears ha publicat la licitació per a l'obra de la nova Unitat Bàsica de Salut de Puig d'en Valls, amb un pressupost proper als 1,5 milions d'euros i termini de presentació d'ofertes fins a l'11 de gener de 2027.",
+   "body": [
+    "El Servei de Salut de les Illes Balears ha anunciat a la Plataforma de Contractació del sector públic la licitació de l'obra de construcció de la nova Unitat Bàsica de Salut (UBS) de Puig d'en Valls, a Eivissa. La convocatòria indica un pressupost de 1.447.922,16 euros, IVA inclòs, aproximant-se als 1,5 milions d'euros esmentats per altres mitjans.",
+    "Les empreses interessades podran presentar les seves ofertes fins al proper 11 de gener de 2027. Aquesta licitació s'inscriu en el pla d'ampliació de la xarxa sanitària de l'illa, amb l'objectiu d'oferir un centre d'atenció primària modern a la població de Puig d'en Valls."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Servicio de Salud de Baleares licita la obra de la nueva UBS de Puig d'en Valls con un presupuesto de 1.447.922,16 euros (casi 1,5 millones)",
+    "ca": "El Servei de Salut de les Illes Balears licita l'obra de la nova UBS de Puig d'en Valls amb un pressupost de 1.447.922,16 euros (prop de 1,5 milions)",
+    "sources": [
+     "periodicodeibiza",
+     "noudiari"
+    ]
+   },
+   {
+    "es": "El plazo para presentar ofertas es el 11 de enero de 2027",
+    "ca": "El termini per presentar ofertes és l'11 de gener de 2027",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:52:13.554Z",
+  "slug": "el-servicio-de-salud-de-baleares-licita-la-construccion-de-la-nueva-2c769",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4901271.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775691/licitada-obra-construccion-nueva-unidad-basica-puig-valls-por-casi-millones-euros.html"
+  }
  },
  {
   "id": "st5926a21f24",
@@ -4622,8 +5792,63 @@
     "published": "2026-12-23T08:45:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T15:49:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-23T15:49:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-24T01:56:18.154Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "El Ajuntament de Palma publica los pliegos de 745 viviendas de precio limitado con un presupuesto de 12,42 millones de euros",
+   "summary": "El Consistorio ha lanzado la licitación para la construcción y gestión de 745 viviendas de precio limitado en cinco solares municipales, con un presupuesto total de 12,42 millones y una previsión de ingresos de 6,53 millones al año para las gestoras.",
+   "body": [
+    "El Ajuntament de Palma ha publicado los pliegos para la adjudicación de 745 viviendas de precio limitado en solares dotacionales municipales. Los proyectos se repartirán en tres lotes que abarcan cinco solares: C/ Pierre Lavedan 1 y 5 (lote 1), Camí de Son Vida 8 y Bernat Pomar 4 (lote 2) y Pompeu Fabra 15 (lote 3).",
+    "El presupuesto destinado a la construcción y gestión de estas viviendas asciende a 12,42 millones de euros. Según los documentos, las empresas concesionarias que gestionen las 475 viviendas de precio limitado previstas ingresarán un total de 6,53 millones de euros al año, lo que se traduce en unos 475,8 millones de euros en ingresos acumulados según el Consistorio."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Palma publica els plecs de 745 habitatges de preu limitat amb un pressupost de 12,42 milions d'euros",
+   "summary": "El Consell ha llançat la licitació per a la construcció i gestió de 745 habitatges de preu limitat en cinc sòls municipals, amb un pressupost total de 12,42 milions i una previsió d'ingressos de 6,53 milions anuals per a les gestors.",
+   "body": [
+    "L'Ajuntament de Palma ha publicat els plecs per a l'adjudicació de 745 habitatges de preu limitat en sòls dotacionals municipals. Els projectes es dividiran en tres lots que cobreixen cinc sòls: C/ Pierre Lavedan 1 i 5 (lot 1), Camí de Son Vida 8 i Bernat Pomar 4 (lot 2) i Pompeu Fabra 15 (lot 3).",
+    "El pressupost destinat a la construcció i gestió d'aquests habitatges ascendeix a 12,42 milions d'euros. Segons els documents, les empreses concessionàries que gestionin les 475 habitatges de preu limitat previstos ingressaran un total de 6,53 milions d'euros anuals, la qual cosa representa uns 475,8 milions d'euros d'ingressos acumulats segons el Consell."
+   ]
+  },
+  "facts": [
+   {
+    "es": "745 viviendas de precio limitado con presupuesto de 12,42 millones de euros",
+    "ca": "745 habitatges de preu limitat amb pressupost de 12,42 milions d'euros",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Las gestoras ingresarán 6,53 millones de euros al año",
+    "ca": "Les gestors ingressaran 6,53 milions d'euros a l'any",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se dividirá en tres lotes y cinco solares específicos",
+    "ca": "Es dividirà en tres lots i cinc sòls específics",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-24T01:56:18.154Z",
+  "slug": "el-ajuntament-de-palma-publica-los-pliegos-de-745-viviendas-de-precio-21f24",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902135.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/23/2776103/reacciones-475-vpl.html"
+  }
  },
  {
   "id": "st645dd589a5",
@@ -6942,6 +8167,74 @@
     "sourceId": "periodicodeibiza",
     "lang": "es",
     "title": "Ibiza sigue sin poder completar la plantilla de neurólogos: sólo hay tres",
+    "published": "2026-12-23T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-23T02:58:01.000Z"
+ },
+ {
+  "id": "st8bd2842df9",
+  "createdAt": "2026-12-24T01:49:53.027Z",
+  "firstPublished": "2026-12-23T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "393b063dee8a",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775617/comida-caliente-buena-compania-cena-navidena-cruz-roja-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Comida caliente y buena compañía en la cena navideña de Cruz Roja en Ibiza",
+    "published": "2026-12-23T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-23T02:58:01.000Z"
+ },
+ {
+  "id": "st42093f9abd",
+  "createdAt": "2026-12-24T01:49:53.027Z",
+  "firstPublished": "2026-12-23T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "e0485edb5d3a",
+    "url": "https://www.periodicodeibiza.es/opinion/gritos-susurros/2026/12/23/2775523/vox-cambiado-dos-asesores-parlamentarios.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Vox ha cambiado a sus dos asesores parlamentarios",
+    "published": "2026-12-23T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-23T02:58:01.000Z"
+ },
+ {
+  "id": "st969b11f6ba",
+  "createdAt": "2026-12-24T01:49:53.027Z",
+  "firstPublished": "2026-12-23T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "254c3dadd635",
+    "url": "https://www.periodicodeibiza.es/opinion/mirador/2026/12/23/2775519/baleares-sigue-teniendo-como-asignatura-pendiente-competitvidad.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Baleares sigue teniendo como asignatura pendiente la competitvidad",
+    "published": "2026-12-23T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-23T02:58:01.000Z"
+ },
+ {
+  "id": "stcc6c11eb08",
+  "createdAt": "2026-12-24T01:49:53.027Z",
+  "firstPublished": "2026-12-23T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "931a07ce3369",
+    "url": "https://www.periodicodeibiza.es/opinion/firmas-del-dia/2026/12/23/2775509/catala-educacio-eivissa-avis-del-consell-europa.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Català a l’educació a Eivissa: Avís del Consell d’Europa",
     "published": "2026-12-23T02:58:01.000Z"
    }
   ],
@@ -9485,7 +10778,8 @@
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/22/amnesia-cierra-ano-50-aniversario-donacion-entidades-ibiza-137759011.html"
   },
   "distinctFrom": [
-   "stddc6af6e72"
+   "stddc6af6e72",
+   "st32a89e332f"
   ]
  },
  {
@@ -13179,50 +14473,54 @@
     "lang": "es",
     "title": "Palma aprueba sus cuartos presupuestos de la legislatura con los votos del PP y Vox: 691 millones de euros para 2027",
     "published": "2026-12-22T09:58:32.000Z"
+   },
+   {
+    "id": "659ba4cfb585",
+    "url": "https://www.mallorcadiario.com/un-ejercicio-de-responsabilidad-politica-en-cort",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Un ejercicio de responsabilidad política en Cort",
+    "published": "2026-12-23T23:00:59.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-22T14:11:05.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-23T01:43:36.244Z",
+  "lastArticleAt": "2026-12-23T23:00:59.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-24T01:52:01.070Z",
   "islands": [
    "mallorca"
   ],
   "topic": "politica",
   "es": {
-   "title": "El Ayuntamiento de Palma aprueba el presupuesto 2027 con 691 millones de euros",
-   "summary": "El pleno de Palma, con la mayoría del PP y Vox, aprobó el presupuesto municipal para 2027, que asciende a 691 millones de euros y supone un incremento interanual del 10,3 %.",
+   "title": "El Ayuntamiento de Palma aprueba sus presupuestos para 2027 con el respaldo de PP y Vox",
+   "summary": "El pleno del Ayuntamiento de Palma ha aprobado de forma definitiva las cuentas municipales para el ejercicio 2027 gracias al acuerdo entre el PP y Vox. Las fuentes difieren sobre el importe global y el porcentaje de incremento.",
    "body": [
-    "El pleno del Ayuntamiento de Palma, con los votos de la mayoría conformada por el PP y Vox, aprobó de forma definitiva el presupuesto municipal para 2027. Según Europa Press, el importe asciende a 691 millones de euros, con un incremento interanual del 10,3 %.",
-    "En contraste, IB3 Notícies indica que el presupuesto es de 670 millones de euros y que el incremento es de casi el 7 %. Además, Ara Balears menciona una cifra de 690 millones de euros, con el mismo incremento del 10,3 %. La votación se realizó en una sesión extraordinaria el martes, después de que Vox se abstuviera en la Comisión de Comptes cuatro días antes."
+    "El pleno municipal de Palma ha sacado adelante de manera definitiva los presupuestos del consistorio para 2027 con los votos a favor del Partido Popular y Vox. El visto bueno definitivo llega tras celebrarse un pleno extraordinario y después de que Vox se abstuviera días antes en la comisión de cuentas.",
+    "Existe disparidad entre los medios respecto a la cuantía total y el aumento respecto al ejercicio anterior. Según Europa Press y Ara Balears, el presupuesto asciende a unos 690 o 691 millones de euros, lo que representaría un incremento del 10,3%. En cambio, IB3 y mallorcadiario.com sitúan la cifra en 670 millones de euros, con un crecimiento cercano al 7% (un 6,9%)."
    ]
   },
   "ca": {
-   "title": "L’Ajuntament de Palma aprova el pressupost 2027 amb 691 milions d’euros",
-   "summary": "El ple de Palma, amb la majoria del PP i Vox, aprovà el pressupost municipal per a 2027, que arriba a 691 milions d’euros i suposa un increment interanual del 10,3 %.",
+   "title": "L'Ajuntament de Palma aprova els pressupostos per al 2027 amb el suport del PP i Vox",
+   "summary": "El ple de l'Ajuntament de Palma ha aprovat de manera definitiva els comptes municipals per a l'any 2027 gràcies a l'acord entre el PP i Vox. Les fonts discrepen sobre la quantia total i el percentatge d'increment.",
    "body": [
-    "El ple de l’Ajuntament de Palma, amb els vots de la majoria conformada pel PP i Vox, aprovà de manera definitiva el pressupost municipal per a 2027. Segons l’Europa Press, l’import és de 691 milions d’euros, amb un increment interanual del 10,3 %.",
-    "En canvi, IB3 Notícies informa que el pressupost és de 670 milions d’euros i que l’increment és d’aproximadament el 7 %. A més, Ara Balears menciona una cifra de 690 milions d’euros, amb el mateix increment del 10,3 %. La votació es va fer en una sessió extraordinària el dimarts, després que Vox s’abstigués a la Comissió de Comptes quatre dies abans."
+    "El ple municipal de Palma ha tirat endavant definitivament els pressupostos del consistori per al 2027 amb els vots favorables del Partit Popular i Vox. L'aprovació arriba després d'una sessió plenària extraordinària i quatre dies després que Vox s'hagués abstingut a la comissió de comptes.",
+    "Hi ha discrepàncies entre els mitjans pel que fa a l'import total i a la pujada respecte a l'exercici anterior. Segons Europa Press i l'Ara Balears, el pressupost arriba als 690 o 691 milions d'euros, amb un augment del 10,3%. En canvi, IB3 i mallorcadiario.com indiquen que la quantitat és de 670 milions d'euros, fet que suposaria un creixement de prop d'un 7% (el 6,9%)."
    ]
   },
   "facts": [
    {
-    "es": "Presupuesto 2027: 691 millones de euros, incremento 10,3 %",
-    "ca": "Pressupost 2027: 691 milions d’euros, increment 10,3 %",
+    "es": "El pleno de Palma aprueba definitivamente los presupuestos de 2027 con los votos de PP y Vox",
+    "ca": "El ple de Palma aprova definitivament els pressupostos del 2027 amb els vots del PP i Vox",
     "sources": [
-     "europapress"
+     "europapress",
+     "ib3",
+     "arabalears",
+     "mallorcadiario"
     ]
    },
    {
-    "es": "Presupuesto 2027: 670 millones de euros, incremento casi 7 %",
-    "ca": "Pressupost 2027: 670 milions d’euros, increment gairebé el 7 %",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Presupuesto 2027: 690 millones de euros, incremento 10,3 %",
-    "ca": "Pressupost 2027: 690 milions d’euros, increment 10,3 %",
+    "es": "Vox se abstuvo cuatro días antes en la Comisión de Cuentas antes de apoyar el presupuesto en sesión extraordinaria",
+    "ca": "Vox es va abstenir quatre dies abans a la Comissió de Comptes abans de donar suport als comptes en sessió extraordinària",
     "sources": [
      "arabalears"
     ]
@@ -13230,7 +14528,7 @@
   ],
   "discrepancies": [],
   "contradiction": true,
-  "updatedAt": "2026-12-23T01:43:36.244Z",
+  "updatedAt": "2026-12-24T01:52:01.070Z",
   "slug": "el-ayuntamiento-de-palma-aprueba-el-presupuesto-2027-con-cifras-b141c",
   "status": "verified",
   "image": {
@@ -15452,10 +16750,18 @@
     "lang": "es",
     "title": "Estimular el talento y apoyar las altas capacidades en Balears",
     "published": "2026-12-22T02:59:02.000Z"
+   },
+   {
+    "id": "1fcece2d6cc7",
+    "url": "https://www.periodicodeibiza.es/opinion/editorial/2026/12/23/2775515/estimular-talento-altas-capacidades-baleares.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Estimular el talento y las altas capacidades en Baleares",
+    "published": "2026-12-23T02:58:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-22T03:48:02.000Z",
+  "lastArticleAt": "2026-12-23T02:58:01.000Z",
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-22T07:58:27.763Z",
   "islands": [
@@ -16306,46 +17612,62 @@
     "lang": "es",
     "title": "Adiós a las lluvias en Ibiza y Formentera: la previsión de la Aemet para Nochebuena y Navidad",
     "published": "2026-12-23T06:41:27.000Z"
+   },
+   {
+    "id": "bc7a710377f5",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775337/tiempo-hara-nochebuena-navidad-ibiza-formentera-prevision-por-municipios.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "¿Qué tiempo hará en Nochebuena y Navidad en Ibiza y Formentera? La previsión por municipios",
+    "published": "2026-12-23T02:58:01.000Z"
    }
   ],
   "needsWrite": false,
   "lastArticleAt": "2026-12-23T06:41:27.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:43:46.331Z",
+  "writtenAt": "2026-12-24T01:52:08.375Z",
   "islands": [
    "ibiza",
    "formentera"
   ],
   "topic": "medioambiente",
   "es": {
-   "title": "La AEMET prevé tiempo estable en Ibiza y Formentera para Nochebuena y Navidad",
-   "summary": "Según la Agencia Estatal de Meteorología, las islas disfrutarán de dos jornadas sin precipitaciones y con temperaturas suaves durante la Navidad.",
+   "title": "El tiempo se estabiliza en Ibiza y Formentera para Nochebuena y Navidad",
+   "summary": "La Agencia Estatal de Meteorología prevé cielos despejados y temperaturas suaves en las Pitiusas durante los días 24 y 25 de diciembre, tras los episodios de lluvia y viento de principios de semana.",
    "body": [
-    "El temporal que ha afectado a Ibiza y Formentera a principios de la semana dará paso a una situación meteorológica más estable de cara a Nochebuena y Navidad. La previsión de la Agencia Estatal de Meteorología (AEMET) indica que no habrá lluvias en las Pitiusas durante esas dos jornadas, con cielos poco nubosos y temperaturas suaves.",
-    "Según el Diario de Ibiza, la mejora se producirá a partir del miércoles 23 de diciembre, lo que permitirá disfrutar de una Nochebuena y una Navidad sin lluvias y con temperaturas en ascenso."
+    "Según la previsión de la Agencia Estatal de Meteorología (AEMET), el temporal que ha afectado a Ibiza y Formentera a principios de la semana dará paso a dos jornadas sin precipitaciones, con cielos poco nubosos y temperaturas suaves, coincidiendo con Nochebuena y Navidad. La mejora se espera a partir del miércoles 23 de diciembre y se mantendrá el jueves 24 y el viernes 25, según varios medios locales.",
+    "Los informes de Noudiari, el Periódico de Ibiza y Formentera y el Diario de Ibiza coinciden en que la borrasca 'Diane' dejará de producir lluvias intensas y vientos fuertes, permitiendo a residentes y visitantes disfrutar de un clima más estable durante las festividades."
    ]
   },
   "ca": {
-   "title": "L'AEMET preveu temps estable a Eivissa i Formentera per la Nit de Nadal",
-   "summary": "Segons l'Agència Estatal de Meteorologia, les illes gaudiran de dues jornades sense precipitacions i amb temperatures suaus durant la Nadal.",
+   "title": "El temps s’estabilitza a Eivissa i Formentera per a la Nit de Nadal",
+   "summary": "L'Agència Estatal de Meteorologia preveu cels clars i temperatures suaus a les Pituoses durant els dies 24 i 25 de desembre, després dels episodis de pluja i vent a principis de setmana.",
    "body": [
-    "L'episodi meteorològic que ha afectat Eivissa i Formentera a l'inici de la setmana donarà pas a una situació més estable de cara a la Nit de Nadal i el dia de Nadal. La previsió de l'Agència Estatal de Meteorologia (AEMET) indica que no hi haurà pluges a les Pitiüses durant aquestes dues jornades, amb cels poc núvols i temperatures suaus.",
-    "Segons el Diario d'Eivissa, la millora començarà el dimecres 23 de desembre, permetent gaudir d'una Nit de Nadal i un Nadal sense pluges i amb temperatures en augment."
+    "Segons la previsió de l'Agència Estatal de Meteorologia (AEMET), la tempesta que ha afectat Eivissa i Formentera a principis de setmana donarà pas a dues jornades sense precipitacions, amb cels poc núvols i temperatures suaus, coincidint amb la Nit de Nadal i el dia de Nadal. La millora s'espera a partir de dimecres 23 de desembre i es mantindrà dijous 24 i divendres 25, segons diversos mitjans locals.",
+    "Els informes de Noudiari, el Periódic d'Eivissa i Formentera i el Diari d'Eivissa coincideixen que la borrasca ‘Diane’ deixarà de produir pluges intenses i vents forts, permetent a residents i visitants gaudir d'un clima més estable durant les festes."
    ]
   },
   "facts": [
    {
-    "es": "La AEMET prevé dos jornadas sin precipitaciones en Ibiza y Formentera para Nochebuena y Navidad",
-    "ca": "L'AEMET preveu dues jornades sense precipitacions a Eivissa i Formentera per la Nit de Nadal i el dia de Nadal",
+    "es": "AEMET prevé dos días sin precipitaciones (24 y 25 de diciembre)",
+    "ca": "AEMET preveu dos dies sense precipitacions (24 i 25 de desembre)",
     "sources": [
      "noudiari",
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Mejora del tiempo a partir del miércoles 23 de diciembre",
+    "ca": "Millora del temps a partir de dimecres 23 de desembre",
+    "sources": [
      "diariodeibiza"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-23T08:43:46.331Z",
+  "updatedAt": "2026-12-24T01:52:08.375Z",
   "slug": "la-aemet-preve-tiempo-estable-en-ibiza-y-formentera-para-nochebuena-y-7acc6",
   "status": "verified",
   "image": {
@@ -53342,26 +54664,6 @@
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/16/2771587/vecinos-del-mercat-nou-hacen-sonar-cacerolas-contra-traslado.html"
   }
- },
- {
-  "id": "stbb58e955b8",
-  "createdAt": "2026-12-16T21:43:13.136Z",
-  "firstPublished": "2026-12-16T20:24:23.000Z",
-  "articles": [
-   {
-    "id": "b4bd5c89defd",
-    "url": "https://ib3.org/resum-ib3-noticies-vespre-16-12-2026",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "RESUM IB3 NOTÍCIES VESPRE 16/12/2026",
-    "published": "2026-12-16T20:24:23.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-16T20:24:23.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-16T21:46:30.789Z",
-  "hidden": true
  },
  {
   "id": "st8907c6252f",
