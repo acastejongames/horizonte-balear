@@ -1,5 +1,25 @@
 [
  {
+  "id": "stc87a3587ee",
+  "createdAt": "2026-12-26T01:42:20.527Z",
+  "firstPublished": "2026-12-25T22:08:34.000Z",
+  "articles": [
+   {
+    "id": "8e145afeefa4",
+    "url": "https://www.arabalears.cat/societat/revolta-d-illes-fartes-saturacio_1_5953943.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "La revolta d’unes Illes fartes de la saturació",
+    "published": "2026-12-25T22:08:34.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T22:08:34.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:44:47.582Z",
+  "hidden": true
+ },
+ {
   "id": "st5457a2632f",
   "createdAt": "2026-12-25T21:32:54.621Z",
   "firstPublished": "2026-12-25T21:20:02.000Z",
@@ -13,8 +33,69 @@
     "published": "2026-12-25T21:20:02.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T21:20:02.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T21:20:02.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:44:51.866Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Euromillones del 25 de diciembre de 2026 revela los números ganadores",
+   "summary": "El sorteo del Euromillones celebrado el viernes 25 de diciembre de 2026 ha anunciado la combinación ganadora y las estrellas correspondientes.",
+   "body": [
+    "Según informa el Diario de Mallorca, la combinación ganadora del Euromillones del viernes 25 de diciembre de 2026 está compuesta por los números 07, 16, 37, 39 y 41, y las estrellas 1 y 3.",
+    "Este resultado se publica como parte de la cobertura habitual del sorteo semanal y no se menciona ningún otro detalle adicional."
+   ]
+  },
+  "ca": {
+   "title": "L'Euromillones del 25 de desembre de 2026 revela els números guanyadors",
+   "summary": "El sorteig de l'Euromillones celebrat el divendres 25 de desembre de 2026 ha anunciat la combinació guanyadora i les estrelles corresponents.",
+   "body": [
+    "Segons informa el Diario de Mallorca, la combinació guanyadora de l'Euromillones del divendres 25 de desembre de 2026 està formada pels números 07, 16, 37, 39 i 41, i les estrelles 1 i 3.",
+    "Aquest resultat es publica com a part de la cobertura habitual del sorteig setmanal i no es menciona cap altre detall addicional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Números ganadores: 07, 16, 37, 39, 41; estrellas: 1 y 3",
+    "ca": "Números guanyadors: 07, 16, 37, 39, 41; estrelles: 1 i 3",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:44:51.866Z",
+  "slug": "el-euromillones-del-25-de-diciembre-de-2026-revela-los-numeros-2632f",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/7c3fcced-ea53-49c9-bdcf-2a8e7c52d77f_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sociedad/2026/12/25/sorteo-euromillones-viernes-25-diciembre-137831996.html"
+  }
+ },
+ {
+  "id": "st40f846930c",
+  "createdAt": "2026-12-26T01:42:20.527Z",
+  "firstPublished": "2026-12-25T21:13:42.000Z",
+  "articles": [
+   {
+    "id": "6c53fabfa2e2",
+    "url": "https://www.diariodemallorca.es/sociedad/2026/12/25/sorteo-bonoloto-viernes-25-diciembre-137831923.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Sorteo Bonoloto del viernes 25 de diciembre de 2026",
+    "published": "2026-12-25T21:13:42.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T21:13:42.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:44:53.961Z",
+  "hidden": true
  },
  {
   "id": "st2892e3dd86",
@@ -30,8 +111,56 @@
     "published": "2026-12-25T20:49:07.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T20:49:07.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T20:49:07.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:44:57.137Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La horabauxa se consolida como tradición navideña en Mallorca",
+   "summary": "La costumbre de celebrar la horabauxa después del almuerzo de Navidad se extiende a más pueblos de la isla, alcanzando ya una docena de localidades, entre ellas Felanitx, donde comenzó hace veinte años.",
+   "body": [
+    "La horabauxa, una fiesta popular que se celebra tras la comida de Navidad, ha ganado protagonismo en varios municipios mallorquines. Según IB3 Notícies, actualmente son doce los pueblos que la organizan en la misma fecha que el día de Navidad.",
+    "En Felanitx, la celebración tiene sus orígenes hace veinte años, cuando un grupo de vecinos decidió iniciar la costumbre. Desde entonces, la actividad se ha mantenido y ha contribuido al auge de la tradición en la isla."
+   ]
+  },
+  "ca": {
+   "title": "L'horabauxa es consolida com a tradició nadalenca a Mallorca",
+   "summary": "La costumbre de celebrar l'horabauxa després del dinar de Nadal s'estén a més pobles de l'illa, arribant ja a una dotzena de localitats, entre elles Felanitx, on va començar fa vint anys.",
+   "body": [
+    "L'horabauxa, una festa popular que es celebra després del dinar de Nadal, ha guanyat protagonisme en diversos municipis mallorquins. Segons IB3 Notícies, actualment són dotze els pobles que la organitzen el mateix dia que el Nadal.",
+    "A Felanitx, la celebració té els seus orígens fa vint anys, quan un grup de veïns va decidir iniciar la costum. Des de llavors, l'activitat s'ha mantingut i ha contribuït a l'auge de la tradició a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Doce pueblos de Mallorca celebran la horabauxa el día de Navidad",
+    "ca": "Dotze pobles de Mallorca celebren l'horabauxa el dia de Nadal",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "En Felanitx la tradición comenzó hace veinte años por un grupo de felanitxeros",
+    "ca": "A Felanitx la tradició va començar fa vint anys per un grup de felanitxers",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:44:57.137Z",
+  "slug": "la-horabauxa-se-consolida-como-tradicion-navidena-en-mallorca-3dd86",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20716274_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/creix-la-tradicio-de-lhorabauxa-el-dia-de-nadal"
+  }
  },
  {
   "id": "st3c9f61b646",
@@ -47,8 +176,58 @@
     "published": "2026-12-25T20:37:07.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T20:37:07.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T20:37:07.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:44:59.660Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "Grandes hoteleras mallorquinas amplían su presencia en Marruecos",
+   "summary": "Barceló anuncia la apertura de cuatro hoteles, Melià sumará 376 habitaciones y Riu ya opera en el país, ampliando la apuesta del sector hotelero de Mallorca en el norte de África.",
+   "body": [
+    "Según la información publicada por Ara Balears, las principales cadenas hoteleras de Mallorca están incrementando su inversión en Marruecos. Barceló tiene previsto inaugurar cuatro establecimientos en el país, mientras que Melià añadirá 376 habitaciones a su cartera. Por su parte, la cadena Riu, que ya cuenta con presencia en Marruecos, sigue observando el mercado con interés.",
+    "El artículo subraya que, aunque cambien de ubicación geográfica, las empresas mantienen su modelo de negocio, replicando la estrategia que ya han aplicado en destinos como el Caribe, México, Cabo Verde, Indonesia y el sudeste asiático."
+   ]
+  },
+  "ca": {
+   "title": "Les grans hoteleres mallorquines amplien la seva presència al Marroc",
+   "summary": "Barceló anuncia quatre hotels, Melià sumarà 376 habitacions i Riu ja opera al país, ampliant l’aposta del sector hoteler de Mallorca al nord d’Àfrica.",
+   "body": [
+    "Segons la informació publicada per Ara Balears, les principals cadenes hoteleres de Mallorca estan incrementant la seva inversió al Marroc. Barceló té previst inaugurar quatre establiments al país, mentre que Melià afegirà 376 habitacions a la seva cartera. Per la seva banda, la cadena Riu, que ja compta amb presència al Marroc, continua observant el mercat amb interès.",
+    "L’article subratlla que, encara que canviïn de ubicació geogràfica, les empreses mantenen el seu model de negoci, replicant l’estratègia que ja han aplicat en destinacions com el Carib, Mèxic, Cap Verd, Indonèsia i el sud-est asiàtic."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Barceló anunciará la apertura de cuatro hoteles en Marruecos",
+    "ca": "Barceló anunciarà la inauguració de quatre hotels al Marroc",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Melià sumará 376 habitaciones en Marruecos",
+    "ca": "Melià sumarà 376 habitacions al Marroc",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Riu ya está presente en Marruecos y observa el mercado",
+    "ca": "Riu ja està present al Marroc i observa el mercat",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:44:59.660Z",
+  "slug": "grandes-hoteleras-mallorquinas-amplian-su-presencia-en-marruecos-1b646",
+  "status": "single"
  },
  {
   "id": "st5ff1c2604f",
@@ -142,9 +321,64 @@
     "published": "2026-12-25T18:59:00.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-25T18:59:00.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:02.284Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Ara Més decide no participar en la ronda de consultas con el rey Felipe VI",
+   "summary": "El partido balear Ara Més ha anunciado que no asistirá a la ronda de consultas que el monarca celebrará los próximos 28 y 29 de diciembre con los partidos con representación en el Congreso.",
+   "body": [
+    "Ara Més ha comunicado a través de un mensaje publicado en la red social X que ha decidido no participar en la ronda de consultas que el rey Felipe VI organizará los próximos 28 y 29 de diciembre con los representantes de los partidos políticos con presencia en el Congreso. La decisión ha sido anunciada por Carme Gomila, portavoz del partido, quien ha reivindicado que la legitimidad de la formación procede de las urnas y no de la Corona.",
+    "Según el mismo comunicado, el partido considera que su mandato emana exclusivamente del voto popular y que, por tanto, no corresponde acudir a una instancia de consulta encabezada por la Corona."
+   ]
+  },
+  "ca": {
+   "title": "Ara Més decide no participar a la ronda de consultes amb el rei Felip VI",
+   "summary": "El partit balear Ara Més ha anunciat que no assistirà a la ronda de consultes que el monarca celebrarà els propers 28 i 29 de desembre amb els partits amb representació al Congrés.",
+   "body": [
+    "Ara Més ha comunicat a través d’un missatge publicat a la xarxa social X que ha decidit no participar a la ronda de consultes que el rei Felip VI organitzarà els propers 28 i 29 de desembre amb els representants dels partits polítics amb presència al Congrés. La decisió ha estat anunciada per Carme Gomila, portaveu del partit, qui ha reivindicat que la legitimitat de la formació prové de les urnes i no de la Corona.",
+    "Segons el mateix comunicat, el partit considera que el seu mandat emana exclusivament del vot popular i que, per tant, no correspon assistir a una instància de consulta encapçalada per la Corona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Ara Més no participará en la ronda de consultas con Felipe VI los 28 y 29 de diciembre",
+    "ca": "Ara Més no participarà a la ronda de consultes amb Felip VI els 28 i 29 de desembre",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Carme Gomila anunció la decisión mediante un mensaje en X",
+    "ca": "Carme Gomila va anunciar la decisió mitjançant un missatge a X",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El partido afirma que su legitimidad procede de las urnas y no de la Corona",
+    "ca": "El partit afirma que la seva legitimitat prové de les urnes i no de la Corona",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:45:02.284Z",
+  "slug": "ara-mes-decide-no-participar-en-la-ronda-de-consultas-con-el-rey-06d29",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903965.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/25/2777033/ara-mes-participara-ronda-consultas-felipe-nuestro-mandato-emana-urnas-ninguna-corona.html"
+  }
  },
  {
   "id": "st3e1a3c9ec7",
@@ -301,7 +535,9 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/765071c4-b765-471e-9bd4-e6d4398a9743_16-9-aspect-ratio_default_0_x540y254.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/25/cuchillo-escondido-peine-137828966.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "sted9abbf043"
  },
  {
   "id": "st53640bdf0e",
@@ -483,7 +719,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4903851.avif",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/25/2776939/estrenar-vivienda-ibiza-baja-340000-euros.html"
-  }
+  },
+  "distinctFrom": [
+   "stda41fd9da2"
+  ]
  },
  {
   "id": "steb0336efaa",
@@ -815,7 +1054,12 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/0d49568d-9fd8-4689-9d10-6dbd6ea5a5bf_16-9-aspect-ratio_default_0_x705y352.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/25/caritas-mallorca-personas-dificultades-economicas-137828478.html"
-  }
+  },
+  "distinctFrom": [
+   "st5cedda686e",
+   "sta6f548f80c",
+   "st467334e33e"
+  ]
  },
  {
   "id": "st3aa08bd314",
@@ -1451,56 +1695,57 @@
     "published": "2026-12-25T18:04:45.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-25T18:04:45.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-25T16:39:33.015Z",
+  "writtenAt": "2026-12-26T01:44:44.581Z",
   "islands": [
-   "baleares"
+   "mallorca"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "CCOO convoca la primera huelga de riders para el 25 de diciembre",
-   "summary": "La Confederación de Sindicatos de Comisiones Obreras ha llamado a los trabajadores del sector de reparto a ejercer su derecho a huelga este viernes 25 de diciembre en las Islas Baleares.",
+   "title": "CCOO convoca la primera huelga de 'riders' para el 25 de diciembre y el 1 de enero",
+   "summary": "El sindicato CCOO ha anunciado una huelga del sector de reparto el 25 de diciembre y el 1 de enero, con horarios específicos para cada día.",
    "body": [
-    "La CCOO ha anunciado la convocatoria de la primera huelga del sector de \"delivery\" para este viernes 25 de diciembre, coincidiendo con la temporada navideña. La medida forma parte de la agenda sindical para reivindicar mejores condiciones laborales de los riders.",
-    "Según el comunicado de la organización, la huelga se desarrollará en todas las islas del archipiélago, aunque el anuncio se ha publicado en el medio dBalears, que cubre principalmente Mallorca."
+    "El sindicato CCOO ha convocado una huelga del sector de 'delivery' para este viernes 25 de diciembre, la primera de su tipo en la zona. La convocatoria se extiende también al 1 de enero, coincidiendo con la celebración de la Navidad y el Año Nuevo.",
+    "Según el comunicado de CCOO, el paro del 25 de diciembre se desarrollará desde las 00:00 hasta las 09:00 del día 26, mientras que el del 1 de enero se realizará desde las 00:00 hasta las 09:00 del 2 de enero de 2027. La medida busca denunciar la precariedad laboral que persiste tras la reciente integración de la flota de Uber Eats mediante empresas subcontratadas."
    ]
   },
   "ca": {
-   "title": "CCOO convoca la primera vaga de riders per al 25 de desembre",
-   "summary": "La Confederació de Sindicats de Comissions Obreres ha cridat els treballadors del sector de repartiment a exercir el seu dret a vaga aquest divendres 25 de desembre a les Illes Balears.",
+   "title": "CCOO convoca la primera vaga de 'riders' per al 25 de desembre i l'1 de gener",
+   "summary": "El sindicat CCOO ha anunciat una vaga del sector de repartiment el 25 de desembre i l'1 de gener, amb horaris específics per a cada dia.",
    "body": [
-    "La CCOO ha anunciat la convocatòria de la primera vaga del sector de \"delivery\" per a aquest divendres 25 de desembre, coincidint amb la temporada nadalenca. La mesura forma part de l'agenda sindical per reivindicar millors condicions laborals dels riders.",
-    "Segons el comunicat de l'organització, la vaga es desenvoluparà a totes les illes de l'arxipèlag, tot i que l'anunci s'ha publicat al mitjà dBalears, que cobreix principalment Mallorca."
+    "El sindicat CCOO ha convocat una vaga del sector de 'delivery' per aquest divendres 25 de desembre, la primera del seu tipus a la zona. La convocatòria s'estén també a l'1 de gener, coincidint amb les celebracions de Nadal i Cap d'Any.",
+    "Segons el comunicat de CCOO, la vaga del 25 de desembre es durà a terme des de les 00:00 fins a les 09:00 del dia 26, mentre que la del 1 de gener es realitzarà des de les 00:00 fins a les 09:00 del 2 de gener de 2027. La mesura pretén denunciar la precarietat laboral que persisteix després de la recent integració de la flota d'Uber Eats mitjançant empreses subcontractades."
    ]
   },
   "facts": [
    {
-    "es": "CCOO convoca la primera huelga de riders para el 25 de diciembre",
-    "ca": "CCOO convoca la primera vaga de riders per al 25 de desembre",
+    "es": "CCOO convoca la primera huelga del 'delivery' para el 25 de diciembre y el 1 de enero",
+    "ca": "CCOO convoca la primera vaga del 'delivery' per al 25 de desembre i l'1 de gener",
     "sources": [
-     "dbalears"
+     "dbalears",
+     "diariodemallorca"
     ]
    },
    {
-    "es": "La huelga se realizará este viernes 25 de diciembre",
-    "ca": "La vaga es desenvoluparà aquest divendres 25 de desembre",
+    "es": "Horario del paro del 25 de diciembre: 00:00-09:00 del 26 de diciembre",
+    "ca": "Horari de la vaga del 25 de desembre: 00:00-09:00 del 26 de desembre",
     "sources": [
-     "dbalears"
+     "diariodemallorca"
     ]
    },
    {
-    "es": "Afecta al sector de \"delivery\" en las Islas Baleares",
-    "ca": "Afecta al sector de \"delivery\" a les Illes Balears",
+    "es": "Horario del paro del 1 de enero: 00:00-09:00 del 2 de enero de 2027",
+    "ca": "Horari de la vaga del 1 de gener: 00:00-09:00 del 2 de gener de 2027",
     "sources": [
-     "dbalears"
+     "diariodemallorca"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-25T16:39:33.015Z",
+  "updatedAt": "2026-12-26T01:44:44.581Z",
   "slug": "ccoo-convoca-la-primera-huelga-de-riders-para-el-25-de-diciembre-3e0c4",
   "status": "verified",
   "image": {
@@ -2004,7 +2249,17 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/5dca041e-1014-4b4b-9efa-e89008e09fec_16-9-aspect-ratio_default_0_x800y400.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/25/detenido-herir-hombre-cuello-vaso-137824361.html"
-  }
+  },
+  "distinctFrom": [
+   "stffd3a5c545",
+   "st575b448b6b",
+   "stcbfcdee706",
+   "stcc6bb5e55a",
+   "stc0be292a3c",
+   "st93675fe915",
+   "st082ce91d8a",
+   "stda20c35cd2"
+  ]
  },
  {
   "id": "sta98b6f8558",
@@ -2103,7 +2358,8 @@
    "st162f1d8672",
    "stdbba69001a",
    "stabe4964a67",
-   "stae925a3701"
+   "stae925a3701",
+   "stbd0060108d"
   ]
  },
  {
@@ -2134,61 +2390,83 @@
     "lang": "es",
     "title": "Pillados con tusi, cocaína y un cuchillo en forma de peine en su ropa interior en Palma",
     "published": "2026-12-25T16:07:29.000Z"
+   },
+   {
+    "id": "cd8da6341438",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/25/cuchillo-escondido-peine-137828966.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un cuchillo escondido en un peine",
+    "published": "2026-12-25T17:51:50.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-25T16:07:29.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-25T21:36:26.438Z",
+  "lastArticleAt": "2026-12-25T17:51:50.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:42:26.840Z",
   "islands": [
    "mallorca"
   ],
   "topic": "sucesos",
   "es": {
-   "title": "La Policía Nacional detiene en Palma a dos hombres armados con un cuchillo oculto en un peine",
-   "summary": "Dos hombres han sido arrestados por presunto tráfico de estupefacientes al ser sorprendidos con monodosis de tusi y cocaína en un vehículo.",
+   "title": "La Policía Nacional detiene a dos hombres en Palma por tráfico de drogas y portar un cuchillo oculto",
+   "summary": "Dos individuos fueron arrestados en Palma con dosis de tusi y cocaína, así como un arma blanca camuflada en un peine.",
    "body": [
-    "La Policía Nacional ha detenido en Palma a dos varones acusados de vender sustancias estupefacientes. Durante la intervención, los agentes confiscaron diversas dosis preparadas de tusi y cocaína, que según los medios llevaban escondidas en la ropa interior, además de un arma blanca de pequeñas dimensiones camuflada dentro de un peine.",
-    "Los sospechosos fueron localizados en el interior de un coche en actitud nerviosa. Según apunta Última Hora, los arrestados son de origen colombiano. Además de la acusación por narcotráfico, según mallorcadiario.com, al conductor del vehículo también se le atribuye un delito por circular sin permiso de conducir."
+    "La Policía Nacional ha detenido a dos hombres en Palma por su presunta implicación en el tráfico de drogas. Según informan Europa Press y Última Hora, los agentes localizaron a los sospechosos en el interior de un vehículo, donde se encontraban en actitud nerviosa.",
+    "Durante la intervención, se les incautaron monodosis de tusi y cocaína, así como un cuchillo de pequeñas dimensiones que estaba escondido dentro del mango de un peine. Última Hora señala que los detenidos son de origen colombiano y que las sustancias estaban en su ropa interior.",
+    "Además, mallorcadiario.com añade que al conductor también se le imputa el delito de conducir sin permiso. Diario de Mallorca confirma que los hechos ocurrieron el pasado domingo."
    ]
   },
   "ca": {
-   "title": "La Policia Nacional deté a Palma dos homes armats amb un ganivet amagat dins una pinta",
-   "summary": "Dos homes han estat arrestats per presumpte tràfic d'estupefaents en ser sorpresos amb dosis de tusi i cocaïna dins un vehicle.",
+   "title": "La Policia Nacional deté a dos homes a Palma per tràfic de drogues i portar un ganivet amagat",
+   "summary": "Dos individus van ser arrestats a Palma amb dosis de tusi i cocaïna, així com un arma blanca camuflada en un pentinat.",
    "body": [
-    "La Policia Nacional ha detingut a Palma dos homes acusats de vendre substàncies estupefaents. Durant l'actuació, els agents van intervenir diverses dosis preparades de tusi i cocaïna, que segons els mitjans duien ocultes a la roba interior, a més d'una arma blanca de petites dimensions camuflada a l'interior d'una pinta.",
-    "Els sospitosos van ser localitzats a l'interior d'un cotxe mentre mostraven una actitud nerviosa. Segons indica Última Hora, els arrestats són d'origen colombià. A més de la imputació per narcotràfic, segons mallorcadiario.com, al conductor del vehicle també se li atribueix un delicte per circular sense permís de conduir."
+    "La Policia Nacional ha detingut dos homes a Palma per la seva presumpta implicació en el tràfic de drogues. Segons informen Europa Press i Última Hora, els agents van localitzar els sospitosos a l'interior d'un vehicle, on es trobaven en actitud nerviosa.",
+    "Durant la intervenció, se'ls va intervenir monodosis de tusi i cocaïna, així com un ganivet de petites dimensions que estava amagat dins del mànec d'un pentinat. Última Hora assenyala que els detinguts són d'origen colombià i que les substàncies estaven a la seva roba interior.",
+    "A més, mallorcadiario.com afegeix que al conductor també se li imputa el delicte de conduir sense permís. El Diari de Mallorca confirma que els fets van ocórrer el diumenge passat."
    ]
   },
   "facts": [
    {
-    "es": "La Policía Nacional detuvo a dos hombres en Palma por tráfico de drogas tras hallarles tusi y cocaína.",
-    "ca": "La Policia Nacional va detenir dos homes a Palma per tràfic de drogues després de trobar-los tusi i cocaïna.",
+    "es": "Dos hombres detenidos por la Policía Nacional en Palma.",
+    "ca": "Dos homes detinguts per la Policia Nacional a Palma.",
     "sources": [
      "europapress",
+     "ultimahora",
+     "mallorcadiario",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se les intervinieron dosis de tusi y cocaína.",
+    "ca": "Se'ls van intervenir dosis de tusi i cocaïna.",
+    "sources": [
+     "europapress",
+     "mallorcadiario",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Un cuchillo estaba escondido dentro de un peine.",
+    "ca": "Un ganivet estava amagat dins d'un pentinat.",
+    "sources": [
+     "europapress",
+     "ultimahora",
+     "mallorcadiario",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los detenidos son de origen colombiano y las drogas estaban en la ropa interior.",
+    "ca": "Els detinguts són d'origen colombià i les drogues estaven a la roba interior.",
+    "sources": [
      "ultimahora",
      "mallorcadiario"
     ]
    },
    {
-    "es": "Los detenidos llevaban un cuchillo de pequeñas dimensiones camuflado en el interior de un peine.",
-    "ca": "Els detinguts duien un ganivet de petites dimensions camuflat a l'interior d'una pinta.",
-    "sources": [
-     "europapress",
-     "ultimahora",
-     "mallorcadiario"
-    ]
-   },
-   {
-    "es": "Los sospechosos se encontraban en el interior de un coche en actitud nerviosa.",
-    "ca": "Els sospitosos es trobaven a l'interior d'un cotxe en actitud nerviosa.",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Al conductor también se le imputa conducir sin carné.",
-    "ca": "Al conductor també se li imputa conduir sense carnet.",
+    "es": "Al conductor se le imputa conducir sin permiso.",
+    "ca": "Al conductor se li imputa conduir sense permís.",
     "sources": [
      "mallorcadiario"
     ]
@@ -2196,7 +2474,7 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-25T21:36:26.438Z",
+  "updatedAt": "2026-12-26T01:42:26.840Z",
   "slug": "la-policia-nacional-detiene-a-dos-hombres-en-palma-por-vender-tusi-y-bf043",
   "status": "verified",
   "image": {
@@ -2338,8 +2616,11 @@
     "published": "2026-12-25T09:40:45.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T09:40:45.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T09:40:45.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:12.182Z",
+  "hidden": true
  },
  {
   "id": "st731cccceef",
@@ -2498,7 +2779,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/34d0a02f-91fb-4663-8e8e-3526a0ac9f74_16-9-aspect-ratio_default_0_x1200y533.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/2026/12/25/nochebuena-deja-centenar-incidentes-baleares-137824796.html"
-  }
+  },
+  "distinctFrom": [
+   "stb8c1f7342f"
+  ]
  },
  {
   "id": "st5607778845",
@@ -2617,8 +2901,11 @@
     "published": "2026-12-25T09:32:09.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T09:32:09.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T09:32:09.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:22.429Z",
+  "hidden": true
  },
  {
   "id": "st5482297a6b",
@@ -2634,8 +2921,49 @@
     "published": "2026-12-25T08:42:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:42:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:42:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:29.828Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Ibiza registra la Nochebuena más fría de Baleares con 3 grados en Sant Joan",
+   "summary": "La madrugada del 24 de diciembre la temperatura mínima en Sant Joan de Labritja descendió a 3 °C, la más baja del archipiélago según AEMET.",
+   "body": [
+    "Según los datos de la Agencia Estatal de Meteorología (AEMET), la Nochebuena más fría de Baleares se vivió en Ibiza, concretamente en el municipio de Sant Joan de Labritja, donde la temperatura mínima alcanzó apenas 3 °C.",
+    "Esta cifra supone la mínima registrada en todo el archipiélago durante la noche del 24 al 25 de diciembre, superando las temperaturas habituales de la zona en esa época del año."
+   ]
+  },
+  "ca": {
+   "title": "Eivissa registra la Nit de Nadal més freda de les Balears amb 3 graus a Sant Joan",
+   "summary": "La matinada del 24 de desembre la temperatura mínima a Sant Joan de Labritja va baixar fins a 3 °C, la més baixa de l'arxipèlag segons AEMET.",
+   "body": [
+    "Segons les dades de l'Agència Estatal de Meteorologia (AEMET), la Nit de Nadal més freda de les Balears es va viure a Eivissa, concretament al municipi de Sant Joan de Labritja, on la temperatura mínima va arribar a només 3 °C.",
+    "Aquesta xifra representa la mínima registrada a tot l'arxipèlag durant la nit del 24 al 25 de desembre, superant les temperatures habituals de la zona en aquesta època de l'any."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Temperatura mínima de 3 °C en Sant Joan de Labritja",
+    "ca": "Temperatura mínima de 3 °C a Sant Joan de Labritja",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:45:29.828Z",
+  "slug": "ibiza-registra-la-nochebuena-mas-fria-de-baleares-con-3-grados-en-97a6b",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4903333.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/25/2776759/ibiza-registra-nochebuena-mas-fria-baleares-sant-joan-cae-hasta-grados.html"
+  }
  },
  {
   "id": "stef003204e0",
@@ -2659,8 +2987,11 @@
     "published": "2026-12-25T08:25:14.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:25:14.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:25:14.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:41.207Z",
+  "hidden": true
  },
  {
   "id": "st0b108fc564",
@@ -2684,8 +3015,11 @@
     "published": "2026-12-25T08:23:42.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:23:43.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:23:43.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:45:45.179Z",
+  "hidden": true
  },
  {
   "id": "st340634eb3f",
@@ -2701,8 +3035,57 @@
     "published": "2026-12-25T08:21:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:21:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:21:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:49.493Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "AEMET prevé cielos con nubes altas y temperaturas de hasta 20 grados en Ibiza y Formentera para el fin de semana final de 2026",
+   "summary": "La Agencia Estatal de Meteorología indica estabilidad los dos primeros días y un cambio el domingo, con máximas que podrían alcanzar los 20 °C.",
+   "body": [
+    "Ibiza y Formentera afrontan el último fin de semana de 2026 con una previsión meteorológica marcada por la estabilidad durante los dos primeros días y un cambio de cara al domingo, según la Agencia Estatal de Meteorología (AEMET).",
+    "La entidad espera cielos con nubes altas el viernes y una jornada más despejada el sábado, con temperaturas máximas que podrán alcanzar los 20 grados en algunos puntos de las Pitiusas."
+   ]
+  },
+  "ca": {
+   "title": "AEMET preveu cels amb núvols alts i temperatures fins a 20 graus a Eivissa i Formentera per al cap de setmana final de 2026",
+   "summary": "L'Agència Estatal de Meteorologia indica estabilitat els dos primers dies i un canvi el diumenge, amb màximes que podrien arribar als 20 °C.",
+   "body": [
+    "Eivissa i Formentera afronten el darrer cap de setmana de 2026 amb una previsió meteorològica marcada per l'estabilitat durant els dos primers dies i un canvi de cara al diumenge, segons l'Agència Estatal de Meteorologia (AEMET).",
+    "L'entitat espera cels amb núvols alts divendres i una jornada més assolellada dissabte, amb temperatures màximes que podran assolir els 20 graus en alguns punts de les Pitiüses."
+   ]
+  },
+  "facts": [
+   {
+    "es": "AEMET prevé cielos con nubes altas el viernes y una jornada más despejada el sábado",
+    "ca": "AEMET preveu cels amb núvols alts divendres i una jornada més assolellada dissabte",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Las temperaturas máximas podrán alcanzar los 20 grados en algunos puntos de las Pitiusas",
+    "ca": "Les temperatures màximes podran assolir els 20 graus en alguns punts de les Pitiüses",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:45:49.493Z",
+  "slug": "aemet-preve-cielos-con-nubes-altas-y-temperaturas-de-hasta-20-grados-4eb3f",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4903323.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/25/2776751/tiempo-hara-ultimo-fin-semana-del-ano-ibiza-formentera.html"
+  }
  },
  {
   "id": "sta810a6e6ea",
@@ -2718,8 +3101,11 @@
     "published": "2026-12-25T08:15:51.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:15:51.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:15:51.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:45:59.577Z",
+  "hidden": true
  },
  {
   "id": "stb7b479cb93",
@@ -2841,8 +3227,11 @@
     "published": "2026-12-25T08:00:58.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:00:58.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:00:58.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:46:08.420Z",
+  "hidden": true
  },
  {
   "id": "st78918ae9ca",
@@ -2858,8 +3247,11 @@
     "published": "2026-12-25T08:00:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T08:00:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T08:00:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:46:16.136Z",
+  "hidden": true
  },
  {
   "id": "ste67f3a0014",
@@ -3698,8 +4090,70 @@
     "published": "2026-12-25T05:00:46.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T05:00:46.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T05:00:46.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:46:20.872Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Ayuntamiento de Andratx invertirá 20,8 millones en un nuevo polideportivo",
+   "summary": "La corporación municipal ha aprobado la licitación de las obras para sustituir el complejo de Es Vinyet por unas instalaciones con capacidad para competiciones nacionales.",
+   "body": [
+    "El Ayuntamiento de Andratx prevé destinar 20,8 millones de euros entre los años 2027 y 2029 para la construcción de un nuevo complejo deportivo. Esta inversión tiene como objetivo sustituir el actual polideportivo de Es Vinyet, que será reemplazado por unas instalaciones de mayor envergadura.",
+    "Según la información publicada por Diario de Mallorca, el último pleno de la corporación aprobó la licitación de las obras. El nuevo recinto ocupará una parcela de aproximadamente 15.000 metros cuadrados y contará con la capacidad necesaria para acoger competiciones de ámbito nacional."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament d'Andratx invertirà 20,8 milions en un nou poliesportiu",
+   "summary": "La corporació municipal ha aprovat la licitació de les obres per substituir el complex d'Es Vinyet per instal·lacions amb capacitat per a competicions nacionals.",
+   "body": [
+    "L'Ajuntament d'Andratx preveu destinar 20,8 milions d'euros entre els anys 2027 i 2029 per a la construcció d'un nou complex esportiu. Aquesta inversió té com a objectiu substituir l'actual poliesportiu d'Es Vinyet, que serà substituït per instal·lacions de major envergadura.",
+    "Segons la informació publicada per Diario de Mallorca, l'últim ple de la corporació va aprovar la licitació de les obres. El nou recinte ocuparà una parcel·la d'aproximadament 15.000 metres quadrats i comptarà amb la capacitat necessària per acollir competicions d'àmbit nacional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La inversión prevista es de 20,8 millones de euros entre 2027 y 2029.",
+    "ca": "La inversió prevista és de 20,8 milions d'euros entre 2027 i 2029.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El nuevo complejo sustituirá al polideportivo de Es Vinyet.",
+    "ca": "El nou complex substituirà el poliesportiu d'Es Vinyet.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las instalaciones ocuparán una parcela de cerca de 15.000 metros cuadrados.",
+    "ca": "Les instal·lacions ocuparan una parcel·la de prop de 15.000 metres quadrats.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El complejo permitirá acoger competiciones de ámbito nacional.",
+    "ca": "El complex permetrà acollir competicions d'àmbit nacional.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:46:20.872Z",
+  "slug": "el-ayuntamiento-de-andratx-invertira-20-8-millones-en-un-nuevo-e8937",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/04a15a38-1842-48a3-9847-cc350ba6ae64_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/25/andratx-invertira-20-8-millones-137758546.html"
+  }
  },
  {
   "id": "st23b668e66d",
@@ -3715,8 +4169,63 @@
     "published": "2026-12-25T05:00:43.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T05:00:43.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T05:00:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:46:34.015Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Deià y Sóller avanzan hacia la interconexión eléctrica para acabar con los apagones",
+   "summary": "Los alcaldes de Deià y Sóller, junto a representantes de Vall de Sóller Energia y Endesa, presentaron un proyecto de interconexión que busca eliminar los cortes de suministro en Deià a partir de 2027.",
+   "body": [
+    "Representantes de Vall de Sóller Energia y Edistribución Redes Digitales (Endesa) se reunieron esta semana con los alcaldes de Sóller y Deià para exponerles el proyecto de interconexión de sus redes eléctricas. La iniciativa pretende mejorar la seguridad del suministro en ambos municipios y, según los participantes, poner fin a los apagones recurrentes que afecta a Deià.",
+    "El plan contempla la conexión de la red de Sóller con la de Deià, con una fecha prevista de puesta en marcha para 2027. Los funcionarios señalaron que la obra permitirá una mayor estabilidad del suministro y reducirá la dependencia de fuentes locales, beneficiando a los residentes y al turismo de la zona."
+   ]
+  },
+  "ca": {
+   "title": "Deià i Sóller avancen cap a la interconnexió elèctrica per acabar amb els apagons",
+   "summary": "Els alcaldins de Deià i Sóller, juntament amb representants de Vall de Sóller Energia i Endesa, van presentar un projecte d’interconnexió que pretén eliminar els tallaments de subministrament a Deià a partir de 2027.",
+   "body": [
+    "Representants de Vall de Sóller Energia i Edistribució Xarxes Digitals (Endesa) es van reunir aquesta setmana amb els alcaldins de Sóller i Deià per exposar-los el projecte d’interconnexió de les seves xarxes elèctriques. La iniciativa pretén millorar la seguretat del subministrament en ambdós municipis i, segons els participants, posar fi als apagons recurrents que afecten a Deià.",
+    "El pla contempla la connexió de la xarxa de Sóller amb la de Deià, amb una data prevista d’entrada en funcionament per al 2027. Els funcionaris van assenyalar que l’obra permetrà una major estabilitat del subministrament i reduirà la dependència de fonts locals, beneficiant els residents i el turisme de la zona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El proyecto de interconexión eléctrica entre Sóller y Deià será operativo en 2027",
+    "ca": "El projecte d’interconnexió elèctrica entre Sóller i Deià estarà operatiu el 2027",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Participan Vall de Sóller Energia y Edistribución Redes Digitales (Endesa)",
+    "ca": "Participen Vall de Sóller Energia i Edistribució Xarxes Digitals (Endesa)",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los alcaldes de Sóller y Deià asistieron a la reunión",
+    "ca": "Els alcaldins de Sóller i Deià van assistir a la reunió",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:46:34.015Z",
+  "slug": "deia-y-soller-avanzan-hacia-la-interconexion-electrica-para-acabar-8e66d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/20c12264-df04-4ecd-9475-6d06a208a055_16-9-aspect-ratio_default_0_x678y410.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/25/deia-preve-poner-apagones-electricos-137739606.html"
+  }
  },
  {
   "id": "stc1b16a6851",
@@ -3732,8 +4241,49 @@
     "published": "2026-12-25T05:00:43.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T05:00:43.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T05:00:43.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:46:39.810Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "Un residente de Ibiza protesta por los horarios del autobús T6 y la línea A9",
+   "summary": "Jaume Espinosa Noguera denuncia las deficiencias de algunas líneas de transporte público en la isla, especialmente al final de la temporada turística.",
+   "body": [
+    "Jaume Espinosa Noguera, residente en Ibiza y usuario habitual del autobús, manifestó que el transporte público es un derecho y no un privilegio. Según sus declaraciones, las líneas T6, que une el Cetis con Sant Joan y en ocasiones llega a Portinatx, y la A9, que conecta la estación de autobuses de Vila con Santa Gertrudis, Sant Miquel y el Port de Sant Miquel, presentan deficiencias que afectan a los usuarios, sobre todo al concluir la temporada turística.",
+    "El ciudadano señaló que los horarios de estas rutas son insuficientes y que la falta de frecuencia dificulta la movilidad de los residentes, que dependen del servicio para sus desplazamientos diarios. La protesta se enmarca en la discusión más amplia sobre la calidad y la accesibilidad del transporte público en Ibiza."
+   ]
+  },
+  "ca": {
+   "title": "Un resident d'Eivissa protesta per els horaris del autobús T6 i la línia A9",
+   "summary": "Jaume Espinosa Noguera denuncia les deficiències d'algunes línies de transport públic a l'illa, especialment al final de la temporada turística.",
+   "body": [
+    "Jaume Espinosa Noguera, resident a Eivissa i usuari habitual del autobús, ha manifestat que el transport públic és un dret i no un privilegi. Segons les seves declaracions, les línies T6, que enllaça el Cetis amb Sant Joan i en determinades sortides s'estén fins a Portinatx, i l'A9, que connecta l'estació d'autobusos de Vila amb Santa Gertrudis, Sant Miquel i el Port de Sant Miquel, presenten deficiències que afecten els usuaris, especialment al final de la temporada turística.",
+    "El ciutadà ha subratllat que els horaris d'aquestes rutes són insuficients i que la manca de freqüència dificulta la mobilitat dels residents, que depenen del servei per als seus desplaçaments diaris. La protesta s'emmarca en la discussió més àmplia sobre la qualitat i l'accessibilitat del transport públic a Eivissa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Jaume Espinosa Noguera denuncia deficiencias en les línies T6 i A9",
+    "ca": "Jaume Espinosa Noguera denuncia deficiències a les línies T6 i A9",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:46:39.810Z",
+  "slug": "un-residente-de-ibiza-protesta-por-los-horarios-del-autobus-t6-y-la-a6851",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/dee33ea9-e6ee-47ca-84b9-9b2ae95e585f_16-9-aspect-ratio_default_0_x600y225.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/25/transporte-publico-privilegio-derecho-protesta-135174513.html"
+  }
  },
  {
   "id": "st11ef86da0e",
@@ -3749,8 +4299,49 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:46:51.450Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Seis locales ofrecen chocolate con churros en Mallorca durante la Navidad",
+   "summary": "Durante la época navideña, seis churrerías y chocolaterías de Palma, Calvià y Alcúdia se preparan para atender a residentes y visitantes que buscan la tradicional merienda de chocolate con churros.",
+   "body": [
+    "El chocolate con churros es una de las meriendas más habituales en Mallorca en la temporada navideña. Según Última Hora, la oferta se reparte entre seis establecimientos situados en Palma, Calvià y Alcúdia, combinando locales con décadas de historia y negocios de barrio que siguen una elaboración artesanal.",
+    "Estas paradas suelen formar parte del paseo nocturno por las calles decoradas, una costumbre que se repite cada año y que se ve favorecida por las temperaturas más frescas del invierno mediterráneo."
+   ]
+  },
+  "ca": {
+   "title": "Sis locals ofereixen xocolata amb xurros a Mallorca durant el Nadal",
+   "summary": "En la temporada nadalenca, sis xurreries i xocolateries de Palma, Calvià i Alcúdia s'apropen per atendre residents i visitants que busquen la tradicional merienda de xocolata amb xurros.",
+   "body": [
+    "La xocolata amb xurros és una de les berenars més habituals a Mallorca durant les festes de Nadal. Segons Última Hora, l'oferta es reparteix entre sis establiments situats a Palma, Calvià i Alcúdia, combinant locals amb dècades d'història i negocis de barri que mantenen una elaboració artesanal.",
+    "Aquestes parades solen formar part del passeig nocturn per les carrers decorades, una costum que es repeteix cada any i que es veu afavorida per les temperatures més fresques de l'hivern mediterrani."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Seis establecimientos repartidos entre Palma, Calvià y Alcúdia ofrecen chocolate con churros en Navidad",
+    "ca": "Sis establiments repartits entre Palma, Calvià i Alcúdia ofereixen xocolata amb xurros en Nadal",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:46:51.450Z",
+  "slug": "seis-locales-ofrecen-chocolate-con-churros-en-mallorca-durante-la-6da0e",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902589.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/xaloc/gastronomia/2026/12/25/2776425/chocolate-churros-por-navidad-mallorca-seis-locales-para-disfrutar-esta-sabrosa-tradicional-merienda.html"
+  }
  },
  {
   "id": "st1f801fe089",
@@ -3766,8 +4357,49 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:47:02.717Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Joven de Alcúdia crea aplicación gratuita con IA para facilitar la comunicación de personas sordas",
+   "summary": "Nicolás Rodríguez, de 21 años, ha desarrollado ‘Manos que hablan’, una app que usa inteligencia artificial para que sordos y oyentes se entiendan sin necesidad de intermediarios.",
+   "body": [
+    "Nicolás Rodríguez, un joven de 21 años originario de Alcúdia (Mallorca), ha lanzado una aplicación gratuita llamada “Manos que hablan”. La herramienta emplea inteligencia artificial para traducir en tiempo real la comunicación entre personas sordas y oyentes, eliminando la necesidad de que un tercero intervenga en situaciones cotidianas como acudir al médico, realizar gestiones bancarias o tramitar documentos en ventanillas.",
+    "Según el medio Última Hora, la app está disponible sin coste y pretende ser un recurso accesible para cualquier usuario que necesite superar barreras comunicativas por la sordera. El proyecto surge de la voluntad del propio Rodríguez de mejorar la inclusión y la autonomía de la comunidad sorda en su entorno."
+   ]
+  },
+  "ca": {
+   "title": "Jove d’Alcúdia crea aplicació gratuïta amb IA per facilitar la comunicació de persones sordes",
+   "summary": "Nicolàs Rodríguez, de 21 anys, ha desenvolupat ‘Manos que hablan’, una app que usa intel·ligència artificial perquè sordes i oients es comprenguin sense intermediaris.",
+   "body": [
+    "Nicolàs Rodríguez, un jove de 21 anys originari d’Alcúdia (Mallorca), ha llançat una aplicació gratuïta anomenada “Manos que hablan”. L’eina utilitza intel·ligència artificial per traduir en temps real la comunicació entre persones sordes i oients, eliminant la necessitat que un tercer intervingui en situacions quotidianes com anar al metge, fer gestions bancàries o tramitar documents a les ventanilles.",
+    "Segons el mitjà Última Hora, l’app està disponible sense cost i pretén ser un recurs accessible per a qualsevol usuari que necessiti superar barreres comunicatives per la sordesa. El projecte neix de la voluntat del propi Rodríguez de millorar la inclusió i l’autonomia de la comunitat sorda al seu entorn."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Nicolás Rodríguez, 21 años, desarrolló la app gratuita “Manos que hablan” que usa IA para facilitar la comunicación entre sordos y oyentes",
+    "ca": "Nicolàs Rodríguez, 21 anys, va desenvolupar l’app gratuïta “Manos que hablan” que usa IA per facilitar la comunicació entre sordes i oients",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:47:02.717Z",
+  "slug": "joven-de-alcudia-crea-aplicacion-gratuita-con-ia-para-facilitar-la-fe089",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902965.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2776375/joven-alcudia-crea-inteligencia-artificial-aplicacion-gratuita-para-comunicarse-personas-sordas.html"
+  }
  },
  {
   "id": "st864270c067",
@@ -3783,8 +4415,56 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:47:14.199Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Soumahoro, un problema por solucionar en el Real Mallorca",
+   "summary": "El director deportivo del Real Mallorca, Pedro Marques, afronta la gestión del caso del defensa Aboubaka Soumahoro tras un incidente con un rival de Andorra.",
+   "body": [
+    "El nuevo director deportivo del Real Mallorca, Pedro Marques, tiene entre sus primeras tareas la situación del defensa francés Aboubaka Soumahoro, según indica la prensa local. Soumahoro se muestra satisfecho con su paso por el club y la isla, según declaraciones internas, pero el exjugador Luis García ha expresado públicamente dudas sobre su continuidad.",
+    "El incidente ocurrió cuando Soumahoro, tras un error grave, propinó un puñetazo sin sentido a un defensor del Andorra. El técnico del equipo le reprendió tanto en cámara como en privado delante de sus compañeros, según la información disponible."
+   ]
+  },
+  "ca": {
+   "title": "Soumahoro, un problema per solucionar al Real Mallorca",
+   "summary": "El nou director esportiu del Real Mallorca, Pedro Marques, ha de gestionar el cas del defensa Aboubaka Soumahoro després d’un incident amb un rival d’Andorra.",
+   "body": [
+    "El nou director esportiu del Real Mallorca, Pedro Marques, té entre les seves primeres tasques la situació del defensa francès Aboubaka Soumahoro, segons indica la premsa local. Soumahoro es mostra satisfet amb el seu pas pel club i per l’illa, segons declaracions internes, però l’exjugador Luis García ha expressat públicament dubtes sobre la seva continuïtat.",
+    "L’incident va ocórrer quan Soumahoro, després d’un error greu, va llançar un cop de puny sense sentit a un defensor d’Andorra. L’entrenador el va reprendre tant davant de les càmeres com en privat davant dels seus companys, segons la informació disponible."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Aboubaka Soumahoro, defensa francés del Real Mallorca, protagonizó un puñetazo a un defensor de Andorra tras un error grave",
+    "ca": "Aboubaka Soumahoro, defensa francès del Real Mallorca, va protagonitzar un cop de puny a un defensor d’Andorra després d’un error greu",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Pedro Marques, nuevo director deportivo del club, debe abordar este caso como una de sus primeras tareas",
+    "ca": "Pedro Marques, nou director esportiu del club, ha d’abordar aquest cas com una de les seves primeres tasques",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:47:14.199Z",
+  "slug": "soumahoro-un-problema-por-solucionar-en-el-real-mallorca-0c067",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902501.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/25/2776371/soumahoro-problema-por-solucionar-real-mallorca.html"
+  }
  },
  {
   "id": "st229e9499c6",
@@ -3800,8 +4480,63 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:47:19.469Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Mallorca ofrece teatro, música y circo para la resaca de Navidad",
+   "summary": "La isla mallorquina presenta una programación cultural entre el 25 y el 27 de diciembre en Palma, Manacor e Inca.",
+   "body": [
+    "La cartelera de ocio en Mallorca mantiene su actividad durante los días posteriores a la Nochebuena, ofreciendo alternativas para quienes prefieren celebrar las fiestas fuera de casa. Según Última Hora, la programación se extiende desde el viernes 25 hasta el domingo 27 de diciembre.",
+    "Las actuaciones se repartirán entre los principales teatros y auditorios de tres localidades: Palma, Manacor e Inca. La oferta cultural abarca diversos géneros, incluyendo música a capela, circo contemporáneo y comedia, buscando atraer a un público variado durante el puente festivo."
+   ]
+  },
+  "ca": {
+   "title": "Mallorca ofereix teatre, música i circ per a la resaca de Nadal",
+   "summary": "L'illa presenta una programació cultural entre el 25 i el 27 de desembre a Palma, Manacor i Inca.",
+   "body": [
+    "La cartellera d'oci a Mallorca manté la seva activitat durant els dies posteriors a la Nit de Nadal, oferint alternatives per a qui prefereix celebrar les festes fora de casa. Segons Última Hora, la programació s'estén des del divendres 25 fins al diumenge 27 de desembre.",
+    "Les actuacions es repartiran entre els principals teatres i auditoris de tres localitats: Palma, Manacor i Inca. L'oferta cultural abasta diversos gèneres, incloent-hi música a capella, circ contemporani i comèdia, amb l'objectiu d'atraure un públic variat durant el pont festiu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La programación cultural se celebra del 25 al 27 de diciembre.",
+    "ca": "La programació cultural se celebra del 25 al 27 de desembre.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Las actuaciones tienen lugar en Palma, Manacor e Inca.",
+    "ca": "Les actuacions tenen lloc a Palma, Manacor i Inca.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Los géneros incluyen música a capela, circo contemporáneo y comedia.",
+    "ca": "Els gèneres inclouen música a capella, circ contemporani i comèdia.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:47:19.469Z",
+  "slug": "mallorca-ofrece-teatro-musica-y-circo-para-la-resaca-de-navidad-499c6",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902489.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/25/2776355/ddddd.html"
+  }
  },
  {
   "id": "st2ea005c4b6",
@@ -3927,8 +4662,49 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:47:26.837Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Arnau Tenas, el portero que destaca en la temporada mallorquina",
+   "summary": "Arnau Tenas Ureña, nacido en Vic en 2001, se ha convertido en una de las figuras más destacadas del fútbol en Mallorca, recibiendo elogios por sus actuaciones bajo el larguero.",
+   "body": [
+    "Arnau Tenas Ureña, de 25 años y originario de Vic, ha sido señalado como uno de los hombres del año en la escena futbolística mallorquina. En los primeros meses de una temporada que comenzó con dificultades, el portero ha logrado captar la atención de una afición exigente y dolida por los resultados anteriores.",
+    "Su carisma y sus atajadas han aportado un rayo de luz al proyecto del equipo, que se muestra distante de la grada. Según Última Hora, su desempeño ha mantenido encendida la esperanza entre los seguidores, convirtiéndose en un elemento clave para el club."
+   ]
+  },
+  "ca": {
+   "title": "Arnau Tenas, el porter que destaca a la temporada mallorquina",
+   "summary": "Arnau Tenas Ureña, nascut a Vic el 2001, s'ha convertit en una de les figures més destacades del futbol a Mallorca, rebent elogis per les seves actuacions sota el llarguer.",
+   "body": [
+    "Arnau Tenas Ureña, de 25 anys i originari de Vic, ha estat senyalat com un dels homes de l'any a l'escena futbolística mallorquina. En els primers mesos d'una temporada que ha començat amb dificultats, el porter ha aconseguit captar l'atenció d'una afició exigent i dolenta pels resultats anteriors.",
+    "El seu carisma i les seves aturades han aportat un raig de llum al projecte de l'equip, que es mostra distant de la grada. Segons Última Hora, el seu rendiment ha mantingut encès l'esperança entre els seguidors, convertint-se en un element clau per al club."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Arnau Tenas Ureña, nacido en Vic en 2001, es portero y ha sido destacado como una figura clave en la temporada de fútbol de Mallorca",
+    "ca": "Arnau Tenas Ureña, nascut a Vic el 2001, és porter i ha estat destacat com una figura clau a la temporada de futbol de Mallorca",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:47:26.837Z",
+  "slug": "arnau-tenas-el-portero-que-destaca-en-la-temporada-mallorquina-6a7c9",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902173.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/25/2776165/arnau-tenas-guantes-oro-han-conquistado-mallorquinismo.html"
+  }
  },
  {
   "id": "st89123d640f",
@@ -3944,8 +4720,65 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:47:38.948Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Alba Torrens impulsa el ascenso del Mallorca Palma a la Liga Endesa Femenina",
+   "summary": "La llegada de la jugadora mallorquina Alba Torrens al Mallorca Palma ha sido clave para que el equipo conquistara el título y ascendiera a la máxima categoría del baloncesto femenino.",
+   "body": [
+    "Hace menos de un año, el fichaje de Alba Torrens (nacida en Binissalem, 1989) sacudió el mercado de la Liga Challenge. Su regreso a Mallorca representó una clara declaración de intenciones por parte del Azulmarino Mallorca Palma.",
+    "El proyecto deportivo liderado por Jordi Riera y Gabriel Subías culminó con la consecución del título de la Liga Challenge y el ascenso directo a la Liga Endesa Femenina, impulsado por el carisma y la calidad de la jugadora.",
+    "Según Última Hora, la presencia de Torrens ha sido el factor diferenciador que ha permitido al Mallorca Palma alcanzar los objetivos planteados y soñados por la directiva del club."
+   ]
+  },
+  "ca": {
+   "title": "Alba Torrens impulsa l'ascens del Mallorca Palma a la Lliga Endesa Femenina",
+   "summary": "El retorn de la jugadora mallorquina Alba Torrens al Mallorca Palma ha estat clau perquè l'equip guanyés el títol i pués a la màxima categoria del bàsquet femení.",
+   "body": [
+    "Fa menys d'un any, el fitxatge d'Alba Torrens (nascuda a Binissalem, 1989) va sacsejar el mercat de la Lliga Challenge. El seu retorn a Mallorca va representar una clara declaració d'intencions per part del Blaumarí Mallorca Palma.",
+    "El projecte esportiu liderat per Jordi Riera i Gabriel Subías va culminar amb la consecució del títol de la Lliga Challenge i l'ascens directe a la Lliga Endesa Femenina, impulsat pel carisma i la qualitat de la jugadora.",
+    "Segons Última Hora, la presència de Torrens ha estat el factor diferenciador que ha permès al Mallorca Palma assolir els objectius plantejats i somiats per la directiva del club."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Alba Torrens, nascida en Binissalem (Mallorca) en 1989, fichó por menos de un año atrás",
+    "ca": "Alba Torrens, nascuda a Binissalem (Mallorca) el 1989, va fitxar fa menys d'un any",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El Mallorca Palma ganó el título de la Liga Challenge y ascendió a la Liga Endesa Femenina",
+    "ca": "El Mallorca Palma va guanyar el títol de la Lliga Challenge i va pujar a la Lliga Endesa Femenina",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El proyecto está dirigido por Jordi Riera y Gabriel Subías",
+    "ca": "El projecte està dirigit per Jordi Riera i Gabriel Subías",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:47:38.948Z",
+  "slug": "alba-torrens-impulsa-el-ascenso-del-mallorca-palma-a-la-liga-endesa-d640f",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902093.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/baloncesto/2026/12/25/2776117/segunda-juventud-alba-torrens-numeros-lider-para-equipo-revelacion-liga-femenina.html"
+  }
  },
  {
   "id": "st47f99a57f0",
@@ -3961,8 +4794,11 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:47:51.724Z",
+  "hidden": true
  },
  {
   "id": "stb401be425f",
@@ -3978,8 +4814,56 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:48:02.382Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La Academia de la Cuina i el Vi de Mallorca promueve la cocina navideña tradicional",
+   "summary": "La institución trabaja para preservar las recetas navideñas mallorquinas ante la creciente influencia de la gastronomía internacional en las celebraciones de fin de año.",
+   "body": [
+    "La Academia de la Cuina i el Vi de Mallorca ha puesto en marcha iniciativas para salvaguardar la gastronomía tradicional de la isla durante la Navidad. Según la fuente, la cocina internacional está sustituyendo progresivamente a los platos típicos mallorquines en los hogares y restaurantes.",
+    "El objetivo de la entidad es evitar que las recetas transmitidas de generación en generación se pierdan. La institución destaca la importancia de mantener vivas las costumbres culinarias señoriales y populares que han definido la festividad en la isla durante siglos."
+   ]
+  },
+  "ca": {
+   "title": "L'Acadèmia de la Cuina i el Vi de Mallorca promou la cuina nadalenca tradicional",
+   "summary": "La institució treballa per preservar les receptes nadalenques mallorquines davant la creixent influència de la gastronomia internacional a les celebracions de final d'any.",
+   "body": [
+    "L'Acadèmia de la Cuina i el Vi de Mallorca ha posat en marxa iniciatives per salvaguardar la gastronomia tradicional de la illa durant el Nadal. Segons la font, la cuina internacional està substituint progressivament els plats típics mallorquins als llars i restaurants.",
+    "L'objectiu de l'entitat és evitar que les receptes transmises de generació en generació es perdin. La institució destaca la importància de mantenir vives les costums culinàries senyorials i populars que han definit la festivitat a la illa durant segles."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Academia de la Cuina i el Vi de Mallorca trabaja para preservar las recetas navideñas tradicionales.",
+    "ca": "L'Acadèmia de la Cuina i el Vi de Mallorca treballa per preservar les receptes nadalenques tradicionals.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La cocina internacional está sustituyendo a la gastronomía tradicional mallorquina en las comidas navideñas.",
+    "ca": "La cuina internacional està substituint la gastronomia tradicional mallorquina a les menjars nadalenques.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:02.382Z",
+  "slug": "la-academia-de-la-cuina-i-el-vi-de-mallorca-promueve-la-cocina-e425f",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4898499.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/25/2774305/reminiscencias-cocina-francesa-cocina-navidad-senorial-mallorca.html"
+  }
  },
  {
   "id": "stc449ec50f9",
@@ -3995,8 +4879,56 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:48:07.393Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "Los comercios de Mallorca podrán abrir el 26 de diciembre de 2026",
+   "summary": "El Govern autoriza la apertura comercial el sábado 26 de diciembre, día festivo incluido en el calendario de 2026, mientras que en 2027 la fecha quedará fuera del calendario acordado.",
+   "body": [
+    "Los comercios de Mallorca y del resto de las Illes Balears podrán abrir el sábado 26 de diciembre de 2026, una jornada festiva incluida en el calendario de domingos y festivos de apertura comercial autorizado por el Govern. La medida permite que, pese a ser día festivo laboral, las tiendas operen según lo previsto en la normativa de apertura comercial para ese año.",
+    "En 2027, sin embargo, el 26 de diciembre quedará fuera del calendario acordado por patronales, sindicatos y administraciones, por lo que no se autorizará la apertura comercial en esa fecha. La decisión de 2026 coincide con la Segunda Fiesta de Navidad y forma parte de la planificación anual de actividades comerciales en las islas."
+   ]
+  },
+  "ca": {
+   "title": "Els comerços de Mallorca podran obrir el 26 de desembre de 2026",
+   "summary": "El Govern autoritza l'obertura comercial el dissabte 26 de desembre, dia festiu inclòs al calendari de 2026, mentre que el 2027 la data quedarà fora del calendari acordat.",
+   "body": [
+    "Els comerços de Mallorca i de la resta de les Illes Balears podran obrir el dissabte 26 de desembre de 2026, una jornada festiva inclosa al calendari de diumenges i festius d'obertura comercial autoritzat pel Govern. La mesura permet que, tot i ser dia festiu laboral, les botigues operin segons el que preveu la normativa d'obertura comercial per a aquest any.",
+    "El 2027, en canvi, el 26 de desembre quedarà fora del calendari acordat per patronals, sindicats i administracions, de manera que no s'autoritzarà l'obertura comercial en aquesta data. La decisió de 2026 coincideix amb la Segona Festa de Nadal i forma part de la planificació anual d'activitats comercials a les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los comercios de Mallorca y Baleares podrán abrir el 26‑12‑2026 pese a ser festivo",
+    "ca": "Els comerços de Mallorca i les Illes Balears podran obrir el 26‑12‑2026 tot i ser festiu",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "En 2027 el 26‑12 quedará fuera del calendario de apertura comercial",
+    "ca": "El 2026‑12‑26 quedarà fora del calendari d'obertura comercial el 2027",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:07.393Z",
+  "slug": "los-comercios-de-mallorca-podran-abrir-el-26-de-diciembre-de-2026-c50f9",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4895427.avif",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/25/2772793/festivos-apertura-comercial-mallorca-abren-tiendas-diciembre.html"
+  }
  },
  {
   "id": "stfe22d584be",
@@ -4012,8 +4944,11 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:48:09.079Z",
+  "hidden": true
  },
  {
   "id": "st422a571dbd",
@@ -4029,8 +4964,63 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:48:12.397Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Dos profesores de Pollença se preparan para la Oslo‑Bergen 500K en 2027",
+   "summary": "Guillem Mascaró y Josep Bestard, docentes de Educación Física de Pollença, serán los primeros mallorquines y el primer equipo español en la prueba ultradistancia Oslo‑Bergen 500K, que recorrerá 500 km entre las ciudades noruegas.",
+   "body": [
+    "Guillem Mascaró y Josep Bestard, profesores de Educación Física de Pollença, han anunciado que en julio de 2027 afrontarán la Oslo‑Bergen 500K, una carrera de ultradistancia de 500 kilómetros entre las ciudades noruegas de Oslo y Bergen. Según el artículo de Última Hora, ambos son amigos, padres de familia y aficionados a los retos deportivos.",
+    "Los dos docentes se convertirán en los primeros mallorquines y en el primer equipo español en participar en esta exigente prueba, que pondrá a prueba su resistencia física y mental durante varios días. La iniciativa se enmarca dentro de la creciente participación de deportistas baleares en competiciones internacionales de resistencia."
+   ]
+  },
+  "ca": {
+   "title": "Dos professors de Pollença es preparen per l'Oslo‑Bergen 500K el 2027",
+   "summary": "Guillem Mascaró i Josep Bestard, docents d'Educació Física de Pollença, seran els primers mallorquins i el primer equip espanyol a la prova d'ultramarxa Oslo‑Bergen 500K, que recórrerà 500 km entre les ciutats noruegues.",
+   "body": [
+    "Guillem Mascaró i Josep Bestard, professors d'Educació Física de Pollença, han anunciat que al juliol de 2027 afrontaran la Oslo‑Bergen 500K, una cursa d'ultramarxa de 500 kilòmetres entre les ciutats noruegues d'Oslo i Bergen. Segons l'article d'Última Hora, ambdós són amics, pares de família i aficionats als reptes esportius.",
+    "Els dos docents es convertiran en els primers mallorquins i en el primer equip espanyol a participar en aquesta exigent prova, que posarà a prova la seva resistència física i mental durant diversos dies. La iniciativa s'emmarca dins del creixent interès dels esportistes balears per competicions internacionals d'endurance."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Guillem Mascaró i Josep Bestard són professors d'Educació Física de Pollença",
+    "ca": "Guillem Mascaró i Josep Bestard són professors d'Educació Física de Pollença",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Participaran a la Oslo‑Bergen 500K de 500 km entre Oslo i Bergen",
+    "ca": "Participaran a la Oslo‑Bergen 500K de 500 km entre Oslo i Bergen",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La cursa es durà a terme al juliol de 2027",
+    "ca": "La cursa es durà a terme al juliol de 2027",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:12.397Z",
+  "slug": "dos-profesores-de-pollenca-se-preparan-para-la-oslo-bergen-500k-en-71dbd",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4900551.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/25/2770769/dos-mallorquines-seran-primeros-espanoles-correr-500-kilometros-noruega-juntos-llegamos-mas-lejos.html"
+  }
  },
  {
   "id": "st8fa7c66e45",
@@ -4047,7 +5037,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "writeErrors": 1
  },
  {
   "id": "stced82a7455",
@@ -4063,8 +5054,49 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:48:40.120Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El emblemático bar Can Topa, en el Coll de Sóller, se pone a la venta",
+   "summary": "El histórico bar Can Topa, punto de referencia para ciclistas en el Coll de Sóller, ha sido anunciado en venta tras permanecer cerrado y sin actividad turística.",
+   "body": [
+    "El bar Can Topa, situado a unos 500 metros de altura en el Coll de Sóller, Mallorca, ha sido puesto a la venta. Durante décadas fue un punto de parada y encuentro para ciclistas que recorrían la zona antes de la apertura del túnel que conecta Sóller con la Serra de Tramuntana. Actualmente el establecimiento permanece cerrado y apenas recibe visitas de deportistas locales, turistas o conductores de camiones de la embotelladora cercana.",
+    "Según el anuncio, el local conserva su carácter centenario pero la falta de actividad cicloturista ha reducido su afluencia. La publicación de Última Hora señala que, pese a su historia, el bar se encuentra en silencio y sin clientes, lo que ha motivado la decisión de ponerlo a la venta."
+   ]
+  },
+  "ca": {
+   "title": "El emblemàtic bar Can Topa, al Coll de Sóller, es posa a la venda",
+   "summary": "El històric bar Can Topa, punt de referència per a ciclistes al Coll de Sóller, ha estat anunciat en venda després d’estar tancat i sense activitat turística.",
+   "body": [
+    "El bar Can Topa, situat a uns 500 metres d’alçada al Coll de Sóller, Mallorca, ha estat posat a la venda. Durant dècades va ser un punt de parada i trobada per a ciclistes que recorrent la zona abans de l’obertura del túnel que connecta Sóller amb la Serra de Tramuntana. Actualment l’establiment es troba tancat i gairebé no rep visites d’esportistes locals, turistes o conductors de camions de l’embotelladora propera.",
+    "Segons l’anunci, el local conserva el seu caràcter centenari però la manca d’activitat cicloturista ha reduït la seva afluència. La publicació d’Última Hora assenyala que, malgrat la seva història, el bar es troba en silenci i sense clients, fet que ha motivat la decisió de posar-lo a la venda."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El bar Can Topa, ubicat al Coll de Sóller a uns 500 m d’alçada, ha estat posat a la venda",
+    "ca": "El bar Can Topa, situat al Coll de Sóller a uns 500 m d’alçada, ha estat posat a la venda",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:40.120Z",
+  "slug": "el-emblematico-bar-can-topa-en-el-coll-de-soller-se-pone-a-la-venta-a7455",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4889671.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/25/2769671/venta-emblematico-bar-can-topa-lugar-centenario-alto-del-coll-soller.html"
+  }
  },
  {
   "id": "st9540723d1e",
@@ -4080,8 +5112,70 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:48:51.975Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Una vecina de Palma sufre una caída en un autobús de la EMT y reclama a la aseguradora",
+   "summary": "Rosa Batista, de 70 años, lleva tres meses con dolor tras el accidente ocurrido el 26 de septiembre en un autobús de la EMT de Palma y aún no ha recibido la rehabilitación que necesita.",
+   "body": [
+    "Rosa Batista, residente en Palma y de 70 años, relata que el pasado 26 de septiembre sufrió una caída dentro de un autobús de la EMT mientras viajaba por la ciudad. Desde entonces, afirma que continúa padeciendo dolores y que su situación no ha mejorado.",
+    "Tres meses después del incidente, la vecina asegura que no ha conseguido la rehabilitación que necesita. Su reclamación no está dirigida contra la empresa municipal de transporte, sino contra la compañía aseguradora que cubre a la EMT, a la que acusa de darle largas y de no resolver su caso."
+   ]
+  },
+  "ca": {
+   "title": "Una veïna de Palma pateix una caiguda en un autobús de l'EMT i reclama a l'asseguradora",
+   "summary": "Rosa Batista, de 70 anys, porta tres mesos amb dolor després de l'accident del 26 de setembre en un autobús de l'EMT de Palma i encara no ha rebut la rehabilitació que necessita.",
+   "body": [
+    "Rosa Batista, resident a Palma i de 70 anys, explica que el passat 26 de setembre va patir una caiguda dins d'un autobús de l'EMT mentre viatjava per la ciutat. Des de llavors, afirma que continua patint dolors i que la seva situació no ha millorat.",
+    "Tres mesos després de l'incident, la veïna assegura que no ha aconseguit la rehabilitació que necessita. La seva reclamació no està dirigida contra l'empresa municipal de transport, sinó contra la companyia asseguradora que cobreix l'EMT, a la qual acusa de donar-li llargues i de no resoldre el seu cas."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El accidente ocurrió el 26 de septiembre en un autobús de la EMT de Palma",
+    "ca": "L'accident va ocórrer el 26 de setembre en un autobús de l'EMT de Palma",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Rosa Batista tiene 70 años",
+    "ca": "Rosa Batista té 70 anys",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Tres meses después del accidente aún no ha recibido rehabilitación",
+    "ca": "Tres mesos després de l'accident encara no ha rebut rehabilitació",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La reclamación está dirigida contra la aseguradora de la EMT, no contra la propia EMT",
+    "ca": "La reclamació està dirigida contra l'asseguradora de l'EMT, no contra l'EMT mateixa",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:51.975Z",
+  "slug": "una-vecina-de-palma-sufre-una-caida-en-un-autobus-de-la-emt-y-reclama-23d1e",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4883903.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/25/2767019/para-navidad-estoy-desesperada-calvario-vecina-palma-tras-sufrir-caida-autobus-emt.html"
+  }
  },
  {
   "id": "st150f393ccc",
@@ -4097,8 +5191,70 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T01:48:54.904Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Chicho Lorenzo lanza una marca de motos para niños de uno y dos años",
+   "summary": "El padre de Jorge Lorenzo, tras su labor en la escuela de motociclismo, presenta un nuevo proyecto empresarial enfocado a la infancia.",
+   "body": [
+    "Chicho Lorenzo, padre del cinco veces campeón del mundo Jorge Lorenzo, ha creado una nueva marca de motos destinada a niños de uno y dos años. Este proyecto nace de su dilatada experiencia en el sector y se suma a su actual labor al frente de la Chicho Lorenzo School, un centro de formación que lleva tiempo consolidando su actividad.",
+    "Según Última Hora, Lorenzo, de origen gallego y residente en Mallorca desde 1986, ha decidido emprender esta nueva iniciativa aprovechando su conocimiento del proceso formativo de los pilotos. El medio destaca que este nuevo plan representa una parte importante de sus ilusiones de futuro, tras haber participado en la formación de destacados campeones del motociclismo mallorquín."
+   ]
+  },
+  "ca": {
+   "title": "Chicho Lorenzo llança una marca de motos per a nens d'un i dos anys",
+   "summary": "El pare de Jorge Lorenzo, després de la seva tasca a l'escola de motociclisme, presenta un nou projecte empresarial orientat a la infància.",
+   "body": [
+    "Chicho Lorenzo, pare del cinc vegades campió del món Jorge Lorenzo, ha creat una nova marca de motos destinada a nens d'un i dos anys. Aquest projecte neix de la seva dilatada experiència en el sector i s'afegeix a la seva actual tasca al capdavant de la Chicho Lorenzo School, un centre de formació que fa temps que consolida la seva activitat.",
+    "Segons Última Hora, Lorenzo, d'origen gallec i resident a Mallorca des de 1986, ha decidit emprendre aquesta nova iniciativa aprofitant el seu coneixement del procés formatiu dels pilots. El mitjà destaca que aquest nou pla representa una part important de les seves il·lusions de futur, després d'haver participat en la formació de destacats campions del motociclisme mallorquí."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Chicho Lorenzo ha creado una marca de motos para niños de uno y dos años.",
+    "ca": "Chicho Lorenzo ha creat una marca de motos per a nens d'un i dos anys.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Es el padre de Jorge Lorenzo, cinco veces campeón del mundo.",
+    "ca": "És el pare de Jorge Lorenzo, cinc vegades campió del món.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Dirige actualmente la Chicho Lorenzo School.",
+    "ca": "Dirigeix actualment la Chicho Lorenzo School.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Es de origen gallego y vive en Mallorca desde 1986.",
+    "ca": "És d'origen gallec i viu a Mallorca des de 1986.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:48:54.904Z",
+  "slug": "chicho-lorenzo-lanza-una-marca-de-motos-para-ninos-de-uno-y-dos-anos-93ccc",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4880635.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/motor/2026/12/25/2765439/chicho-lorenzo-crea-propia-marca-motos-para-ninos-uno-dos-anos.html"
+  }
  },
  {
   "id": "st882cd4e9a4",
@@ -4114,8 +5270,49 @@
     "published": "2026-12-25T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:52:59.070Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El café y el ciclismo se consolidan como una combinación popular en Mallorca",
+   "summary": "Según Última Hora, la afición al ciclismo entre residentes y extranjeros ha impulsado una cultura donde el café se vuelve una parada obligatoria en los recorridos por la isla, sobre todo en primavera y en los meses de otoño.",
+   "body": [
+    "En Mallorca, la práctica del ciclismo ha ido ganando terreno entre la población local y los recién llegados, creando una costumbre que combina el deporte con la pausa en cafeterías. Los ciclistas, tanto organizados como independientes, suelen incluir en sus rutas paradas en bares y cafeterías, convirtiéndolas en puntos de encuentro y descanso.",
+    "Los dos periodos con mayor afluencia de bicicletas son la primavera y los meses de octubre y noviembre, cuando las carreteras se llenan de ciclistas que aprovechan el buen clima y la oferta gastronómica de la isla. Según el artículo, esta tendencia ha contribuido a que el café sea una parada indispensable en los recorridos ciclistas de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "El cafè i el ciclisme es consoliden com una combinació popular a Mallorca",
+   "summary": "Segons Última Hora, l'afició al ciclisme entre residents i estrangers ha impulsat una cultura on el cafè esdevé una parada obligatòria en els recorreguts per l'illa, especialment a la primavera i als mesos d'automne.",
+   "body": [
+    "A Mallorca, la pràctica del ciclisme ha anat guanyant terreny entre la població local i els nous residents, creant una costum que combina l'esport amb la pausa en cafeteries. Els ciclistes, tant organitzats com independents, solen incloure en les seves rutes parades en bars i cafeteries, convertint-les en punts de trobada i descans.",
+    "Els dos períodes amb més afluència de bicicletes són la primavera i els mesos d'octubre i novembre, quan les carreteres s'omplen de ciclistes que aprofiten el bon clima i l'oferta gastronòmica de l'illa. Segons l'article, aquesta tendència ha contribuït a que el cafè sigui una parada indispensable en els recorreguts ciclistes de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los picos de afluencia ciclista son la primavera y los meses de octubre y noviembre",
+    "ca": "Els períodes amb més afluència de ciclistes són la primavera i els mesos d'octubre i novembre",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T01:52:59.070Z",
+  "slug": "el-cafe-y-el-ciclismo-se-consolidan-como-una-combinacion-popular-en-4e9a4",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4833201.avif",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/25/2741593/cafe-ciclismo-combinacion-exitosa-moda-crece-mallorca.html"
+  }
  },
  {
   "id": "st333cea86ae",
@@ -25555,23 +26752,6 @@
   }
  },
  {
-  "id": "st59bb88b788",
-  "createdAt": "2026-12-23T01:42:55.726Z",
-  "firstPublished": "2026-12-22T10:04:00.000Z",
-  "articles": [
-   {
-    "id": "c6100da9eac8",
-    "url": "https://www.menorca.info/menorca/local/2026/12/22/2774983/red-electrica-culmina-instalacion-baterias-mercadal-inicia-fase-pruebas.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Red Eléctrica culmina la instalación de las baterías de Es Mercadal e inicia la fase de pruebas",
-    "published": "2026-12-22T10:04:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T10:04:00.000Z"
- },
- {
   "id": "st1c24fb141c",
   "createdAt": "2026-12-22T15:48:44.089Z",
   "firstPublished": "2026-12-22T09:58:32.000Z",
@@ -25712,23 +26892,6 @@
    "st0dd33112e1",
    "ste602a51053"
   ]
- },
- {
-  "id": "st178ad110c6",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T09:41:45.000Z",
-  "articles": [
-   {
-    "id": "7077cc190ca4",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/22/2774971/ibiza-impulsa-recuperacion-bahia-talamanca-mano-manu-sanfelix.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Ibiza impulsa la recuperación de la bahía de Talamanca de la mano de Manu Sanfélix",
-    "published": "2026-12-22T09:41:45.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T09:41:45.000Z"
  },
  {
   "id": "std0229572ff",
@@ -25905,74 +27068,6 @@
   ]
  },
  {
-  "id": "st807076b4c4",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T09:27:53.000Z",
-  "articles": [
-   {
-    "id": "ce39e5bb9b50",
-    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/12/22/2774949/fabinho-puede-salir-del-palma-futsal-este-invierno.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Fabinho puede salir del Palma Futsal este invierno",
-    "published": "2026-12-22T09:27:53.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T09:27:53.000Z"
- },
- {
-  "id": "st8d7c207c06",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T09:27:11.000Z",
-  "articles": [
-   {
-    "id": "716f93a555a1",
-    "url": "https://www.europapress.es/illes-balears/noticia-uib-dispondra-presupuesto-197-millones-euros-2027-casi-menos-ano-pasado-20261222102711.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "La UIB dispondrá de un presupuesto de unos 197 millones de euros para 2027, casi un 3% menos que el año pasado",
-    "published": "2026-12-22T09:27:11.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T09:27:11.000Z"
- },
- {
-  "id": "st27792a4d69",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T09:05:00.000Z",
-  "articles": [
-   {
-    "id": "5216935deca1",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/22/2774917/consternacion-porreres-por-fallecimiento-toni-martorell-gran-divulgador-del-mundo-agrario.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Consternación en Porreres por el fallecimiento de Toni Martorell, gran divulgador del mundo agrario",
-    "published": "2026-12-22T09:05:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T09:05:00.000Z"
- },
- {
-  "id": "st16cb324eae",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T08:49:53.000Z",
-  "articles": [
-   {
-    "id": "c00826cccdd7",
-    "url": "https://www.periodicodeibiza.es/noticias/te-puede-interesar/2026/12/22/2774903/once-normas-catorce-anos-presion-sobre-quien-alquila-casa-turistas-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Once normas en catorce años: la presión sobre quien alquila su casa a turistas en Ibiza",
-    "published": "2026-12-22T08:49:53.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T08:49:53.000Z"
- },
- {
   "id": "st99f428bb1a",
   "createdAt": "2026-12-23T01:42:55.727Z",
   "firstPublished": "2026-12-22T08:32:00.000Z",
@@ -26085,65 +27180,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/22/hallan-sano-salvo-hombre-desaparecido-137739063.html"
   }
- },
- {
-  "id": "st0e4288f894",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T08:07:26.000Z",
-  "articles": [
-   {
-    "id": "5dde5e805f0a",
-    "url": "https://www.europapress.es/illes-balears/noticia-pernoctaciones-hoteleras-baleares-disminuyen-167-noviembre-20261222090726.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "Las pernoctaciones hoteleras en Baleares disminuyen un 16,7% en noviembre",
-    "published": "2026-12-22T08:07:26.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T08:07:26.000Z"
- },
- {
-  "id": "ste36d3baeec",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T07:46:00.000Z",
-  "articles": [
-   {
-    "id": "18409e1aee21",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/22/2774875/como-cobrar-premios-loteria-navidad-2026-donde-hacerlo-cuando.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Cómo cobrar los premios de la Lotería de Navidad 2026: dónde hacerlo y cuándo",
-    "published": "2026-12-22T07:46:00.000Z"
-   },
-   {
-    "id": "af3a2f760491",
-    "url": "https://www.menorca.info/actualidad/nacional/2026/12/22/2774875/como-cobrar-premios-loteria-navidad-2026-donde-hacerlo-cuando.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Cómo cobrar los premios de la Lotería de Navidad 2026: dónde hacerlo y cuándo",
-    "published": "2026-12-22T07:46:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T07:46:00.000Z"
- },
- {
-  "id": "st92ce2d58f8",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T07:46:00.000Z",
-  "articles": [
-   {
-    "id": "6c370e6a8b94",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/22/2774349/honeycomb-life-gana-impulsa-startup-cambra-mallorca-proyecto-innovacion-social-dirigido-ninos-discapacidad.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "HoneyComb Life gana Impulsa Startup de Cambra Mallorca con un proyecto de innovación social dirigido a niños con discapacidad",
-    "published": "2026-12-22T07:46:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T07:46:00.000Z"
  },
  {
   "id": "st32584daf88",
@@ -28013,31 +29049,6 @@
   }
  },
  {
-  "id": "stb5593c135e",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-22T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "9a3a94696333",
-    "url": "https://www.periodicodeibiza.es/vips/quiosco-rosa/2026/12/22/2774237/aitana-paso-mas-relacion-baleares-compra-duplex-millon-euros.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Aitana da un paso más en su relación con Baleares y se compra un dúplex de un millón de euros",
-    "published": "2026-12-22T02:58:01.000Z"
-   },
-   {
-    "id": "a454d922df3e",
-    "url": "https://www.menorca.info/vips/quiosco-rosa/2026/12/22/2774237/aitana-paso-mas-relacion-baleares-compra-duplex-millon-euros.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Aitana da un paso más en su relación con Baleares y se compra un dúplex de un millón de euros",
-    "published": "2026-12-22T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-22T02:58:01.000Z"
- },
- {
   "id": "stbca1ad84a4",
   "createdAt": "2026-12-22T01:21:52.721Z",
   "firstPublished": "2026-12-21T22:31:45.000Z",
@@ -28376,23 +29387,6 @@
   "distinctFrom": [
    "stf087844f84"
   ]
- },
- {
-  "id": "stee24f1003b",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T19:09:03.000Z",
-  "articles": [
-   {
-    "id": "b9199fa025ed",
-    "url": "https://www.ara.cat/politica/armengol-fara-replica-feijoo-debat-d-investidura_1_5950599.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Armengol farà la rèplica a Feijóo al debat d’investidura",
-    "published": "2026-12-21T19:09:03.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T19:09:03.000Z"
  },
  {
   "id": "st2bd7d002aa",
@@ -29255,23 +30249,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/21/poligonos-palma-entregan-alimentos-productos-137722805.html"
   }
- },
- {
-  "id": "st3548d37984",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T17:00:36.000Z",
-  "articles": [
-   {
-    "id": "7b294bd4f5a4",
-    "url": "https://www.ara.cat/societat/loteria-nadal-2026-directe_6_5917235.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "La grossa de Nadal esquiva Catalunya, que sí que rep part del segon premi i diversos cinquens",
-    "published": "2026-12-21T17:00:36.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T17:00:36.000Z"
  },
  {
   "id": "stad7c0b6b0f",
@@ -31802,23 +32779,6 @@
   }
  },
  {
-  "id": "st816ea03eb7",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T10:35:32.000Z",
-  "articles": [
-   {
-    "id": "8cc0b78ae942",
-    "url": "https://diumenge.ara.cat/diumenge/loteria-nadal-la-grossa-el-gordo-possibilitats_130_5945384.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Quines probabilitats hi ha que em toqui la loteria?",
-    "published": "2026-12-21T10:35:32.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T10:35:32.000Z"
- },
- {
   "id": "st50b01cb3b9",
   "createdAt": "2026-12-21T18:52:25.923Z",
   "firstPublished": "2026-12-21T10:22:08.000Z",
@@ -32523,125 +33483,6 @@
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-21T08:58:37.077Z",
   "hidden": true
- },
- {
-  "id": "st23055a8f2d",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "77f2679f3f5a",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/21/2774069/borrasca-diane-deja-rachas-viento-mas-aeropuerto-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La borrasca Diane deja rachas de viento de más de 80 km/h en el aeropuerto de Ibiza",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "stc4c5096b17",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "a2e235d7e866",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2774051/sant-josep-llena-envelat-los-populares-huevos-fritos-patatas.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Sant Josep llena el ‘envelat’ con los populares huevos fritos con patatas",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "stc8f8f8d90a",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "1899bb6fae3b",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2774021/papa-noel-llena-ilusion-santa-gertrudis-puig-valls.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Papá Noel llena de ilusión Santa Gertrudis y Puig d’en Valls",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "stc6a8558ab9",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "879b8e05678e",
-    "url": "https://www.periodicodeibiza.es/opinion/gritos-susurros/2026/12/21/2773977/pedro-miguel-lopez-olvida-tradiciones-culinarias-tierra-ayer-cocino-salsa-nadal.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Pedro Miguel López no se olvida de las tradiciones culinarias de su tierra y ayer cocinó salsa de Nadal",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "st87d5c1622b",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "31afdd247ba0",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2773971/misa-baile-villancicos-para-mayores-can-bonet.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Misa, baile y villancicos para los mayores de Can Bonet",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "st180ec20a5a",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "cd9e21cb0ba4",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/21/2773945/colla-labritja-presenta-libro-sobre-anos-historia.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Sa Colla de Labritja presenta el libro sobre sus 40 años de historia",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
- },
- {
-  "id": "st16b66e7273",
-  "createdAt": "2026-12-23T01:42:55.727Z",
-  "firstPublished": "2026-12-21T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "90ebae15f246",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/21/2773879/depuradora-coma-desaprovecha-millones-litros-agua-tratada-dia.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La depuradora de sa Coma desaprovecha 25 millones de litros de agua tratada al día",
-    "published": "2026-12-21T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-21T02:58:01.000Z"
  },
  {
   "id": "st72e448b4b8",
@@ -46962,39 +47803,76 @@
     "lang": "es",
     "title": "Nappo inaugura su sexta oficina en Santa Ponça",
     "published": "2026-12-19T05:00:00.000Z"
+   },
+   {
+    "id": "6e494f0607fe",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/26/2775893/nappo-inaugura-sexta-oficina-santa-ponca-consolida-como-agencia-inmobiliaria-referente-mallorca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Nappo inaugura su sexta oficina en Santa Ponça y se consolida como Agencia Inmobiliaria referente en Mallorca",
+    "published": "2026-12-25T23:01:00.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-19T05:00:00.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-20T02:21:25.970Z",
+  "lastArticleAt": "2026-12-25T23:01:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T01:42:38.729Z",
   "islands": [
-   "mallorca",
-   "baleares"
+   "mallorca"
   ],
-  "topic": "economia",
+  "topic": "vivienda",
   "es": {
-   "title": "Nappo abre su sexta oficina en Santa Ponça y prevé una séptima en Jaume III",
-   "summary": "La inmobiliaria mallorquina alcanza los 75 M€ en ventas intermediadas en 2026 y supera las 600 operaciones desde su fundación.",
+   "title": "Nappo inaugura su sexta oficina en Santa Ponça y anuncia expansión para 2027",
+   "summary": "La inmobiliaria Nappo abre su sexta sede en Santa Ponça y revela planes para una nueva oficina en Jaume III el próximo año, consolidando su presencia en Mallorca.",
    "body": [
-    "La empresa Nappo ha inaugurado su sexta oficina en Santa Ponça, consolidando su presencia en el mercado inmobiliario de Mallorca. Según el medio, la firma prevé abrir una séptima oficina en la avenida Jaume III durante 2027.",
-    "En 2026, la compañía ha intermediado ventas por valor de 75 M€ y ha superado las 600 compraventas desde su fundación. La empresa se situa entre las principales firmas del sector en la isla."
+    "Nappo, una de las agencias inmobiliarias más activas de la isla, ha inaugurado su sexta oficina en el municipio de Santa Ponça, según el anuncio publicado el 19 de diciembre. La apertura forma parte de una estrategia de expansión que la compañía ha venido desarrollando desde su fundación.",
+    "En el mismo comunicado, la empresa informó que durante 2026 ha intermediado ventas por un total de 75 millones de euros y ha superado las 600 compraventas realizadas desde sus inicios. Además, Nappo anunció la apertura de una séptima oficina en la zona de Jaume III para 2027, reforzando su posición entre las principales firmas inmobiliarias de Mallorca."
    ]
   },
   "ca": {
-   "title": "Nappo obre la seva sisena oficina a Santa Ponça i preveu una setena a Jaume III",
-   "summary": "L'immobiliària mallorquina arriba als 75 M€ en vendes intermediades el 2026 i supera les 600 operacions des de la seva fundació.",
+   "title": "Nappo inaugura la seva sisena oficina a Santa Ponça i anuncia una expansió per al 2027",
+   "summary": "L'agència immobiliària Nappo obre la seva sisena seu a Santa Ponça i revela plans per a una nova oficina a Jaume III l'any vinent, consolidant la seva presència a Mallorca.",
    "body": [
-    "L'empresa Nappo ha inaugurat la seva sisena oficina a Santa Ponça, consolidant la seva presència al mercat immobiliari de Mallorca. Segons el mitjà, la firma preveu obrir una setena oficina a l'avinguda Jaume III durant el 2027.",
-    "El 2026, la companyia ha intermediat vendes per valor de 75 M€ i ha superat les 600 compravendes des de la seva fundació. L'empresa es situa entre les principales firmes del sector a la illa."
+    "Nappo, una de les agències immobiliàries més actives de l'illa, ha inaugurat la seva sisena oficina al municipi de Santa Ponça, segons l'anunci publicat el 19 de desembre. L'obertura forma part d'una estratègia d'expansió que l'empresa duu desenvolupant des de la seva fundació.",
+    "En el mateix comunicat, l'empresa ha informat que durant el 2026 ha intermediat vendes per un total de 75 milions d'euros i ha superat les 600 compravendes realitzades des dels seus inicis. A més, Nappo ha anunciat l'obertura d'una setena oficina a la zona de Jaume III per al 2027, reforçant la seva posició entre les principals firmes immobiliàries de Mallorca."
    ]
   },
-  "facts": [],
+  "facts": [
+   {
+    "es": "Nappo inaugura su sexta oficina en Santa Ponça",
+    "ca": "Nappo inaugura la seva sisena oficina a Santa Ponça",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Alcanzó 75 millones de euros en ventas intermediadas en 2026",
+    "ca": "Va assolir 75 milions d'euros en vendes intermedies al 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Superó las 600 compraventas desde su fundación",
+    "ca": "Va superar les 600 compravendes des de la seva fundació",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Anunció la apertura de una séptima oficina en Jaume III para 2027",
+    "ca": "Anuncià l'obertura d'una setena oficina a Jaume III per al 2027",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-20T02:21:25.970Z",
+  "updatedAt": "2026-12-26T01:42:38.729Z",
   "slug": "nappo-abre-su-sexta-oficina-en-santa-ponca-y-preve-una-septima-en-79ca9",
-  "status": "single",
+  "status": "verified",
   "image": {
    "url": "https://estaticos-cdn.prensaiberica.es/clip/7f902c65-037a-4dc2-afd7-546b3166b8ac_16-9-aspect-ratio_default_0_x1024y512.jpg",
    "sourceId": "diariodemallorca",
@@ -49938,26 +50816,6 @@
   ]
  },
  {
-  "id": "ste63a41728d",
-  "createdAt": "2026-12-19T00:24:29.051Z",
-  "firstPublished": "2026-12-18T23:01:00.000Z",
-  "articles": [
-   {
-    "id": "067792f15f90",
-    "url": "https://www.ultimahora.es/promociones-sorteos/articulos/2026/12/19/2771169/vuelve-ilusion-navidena-los-premios-oro-juego.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Vuelve la ilusión navideña con los 50 Premios de Oro en juego",
-    "published": "2026-12-18T23:01:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-18T23:01:00.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-19T00:25:35.859Z",
-  "hidden": true
- },
- {
   "id": "sta2efdb74f1",
   "createdAt": "2026-12-19T00:24:29.051Z",
   "firstPublished": "2026-12-18T22:46:09.000Z",
@@ -50482,46 +51340,6 @@
   }
  },
  {
-  "id": "st6f751f18d2",
-  "createdAt": "2026-12-19T00:24:29.051Z",
-  "firstPublished": "2026-12-18T22:21:23.000Z",
-  "articles": [
-   {
-    "id": "a8522fe03950",
-    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/18/2773209/ibiza-despide-del-ano-una-derrota-ante-murcia-cae-del-playoff.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La UD Ibiza se despide del año con una derrota ante el Murcia y se cae del 'playoff'",
-    "published": "2026-12-18T22:21:23.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-18T22:21:23.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T00:25:48.769Z",
-  "hidden": true
- },
- {
-  "id": "st5386597726",
-  "createdAt": "2026-12-19T00:24:29.051Z",
-  "firstPublished": "2026-12-18T22:15:15.000Z",
-  "articles": [
-   {
-    "id": "535ec47d1662",
-    "url": "https://www.arabalears.cat/politica/vols-sortir-fotos-governa-no-ploris_1_5946483.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Si vols sortir a les fotos, governa i no ploris",
-    "published": "2026-12-18T22:15:15.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-18T22:15:15.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-19T00:25:51.865Z",
-  "hidden": true
- },
- {
   "id": "stadaefe633c",
   "createdAt": "2026-12-19T00:24:29.051Z",
   "firstPublished": "2026-12-18T22:14:00.000Z",
@@ -50581,46 +51399,6 @@
   "distinctFrom": [
    "st39daf5f531"
   ]
- },
- {
-  "id": "st1eccb2cff8",
-  "createdAt": "2026-12-19T00:24:29.051Z",
-  "firstPublished": "2026-12-18T21:19:26.000Z",
-  "articles": [
-   {
-    "id": "5a90395d3a49",
-    "url": "https://www.arabalears.cat/societat/consumir-allo-produim-repte-camp-mallorqui_1_5947613.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Consumir allò que produïm: el repte del camp mallorquí",
-    "published": "2026-12-18T21:19:26.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-18T21:19:26.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T00:25:58.489Z",
-  "hidden": true
- },
- {
-  "id": "st2f6c5e426a",
-  "createdAt": "2026-12-19T00:24:29.051Z",
-  "firstPublished": "2026-12-18T21:18:41.000Z",
-  "articles": [
-   {
-    "id": "874b39754f84",
-    "url": "https://www.arabalears.cat/societat/terra-rebost-afegit-produccio-local_1_5947577.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "De la terra al rebost: el valor afegit de la producció local",
-    "published": "2026-12-18T21:18:41.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-18T21:18:41.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T00:26:06.308Z",
-  "hidden": true
  },
  {
   "id": "stcaf84e2053",
@@ -135780,133 +136558,6 @@
   "writeErrors": 1
  },
  {
-  "id": "st84abfc6bef",
-  "createdAt": "2026-11-25T23:17:27.167Z",
-  "firstPublished": "2026-11-25T18:47:44.000Z",
-  "articles": [
-   {
-    "id": "fae136a9f295",
-    "url": "https://www.dbalears.cat/balears/cultura/2026/11/25/424371/palma-ret-homenatge-consistorial-exquisit-joan-alcover-seu-poeta-mes-distingit.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Palma ret un homenatge consistorial i exquisit a Joan Alcover, el seu poeta més distingit",
-    "published": "2026-11-25T22:57:00.000Z"
-   },
-   {
-    "id": "25e3249d4eb9",
-    "url": "https://www.diariodemallorca.es/cultura/2026/11/25/balanguera-cuatro-poemas-joan-alcover-136855838.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "'La Balanguera' y cuatro poemas de Joan Alcover ponen el broche a los actos del centenario",
-    "published": "2026-11-25T20:02:22.000Z"
-   },
-   {
-    "id": "d3b1173207e9",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/25/2757723/sala-sessions-acoge-homenaje-institucional-joan-alcover-conmemoracion-del-centenario-fallecimiento.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Ajuntament y la OCB cierran el año Joan Alcover con un homenaje al poeta",
-    "published": "2026-11-25T19:06:00.000Z"
-   },
-   {
-    "id": "faa78d239965",
-    "url": "https://www.arabalears.cat/cultura/palma-culmina-homenatges-poeta-joan-alcover-centenari-seva-mort_1_5923174.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Palma culmina els homenatges al poeta Joan Alcover en el centenari de la seva mort",
-    "published": "2026-11-25T18:54:06.000Z"
-   },
-   {
-    "id": "495995e38128",
-    "url": "https://ib3.org/palma-homenatja-joan-alcover-en-el-centenari-de-la-seva-mort",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Palma homenatja Joan Alcover en el centenari de la seva mort",
-    "published": "2026-11-25T18:47:44.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-25T22:57:00.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-11-25T23:17:32.355Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "El Ayuntamiento de Palma cierra el Año Joan Alcover con un homenaje en el salón de plenos",
-   "summary": "Las autoridades municipales y la Obra Cultural Balear han rendido homenaje al poeta mallorquín en el centenario de su fallecimiento.",
-   "body": [
-    "El salón de plenos del Ayuntamiento de Palma ha acogido este miércoles por la tarde el acto final de la programación del Año Joan Alcover, declarado por el Govern de les Illes Balears con motivo del centenario de la muerte del poeta, ensayista y político. Javier Bonet, primer teniente de alcalde y concejal de Cultura, ha presidido el homenaje, que ha contado con la presencia de Antoni Llabrés, presidente de la Obra Cultural Balear (OCB), y Pere Joan Pons, delegado del Govern en Baleares.",
-    "Durante el acto se interpretó la versión instrumental de 'La Balanguera', el himno de Mallorca inspirado en uno de los poemas más conocidos de Alcover, a cargo de la Banda Municipal de Música de Palma. Según el Diario de Mallorca, el himno sonó mientras se depositaban claveles blancos a los pies de la estatua del poeta en el Jardinet de la Reina.",
-    "En la apertura del acto, los organizadores destacaron la relevancia del espacio, ya que Alcover se sentó en esas mismas sillas durante su etapa como regidor de Cort. El evento ha servido para poner el punto final a las celebraciones institucionales dedicadas a la figura del autor de la letra del himno balear."
-   ]
-  },
-  "ca": {
-   "title": "L'Ajuntament de Palma tanca l'Any Joan Alcover amb un homenatge al saló de plens",
-   "summary": "Les autoritats municipals i l'Obra Cultural Balear han rendit homenatge al poeta mallorquí en el centenari de la seva mort.",
-   "body": [
-    "El saló de plens de l'Ajuntament de Palma ha acollit aquest dimecres capvespre l'acte final de la programació de l'Any Joan Alcover, declarat pel Govern de les Illes Balears amb motiu del centenari de la mort del poeta, assagista i polític. Javier Bonet, primer tinent de batle i regidor de Cultura, ha presidit l'homenatge, que ha comptat amb la presència d'Antoni Llabrés, president de l'Obra Cultural Balear (OCB), i Pere Joan Pons, delegat del Govern a les Balears.",
-    "Durant l'acte s'ha interpretat la versió instrumental de La Balanguera, l'himne de Mallorca inspirat en un dels poemes més coneguts d'Alcover, a càrrec de la Banda Municipal de Música de Palma. Segons el Diario de Mallorca, l'himne ha sonat mentre es dipositaven claveles blancs als peus de l'estàtua del poeta al Jardinet de la Reina.",
-    "A l'obertura de l'acte, els organitzadors han destacat la rellevància de l'espai, ja que Alcover va seure en aquestes mateixes cadires durant la seva etapa com a regidor de Cort. L'esdeveniment ha servit per posar punt final a les celebracions institucionals dedicades a la figura de l'autor de la lletra de l'himne balear."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El acto se celebró en el salón de plenos del Ayuntamiento de Palma.",
-    "ca": "L'acte s'ha celebrat al saló de plens de l'Ajuntament de Palma.",
-    "sources": [
-     "arabalears",
-     "ultimahora",
-     "dbalears"
-    ]
-   },
-   {
-    "es": "Javier Bonet, primer teniente de alcalde, presidió el homenaje.",
-    "ca": "Javier Bonet, primer tinent de batle, ha presidit l'homenatge.",
-    "sources": [
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Asistieron el presidente de la OCB, Antoni Llabrés, y el delegado del Govern, Pere Joan Pons.",
-    "ca": "Hi han assistit el president de l'OCB, Antoni Llabrés, i el delegat del Govern, Pere Joan Pons.",
-    "sources": [
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Se interpretó la versión instrumental de 'La Balanguera' por la Banda Municipal de Música de Palma.",
-    "ca": "S'ha interpretat la versió instrumental de La Balanguera per la Banda Municipal de Música de Palma.",
-    "sources": [
-     "ib3",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El acto cierra la programación del Año Joan Alcover.",
-    "ca": "L'acte tanca la programació de l'Any Joan Alcover.",
-    "sources": [
-     "arabalears",
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-25T23:17:32.355Z",
-  "slug": "el-ayuntamiento-de-palma-cierra-el-ano-joan-alcover-con-un-homenaje-c6bef",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/c19c559a-b265-4997-a8e4-8e9d3f6b79ea_16-9-aspect-ratio_default_0_x609y260.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/cultura/2026/11/25/balanguera-cuatro-poemas-joan-alcover-136855838.html"
-  },
-  "distinctFrom": [
-   "st920901c4f1"
-  ]
- },
- {
   "id": "sta0f33a03b5",
   "createdAt": "2026-11-25T23:17:27.167Z",
   "firstPublished": "2026-11-25T15:50:27.000Z",
@@ -136644,282 +137295,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/25/2756707/cel-blau-cierra-anos-historia-playa-palma-muda-ciutat-jardi.html"
   }
- },
- {
-  "id": "st236196f08a",
-  "createdAt": "2026-11-25T23:17:27.167Z",
-  "firstPublished": "2026-11-24T21:52:00.000Z",
-  "articles": [
-   {
-    "id": "793f6b005b06",
-    "url": "https://www.noudiari.es/local-ibiza/una-marcha-de-mujeres-rompe-el-silencio-en-ibiza-ante-el-negacionismo-de-la-violencia-machista/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "Una marcha de mujeres rompe el silencio en Ibiza ante el negacionismo de la violencia machista",
-    "published": "2026-11-25T19:40:40.000Z"
-   },
-   {
-    "id": "a89f76dcd0f6",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/25/2757783/marcha-solo-para-mujeres-ibiza-para-exigir-fin-violencia-machista.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Marcha sólo para mujeres en Ibiza para exigir el fin de la violencia machista",
-    "published": "2026-11-25T19:36:00.000Z"
-   },
-   {
-    "id": "7e0641c8ca1c",
-    "url": "https://www.arabalears.cat/politica/centenars-persones-clamen-violencia-masclista-palma_1_5923249.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Centenars de persones clamen contra la violència masclista a Palma",
-    "published": "2026-11-25T19:17:43.000Z"
-   },
-   {
-    "id": "0a5f8455b253",
-    "url": "https://ib3.org/centenars-de-persones-clamen-contra-la-violencia-masclista-en-dues-manifestacions-a-palma",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Centenars de persones clamen contra la violència masclista en dues manifestacions a Palma",
-    "published": "2026-11-25T19:02:24.000Z"
-   },
-   {
-    "id": "32d72c36fe6f",
-    "url": "https://www.dbalears.cat/balears/balears/2026/11/24/424339/lluita-contra-les-violencies-masclistes-prendra-els-carrers-palma-amb-boicot-ajuntament.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "La lluita contra les violències masclistes prendrà els carrers de Palma (amb el boicot de l’Ajuntament)",
-    "published": "2026-11-24T21:52:00.000Z"
-   },
-   {
-    "id": "12466fbb28b7",
-    "url": "https://www.dbalears.cat/balears/balears/2026/11/25/424369/dues-manifestacions-contra-les-violencies-masclistes-per-trencar-sostres-vidre-pero-garantint-tothom-tengui-sostre.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Dues manifestacions contra les violències masclistes per trencar sostres de vidre, però garantint que tothom tengui sostre",
-    "published": "2026-11-25T22:38:00.000Z"
-   },
-   {
-    "id": "5b4844185135",
-    "url": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/11/25/movimiento-transfeminista-toma-centro-palma-136860019.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El movimiento transfeminista toma el centro de Palma este 25N contra la cara económica de la violencia machista: \"Queremos tiempo para poder disfrutar de la vida\"",
-    "published": "2026-11-25T21:56:27.000Z"
-   },
-   {
-    "id": "e1b7e69993b9",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/11/25/mujeres-vuelven-calles-25n-principales-ciudades-espanolas-contra-violencia-genero-136858586.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Las mujeres toman las calles de las principales ciudades españolas contra la violencia de género",
-    "published": "2026-11-25T20:57:29.000Z"
-   },
-   {
-    "id": "6305988ffcbd",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/25/movimiento-transfeminista-palma-feminismo-25n-vivienda-manifestacion-violencia-machista-136840134.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El movimiento transfeminista toma el centro de Palma este 25N contra la cara económica de la violencia machista: \"Queremos tiempo para poder disfrutar de la vida\"",
-    "published": "2026-11-25T20:06:44.000Z"
-   },
-   {
-    "id": "d0b18204b4c8",
-    "url": "https://www.ultimahora.es/noticias/local/2026/11/25/2757797/feminismo-clasico-moviliza-medio-millar-personas-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El feminismo clásico moviliza a medio millar de personas en Palma",
-    "published": "2026-11-25T20:04:53.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-25T22:38:00.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-11-26T05:26:33.823Z",
-  "islands": [
-   "mallorca",
-   "ibiza"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Las movilizaciones del 25N recorren Palma e Ibiza contra la violencia machista",
-   "summary": "Cientos de personas se han manifestado este 25 de noviembre en Palma e Ibiza con motivo del Día Internacional de la Eliminación de la Violencia contra las Mujeres.",
-   "body": [
-    "En Palma, el movimiento feminista ha marchado de forma dividida en dos convocatorias diferenciadas por las calles del centro de la ciudad para reclamar el cese de las agresiones machistas y reivindicar derechos. Una de estas marchas, organizada por la Coordinadora Transfeminista de Mallorca bajo el lema 'Pa, sostre i treball per a totes', ha reunido a unas 600 personas según datos de la Policía Nacional difundidos por Diario de Mallorca. Esta marcha salió a las 18:30 horas de la plaza de España en dirección a Cort.",
-    "Por su parte, en Ibiza, alrededor de 150 mujeres convocadas por la Comisión 8M han participado en una marcha silenciosa vestidas de negro desde la plaza de Vila hasta las dependencias judiciales, acompañadas por el sonido de un tambor, para denunciar las violencias machistas."
-   ]
-  },
-  "ca": {
-   "title": "Les mobilitzacions del 25N recorren Palma i Eivissa contra la violència masclista",
-   "summary": "Centenars de persones s'han manifestat aquest 25 de novembre a Palma i Eivissa amb motiu del Dia Internacional per a l'Erradicació de la Violència contra les Dones.",
-   "body": [
-    "A Palma, el moviment feminista ha sortit al carrer dividit en dues convocatòries diferenciades pel centre de la ciutat per reclamar la fi de les agressions masclistes i defensar els drets assolits. Una d'aquestes marxes, convocada per la Coordinadora Transfeminista de Mallorca sota el lema 'Pa, sostre i treball per a totes', ha aplegat unes 600 persones segons dades de la Policia Nacional recollides per Diario de Mallorca. La mobilització ha començat a les 18.30 hores a la plaça d'Espanya i ha finalitzat a Cort.",
-    "D'altra banda, a Eivissa, prop de 150 dones convocades per la Comissió 8M han participat en una marxa silenciosa vestides de dol des de la plaça de la Vila fins als jutjats, acompanyades pel ritme d'un tambor, per denunciar les violències masclistes."
-   ]
-  },
-  "facts": [
-   {
-    "es": "En Palma se celebraron dos manifestaciones independientes con motivo del 25N.",
-    "ca": "A Palma es varen celebrar dues manifestacions independents amb motiu del 25N.",
-    "sources": [
-     "dbalears",
-     "ib3",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Unas 600 personas asistieron a la manifestación transfeminista en Palma según la Policía Nacional.",
-    "ca": "Unes 600 persones varen assistir a la manifestació transfeminista a Palma segons la Policia Nacional.",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Unas 150 mujeres marcharon de negro en Ibiza convocadas por la Comisión 8M.",
-    "ca": "Unes 150 dones varen marxar de dol a Eivissa convocades per la Comissió 8M.",
-    "sources": [
-     "noudiari",
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T05:26:33.823Z",
-  "slug": "centenares-de-personas-protestan-contra-la-violencia-machista-en-6f08a",
-  "status": "verified",
-  "image": {
-   "url": "https://static1.ara.cat/clip/52150218-9857-4e26-9c01-b1cbaba14d29_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/politica/centenars-persones-clamen-violencia-masclista-palma_1_5923249.html"
-  },
-  "distinctFrom": [
-   "st44be5e7501",
-   "std3ad9dbb2e",
-   "st0a753750d2",
-   "st7b88548b56"
-  ]
- },
- {
-  "id": "stc46b27e4dc",
-  "createdAt": "2026-11-25T04:06:57.405Z",
-  "firstPublished": "2026-11-24T21:52:00.000Z",
-  "articles": [
-   {
-    "id": "32d72c36fe6f",
-    "url": "https://www.dbalears.cat/balears/balears/2026/11/24/424339/lluita-contra-les-violencies-masclistes-prendra-els-carrers-palma-amb-boicot-ajuntament.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "La lluita contra les violències masclistes prendrà els carrers de Palma (amb el boicot de l’Ajuntament)",
-    "published": "2026-11-24T21:52:00.000Z"
-   },
-   {
-    "id": "12466fbb28b7",
-    "url": "https://www.dbalears.cat/balears/balears/2026/11/25/424369/dues-manifestacions-contra-les-violencies-masclistes-per-trencar-sostres-vidre-pero-garantint-tothom-tengui-sostre.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Dues manifestacions contra les violències masclistes per trencar sostres de vidre, però garantint que tothom tengui sostre",
-    "published": "2026-11-25T22:38:00.000Z"
-   },
-   {
-    "id": "5b4844185135",
-    "url": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/11/25/movimiento-transfeminista-toma-centro-palma-136860019.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El movimiento transfeminista toma el centro de Palma este 25N contra la cara económica de la violencia machista: \"Queremos tiempo para poder disfrutar de la vida\"",
-    "published": "2026-11-25T21:56:27.000Z"
-   },
-   {
-    "id": "e1b7e69993b9",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/11/25/mujeres-vuelven-calles-25n-principales-ciudades-espanolas-contra-violencia-genero-136858586.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Las mujeres toman las calles de las principales ciudades españolas contra la violencia de género",
-    "published": "2026-11-25T20:57:29.000Z"
-   },
-   {
-    "id": "6305988ffcbd",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/25/movimiento-transfeminista-palma-feminismo-25n-vivienda-manifestacion-violencia-machista-136840134.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El movimiento transfeminista toma el centro de Palma este 25N contra la cara económica de la violencia machista: \"Queremos tiempo para poder disfrutar de la vida\"",
-    "published": "2026-11-25T20:06:44.000Z"
-   },
-   {
-    "id": "d0b18204b4c8",
-    "url": "https://www.ultimahora.es/noticias/local/2026/11/25/2757797/feminismo-clasico-moviliza-medio-millar-personas-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El feminismo clásico moviliza a medio millar de personas en Palma",
-    "published": "2026-11-25T20:04:53.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-25T22:38:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-25T23:18:30.435Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Manifestaciones en Palma contra la violencia machista el 25 de noviembre",
-   "summary": "Varias movilizaciones se llevaron a cabo en Palma el 25N para denunciar la violencia de género, con cifras de asistencia que difieren entre fuentes.",
-   "body": [
-    "El miércoles 25 de noviembre se celebraron dos manifestaciones en Palma con motivo del Día Internacional de la Eliminación de la Violencia contra la Mujer. Según la Coordinadora Transfeminista de Mallorca, la marcha inició a las 18:30 en la Plaça d’Espanya y recorrió la calle San Miquel, la Plaça Major y la calle Colom hasta la Plaça de Cort.",
-    "El número de participantes varía según los medios: el Diario de Mallorca informa que unas 600 personas fueron contabilizadas por la Policía Nacional, mientras que Última Hora indica que el Moviment Feminista de Mallorca estimó 500 asistentes y la Policía redujo la cifra a 300.",
-    "Ambas fuentes coinciden en que la convocatoria se realizó bajo el lema “Pa, sostre i treball per a totes” y que la movilización se enmarca en la lucha contra la violencia machista.",
-    "Los organizadores fueron la Coordinadora Transfeminista de Mallorca (según el Diario de Mallorca) y el Moviment Feminista de Mallorca (según Última Hora)."
-   ]
-  },
-  "ca": {
-   "title": "Manifestacions a Palma contra la violència masclista el 25 de novembre",
-   "summary": "Diverses mobilitzacions es van dur a terme a Palma el 25N per denunciar la violència de gènere, amb xifres d'assistència que difereixen entre fonts.",
-   "body": [
-    "Dimecres 25 de novembre es van celebrar dues manifestacions a Palma amb motiu del Dia Internacional de l'Eliminació de la Violència contra la Dona. Segons la Coordinadora Transfeminista de Mallorca, la marxa va començar a les 18:30 a la Plaça d’Espanya i va recórrer el carrer Sant Miquel, la Plaça Major i el carrer Colom fins a la Plaça de Cort.",
-    "El nombre de participants varia segons els mitjans: el Diario de Mallorca informa que unes 600 persones van ser comptades per la Policia Nacional, mentre que Última Hora indica que el Moviment Feminista de Mallorca va estimar 500 assistents i la Policia va reduir la xifra a 300.",
-    "Ambdues fonts coincideixen que la convocatòria es va realitzar sota el lema “Pa, sostre i treball per a totes” i que la mobilització s'emmarca en la lluita contra la violència masclista.",
-    "Els organitzadors van ser la Coordinadora Transfeminista de Mallorca (segons el Diario de Mallorca) i el Moviment Feminista de Mallorca (segons Última Hora)."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Dos manifestaciones se realizaron en Palma el 25 de noviembre",
-    "ca": "Dues manifestacions es van realitzar a Palma el 25 de novembre",
-    "sources": [
-     "dbalears",
-     "diariodemallorca",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "La marcha comenzó a las 18:30 en la Plaza de España y recorrió San Miquel, Plaza Mayor y Colom hasta Cort",
-    "ca": "La marxa va començar a les 18:30 a la Plaça d’Espanya i va recórrer Sant Miquel, Plaça Major i Colom fins a Cort",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Número de participantes: 600 (Policía, Diario de Mallorca), 500 estimados por el Moviment, 300 según Policía (Última Hora)",
-    "ca": "Nombre de participants: 600 (Policia, Diario de Mallorca), 500 estimats pel Moviment, 300 segons la Policia (Última Hora)",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-11-25T23:18:30.435Z",
-  "slug": "manifestaciones-en-palma-contra-la-violencia-machista-el-25-de-7e4dc",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/33d17b4b-a13c-4d3c-ad92-561c9e3eaba5_16-9-aspect-ratio_default_0_x1000y444.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/fotos/diario-de-palma/2026/11/25/movimiento-transfeminista-toma-centro-palma-136860019.html"
-  },
-  "hidden": true,
-  "mergedInto": "st236196f08a"
  },
  {
   "id": "st6b0f2270e2",
