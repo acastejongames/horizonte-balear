@@ -1,5 +1,277 @@
 [
  {
+  "id": "st9838933b8c",
+  "createdAt": "2026-12-26T23:36:15.501Z",
+  "firstPublished": "2026-12-26T22:13:57.000Z",
+  "articles": [
+   {
+    "id": "fbede461659c",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/26/nuevas-generaciones-toman-palabra-xacota-ibiza-137846311.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Las nuevas generaciones toman la palabra en la 'xacota pagesa' de Ibiza",
+    "published": "2026-12-26T22:13:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T22:13:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:38:42.655Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Francisca Ferrer, de 90 años, sigue ganando la xacota pagesa de Ibiza",
+   "summary": "La anciana ibicenca, participante habitual del concurso de salsa de Nadal, afirma que el secreto del éxito es un buen caldo de pollo.",
+   "body": [
+    "Francisca Ferrer Colomar, de 90 años y nacida en Sant Llorenç, ha participado durante cuatro décadas en el concurso de elaboración de la salsa de Nadal que organiza la Colla Sa Bodega en colaboración con el Ayuntamiento de Ibiza, en el marco de la tradicional xacota pagesa. Según sus propias palabras, \"cuanto más buena quieres hacerla, más mal te sale\", y asegura haber ganado el certamen \"docenas de veces\".",
+    "Para la concursante, el ingrediente clave para triunfar es \"emplear un buen caldo de pollo\". La xacota pagesa, evento gastronómico que reúne a los vecinos de la isla, sigue siendo una cita importante del calendario cultural ibicenco, donde la salsa de Nadal, postre típico de las Pitiusas, ocupa un lugar destacado."
+   ]
+  },
+  "ca": {
+   "title": "Francisca Ferrer, de 90 anys, segueix guanyant la xacota pagesa d'Eivissa",
+   "summary": "L'anciana eivissenca, participant habitual del concurs de salsa de Nadal, afirma que el secret de l'èxit és un bon brou de pollastre.",
+   "body": [
+    "Francisca Ferrer Colomar, de 90 anys i nascuda a Sant Llorenç, ha participat durant quatre dècades al concurs d'elaboració de la salsa de Nadal que organitza la Colla Sa Bodega en col·laboració amb l'Ajuntament d'Eivissa, dins del marc de la tradicional xacota pagesa. Segons les seves pròpies paraules, \"com més bona vols fer-la, més mal et surt\", i assegura haver guanyat el certamen \"docenes de vegades\".",
+    "Per a la concursant, l'ingredient clau per triomfar és \"emplear un bon brou de pollastre\". La xacota pagesa, esdeveniment gastronòmic que reuneix els veïns de l'illa, continua sent una cita important del calendari cultural eivissenc, on la salsa de Nadal, postre típic de les Pitiüses, ocupa un lloc destacat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Francisca Ferrer Colomar, de 90 años, nacida en Sant Llorenç, participa desde hace cuatro décadas en el concurso de salsa de Nadal organizado por la Colla Sa Bodega y el Ayuntamiento de Ibiza",
+    "ca": "Francisca Ferrer Colomar, de 90 anys, nascuda a Sant Llorenç, participa des de fa quatre dècades al concurs de salsa de Nadal organitzat per la Colla Sa Bodega i l'Ajuntament d'Eivissa",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:38:42.655Z",
+  "slug": "francisca-ferrer-de-90-anos-sigue-ganando-la-xacota-pagesa-de-ibiza-33b8c",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/f11c1091-a12c-4fef-bb87-3dcb640ebcd5_16-9-aspect-ratio_default_0_x609y270.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/nuevas-generaciones-toman-palabra-xacota-ibiza-137846311.html"
+  }
+ },
+ {
+  "id": "st9c3644f123",
+  "createdAt": "2026-12-26T23:36:15.501Z",
+  "firstPublished": "2026-12-26T20:36:30.000Z",
+  "articles": [
+   {
+    "id": "56b1ee863dd0",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/26/fibwi-mallorca-despide-2026-olvidar-137847066.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Fibwi Mallorca se despide de un 2026 para olvidar con una derrota en San Sebastián",
+    "published": "2026-12-26T20:42:49.000Z"
+   },
+   {
+    "id": "13f6bffe0732",
+    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/12/26/2777401/fibwi-despide-ano-una-nueva-derrota.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Fibwi despide el año con una nueva derrota",
+    "published": "2026-12-26T20:36:30.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T20:42:49.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T23:36:37.032Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Fibwi Mallorca Bàsquet Palma cae ante Gipuzkoa Basket y cierra el año con ocho derrotas seguidas",
+   "summary": "El conjunto palmesano perdió por 98-89 en San Sebastián, acumulando su octava derrota consecutiva en la liga.",
+   "body": [
+    "El Fibwi Mallorca Bàsquet Palma no ha logrado cerrar el año 2026 con una victoria y ha caído por 98-89 ante el Inveready Gipuzkoa Basket en el pabellón Josean Gasca, según informan Diario de Mallorca y Última Hora. Este resultado supone la octava derrota consecutiva del equipo dirigido por Gonzalo Pérez, que se despide de la temporada con un balance negativo.",
+    "El partido comenzó con un parcial de 8-3 favorable a los locales, lo que obligó al técnico mallorquín a solicitar un tiempo muerto cuando el marcador reflejaba un 11-3. Durante gran parte del encuentro, el equipo palmesano se mantuvo a remolque, acusando problemas de acierto y momentos de desconexión que impidieron una reacción efectiva.",
+    "Pese a los intentos de reducir la diferencia, el Fibwi Mallorca no encontró la regularidad necesaria para darle la vuelta al marcador y terminó el año con una nueva derrota en su visita a San Sebastián."
+   ]
+  },
+  "ca": {
+   "title": "El Fibwi Mallorca Bàsquet Palma cau davant del Gipuzkoa Basket i tanca l'any amb vuit derrotes seguides",
+   "summary": "L'equip palmesà va perdre per 98-89 a Sant Sebastià, acumulant la vuita derrota consecutiva a la lliga.",
+   "body": [
+    "El Fibwi Mallorca Bàsquet Palma no ha aconseguit tancar l'any 2026 amb una victòria i ha caigut per 98-89 davant l'Inveready Gipuzkoa Basket al pavelló Josean Gasca, segons informen el Diario de Mallorca i Última Hora. Aquest resultat suposa la vuita derrota consecutiva de l'equip dirigit per Gonzalo Pérez, que tanca la temporada amb un balanç negatiu.",
+    "El partit va començar amb un parcial de 8-3 favorable als locals, cosa que va obligar l'entrenador mallorquí a demanar un temps mort quan el marcador reflectia un 11-3. Durant gran part de l'encontre, l'equip palmesà es va mantenir a remolc, acusant problemes de precisió i moments de desconexió que van impedir una reacció efectiva.",
+    "Malgrat els intents de reduir la diferència, el Fibwi Mallorca no va trobar la regularitat necessària per donar la volta al marcador i va tancar l'any amb una nova derrota a la seva visita a Sant Sebastià."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Fibwi Mallorca perdió por 98-89 ante el Inveready Gipuzkoa Basket.",
+    "ca": "El Fibwi Mallorca va perdre per 98-89 davant l'Inveready Gipuzkoa Basket.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido se disputó en el pabellón Josean Gasca.",
+    "ca": "El partit es va disputar al pavelló Josean Gasca.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Es la octava derrota consecutiva del equipo.",
+    "ca": "És la vuita derrota consecutiva de l'equip.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El entrenador del equipo es Gonzalo Pérez.",
+    "ca": "L'entrenador de l'equip és Gonzalo Pérez.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido comenzó con un parcial de 8-3 para los locales.",
+    "ca": "El partit va començar amb un parcial de 8-3 per als locals.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:36:37.032Z",
+  "slug": "el-fibwi-mallorca-basquet-palma-cae-ante-gipuzkoa-basket-y-cierra-el-4f123",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/1e1f9ddc-2e5d-4db3-9f19-ea37061e79af_16-9-aspect-ratio_default_0_x716y319.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/26/fibwi-mallorca-despide-2026-olvidar-137847066.html"
+  }
+ },
+ {
+  "id": "st9d3e413eaa",
+  "createdAt": "2026-12-26T23:36:15.502Z",
+  "firstPublished": "2026-12-26T20:22:22.000Z",
+  "articles": [
+   {
+    "id": "dedacd2785b7",
+    "url": "https://ib3.org/comercos-oberts-per-baratar-els-regals-que-el-pare-noel-no-ha-encertat",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Comerços oberts per baratar els regals que el Pare Noel no ha encertat",
+    "published": "2026-12-26T20:22:22.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T20:22:22.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:40:52.110Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los comercios de Mallorca abren para intercambiar regalos de Navidad",
+   "summary": "En el día festivo, varios comercios mallorquines mantienen sus puertas abiertas para que los vecinos intercambien los regalos que Santa Claus no ha acertado.",
+   "body": [
+    "A pesar de ser día festivo, los comercios de Mallorca han mantenido sus puertas abiertas, ofreciendo a la ciudadanía la posibilidad de barajar los regalos que el Pare Noel no ha acertado. La iniciativa permite a los vecinos intercambiar artículos y buscar ideas para la carta de los Reyes Magos.",
+    "El flujo de vehículos en el aparcamiento del centro comercial ha sido continuo, reflejando la afluencia de personas interesadas en el intercambio. Según IB3 Notícies, la actividad se ha desarrollado sin incidentes y ha sido bien recibida por la población."
+   ]
+  },
+  "ca": {
+   "title": "Els comerços de Mallorca obren per intercanviar regals de Nadal",
+   "summary": "En el dia festiu, diversos comerços mallorquins mantenen les seves portes obertes perquè els veïns intercanviïn els regals que el Pare Noel no ha encertat.",
+   "body": [
+    "Tot i ser dia festiu, els comerços de Mallorca han mantingut les seves portes obertes, oferint a la ciutadania la possibilitat de baratar els regals que el Pare Noel no ha acabat d’encertar. La iniciativa permet als veïns intercanviar articles i buscar idees per a la carta dels Reis.",
+    "El flux de cotxes a l’aparcament del centre comercial ha estat continu, reflectint l’afluència de persones interessades en l’intercanvi. Segons IB3 Notícies, l’activitat s’ha desenvolupat sense incidents i ha estat ben rebuda per la població."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los comercios de Mallorca abren en día festivo para intercambiar regalos no acertados",
+    "ca": "Els comerços de Mallorca obren en dia festiu per intercanviar regals no encertats",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:40:52.110Z",
+  "slug": "los-comercios-de-mallorca-abren-para-intercambiar-regalos-de-navidad-13eaa",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/36865-compres.jpg",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/comercos-oberts-per-baratar-els-regals-que-el-pare-noel-no-ha-encertat"
+  }
+ },
+ {
+  "id": "st6ddaddb9e9",
+  "createdAt": "2026-12-26T23:36:15.502Z",
+  "firstPublished": "2026-12-26T20:12:51.000Z",
+  "articles": [
+   {
+    "id": "1a7f63d659b5",
+    "url": "https://ib3.org/concurs-de-salsa-de-nadal-i-xacota-pagesa-a-vara-de-rey",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Concurs de salsa de Nadal i xacota pagesa a Vara de Rey",
+    "published": "2026-12-26T20:12:51.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T20:12:51.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:40:57.061Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El concurso de salsa de Nadal se celebra en el paseo de Vara de Rey de Ibiza",
+   "summary": "El paseo de Vara de Rey acoge una vez más el concurso de salsa de Nadal, una competición gastronómica que busca difundir la receta típica de la isla.",
+   "body": [
+    "El paseo de Vara Rey, en Ibiza, ha sido el escenario del concurso de salsa de Nadal, una iniciativa que se celebra anualmente para promover la receta tradicional de la gastronomía eivissenca. El jurado ha evaluado las propuestas según el aspecto, el sabor, el respeto a la receta tradicional y el uso de ingredientes locales.",
+    "Según la información del evento, los participantes presentan sus elaboraciones caseras y compiten por el reconocimiento de los expertos. El objetivo es difundir la salsa de Nadal como un elemento cultural y gastronómico propio de la isla, fomentando la participación de la comunidad y la preservación de la tradición."
+   ]
+  },
+  "ca": {
+   "title": "El concurs de salsa de Nadal es celebra al passeig de Vara de Rey d'Eivissa",
+   "summary": "El passeig de Vara Rey acull una vegada més el concurs de salsa de Nadal, una competició gastronòmica que busca difondre la recepta típica de l'illa.",
+   "body": [
+    "El passeig de Vara Rey, a Eivissa, ha estat l'escenari del concurs de salsa de Nadal, una iniciativa que es celebra anualment per promoure la recepta tradicional de la gastronomia eivissenca. El jurat ha valorat les propostes segons l'aspecte, el gust, el respecte a la recepta tradicional i l'ús d'ingredients locals.",
+    "Segons la informació de l'esdeveniment, els participants presenten les seves elaboracions casolanes i competeixen per al reconeixement dels experts. L'objectiu és difondre la salsa de Nadal com a element cultural i gastronòmic propi de l'illa, fomentant la participació de la comunitat i la preservació de la tradició."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El concurs de salsa de Nadal se celebra en el paseo de Vara de Rey, Ibiza",
+    "ca": "El concurs de salsa de Nadal es celebra al passeig de Vara de Rey, Eivissa",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:40:57.061Z",
+  "slug": "el-concurso-de-salsa-de-nadal-se-celebra-en-el-paseo-de-vara-de-rey-db9e9",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20720317_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/concurs-de-salsa-de-nadal-i-xacota-pagesa-a-vara-de-rey"
+  }
+ },
+ {
   "id": "st8a4d0db7a8",
   "createdAt": "2026-12-26T19:40:17.670Z",
   "firstPublished": "2026-12-26T18:54:57.000Z",
@@ -13,8 +285,109 @@
     "published": "2026-12-26T18:54:57.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T18:54:57.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T18:54:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:40:59.448Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Muere Concepció Oliver, figura clave del panorama musical mallorquín",
+   "summary": "El mundo de la música de Mallorca está de luto tras el fallecimiento de Concepció Oliver, destacada docente y directora coral.",
+   "body": [
+    "Concepció Oliver, reconocida por su labor en la enseñanza musical y la dirección coral, ha fallecido. Su trayectoria estuvo marcada por una profunda dedicación a la formación de nuevas generaciones y al impulso del canto colectivo en las Islas Baleares.",
+    "Según informa Última Hora, Oliver era una figura destacada del panorama musical de Mallorca, cuya influencia se extendió a lo largo de toda la comunidad coral de la isla."
+   ]
+  },
+  "ca": {
+   "title": "Mor Concepció Oliver, figura clau del panorama musical mallorquí",
+   "summary": "El món de la música de Mallorca està de dol després del defunció de Concepció Oliver, destacada docenta i directora coral.",
+   "body": [
+    "Concepció Oliver, reconeguda per la seva tasca en l'ensenyament musical i la direcció coral, ha mort. La seva trajectòria va estar marcada per una profunda dedicació a la formació de noves generacions i a l'impuls del cant col·lectiu a les Illes Balears.",
+    "Segons informa Última Hora, Oliver era una figura destacada del panorama musical de Mallorca, la seva influència es va estendre a tota la comunitat coral de l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Concepció Oliver ha fallecido, figura destacada de la enseñanza musical y dirección coral en Mallorca",
+    "ca": "Concepció Oliver ha mort, figura destacada de l'ensenyament musical i direcció coral a Mallorca",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:40:59.448Z",
+  "slug": "muere-concepcio-oliver-figura-clave-del-panorama-musical-mallorquin-db7a8",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4904627.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/26/2777371/luto-coral-universitaria-les-illes-balears-por-muerte-concepcio-oliver-figura-clave-panorama-musical-mallorca.html"
+  }
+ },
+ {
+  "id": "st078647229e",
+  "createdAt": "2026-12-26T23:36:15.502Z",
+  "firstPublished": "2026-12-26T18:08:47.000Z",
+  "articles": [
+   {
+    "id": "0096465acf6d",
+    "url": "https://www.mallorcadiario.com/baleares-convoca-los-primeros-premios-para-reconocer-la-conciliacion-laboral-y-familiar",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Baleares convoca los primeros premios para reconocer la conciliación laboral y familiar",
+    "published": "2026-12-26T18:08:47.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T18:08:47.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:02.388Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Govern convoca los Premios Balears Concilia 2027",
+   "summary": "El Govern de les Illes Balears ha anunciado la convocatoria de los Premios Balears Concilia 2027 para premiar a las empresas que fomenten la conciliación laboral y familiar.",
+   "body": [
+    "El Govern ha lanzado la convocatoria de los Premios Balears Concilia 2027, una iniciativa destinada a reconocer a las empresas que faciliten la conciliación entre la vida laboral y familiar. La convocatoria, publicada el 26 de diciembre de 2026, invita a las compañías a presentar sus propuestas para optar a los galardones.",
+    "Según la información difundida, los premios buscan destacar buenas prácticas en materia de horarios flexibles, permisos parentales, teletrabajo y otras medidas que favorezcan el equilibrio entre trabajo y vida personal. El objetivo es incentivar a más empresas a adoptar políticas que mejoren la calidad de vida de sus empleados."
+   ]
+  },
+  "ca": {
+   "title": "El Govern convoca els Premis Balears Concilia 2027",
+   "summary": "El Govern de les Illes Balears ha anunciat la convocatòria dels Premis Balears Concilia 2027 per premiar les empreses que fomentin la conciliació laboral i familiar.",
+   "body": [
+    "El Govern ha llançat la convocatòria dels Premis Balears Concilia 2027, una iniciativa destinada a reconèixer les empreses que faciliten la conciliació entre la vida laboral i familiar. La convocatòria, publicada el 26 de desembre de 2026, convida les companyies a presentar les seves propostes per optar als guardons.",
+    "Segons la informació difosa, els premis busquen destacar bones pràctiques en matèria d'horaris flexibles, permisos parentals, teletreball i altres mesures que afavoreixin l'equilibri entre treball i vida personal. L'objectiu és incentivar més empreses a adoptar polítiques que millorin la qualitat de vida dels seus treballadors."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Govern convoca los Premios Balears Concilia 2027",
+    "ca": "El Govern convoca els Premis Balears Concilia 2027",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Los premios reconocen a empresas que faciliten la conciliación laboral y familiar",
+    "ca": "Els premis reconeixen les empreses que faciliten la conciliació laboral i familiar",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:02.388Z",
+  "slug": "el-govern-convoca-los-premios-balears-concilia-2027-7229e",
+  "status": "single"
  },
  {
   "id": "sted8a5f69ec",
@@ -73,7 +446,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/social/4904401.jpg",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/26/2777335/gran-gesto-adrian-guirado-cedio-victoria-dani-planells-mini-maraton-sant-bartomeu.html"
-  }
+  },
+  "distinctFrom": [
+   "stb0c6da8307"
+  ]
  },
  {
   "id": "st2c812546ae",
@@ -211,7 +587,11 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4904379.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/26/2777321/ibiza-lleva-navidad-hospital-can-misses.html"
-  }
+  },
+  "distinctFrom": [
+   "st1c21582ac8",
+   "st8334074e2c"
+  ]
  },
  {
   "id": "st2ed8237a91",
@@ -374,7 +754,10 @@
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20719345_1.webp",
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/arriba-la-tercera-edicio-de-la-nit-de-les-neules"
-  }
+  },
+  "distinctFrom": [
+   "st5b70974932"
+  ]
  },
  {
   "id": "st67a58a7033",
@@ -453,7 +836,11 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4904499.avif",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/26/2777293/copa-nadal-aguas-abiertas-reune-participantes-portitxol.html"
-  }
+  },
+  "distinctFrom": [
+   "st9f52957aac",
+   "stb3c170a42b"
+  ]
  },
  {
   "id": "st7d29700254",
@@ -597,7 +984,10 @@
    "url": "https://static1.ara.cat/clip/a968f850-0f1e-4eb3-a11f-1930f422f675_source-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/l-habitatge-negoci-asfixia-illencs_1_5953959.html"
-  }
+  },
+  "distinctFrom": [
+   "st8389adc1ce"
+  ]
  },
  {
   "id": "st22816b3711",
@@ -985,8 +1375,49 @@
     "published": "2026-12-26T14:20:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T14:20:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T14:20:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:04.693Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Miquel Vidal recibe el premio Ciutat de Manacor por su ensayo sobre la lengua catalana",
+   "summary": "El doctor en Historia Miquel Vidal ha sido galardonado con el premio Ciutat de Manacor por su obra “Llengua catalana, pròpia de les Illes Balears”.",
+   "body": [
+    "El doctor en Historia Miquel Vidal ha sido premiado en la ceremonia de los Premis Ciutat de Manacor, celebrada el 26 de diciembre de 2026. El galardón reconoce su ensayo titulado “Llengua catalana, pròpia de les Illes Balears”.",
+    "En la entrevista concedida a IB3 Notícies, Vidal afirmó que “parlar català és un dret, però no un deure”, y reflexionó sobre la situación del catalán cuarenta años después de la aprobación de la Ley de Normalización Lingüística."
+   ]
+  },
+  "ca": {
+   "title": "Miquel Vidal rep el premi Ciutat de Manacor per l'assaig sobre la llengua catalana",
+   "summary": "El doctor en Història Miquel Vidal ha estat guardonat amb el premi Ciutat de Manacor per la seva obra “Llengua catalana, pròpia de les Illes Balears”.",
+   "body": [
+    "El doctor en Història Miquel Vidal ha estat guardonat en la cerimònia dels Premis Ciutat de Manacor, celebrada el 26 de desembre de 2026. El guardó reconeix el seu assaig titulat “Llengua catalana, pròpia de les Illes Balears”.",
+    "En l'entrevista concedida a IB3 Notícies, Vidal va afirmar que “parlar català és un dret, però no un deure”, i va reflexionar sobre la situació del català quaranta anys després de l'aprovació de la Llei de Normalització Lingüística."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Miquel Vidal ha sido galardonado con el premio Ciutat de Manacor por su ensayo “Llengua catalana, pròpia de les Illes Balears”.",
+    "ca": "Miquel Vidal ha estat guardonat amb el premi Ciutat de Manacor per l'assaig “Llengua catalana, pròpia de les Illes Balears”.",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:04.693Z",
+  "slug": "miquel-vidal-recibe-el-premio-ciutat-de-manacor-por-su-ensayo-sobre-74b7d",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20718939_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/miquel-vidal-parlar-catala-es-un-dret-pero-no-un-deure"
+  }
  },
  {
   "id": "stfc709d5a64",
@@ -1002,8 +1433,65 @@
     "published": "2026-12-26T14:09:09.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T14:09:09.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T14:09:09.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:07.334Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "HMETC incorpora el simulador dinámico Delta S3 de Ansible Motion",
+   "summary": "El HMETC de Mallorca ha instalado un simulador Delta S3 con rotación de guiñada ilimitada y pantalla de 360 grados en su centro de simulación de 500 m².",
+   "body": [
+    "El Hospital Universitario Son Espases (HMETC) ha incorporado al centro de simulación, que ocupa unos 500 m², el simulador dinámico Delta S3 fabricado por Ansible Motion. El equipo permite una rotación de guiñada ilimitada y cuenta con una pantalla envolvente de 360 grados, lo que facilita la realización de pruebas virtuales de vehículos.",
+    "Según la información publicada por Mallorcadiario.com, el nuevo simulador está pensado para acelerar el desarrollo virtual de vehículos, reduciendo la necesidad de construir prototipos físicos y de utilizar pistas de ensayo reales."
+   ]
+  },
+  "ca": {
+   "title": "HMETC incorpora el simulador dinàmic Delta S3 d'Ansible Motion",
+   "summary": "L'HMETC de Mallorca ha instal·lat un simulador Delta S3 amb rotació de guiñada il·limitada i pantalla de 360 graus al seu centre de simulació de 500 m².",
+   "body": [
+    "L'Hospital Universitari Son Espases (HMETC) ha incorporat al centre de simulació, que ocupa uns 500 m², el simulador dinàmic Delta S3 fabricat per Ansible Motion. L'equip permet una rotació de guiñada il·limitada i disposa d'una pantalla immersiva de 360 graus, facilitant la realització de proves virtuals de vehicles.",
+    "Segons la informació publicada per Mallorcadiario.com, el nou simulador està pensat per accelerar el desenvolupament virtual de vehicles, reduint la necessitat de construir prototips físics i d'utilitzar pistes d'assaig reals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "HMETC ha instal·lat el simulador Delta S3 de Ansible Motion",
+    "ca": "HMETC ha instal·lat el simulador Delta S3 d'Ansible Motion",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El simulador ofereix rotació de guiñada il·limitada i pantalla de 360 graus",
+    "ca": "El simulador ofereix rotació de guiñada il·limitada i pantalla de 360 graus",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El centre de simulació ocupa uns 500 m²",
+    "ca": "El centre de simulació ocupa uns 500 m²",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Permet accelerar el desenvolupament virtual de vehicles i reduir prototips físics",
+    "ca": "Permet accelerar el desenvolupament virtual de vehicles i reduir prototips físics",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:07.334Z",
+  "slug": "hmetc-incorpora-el-simulador-dinamico-delta-s3-de-ansible-motion-d5a64",
+  "status": "single"
  },
  {
   "id": "st487ece3d22",
@@ -1313,7 +1801,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-26T13:01:49.000Z"
+  "lastArticleAt": "2026-12-26T13:01:49.000Z",
+  "writeErrors": 1
  },
  {
   "id": "st1697d52d69",
@@ -1441,7 +1930,12 @@
   "contradiction": false,
   "updatedAt": "2026-12-26T15:26:09.023Z",
   "slug": "marga-prohens-lamenta-la-muerte-de-nadal-bernat-c7c6c",
-  "status": "single"
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/mujer-hablando-ante-microfonos-y-atril.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos"
+  }
  },
  {
   "id": "st3e9d6f129d",
@@ -1457,8 +1951,63 @@
     "published": "2026-12-26T12:38:55.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T12:38:55.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:38:55.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:29.929Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "El Área de Salud de Menorca lanza diagnóstico de necesidades de salud comunitaria para adolescentes",
+   "summary": "Con financiación del Ministerio de Sanidad, el Área de Salud de Menorca ha elaborado un diagnóstico que identifica la falta de espacios propios para jóvenes en la isla.",
+   "body": [
+    "El Área de Salud de Menorca, con el apoyo económico del Ministerio de Sanidad, ha puesto en marcha un estudio dirigido a detectar las necesidades de salud comunitaria de la población juvenil. El proyecto está a cargo de Sebastià March, técnico de investigación en salud pública, quien ha coordinado la fase de recogida de datos.",
+    "Según March, el proceso se ha centrado en una metodología participativa que ha incluido entrevistas y mesas de trabajo con adolescentes de todo el territorio, con el objetivo de identificar los espacios donde los jóvenes se sientan pertenecientes y puedan desarrollar actividades saludables."
+   ]
+  },
+  "ca": {
+   "title": "L'Àrea de Salut de Menorca elabora diagnòstic de necessitats de salut comunitària per a adolescents",
+   "summary": "Amb finançament del Ministeri de Salut, l'Àrea de Salut de Menorca ha identificat la manca d'espais propis per a joves a l'illa.",
+   "body": [
+    "L'Àrea de Salut de Menorca, amb el suport econòmic del Ministeri de Salut, ha posat en marxa un estudi per detectar les necessitats de salut comunitària de la població juvenil. El projecte està a càrrec de Sebastià March, tècnic d'investigació en salut pública, que ha coordinat la fase de recollida de dades.",
+    "Segons March, el procés s'ha centrat en una metodologia participativa que ha inclòs entrevistes i taules de treball amb adolescents de tot el territori, amb l'objectiu d'identificar els espais on els joves se sentin pertanyents i puguin desenvolupar activitats saludables."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El diagnóstico ha sido financiado por el Ministerio de Sanidad",
+    "ca": "El diagnòstic ha estat finançat pel Ministeri de Salut",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Sebastià March es el técnico responsable del estudio",
+    "ca": "Sebastià March és el tècnic responsable de l'estudi",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Se ha realizado un proceso participativo de escucha en todo el territorio",
+    "ca": "S'ha realitzat un procés participatiu d'escolta a tot el territori",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:29.929Z",
+  "slug": "el-area-de-salud-de-menorca-lanza-diagnostico-de-necesidades-de-salud-f129d",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20718067_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/falten-espais-que-els-adolescents-se-sentin-seus-a-menorca"
+  }
  },
  {
   "id": "st8389adc1ce",
@@ -1546,7 +2095,12 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/34ef4902-d7ac-4c5c-bb3d-ba3e6023cc3c_16-9-aspect-ratio_default_0_x800y355.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/26/govern-destina-1-44-millones-137845091.html"
-  }
+  },
+  "distinctFrom": [
+   "stafbd80960d",
+   "stdbba69001a",
+   "std25c4bce20"
+  ]
  },
  {
   "id": "st055e68f1a1",
@@ -1562,8 +2116,11 @@
     "published": "2026-12-26T12:15:19.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T12:15:19.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:15:19.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:38.519Z",
+  "hidden": true
  },
  {
   "id": "st53f3836b65",
@@ -1579,8 +2136,63 @@
     "published": "2026-12-26T11:48:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T11:48:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:48:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:44.580Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El músico ibicenco Andrés Coll celebra la Navidad con los Gotxos de Nadal",
+   "summary": "Andrés Coll ha publicado un vídeo en el que interpreta al piano los tradicionales Gotxos de Nadal, acompañado por Vicent Ripoll y Vicent Cardona “Frit”.",
+   "body": [
+    "El músico de Ibiza, Andrés Coll, ha felicitado la Navidad mediante un vídeo difundido en sus redes sociales. En la grabación interpreta al piano los tradicionales cantos navideños conocidos como ‘Gotxos de Nadal’.",
+    "En la actuación también participan Vicent Ripoll, que toca el ‘espasí’, y Vicent Cardona, apodado ‘Frit’, encargado de las castanyoles y de cantar los gotxos."
+   ]
+  },
+  "ca": {
+   "title": "El músic ibicenc Andrés Coll celebra el Nadal amb els Gotxos de Nadal",
+   "summary": "Andrés Coll ha publicat un vídeo on interpreta al piano els tradicionals Gotxos de Nadal, acompanyat per Vicent Ripoll i Vicent Cardona “Frit”.",
+   "body": [
+    "El músic d'Eivissa, Andrés Coll, ha felicitat el Nadal mitjançant un vídeo difós a les seves xarxes socials. En la gravació interpreta al piano els cantics tradicionals coneguts com a ‘Gotxos de Nadal’.",
+    "En la interpretació també participen Vicent Ripoll, que toca l’‘espasí’, i Vicent Cardona, anomenat ‘Frit’, responsable de les castanyoles i del cant dels gotxos."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Andrés Coll interpreta al piano los Gotxos de Nadal en un vídeo publicado en sus redes sociales",
+    "ca": "Andrés Coll interpreta al piano els Gotxos de Nadal en un vídeo publicat a les seves xarxes socials",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Vicent Ripoll toca el espasí en la actuación",
+    "ca": "Vicent Ripoll toca l’espasí en la interpretació",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Vicent Cardona “Frit” se encarga de las castanyoles y del canto de los gotxos",
+    "ca": "Vicent Cardona “Frit” s’encarrega de les castanyoles i del cant dels gotxos",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:44.580Z",
+  "slug": "el-musico-ibicenco-andres-coll-celebra-la-navidad-con-los-gotxos-de-36b65",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/social/4904185.jpg",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/26/2777187/musico-ibiza-andres-coll-felicita-navidad-los-gotxos-nadal.html"
+  }
  },
  {
   "id": "st2b48d176e4",
@@ -1596,8 +2208,49 @@
     "published": "2026-12-26T11:34:23.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T11:34:23.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:34:23.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:41:59.687Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El puerto de Mahón supera los 85.000 pasajeros de cruceros en 2026",
+   "summary": "Según la Autoridad Portuaria, 87.000 visitantes procedentes de cruceros han pasado por el puerto de Mahón durante el año 2026.",
+   "body": [
+    "Este sábado llegó al puerto de Mahón el último crucero del año, el Ozamara Onward, que arribó alrededor de las seis de la mañana tras haber hecho escala en el puerto de Liorna, Italia. La Autoridad Portuaria ha comunicado que, a lo largo de 2026, más de 85.000 pasajeros de cruceros han transitado por el puerto, alcanzando la cifra de 87.000 visitantes.",
+    "El dato refleja la importancia del puerto de Mahón como punto de escala para el turismo de cruceros en las Islas Baleares, consolidando su papel en la actividad turística del archipiélago."
+   ]
+  },
+  "ca": {
+   "title": "El port de Maó supera els 85.000 passatgers de creuers el 2026",
+   "summary": "Segons l'Autoritat Portuària, 87.000 visitants procedents de creuers han passat pel port de Maó durant l'any 2026.",
+   "body": [
+    "Aquest dissabte ha arribat al port de Maó l'últim creuer de l'any, l'Ozamara Onward, que va arribar cap a les sis del matí després d'haver fet escala al port de Liorna, Itàlia. L'Autoritat Portuària ha comunicat que, al llarg del 2026, més de 85.000 passatgers de creuers han transitat pel port, arribant a la xifra de 87.000 visitants.",
+    "Aquesta xifra destaca la importància del port de Maó com a punt d'escala per al turisme de creuers a les Illes Balears, consolidant el seu paper en l'activitat turística de l'arxipèlag."
+   ]
+  },
+  "facts": [
+   {
+    "es": "87.000 passatgers de creuers han passat pel port de Mahón al llarg del 2026 (segons l'Autoritat Portuària)",
+    "ca": "87.000 passatgers de creuers han passat pel port de Maó al llarg del 2026 (segons l'Autoritat Portuària)",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:41:59.687Z",
+  "slug": "el-puerto-de-mahon-supera-los-85-000-pasajeros-de-cruceros-en-2026-176e4",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/58587-mah.jpg",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/el-port-de-mao-compta-mes-de-85-000-passatgers-de-creuer-durant-2026"
+  }
  },
  {
   "id": "st16098f7f60",
@@ -1613,8 +2266,11 @@
     "published": "2026-12-26T11:32:12.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T11:32:12.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:32:12.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:42:12.709Z",
+  "hidden": true
  },
  {
   "id": "stb78561642b",
@@ -1630,8 +2286,49 @@
     "published": "2026-12-26T11:16:57.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T11:16:57.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:16:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:42:20.828Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El día de San Esteban atrae a 245 comensales a un restaurante de Sant Joan",
+   "summary": "Este sábado, segunda jornada navideña, un conocido restaurante de Sant Joan, Mallorca, recibió a 245 personas que celebraron la comida de San Esteban fuera de casa.",
+   "body": [
+    "El sábado 26 de diciembre, día de San Esteban, muchas familias y grupos de amigos aprovecharon la ocasión para comer fuera. En Mallorca, los restaurantes se encontraban llenos, según informa IB3 Notícies.",
+    "En el restaurante más conocido de Sant Juan, la afluencia alcanzó los 245 comensales, que disfrutaron de la comida típica de la festividad. La cifra se citó en la cobertura del medio catalán."
+   ]
+  },
+  "ca": {
+   "title": "El dia de Sant Esteve atrau 245 comensals a un restaurant de Sant Joan",
+   "summary": "Aquest dissabte, segona jornada nadalenca, un restaurant conegut de Sant Joan, Mallorca, ha acollit a 245 persones que han celebrat el dinar de Sant Esteve fora de casa.",
+   "body": [
+    "El dissabte 26 de desembre, dia de Sant Esteve, moltes famílies i grups d’amics van aprofitar l’ocasió per dinar fora. A Mallorca, els restaurants es trobaven plens, segons informa IB3 Notícies.",
+    "Al restaurant més conegut de Sant Joan, la afluència va arribar a 245 comensals, que van gaudir del dinar típic de la festivitat. La xifra es va citar en la cobertura del mitjà català."
+   ]
+  },
+  "facts": [
+   {
+    "es": "245 comensales asistieron al restaurante de Sant Joan el 26‑12‑2026",
+    "ca": "245 comensals van assistir al restaurant de Sant Joan el 26‑12‑2026",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:42:20.828Z",
+  "slug": "el-dia-de-san-esteban-atrae-a-245-comensales-a-un-restaurante-de-sant-1642b",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/25671-santesteve.jpg",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/dinar-per-sant-esteve-una-tradicio-ben-nostrada"
+  }
  },
  {
   "id": "st15620b289e",
@@ -1739,8 +2436,70 @@
     "published": "2026-12-26T10:56:04.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:56:04.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:56:04.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:42:32.474Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Cinco detenidos en Palma por tráfico de drogas y asalto a narcos",
+   "summary": "La Policía Nacional ha puesto bajo custodia a cinco personas en Palma bajo sospecha de tráfico de estupefacientes, robo con violencia y pertenencia a organización criminal.",
+   "body": [
+    "Investigadores de la Policía Nacional detuvieron en Palma a cinco individuos bajo la acusación de tráfico de drogas, robo con violencia y pertenencia a una organización criminal. Tres de los detenidos habrían participado en el asalto a una vivienda de otros narcotraficantes para apoderarse de la sustancia estupefaciente, un hecho conocido como \"vuelco\".",
+    "El juez competente ha ordenado el ingreso en prisión de dos de los asaltantes que irrumpieron en el inmueble y de uno de los presuntos narcotraficantes, mientras que los restantes permanecen a la espera de resolución judicial."
+   ]
+  },
+  "ca": {
+   "title": "Cinc detinguts a Palma per tràfic de drogues i assalt a narcos",
+   "summary": "La Policia Nacional ha posat sota custòdia cinc persones a Palma per presumptes delictes de tràfic d'estupefaents, robatori amb violència i pertinença a organització criminal.",
+   "body": [
+    "Investigadors de la Policia Nacional han detingut a Palma cinc individus per suposats delictes de tràfic de drogues, robatori amb violència i pertinença a una organització criminal. Tres d'ells haurien participat en l'assalt a una vivenda d'altres narcotraficants per apoderar-se de la substància estupefacient, fet conegut com a \"vuelco\".",
+    "El jutge ha decretat l'ingrés a presó de dos dels assaltants que van irrumpir a l'immoble i d'un dels presumptes narcotraficants, mentre que la resta esperen la resolució judicial."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cinco individuos detenidos en Palma",
+    "ca": "Cinc individus detinguts a Palma",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Delitos imputados: tráfico de drogas, robo con violencia y pertenencia a organización criminal",
+    "ca": "Delictes imputats: tràfic de drogues, robatori amb violència i pertinença a organització criminal",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Tres detenidos implicados en un \"vuelco\" contra narcotraficantes",
+    "ca": "Tres detinguts implicats en un \"vuelco\" contra narcotraficants",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El juez ordenó ingreso en prisión de dos asaltantes y un narcotraficante",
+    "ca": "El jutge va ordenar l'ingrés a presó de dos assaltants i un narcotraficant",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:42:32.474Z",
+  "slug": "cinco-detenidos-en-palma-por-trafico-de-drogas-y-asalto-a-narcos-8bf7e",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ccf08206-2426-4a3d-bb87-cf798fdf84cb_16-9-aspect-ratio_default_0_x424y159.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/cinco-detenidos-palma-trafico-drogas-137835648.html"
+  }
  },
  {
   "id": "stf4293b8cda",
@@ -1756,8 +2515,63 @@
     "published": "2026-12-26T10:53:44.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:53:44.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:53:44.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:42:45.524Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos jóvenes mueren en accidente de tráfico entre Porreres y Campos y otro joven fallece en Manacor tras un derrumbe",
+   "summary": "En 2026, las Islas Baleares registraron varios sucesos trágicos, entre ellos la muerte de dos jóvenes en un choque entre Porreres y Campos y la muerte de un joven de 18 años tras el derrumbe de una habitación en Manacor.",
+   "body": [
+    "El año 2026 ha estado marcado por una serie de incidentes mortales en las Baleares. Entre los más impactantes se encuentran la muerte de dos jóvenes en un accidente de tráfico que tuvo lugar entre los municipios de Porreres y Campos, así como el fallecimiento de un joven de 18 años después de que una habitación se derrumbara en la localidad de Manacor.",
+    "Asimismo, se registró el doble fallecimiento en un incendio que arrasó un edificio en la zona turística de Magaluf, aunque este hecho no se detalla en el presente artículo. Los sucesos han generado una profunda conmoción en la sociedad balear, que sigue de cerca las investigaciones y las medidas de prevención que se adoptarán."
+   ]
+  },
+  "ca": {
+   "title": "Dos joves moren en accident de trànsit entre Porreres i Campos i un jove de 18 anys mor després d'un esfondrament a Manacor",
+   "summary": "El 2026, les Illes Balears van viure diversos esdeveniments tràgics, entre els quals la mort de dos joves en un accident de trànsit entre Porreres i Campos i la mort d’un jove de 18 anys després d’un esfondrament d’una habitació a Manacor.",
+   "body": [
+    "L'any 2026 ha estat marcat per una sèrie d'incidents mortals a les Balears. Entre els més impactants es troben la mort de dos joves en un accident de trànsit que va tenir lloc entre els municipis de Porreres i Campos, així com el decés d’un jove de 18 anys després que una habitació s'esfondrés a la localitat de Manacor.",
+    "A més, es va registrar el doble decés en un incendi que va envair un edifici a la zona turística de Magaluf, tot i que aquest fet no es detalla en l'article. Els esdeveniments han generat una profunda commoció a la societat balear, que segueix de prop les investigacions i les mesures de prevenció que s'adoptaran."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos jóvenes murieron en un accidente de tráfico entre Porreres y Campos",
+    "ca": "Dos joves van morir en un accident de trànsit entre Porreres i Campos",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Un joven de 18 años falleció tras el derrumbe de una habitación en Manacor",
+    "ca": "Un jove de 18 anys va morir després de l'esfondrament d'una habitació a Manacor",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "Dos fallecidos en un incendio en Magaluf",
+    "ca": "Dos morts en un incendi a Magaluf",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:42:45.524Z",
+  "slug": "dos-jovenes-mueren-en-accidente-de-trafico-entre-porreres-y-campos-y-b8cda",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/eac8be8e-7090-45db-8e10-47c3a61d62cd_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/assassinats-incendis-accidents-mortals-marquen-cronica-negra-2026-balears_1_5954121.html"
+  }
  },
  {
   "id": "st6cedec1ae9",
@@ -1773,8 +2587,56 @@
     "published": "2026-12-26T10:51:38.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:51:38.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:51:38.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:42:59.112Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los presos de la cárcel de Palma reciben menú navideño con cerdo asado y patatas",
+   "summary": "Durante la Navidad, la cantina de la cárcel de Palma sirve a los internos platos especiales, entre los que destaca el cerdo asado con patatas como plato principal de Nochebuena.",
+   "body": [
+    "La Navidad también se celebra en la cárcel de Palma, donde la cantina ha preparado un menú de mayor calidad y precio para los reclusos. Entre los alimentos ofrecidos se encuentran carne, patatas asadas, sopa y mantecados, destinados a la cena de Nochebuena y a los días festivos posteriores.",
+    "El plato principal para la mayoría de los internos en la cena de Nochebuena fue cerdo asado con patatas, según informa Última Hora. La medida busca proporcionar una comida más sustanciosa y festiva a los presos durante estas fechas."
+   ]
+  },
+  "ca": {
+   "title": "Els presos de la presó de Palma reben un menú nadalenc amb porc rostit i patates",
+   "summary": "Durant el Nadal, la cantina de la presó de Palma serveix als interns plats especials, destacant el porc rostit amb patates com a plat principal de la nit de Nadal.",
+   "body": [
+    "El Nadal també es celebra a la presó de Palma, on la cantina ha preparat un menú de major qualitat i preu per als reclusos. Entre els aliments ofertats hi ha carn, patates rostides, sopa i mantecats, destinats al sopar de la nit de Nadal i als dies festius posteriors.",
+    "El plat principal per a la majoria dels interns al sopar de la nit de Nadal va ser porc rostit amb patates, segons informa Última Hora. La mesura pretén proporcionar un àpat més substanciós i festiu als presos durant aquestes dates."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El menú navideño incluyó carne, patatas asadas, sopa y mantecados",
+    "ca": "El menú nadalenc incloïa carn, patates rostides, sopa i mantecats",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El plato principal de Nochebuena fue cerdo asado con patatas",
+    "ca": "El plat principal de la nit de Nadal va ser porc rostit amb patates",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:42:59.112Z",
+  "slug": "los-presos-de-la-carcel-de-palma-reciben-menu-navideno-con-cerdo-c1ae9",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4904143.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777159/carne-patatas-asadas-sopa-mantecados-este-menu-navidad-presos-carcel-palma.html"
+  }
  },
  {
   "id": "std438d0a103",
@@ -1790,8 +2652,11 @@
     "published": "2026-12-26T10:51:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:51:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:51:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:43:06.737Z",
+  "hidden": true
  },
  {
   "id": "stb3c170a42b",
@@ -1887,8 +2752,56 @@
     "published": "2026-12-26T10:44:40.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:44:40.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:44:40.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:43:12.294Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El aeropuerto de Ibiza programará 1.783 movimientos de aeronaves en la temporada navideña",
+   "summary": "Aena ha publicado que entre el 18 de diciembre y el 10 de enero habrá 1.783 vuelos programados en el aeropuerto de Ibiza, con 82 aterrizajes y despegues previstos para el 26 de diciembre.",
+   "body": [
+    "El aeropuerto de Ibiza tiene previsto un total de 1.783 movimientos de aeronaves durante el periodo comprendido entre el 18 de diciembre de 2026 y el 10 de enero de 2027, según los datos publicados por Aena. La programación incluye tanto aterrizajes como despegues y se anticipa una actividad aérea especialmente intensa en los próximos días.",
+    "En concreto, para el sábado 26 de diciembre están programados 82 aterrizajes y despegues, lo que refleja la alta demanda de vuelos en la zona durante las fiestas navideñas."
+   ]
+  },
+  "ca": {
+   "title": "L'aeroport d'Eivissa programarà 1.783 moviments d'avions en la temporada nadalenca",
+   "summary": "Aena ha publicat que entre el 18 de desembre i el 10 de gener hi haurà 1.783 vols programats a l'aeroport d'Eivissa, amb 82 aterratges i enlairaments previstos per al 26 de desembre.",
+   "body": [
+    "L'aeroport d'Eivissa té previst un total de 1.783 moviments d'avions durant el període comprès entre el 18 de desembre de 2026 i el 10 de gener de 2027, segons les dades publicades per Aena. La programació inclou tant aterratges com enlairaments i s'espera una activitat aèria especialment intensa en els propers dies.",
+    "En concret, per al dissabte 26 de desembre estan programats 82 aterratges i enlairaments, reflectint la gran demanda de vols a la zona durant les festes nadalenques."
+   ]
+  },
+  "facts": [
+   {
+    "es": "1.783 movimientos de aeronaves programados entre el 18‑diciembre‑2026 y el 10‑enero‑2027",
+    "ca": "1.783 moviments d'avions programats entre el 18‑desembre‑2026 i el 10‑gener‑2027",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "82 aterrizajes y despegues previstos para el 26 de diciembre",
+    "ca": "82 aterratges i enlairaments previstos per al 26 de desembre",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:43:12.294Z",
+  "slug": "el-aeropuerto-de-ibiza-programara-1-783-movimientos-de-aeronaves-en-2f54e",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2025/01/WhatsApp-Image-2025-01-08-at-09.18.56-scaled.jpeg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/aeropuerto-de-ibiza-1-783-vuelos-durante-las-fiestas/"
+  }
  },
  {
   "id": "st4749a08160",
@@ -2172,8 +3085,44 @@
     "published": "2026-12-26T10:18:30.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:18:30.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:18:30.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:43:28.216Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "La Policía Nacional detiene a miembros de una banda criminal tras asalto a una vivienda en Palma",
+   "summary": "La Policía Nacional ha detenido a los integrantes de una organización criminal y a dos personas vinculadas al asalto, quienes también están bajo investigación por tráfico de drogas.",
+   "body": [
+    "La Policía Nacional ha puesto fin a la acción de una banda criminal que asaltó una vivienda en Palma de Mallorca. Tras la intervención, los agentes detuvieron a los miembros de la organización implicada en el asalto. Además, fueron arrestadas a las dos víctimas del robo, que también son sospechosas de tráfico de drogas, según informa Mallorcadiario.com.",
+    "El operativo se desarrolló en la capital balear y ha permitido desarticular una estructura delictiva que operaba en la zona. Las detenciones forman parte de una investigación más amplia sobre actividades ilícitas vinculadas al narcotráfico en la isla."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional deté membres d'una banda criminal després d'un assalt a una vivenda a Palma",
+   "summary": "La Policia Nacional ha detingut els integrants d'una organització criminal i dues persones vinculades a l'assalt, que també estan sota investigació per tràfic de drogues.",
+   "body": [
+    "La Policia Nacional ha posat fi a l'acció d'una banda criminal que va assaltar una vivenda a Palma de Mallorca. Després de l'intervenció, els agents van detenir els membres de l'organització implicada en l'assalt. A més, van ser arrestades les dues víctimes del robatori, que també són sospitoses de tràfic de drogues, segons informa Mallorcadiario.com.",
+    "L'operatiu es va desenvolupar a la capital balear i ha permès desarticular una estructura delictiva que operava a la zona. Les detencions formen part d'una investigació més àmplia sobre activitats il·legals vinculades al narcotràfic a l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Policía Nacional detuvo a los integrantes de la organización criminal y a dos víctimas del asalto, también investigadas por tráfico de drogas",
+    "ca": "La Policia Nacional va detenir els integrants de l'organització criminal i dues víctimes de l'assalt, també investigades per tràfic de drogues",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:43:28.216Z",
+  "slug": "la-policia-nacional-detiene-a-miembros-de-una-banda-criminal-tras-9c447",
+  "status": "single"
  },
  {
   "id": "st381ef0fe8d",
@@ -2190,7 +3139,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:16:53.000Z"
+  "lastArticleAt": "2026-12-26T10:16:53.000Z",
+  "writeErrors": 1
  },
  {
   "id": "stec35e0b48f",
@@ -2206,8 +3156,70 @@
     "published": "2026-12-26T10:15:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:15:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:15:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:43:47.414Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Tres detenidos por agredir a un hombre y robarle drogas en Palma",
+   "summary": "La Policía Nacional ha detenido a tres hombres que golpearon a una pareja para sustraerles seis kilos y medio de droga en su domicilio de Palma durante el verano.",
+   "body": [
+    "Tres hombres fueron arrestados por la Policía Nacional tras una agresión en la que, según indican los agentes, se dio una paliza a una víctima para robarle una cantidad de drogas estimada en seis kilos y medio. Los asaltantes amordazaron a la víctima y a su pareja antes de sustraerles la sustancia estupefaciente en su vivienda de Palma durante el verano pasado.",
+    "Además, la investigación ha permitido la detención de otros dos individuos vinculados al tráfico de drogas, aunque no se han precisado sus cargos ni la cantidad de droga que manejan."
+   ]
+  },
+  "ca": {
+   "title": "Tres detinguts per agreujar un home i robar-li drogues a Palma",
+   "summary": "La Policia Nacional ha detingut tres homes que van colpejar una parella per robar-los sis quilos i mig de droga a la seva llar de Palma durant l’estiu.",
+   "body": [
+    "Tres homes van ser arrestats per la Policia Nacional després d’una agressió en la qual, segons indiquen els agents, es va donar una paliza a una víctima per robar-li una quantitat de droga estimada en sis quilos i mig. Els assaltants van amordassar la víctima i la seva parella abans de treure’ls la substància estupefacient a la seva residència de Palma durant l’estiu passat.",
+    "A més, la investigació ha permès la detenció d’altres dos individus vinculats al tràfic de drogues, encara que no s’han especificat els seus càrrecs ni la quantitat de droga que gestionen."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Tres hombres detenidos por la Policía Nacional",
+    "ca": "Tres homes detinguts per la Policia Nacional",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se sustrajeron seis kilos y medio de drogas",
+    "ca": "Es van treure sis quilos i mig de drogues",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Los agresores amordazaron a la víctima y a su pareja",
+    "ca": "Els assaltants van amordassar la víctima i la seva parella",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Otros dos individuos fueron arrestados por tráfico de drogas",
+    "ca": "Altres dos individus van ser arrestats per tràfic de drogues",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:43:47.414Z",
+  "slug": "tres-detenidos-por-agredir-a-un-hombre-y-robarle-drogas-en-palma-0b48f",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/social/4904115.jpg",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777141/tres-detenidos-por-dar-paliza-hombre-para-robarle-seis-kilos-medio-drogas-palma.html"
+  }
  },
  {
   "id": "st12769f118d",
@@ -2223,8 +3235,56 @@
     "published": "2026-12-26T10:03:06.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T10:03:06.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T10:03:06.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:43:55.091Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Casta regresa a Mallorca con el espectáculo navideño “Eclipsi balear”",
+   "summary": "El grupo humorístico El Casta estrenó su espectáculo de Navidad el viernes por la tarde, con la participación del director de cine mallorquín Marcos Cabotá.",
+   "body": [
+    "El Casta volvió a Mallorca para la temporada navideña con su espectáculo “Eclipsi balear”, que se estrenó el viernes por la tarde. Según informa IB3 Notícies, la función incorpora la actualidad como eje central, siguiendo la tradición del grupo en la isla.",
+    "En esta edición, el director de cine mallorquín Marcos Cabotá colabora en el programa, aportando su visión al contenido. El espectáculo, que se ha convertido en una tradición local, combina humor y referencias a hechos recientes, manteniendo el estilo característico de El Casta."
+   ]
+  },
+  "ca": {
+   "title": "El Casta torna a Mallorca amb l'espectacle nadalenc “Eclipsi balear”",
+   "summary": "El grup humorístic El Casta va estrenar el seu espectacle de Nadal el divendres a la tarda, amb la participació del director de cinema mallorquí Marcos Cabotá.",
+   "body": [
+    "El Casta ha tornat a Mallorca per a la temporada nadalenca amb l'espectacle “Eclipsi balear”, que es va estrenar el divendres a la tarda. Segons informa IB3 Notícies, la funció utilitza l'actualitat com a fil conductor, continuant la tradició del grup a l'illa.",
+    "En aquesta edició, el director de cinema mallorquí Marcos Cabotá col·labora en el programa, aportant la seva visió al contingut. L'espectacle, que s'ha convertit en una tradició local, combina humor i referències a fets recents, mantenint l'estil característic d'El Casta."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Casta estrenó el espectacle “Eclipsi balear” el divendres vespre a Mallorca",
+    "ca": "El Casta va estrenar l'espectacle “Eclipsi balear” el divendres vespre a Mallorca",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Participa el director de cinema mallorquí Marcos Cabotá",
+    "ca": "Participa el director de cinema mallorquí Marcos Cabotá",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:43:55.091Z",
+  "slug": "el-casta-regresa-a-mallorca-con-el-espectaculo-navideno-eclipsi-balear-f118d",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/26682-elcasta.jpg",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/el-casta-torna-per-nadal-amb-eclipsi-balear"
+  }
  },
  {
   "id": "st557bada20c",
@@ -2352,8 +3412,44 @@
     "published": "2026-12-26T09:55:04.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:55:04.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:55:04.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:44:08.955Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "turismo",
+  "es": {
+   "title": "El Govern balear destaca la necessitat d’una inspecció turística per mantenir l’activitat econòmica",
+   "summary": "El Govern de les Illes Balears subratlla que el model econòmic actual depèn cada cop més del turisme i de l’ampliació del territori construït.",
+   "body": [
+    "Segons l’última publicació d’Ara Balears, el model econòmic de les Illes Balears requereix un augment continu del nombre de turistes i de la superfície edificada per poder sostindre l’activitat.",
+    "Aquesta situació es manté en el context actual, i el Govern planteja la necessitat d’una inspecció turística per avaluar i regular aquest creixement."
+   ]
+  },
+  "ca": {
+   "title": "El Govern balear destaca la necessitat d’una inspecció turística per mantenir l’activitat econòmica",
+   "summary": "El Govern de les Illes Balears subratlla que el model econòmic actual depèn cada cop més del turisme i de l’ampliació del territori construït.",
+   "body": [
+    "Segons l’última publicació d’Ara Balears, el model econòmic de les Illes Balears requereix un augment continu del nombre de turistes i de la superfície edificada per poder sostindre l’activitat.",
+    "Aquesta situació es manté en el context actual, i el Govern planteja la necessitat d’una inspecció turística per avaluar i regular aquest creixement."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El model econòmic balear necessita més turistes i més terra construïda per mantenir l’activitat",
+    "ca": "El model econòmic balear necessita més turistes i més terra construïda per mantenir l’activitat",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:44:08.955Z",
+  "slug": "el-govern-balear-destaca-la-necessitat-d-una-inspeccio-turistica-per-0a76f",
+  "status": "single"
  },
  {
   "id": "st20b71401f8",
@@ -2369,8 +3465,49 @@
     "published": "2026-12-26T09:54:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:54:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:54:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:44:20.438Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Marga Prohens presenta su pésame por la muerte del vicario general de Mallorca",
+   "summary": "La presidenta del Govern, Marga Prohens, ha expresado su condolencia por el fallecimiento de Nadal Bernat, vicario general de la Diócesis de Mallorca y rector de la parroquia de Santa Creu de Palma.",
+   "body": [
+    "La presidenta del Govern de les Illes Balears, Marga Prohens, ha trasladado su pésame a la comunidad eclesiástica y a los familiares de Nadal Bernat, quien falleció recientemente. Bernat ocupaba el cargo de vicario general de la Diócesis de Mallorca y era rector de la parroquia de Santa Creu de Palma.",
+    "Según la información publicada por Europa Press Baleares, la presidenta ha manifestado su solidaridad y ha destacado la labor pastoral del difunto, sin entrar en detalles sobre las causas o circunstancias del fallecimiento."
+   ]
+  },
+  "ca": {
+   "title": "Marga Prohens presenta el seu condol per la mort del vicari general de Mallorca",
+   "summary": "La presidenta del Govern, Marga Prohens, ha expressat el seu condol per la defunció de Nadal Bernat, vicari general de la Diócesi de Mallorca i rector de la parròquia de Santa Creu de Palma.",
+   "body": [
+    "La presidenta del Govern de les Illes Balears, Marga Prohens, ha traslladat el seu condol a la comunitat eclesiàstica i a les famílies de Nadal Bernat, qui ha mort recentment. Bernat ocupava el càrrec de vicari general de la Diócesi de Mallorca i era rector de la parròquia de Santa Creu de Palma.",
+    "Segons Europa Press Balears, la presidenta ha manifestat la seva solidaritat i ha destacat la labor pastoral del difunt, sense entrar en detalls sobre les causes o circumstàncies de la defunció."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marga Prohens ha traslladat el seu condol per la mort de Nadal Bernat, vicari general de la Diócesi de Mallorca i rector de la parròquia de Santa Creu de Palma",
+    "ca": "Marga Prohens ha traslladat el seu condol per la mort de Nadal Bernat, vicari general de la Diócesi de Mallorca i rector de la parròquia de Santa Creu de Palma",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:44:20.438Z",
+  "slug": "marga-prohens-presenta-su-pesame-por-la-muerte-del-vicario-general-de-401f8",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226105400_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-prohens-traslada-pesame-muerte-provicario-general-mallorca-nadal-bernat-20261226105400.html"
+  }
  },
  {
   "id": "st902802a971",
@@ -2386,8 +3523,49 @@
     "published": "2026-12-26T09:52:27.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:52:27.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:52:27.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:44:32.353Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "Los comercios de Mallorca pueden abrir este sábado festivo de Navidad",
+   "summary": "El Govern autoriza la apertura comercial el sábado 26 de diciembre, segunda fiesta de Navidad, en Mallorca y el resto de las Islas Baleares.",
+   "body": [
+    "Los establecimientos comerciales de Mallorca y de las demás islas del archipiélago balear podrán atender al público con normalidad este sábado 26 de diciembre, día en que se celebra la segunda fiesta de Navidad. La apertura está contemplada dentro del calendario laboral del 2026, que incluye esta jornada como día festivo autorizado para el comercio.",
+    "Según el Govern, la fecha figura entre los días de apertura comercial autorizada para 2026, por lo que los comercios que lo deseen pueden abrir sin restricciones y ofrecer sus servicios a los consumidores durante la jornada festiva."
+   ]
+  },
+  "ca": {
+   "title": "Els comerços de Mallorca poden obrir aquest dissabte festiu de Nadal",
+   "summary": "El Govern autoritza l'obertura comercial el dissabte 26 de desembre, segona festa de Nadal, a Mallorca i a la resta de les Illes Balears.",
+   "body": [
+    "Els establiments comercials de Mallorca i de la resta de les Illes Balears podran atendre el públic amb normalitat aquest dissabte 26 de desembre, dia en què es celebra la segona festa de Nadal. L'obertura està inclosa al calendari laboral del 2026, que contempla aquesta jornada com a dia festiu autoritzat per al comerç.",
+    "Segons el Govern, la data figura entre els dies d'obertura comercial autoritzada per a 2026, de manera que els comerços que ho vulguin poden obrir sense restriccions i oferir els seus serveis als consumidors durant la jornada festiva."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los comercios pueden abrir el sábado 26 de diciembre, segunda fiesta de Navidad, en Mallorca y el resto de las Baleares",
+    "ca": "Els comerços poden obrir el dissabte 26 de desembre, segona festa de Nadal, a Mallorca i a la resta de les Balears",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:44:32.353Z",
+  "slug": "los-comercios-de-mallorca-pueden-abrir-este-sabado-festivo-de-navidad-2a971",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/60c3987a-a487-47f2-ac3f-9e3da08cf447_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/comercos-mallorca-obrir-aquest-dissabte-festiu-nadal_1_5954088.html"
+  }
  },
  {
   "id": "st346d701b75",
@@ -2403,8 +3581,63 @@
     "published": "2026-12-26T09:45:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:45:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:45:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:44:41.311Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "Los servicios del Hospital Mateu Orfila reciben el primer premio de los Premis Gràcies",
+   "summary": "La Unidad de Medicina Interna, Urgencias y Traumatología del Hospital Mateu Orfila han sido los más agradecidos por pacientes en 2026 y comparten el primer premio de los Premis Gràcies.",
+   "body": [
+    "Los pacientes y sus familiares han destacado el trato humano recibido en tres áreas del Hospital Mateu Orfila de Menorca: la Unidad de Medicina Interna, el Servicio de Urgencias y la Unidad de Traumatología. Según el Diari Es, estos servicios han sido los que más agradecimientos han acumulado durante el año 2026.",
+    "Los tres equipos han compartido el primer premio de los Premis Gràcies, una iniciativa impulsada por la Comisión de Humanización del Área de Salud de Menorca. Este galardón, que se otorga por segundo año consecutivo, reconoce la labor de los profesionales sanitarios y la importancia del trato humano en la atención."
+   ]
+  },
+  "ca": {
+   "title": "Els serveis de l'Hospital Mateu Orfila reben el primer premi dels Premis Gràcies",
+   "summary": "La Unitat de Medicina Interna, Urgències i Traumatologia de l'Hospital Mateu Orfila han estat els més agraïts pels pacients el 2026 i comparteixen el primer premi dels Premis Gràcies.",
+   "body": [
+    "Els pacients i les seves famílies han destacat el tracte humà rebut en tres àrees de l'Hospital Mateu Orfila de Menorca: la Unitat de Medicina Interna, el Servei d'Urgències i la Unitat de Traumatologia. Segons el Diari Es, aquests serveis han estat els que més agraïments han acumulat durant l'any 2026.",
+    "Els tres equips han compartit el primer premi dels Premis Gràcies, una iniciativa impulsada per la Comissió d'Humanització de l'Àrea de Salut de Menorca. Aquest guardó, que es concedeix per segon any consecutiu, reconeix la labor dels professionals sanitaris i la importància del tracte humà en l'atenció."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los servicios más agradecidos son la Unidad de Medicina Interna, Urgencias y Traumatología",
+    "ca": "Els serveis més agraïts són la Unitat de Medicina Interna, Urgències i Traumatologia",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Los tres equipos comparten el primer premio de los Premis Gràcies",
+    "ca": "Els tres equips comparteixen el primer premi dels Premis Gràcies",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Los Premis Gràcies son una iniciativa de la Comisión de Humanización del Área de Salud de Menorca",
+    "ca": "Els Premis Gràcies són una iniciativa de la Comissió d'Humanització de l'Àrea de Salut de Menorca",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:44:41.311Z",
+  "slug": "los-servicios-del-hospital-mateu-orfila-reciben-el-primer-premio-de-01b75",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4904063.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/26/2777113/pacientes-ponen-nota-trato-humano-del-mateu-orfila-estos-son-servicios-mas-agradecidos.html"
+  }
  },
  {
   "id": "st3359061508",
@@ -2565,8 +3798,56 @@
     "published": "2026-12-26T09:31:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:31:41.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:31:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T23:44:52.645Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Dos muertos en incendio de Magaluf y un joven fallece en hundimiento de vivienda en Manacor",
+   "summary": "En 2026 Baleares se registraron varios sucesos trágicos, entre ellos el hundimiento de una vivienda en Manacor que dejó un joven de 18 años fallecido y un incendio en un bloque de pisos de Magaluf que cobró la vida a dos personas.",
+   "body": [
+    "El hundimiento de una vivienda en la localidad de Manacor, en la isla de Mallorca, provocó la muerte de un joven de 18 años, según informó Europa Press Baleares el 26 de diciembre de 2026.",
+    "En otro incidente, un incendio se desató en un bloque de pisos del popular destino turístico de Magaluf, también en Mallorca, y causó la muerte de dos personas. Ambos hechos forman parte de la crónica negra de sucesos que ha marcado el año en las Islas Baleares."
+   ]
+  },
+  "ca": {
+   "title": "Dos morts en incendi de Magaluf i un jove mor en enfonsament d'habitatge a Manacor",
+   "summary": "El 2026 les Illes Balears van viure diversos successos tràgics, entre els quals destaca l'enfonsament d'un habitatge a Manacor que va deixar mort un jove de 18 anys i un incendi en un bloc d'habitatges a Magaluf que va costar la vida a dues persones.",
+   "body": [
+    "L'enfonsament d'un habitatge a la localitat de Manacor, a Mallorca, va provocar la mort d'un jove de 18 anys, segons informa Europa Press Balears el 26 de desembre de 2026.",
+    "En un altre incident, un incendi es va desfermar en un bloc d'habitatges del famós destí turístic de Magaluf, també a Mallorca, i va causar la mort de dues persones. Ambdós fets formen part de la crònica negra de successos que ha marcat l'any a les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Un joven de 18 años murió en el hundimiento de una vivienda en Manacor",
+    "ca": "Un jove de 18 anys va morir en l'enfonsament d'un habitatge a Manacor",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "Dos personas fallecieron en el incendio de un bloque de pisos en Magaluf",
+    "ca": "Dues persones van morir en l'incendi d'un bloc d'habitatges a Magaluf",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T23:44:52.645Z",
+  "slug": "dos-muertos-en-incendio-de-magaluf-y-un-joven-fallece-en-hundimiento-b73e6",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226103141_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-derrumbes-incendios-asesinatos-accidentes-mortales-escriben-cronica-negra-2026-baleares-20261226103141.html"
+  }
  },
  {
   "id": "ste92c2a5046",
@@ -2638,51 +3919,75 @@
     "lang": "es",
     "title": "Un aparatoso incendio calcina varios coches en un aparcamiento de Ibiza",
     "published": "2026-12-26T08:45:28.000Z"
+   },
+   {
+    "id": "756571186199",
+    "url": "https://www.mallorcadiario.com/un-incendio-calcina-dos-coches-y-dana-otros-dos-en-un-aparcamiento-de-ibiza",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Un incendio calcina dos coches y daña otros dos en un aparcamiento de Ibiza",
+    "published": "2026-12-26T18:38:51.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-26T09:20:05.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-26T19:40:32.686Z",
+  "lastArticleAt": "2026-12-26T18:38:51.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T23:36:21.915Z",
   "islands": [
    "ibiza"
   ],
   "topic": "sucesos",
   "es": {
-   "title": "Incendio en aparcamiento disuasorio de Ibiza daña varios coches",
-   "summary": "Un fuego en el parking de la avenida de la Paz, junto a la sede del Diario de Ibiza, provocó daños materiales a varios vehículos este sábado por la mañana.",
+   "title": "Un incendio calcina dos coches y daña otros en un aparcamiento de Ibiza",
+   "summary": "Un fuego originado en un turismo ha provocado daños materiales en un aparcamiento disuasorio de la ciudad de Ibiza este sábado por la mañana.",
    "body": [
-    "Un incendio se produjo a primera hora del sábado en el aparcamiento disuasorio de la avenida de la Paz, en la ciudad de Ibiza, según el Diario de Ibiza. El fuego se originó en un turismo estacionado en la zona y provocó daños a varios coches, según Noudiari y el Periódico de Ibiza y Formentera. El incendio se registró entre las 9:00 y las 10:00 de la mañana, y los vecinos alertaron a las autoridades. No se han informado heridos ni víctimas mortales. Los servicios de emergencia atendieron el lugar y controlaron el fuego sin mayores complicaciones."
+    "Un incendio se ha declarado sobre las nueve de la mañana de este sábado en un aparcamiento disuasorio situado junto al primer cinturón de ronda de la ciudad de Ibiza. Según Noudiari, el fuego comenzó en un turismo estacionado en la zona, generando alarma entre los vecinos.",
+    "Las fuentes discrepan sobre el número exacto de vehículos afectados. Mientras que Noudiari y mallorcadiario.com informan de que dos coches quedaron calcinados y otros dos sufrieron daños, el Periódico de Ibiza y Formentera señala que el fuego calcinó dos vehículos. Diario de Ibiza ubica el suceso en la avenida de la Paz, junto a su sede, mientras que otras fuentes lo sitúan en el parking de es Pou Sant 2, cerca de los Multicines.",
+    "No se han registrado heridos, según mallorcadiario.com. La zona delimitada por la E-10 y las calles des Freus, des Cubells y Albarca ha sido el escenario de este incidente, que ha requerido la intervención de los servicios de emergencia."
    ]
   },
   "ca": {
-   "title": "Incendi a l'aparcament disuasori d'Ibiza danya diversos cotxes",
-   "summary": "Un foc a l'aparcament de l'avenida de la Pau, a prop de la sedes del Diari d'Ibiza, va danyar diversos vehicles aquest dissabte a la matinada.",
+   "title": "Un incendi crema dos cotxes i n'afecta d'altres en un aparcament d'Eivissa",
+   "summary": "Un foc originat en un turisme ha provocat danys materials en un aparcament disuasoriu de la ciutat d'Eivissa aquest dissabte al matí.",
    "body": [
-    "Un incendi es va produir a primera hora del dissabte a l'aparcament disuasori de l'avenida de la Pau, a la ciutat d'Ibiza, segons el Diari d'Ibiza. El foc s'ha originat en un turisme estacionat a la zona i ha danyat diversos cotxes, segons Noudiari i el Periódico de Ibiza i Formentera. L'incendi es va registrar entre les 9:00 i les 10:00 del matí, i els veïns van alertar les autoritats. No s'ha informat d'herits ni víctimes mortals. Els serveis d'emergència van atendre el lloc i van controlar el foc sense majors complicacions."
+    "Un incendi s'ha declarat cap a les nou del matí d'aquest dissabte en un aparcament disuasoriu situat a prop del primer cinturó de ronda de la ciutat d'Eivissa. Segons Noudiari, el foc va començar en un turisme estacionat a la zona, generant alarma entre els veïns.",
+    "Les fonts discrepen sobre el nombre exacte de vehicles afectats. Mentre que Noudiari i mallorcadiario.com informen que dos cotxes van quedar cremats i dos més van patir danys, el Periòdic d'Eivissa i Formentera assenyala que el foc va cremar dos vehicles. Diari de Ibiza situa l'esdeveniment a l'avinguda de la Pau, a prop de la seva seu, mentre que altres fonts el situen a l'aparcament d'es Pou Sant 2, a prop dels Multicines.",
+    "No s'han registrat ferits, segons mallorcadiario.com. La zona delimitada per la E-10 i les carrers des Freus, des Cubells i Albarca ha estat l'escenari d'aquest incident, que ha requerit la intervenció dels serveis d'emergència."
    ]
   },
   "facts": [
    {
-    "es": "Incendio en aparcamiento disuasorio de la avenida de la Paz, Ibiza",
-    "ca": "Incendi a l'aparcament disuasori de l'avenida de la Pau, Ibiza",
+    "es": "El incendio se declaró sobre las 9:00 de la mañana del sábado 26 de diciembre de 2026.",
+    "ca": "L'incendi es va declarar cap a les 9:00 del matí del dissabte 26 de desembre de 2026.",
     "sources": [
-     "diariodeibiza",
-     "noudiari",
-     "periodicodeibiza"
+     "noudiari"
     ]
    },
    {
-    "es": "Daño a varios vehículos",
-    "ca": "Dany a diversos cotxes",
+    "es": "El fuego se originó en un turismo estacionado en un aparcamiento disuasorio.",
+    "ca": "El foc es va originar en un turisme estacionat en un aparcament disuasoriu.",
     "sources": [
-     "noudiari",
-     "periodicodeibiza"
+     "noudiari"
     ]
    },
    {
-    "es": "Ocurrió el sábado por la mañana, entre 9:00 y 10:00",
-    "ca": "Ocurrió el dissabte a la matinada, entre les 9:00 i les 10:00",
+    "es": "Dos vehículos quedaron calcinados y otros dos sufrieron daños, según Noudiari y mallorcadiario.com.",
+    "ca": "Dos vehicles van quedar cremats i dos més van patir danys, segons Noudiari i mallorcadiario.com.",
+    "sources": [
+     "noudiari",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "No se han registrado heridos en el incidente.",
+    "ca": "No s'han registrat ferits en l'incident.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El aparcamiento se encuentra en la zona de es Pou Sant 2, cerca de los Multicines y la E-10.",
+    "ca": "L'aparcament es troba a la zona d'es Pou Sant 2, a prop dels Multicines i la E-10.",
     "sources": [
      "noudiari",
      "periodicodeibiza"
@@ -2690,8 +3995,8 @@
    }
   ],
   "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-26T19:40:32.687Z",
+  "contradiction": true,
+  "updatedAt": "2026-12-26T23:36:21.915Z",
   "slug": "un-incendio-en-un-aparcamiento-disuasorio-de-ibiza-dana-varios-1d75d",
   "status": "verified",
   "image": {
@@ -17439,24 +18744,6 @@
   }
  },
  {
-  "id": "st3a982f38aa",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T20:03:04.000Z",
-  "articles": [
-   {
-    "id": "65feae337657",
-    "url": "https://www.arabalears.cat/societat/modificacio-normativa-govern-nom-llinatges-poligon-sol-protegit-d-andratx_1_5952328.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Una modificació normativa del Govern amb nom i llinatges: el polígon en sòl protegit d’Andratx",
-    "published": "2026-12-23T20:03:04.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T20:03:04.000Z",
-  "writeErrors": 2
- },
- {
   "id": "st1bfd628668",
   "createdAt": "2026-12-23T21:32:03.083Z",
   "firstPublished": "2026-12-23T19:55:48.000Z",
@@ -18604,24 +19891,6 @@
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-24T01:54:49.258Z",
   "hidden": true
- },
- {
-  "id": "st9be03e084b",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T16:35:00.000Z",
-  "articles": [
-   {
-    "id": "ca5dc626a943",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/23/2776177/manolo-galan-optara-revalidar-alcaldia-tras-diez-anos-frente-del-consistorio.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Manolo Galán optará a revalidar la alcaldía de Artà tras diez años al frente del consistorio",
-    "published": "2026-12-23T16:35:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T16:35:00.000Z",
-  "writeErrors": 1
  },
  {
   "id": "st96d49432ca",
@@ -21297,74 +22566,6 @@
   "lastArticleAt": "2026-12-23T11:26:44.000Z"
  },
  {
-  "id": "st56744630a1",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:26:28.000Z",
-  "articles": [
-   {
-    "id": "7247b581bb4d",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/12/23/sfm-habilitara-trenes-nocturnos-nochebuena-137782223.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "SFM habilitará trenes nocturnos en Nochebuena y reforzará el servicio durante la tarde del 25",
-    "published": "2026-12-23T11:26:28.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T11:26:28.000Z"
- },
- {
-  "id": "st82c88d0472",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:25:00.000Z",
-  "articles": [
-   {
-    "id": "72cc3e99d230",
-    "url": "https://www.menorca.info/menorca/local/2026/12/23/2775857/albufera-des-grau-renueva-itinerarios-estrena-nuevos-observatorios-aves.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "S’Albufera des Grau renueva sus itinerarios y estrena nuevos observatorios de aves",
-    "published": "2026-12-23T11:25:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T11:25:00.000Z"
- },
- {
-  "id": "st00d9aeef93",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:20:20.000Z",
-  "articles": [
-   {
-    "id": "95a533f25e09",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775859/consell-ibiza-santa-eularia-firman-convenio-para-mejorar-infraestructuras-font.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Consell de Ibiza y Santa Eulària firman un convenio para mejorar las infraestructuras de sa Font",
-    "published": "2026-12-23T11:20:20.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T11:20:20.000Z"
- },
- {
-  "id": "st0ed1e14708",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:17:36.000Z",
-  "articles": [
-   {
-    "id": "300cf5a0e1c6",
-    "url": "https://www.europapress.es/illes-balears/noticia-ccoo-mantendra-2027-vivienda-salarios-principales-ejes-accion-movilizacion-20261223121736.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "CCOO mantendrá en 2027 la vivienda y los salarios como sus principales ejes de acción y movilización",
-    "published": "2026-12-23T11:17:36.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T11:17:36.000Z"
- },
- {
   "id": "stb6d3e8dbae",
   "createdAt": "2026-12-23T16:34:32.025Z",
   "firstPublished": "2026-12-23T11:04:00.000Z",
@@ -21532,23 +22733,6 @@
   }
  },
  {
-  "id": "st963ea07300",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T11:02:00.000Z",
-  "articles": [
-   {
-    "id": "0cebac91f209",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775801/salut-impulsa-nuevo-modelo-para-conectar-medicos-farmacias-control-pacientes-polimedicados.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Salut impulsa un nuevo modelo para conectar a médicos y farmacias en el control de pacientes polimedicados",
-    "published": "2026-12-23T11:02:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T11:02:00.000Z"
- },
- {
   "id": "st575b448b6b",
   "createdAt": "2026-12-23T16:34:32.025Z",
   "firstPublished": "2026-12-23T11:01:00.000Z",
@@ -21639,125 +22823,6 @@
    "st72099b04cd",
    "stcbfcdee706"
   ]
- },
- {
-  "id": "st5678f61828",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:59:36.000Z",
-  "articles": [
-   {
-    "id": "87597805c02b",
-    "url": "https://www.arabalears.cat/politica/galmes-agraeix-vox-lleialtat-aprovat-quatre-pressuposts-mandat_1_5952178.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Galmés agraeix a Vox la lleialtat per haver aprovat els quatre pressuposts del mandat",
-    "published": "2026-12-23T10:59:36.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:59:36.000Z"
- },
- {
-  "id": "sta26898d789",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:51:46.000Z",
-  "articles": [
-   {
-    "id": "a28024897e39",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/23/2775831/greixonera-ibicenca-dulce-tradicional-convierte-ensaimadas-postre-exquisito.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "La greixonera ibicenca, un dulce tradicional que convierte las ensaimadas en un postre exquisito",
-    "published": "2026-12-23T10:51:46.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:51:46.000Z"
- },
- {
-  "id": "stfc4b466d29",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:49:23.000Z",
-  "articles": [
-   {
-    "id": "e0576bcd865e",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775819/riu-ampliara-presencia-nueva-york-mexico-desembarcara-barcelona-2027.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Riu ampliará su presencia en Nueva York y México y desembarcará en Barcelona en 2027",
-    "published": "2026-12-23T10:49:23.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:49:23.000Z"
- },
- {
-  "id": "st1d89a22086",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:47:00.000Z",
-  "articles": [
-   {
-    "id": "79fec23a2511",
-    "url": "https://www.mallorcadiario.com/receta-de-sopa-castellana",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Receta de sopa castellana: la sopa de ajo con pan, jamón y huevo, paso a paso",
-    "published": "2026-12-23T10:47:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:47:00.000Z"
- },
- {
-  "id": "st9eb9650454",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:46:06.000Z",
-  "articles": [
-   {
-    "id": "6c308c8c00e8",
-    "url": "https://www.mallorcadiario.com/maserati-presenta-una-decoracion-inspirada-en-el-birdcage-para-el-gt2-y-el-gt2-stradale",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Maserati presenta una decoración inspirada en el Birdcage para el GT2 y el GT2 Stradale",
-    "published": "2026-12-23T10:46:06.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:46:06.000Z"
- },
- {
-  "id": "st4a65860dc9",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:45:03.000Z",
-  "articles": [
-   {
-    "id": "51f48157b95b",
-    "url": "https://www.mallorcadiario.com/la-guardia-civil-recibe-447-todoterrenos-rexton-de-kgm",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "La Guardia Civil recibe 447 todoterrenos Rexton de KGM",
-    "published": "2026-12-23T10:45:03.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:45:03.000Z"
- },
- {
-  "id": "st66d45b79fa",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:44:00.000Z",
-  "articles": [
-   {
-    "id": "9676d1a42d3a",
-    "url": "https://www.menorca.info/menorca/sucesos/2026/12/23/2775811/menorca-registra-varias-incidencias-por-temporal-viento-caida-arboles-ventanas-farolas.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Menorca registra varias incidencias por el temporal de viento: caída de árboles, ventanas y farolas",
-    "published": "2026-12-23T10:44:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:44:00.000Z"
  },
  {
   "id": "st7b5f23fc9e",
@@ -21854,125 +22919,6 @@
   }
  },
  {
-  "id": "stf901f58748",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:40:06.000Z",
-  "articles": [
-   {
-    "id": "592f46533f43",
-    "url": "https://www.arabalears.cat/politica/pp-vox-aproven-pressupostos-record-palma-l-esquerra-rebutja-model-ciutat_1_5952185.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "El PP i Vox aproven uns pressupostos rècord per a Palma mentre l’esquerra en rebutja el model de ciutat",
-    "published": "2026-12-23T10:40:06.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:40:06.000Z"
- },
- {
-  "id": "stacc43749df",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:36:00.000Z",
-  "articles": [
-   {
-    "id": "d31822b0fb51",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/23/2775793/andratx-dara-prioridad-empresas-locales-futuro-poligono-servicios.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Andratx dará prioridad a las empresas locales en el futuro polígono de servicios",
-    "published": "2026-12-23T10:36:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:36:00.000Z"
- },
- {
-  "id": "st7f66cc6f79",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:33:52.000Z",
-  "articles": [
-   {
-    "id": "8ce84e63b401",
-    "url": "https://www.mallorcadiario.com/google-ai-overviews-visitas-webs",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Google borra un artículo que admitía que la IA del buscador envía «muchas menos» visitas a las webs",
-    "published": "2026-12-23T10:33:52.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:33:52.000Z"
- },
- {
-  "id": "st92b6852096",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:30:00.000Z",
-  "articles": [
-   {
-    "id": "7048cc60a034",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775807/jose-luis-garcia-quien-salido-del-pacto-por-sostenibilidad-govern.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "José Luis García: «Quién se ha salido del Pacto por la Sostenibilidad es el Govern»",
-    "published": "2026-12-23T10:30:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:30:00.000Z"
- },
- {
-  "id": "std69abe11ee",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:25:54.000Z",
-  "articles": [
-   {
-    "id": "5a475764098f",
-    "url": "https://www.menorca.info/menorca/local/2026/12/23/2775795/menorca-registra-aumento-siniestralidad-laboral-2026.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Menorca registra un aumento de la siniestralidad laboral en 2026",
-    "published": "2026-12-23T10:25:54.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:25:54.000Z"
- },
- {
-  "id": "st1ac7ebfb29",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:19:24.000Z",
-  "articles": [
-   {
-    "id": "a198e047ac52",
-    "url": "https://www.ara.cat/politica/cayetana-alvarez-toledo-ja-nova-presidenta-congres_1_5952113.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Álvarez de Toledo s’estrena com a presidenta del Congrés amb una defensa del castellà com a “llengua comuna de la democràcia”",
-    "published": "2026-12-23T10:19:24.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:19:24.000Z"
- },
- {
-  "id": "st8203765b43",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:16:00.000Z",
-  "articles": [
-   {
-    "id": "3903182e5172",
-    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/23/2775767/arde-contenedor-cercano-colegio-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Arde un contenedor cercano a un colegio de Ibiza",
-    "published": "2026-12-23T10:16:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:16:00.000Z"
- },
- {
   "id": "stbd50a90d31",
   "createdAt": "2026-12-23T21:32:03.083Z",
   "firstPublished": "2026-12-23T10:12:12.000Z",
@@ -22053,23 +22999,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/salud-confirma-aumento-contagios-virus-137800268.html"
   }
- },
- {
-  "id": "stf808dbf7ee",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T10:08:50.000Z",
-  "articles": [
-   {
-    "id": "8b12f87d5c32",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/23/galmes-presume-estabilidad-pactar-cuartos-137778024.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Galmés presume de estabilidad tras pactar sus cuartos presupuestos con Vox en el Consell de Mallorca: \"Hemos demostrado seriedad y capacidad de negociación\"",
-    "published": "2026-12-23T10:08:50.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T10:08:50.000Z"
  },
  {
   "id": "st64c1d2ccd7",
@@ -22294,23 +23223,6 @@
   },
   "hidden": true,
   "mergedInto": "st64c1d2ccd7"
- },
- {
-  "id": "st88db2d9d0a",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T09:58:39.000Z",
-  "articles": [
-   {
-    "id": "f82f8adf3b65",
-    "url": "https://www.europapress.es/illes-balears/noticia-pleno-consell-mallorca-aprueba-definitivamente-presupuestos-2027-ascienden-827-millones-euros-20261223105839.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "El pleno del Consell de Mallorca aprueba definitivamente los presupuestos de 2027, que ascienden a 827 millones de euros",
-    "published": "2026-12-23T09:58:39.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T09:58:39.000Z"
  },
  {
   "id": "ste9bec4e09b",
@@ -22587,40 +23499,6 @@
   ]
  },
  {
-  "id": "st03c872ac02",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T08:52:24.000Z",
-  "articles": [
-   {
-    "id": "ca037a1577d4",
-    "url": "https://www.diariodeibiza.es/sucesos/2026/12/23/aprobados-5-000-euros-suplantadores-examenes-dgt-137775614.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Aprobados a 5.000 euros, suplantadores en los exámenes y un funcionario de la DGT: así operaba la presunta trama en la que cayó Borja Alonso, Míster España 2005",
-    "published": "2026-12-23T08:52:24.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T08:52:24.000Z"
- },
- {
-  "id": "stb040050967",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T08:50:00.000Z",
-  "articles": [
-   {
-    "id": "4a4d4d298bc4",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775697/ayuntamiento-santa-eularia-des-riu-soib-ofrecen-doce-puestos-trabajo.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "¿Buscas empleo en la isla? 22 plazas públicas disponibles en dos municipios de Ibiza",
-    "published": "2026-12-23T08:50:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T08:50:00.000Z"
- },
- {
   "id": "stbe57f2c769",
   "createdAt": "2026-12-23T21:32:03.083Z",
   "firstPublished": "2026-12-23T08:45:23.000Z",
@@ -22778,23 +23656,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/23/2776103/reacciones-475-vpl.html"
   }
- },
- {
-  "id": "st645dd589a5",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T08:38:30.000Z",
-  "articles": [
-   {
-    "id": "e055c38c278b",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775689/programa-patis-oberts-sant-josep-alcanza-2142-asistencias-octubre-noviembre.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El programa Patis Oberts de Sant Josep alcanza las 2.142 asistencias en octubre y noviembre",
-    "published": "2026-12-23T08:38:30.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T08:38:30.000Z"
  },
  {
   "id": "st4df815be62",
@@ -24468,116 +25329,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/24/2776467/menorca-recupera-trafico-pasajeros-mercancias-visperas-navidad-1.html"
   }
- },
- {
-  "id": "stfa1e20bb8d",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "7ee3c1ec2cb4",
-    "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/23/2775011/menorca-ens-fan-falta-mes-xalets.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "A Menorca ens fan falta més xalets?",
-    "published": "2026-12-23T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:59:02.000Z"
- },
- {
-  "id": "stba1512daaa",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:59:00.000Z",
-  "articles": [
-   {
-    "id": "2d83c80a0eae",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/23/2775535/tsjib-pide-parar-cambio-nombre-todas-causas-judiciales.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El TSJIB pide parar el cambio de nombre de todas las causas judiciales",
-    "published": "2026-12-23T02:59:00.000Z"
-   },
-   {
-    "id": "2350739dbb8f",
-    "url": "https://www.menorca.info/balears/noticias/2026/12/23/2775535/tsjib-pide-parar-cambio-nombre-todas-causas-judiciales.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El TSJIB pide parar el cambio de nombre de todas las causas judiciales",
-    "published": "2026-12-23T02:59:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:59:00.000Z"
- },
- {
-  "id": "st798a1b89fb",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:59:00.000Z",
-  "articles": [
-   {
-    "id": "1d03b092893f",
-    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/23/2775479/trobada-nadalenca-cal-bisbe.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Trobada nadalenca a Cal Bisbe per beneir el naixement",
-    "published": "2026-12-23T02:59:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:59:00.000Z"
- },
- {
-  "id": "stdfcc225d4c",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "c29f6e88eb8b",
-    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/23/2775639/mayores-esplai-protagonizan-brindis-navideno-vara-rey.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los mayores de L’Esplai protagonizan el brindis navideño de Vara de Rey",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
- },
- {
-  "id": "stfe1002414a",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "aedae4404248",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775635/unico-nos-preocupa-uber-ibiza-trabaje-bien-funcion-dice-ley.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "«Lo único que nos preocupa de Uber en Ibiza es que trabaje bien y en función de lo que dice la ley»",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
- },
- {
-  "id": "st51099e70c0",
-  "createdAt": "2026-12-23T21:32:03.083Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "78e92e91ce97",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775627/ibiza-sigue-poder-completar-plantilla-neurologos-solo-hay-tres.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Ibiza sigue sin poder completar la plantilla de neurólogos: sólo hay tres",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
  },
  {
   "id": "st8bd2842df9",
@@ -45065,26 +45816,6 @@
   ]
  },
  {
-  "id": "stf1e5af2ebe",
-  "createdAt": "2026-12-19T23:27:45.719Z",
-  "firstPublished": "2026-12-19T20:52:59.000Z",
-  "articles": [
-   {
-    "id": "c9735e0ae458",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/12/19/resultados-primitiva-sabado-19-diciembre-137677347.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Resultados de la Primitiva del sábado 19 de diciembre de 2026",
-    "published": "2026-12-19T20:52:59.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T20:52:59.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-19T23:29:57.184Z",
-  "hidden": true
- },
- {
   "id": "st2b5e4ad1c6",
   "createdAt": "2026-12-19T23:27:45.719Z",
   "firstPublished": "2026-12-19T20:48:00.000Z",
@@ -45180,26 +45911,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/19/mal-tercer-cuarto-condena-palmer-137677181.html"
   }
- },
- {
-  "id": "st49a432064f",
-  "createdAt": "2026-12-19T23:27:45.719Z",
-  "firstPublished": "2026-12-19T20:45:02.000Z",
-  "articles": [
-   {
-    "id": "1d9de8651e16",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/12/19/sorteo-bonoloto-sabado-19-diciembre-137677222.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Sorteo Bonoloto del sábado 19 de diciembre de 2026",
-    "published": "2026-12-19T20:45:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T20:45:02.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-19T23:29:58.620Z",
-  "hidden": true
  },
  {
   "id": "stb8120a6db4",
@@ -45735,26 +46446,6 @@
   }
  },
  {
-  "id": "st0715a91fa2",
-  "createdAt": "2026-12-19T20:12:59.752Z",
-  "firstPublished": "2026-12-19T18:35:16.000Z",
-  "articles": [
-   {
-    "id": "3877379ba203",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/19/red-es-sufre-ciberataque-sin-filtracion-datos-137674897.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
-    "published": "2026-12-19T18:35:16.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T18:35:16.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T20:15:19.859Z",
-  "hidden": true
- },
- {
   "id": "st1b0bf07406",
   "createdAt": "2026-12-19T20:12:59.752Z",
   "firstPublished": "2026-12-19T18:21:15.000Z",
@@ -46062,26 +46753,6 @@
   ]
  },
  {
-  "id": "st3825f2ba89",
-  "createdAt": "2026-12-19T20:12:59.752Z",
-  "firstPublished": "2026-12-19T17:59:36.000Z",
-  "articles": [
-   {
-    "id": "5c01a5e18a93",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/19/empresa-mensajeria-gls-sufre-ciberataque-137674089.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "La empresa de mensajería GLS sufre un ciberataque",
-    "published": "2026-12-19T17:59:36.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T17:59:36.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T20:15:48.964Z",
-  "hidden": true
- },
- {
   "id": "st92948f445c",
   "createdAt": "2026-12-19T20:12:59.752Z",
   "firstPublished": "2026-12-19T17:59:15.000Z",
@@ -46283,66 +46954,6 @@
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/19/queremos-recuperar-vida-navidena-barrio-marina-137669212.html"
   }
- },
- {
-  "id": "st8722be9011",
-  "createdAt": "2026-12-19T20:12:59.752Z",
-  "firstPublished": "2026-12-19T17:57:04.000Z",
-  "articles": [
-   {
-    "id": "90f723e2f3a0",
-    "url": "https://www.mallorcadiario.com/el-papa-leon-xiv-recibe-a-juan-carlos-i-en-una-audiencia-privada-en-el-vaticano",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "El papa León XIV recibe a Juan Carlos I en una audiencia privada en el Vaticano",
-    "published": "2026-12-19T17:57:04.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T17:57:04.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T20:16:28.523Z",
-  "hidden": true
- },
- {
-  "id": "st31506d21bc",
-  "createdAt": "2026-12-19T20:12:59.752Z",
-  "firstPublished": "2026-12-19T17:34:23.000Z",
-  "articles": [
-   {
-    "id": "35ce7ddbfaff",
-    "url": "https://www.diariodemallorca.es/deportes/2026/12/19/opinion-determinacion-palma-futsal-137673378.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Opinión | La determinación del Palma Futsal",
-    "published": "2026-12-19T17:34:23.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T17:34:23.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-19T20:16:32.610Z",
-  "hidden": true
- },
- {
-  "id": "st8f8aefd275",
-  "createdAt": "2026-12-19T20:12:59.752Z",
-  "firstPublished": "2026-12-19T17:18:49.000Z",
-  "articles": [
-   {
-    "id": "3d6059dec060",
-    "url": "https://www.diariodemallorca.es/cultura/2026/12/19/navidad-2026-tres-propuestas-familia-137672299.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Navidad 2026: tres propuestas para hacer en familia durante estas vacaciones en Palma",
-    "published": "2026-12-19T17:18:49.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T17:18:49.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T20:16:38.429Z",
-  "hidden": true
  },
  {
   "id": "st8a72caa8fd",
@@ -132125,74 +132736,6 @@
   ]
  },
  {
-  "id": "st81f83f2120",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T20:40:00.000Z",
-  "articles": [
-   {
-    "id": "7af4fbcbe0e9",
-    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/11/26/2758349/jorge-gonzalez-experiencia-correr-para-descubrir-mundo-llega-librerias.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Jorge González y la experiencia de correr para descubrir el mundo llega a las librerías",
-    "published": "2026-11-26T20:40:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T20:40:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-27T00:35:51.089Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "Jorge González presenta su libro 'Un planeta para correr' en Palma",
-   "summary": "El atleta y escritor, residente en Vitoria y con treinta años de vida en Mallorca, lanzó su nueva obra en la librería San Pablo de la calle Sant Miquel.",
-   "body": [
-    "El escritor y corredor Jorge González, que lleva tres décadas viviendo en Mallorca aunque actualmente reside en Vitoria, presentó en Palma su último libro titulado “Un planeta para correr”. La obra combina relatos deportivos, viajes, cultura e historia, y recorre los diferentes ecosistemas de la Tierra siguiendo las huellas de grandes exploradores.",
-    "El evento tuvo lugar en la librería San Pablo, situada en la calle Sant Miquel de Palma, donde el autor compartió anécdotas de sus experiencias y explicó la inspiración detrás del libro."
-   ]
-  },
-  "ca": {
-   "title": "Jorge González presenta el seu llibre “Un planeta per córrer” a Palma",
-   "summary": "L’atleta i escriptor, resident a Vitoria i amb trenta anys vivint a Mallorca, va llançar la seva nova obra a la llibreria San Pablo de la carrer Sant Miquel.",
-   "body": [
-    "L’escriptor i corredor Jorge González, que porta tres dècades vivint a Mallorca tot i residir actualment a Vitoria, va presentar a Palma el seu darrer llibre anomenat “Un planeta per córrer”. L’obra combina relats esportius, viatges, cultura i història, i recorre els diferents ecosistemes de la Terra seguint les petjades dels grans exploradors.",
-    "L’esdeveniment es va desenvolupar a la llibreria San Pablo, situada a la carrer Sant Miquel de Palma, on l’autor va compartir anècdotes de les seves vivències i va explicar la inspiració de la publicació."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Jorge González, atleta y escritor, residente en Vitoria y con tres décadas viviendo en Mallorca",
-    "ca": "Jorge González, atleta i escriptor, resident a Vitoria i amb trenta anys vivint a Mallorca",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Presentó su nuevo libro ‘Un planeta para correr’ en la librería San Pablo de la calle Sant Miquel de Palma",
-    "ca": "Va presentar el seu nou llibre ‘Un planeta per córrer’ a la llibreria San Pablo de la carrer Sant Miquel de Palma",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:35:51.089Z",
-  "slug": "jorge-gonzalez-presenta-su-libro-un-planeta-para-correr-en-palma-f2120",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4864967.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/deportes/otros-deportes/2026/11/26/2758349/jorge-gonzalez-experiencia-correr-para-descubrir-mundo-llega-librerias.html"
-  },
-  "distinctFrom": [
-   "st43b87be176"
-  ]
- },
- {
   "id": "stadb5332ba3",
   "createdAt": "2026-11-27T00:32:28.948Z",
   "firstPublished": "2026-11-26T20:27:25.000Z",
@@ -132308,358 +132851,6 @@
    "st6cc079a2eb",
    "st98c056aef3"
   ]
- },
- {
-  "id": "ste9b42d0d09",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T20:25:50.000Z",
-  "articles": [
-   {
-    "id": "be1a4efdd16c",
-    "url": "https://ib3.org/el-port-de-mao-guanyara-74-amarraments-nous-a-cala-figuera",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El port de Maó guanyarà 74 amarraments nous a Cala Figuera",
-    "published": "2026-11-26T20:25:50.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T20:25:50.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-27T00:36:14.384Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "economia",
-  "es": {
-   "title": "El port de Mahón ampliará 74 amarramientos en Cala Figuera",
-   "summary": "La Autoridad Portuaria ha concedido al Club Marítimo de Mahón 74 amarramientos adicionales, elevando su capacidad total en un 50 %.",
-   "body": [
-    "La Autoridad Portuaria ha otorgado al Club Marítimo de Mahón la concesión de 234 amarramientos en el muelle de Llevant y en Cala Figuera, 74 más que los actuales. Con esta ampliación, la entidad dispondrá de un 50 % más de amarramientos que antes.",
-    "El contrato tendrá una duración de 30 años, lo que supone una inversión a largo plazo para el desarrollo portuario de la zona. La medida busca mejorar la oferta de atraque para embarcaciones recreativas y potenciar el turismo náutico en Menorca."
-   ]
-  },
-  "ca": {
-   "title": "El port de Maó ampliarà 74 amarraments a Cala Figuera",
-   "summary": "L'Autoritat Portuària ha concedit al Club Marítim de Maó 74 amarraments addicionals, augmentant la seva capacitat total en un 50 %.",
-   "body": [
-    "L'Autoritat Portuària ha atorgat al Club Marítim de Maó la concessió de 234 amarraments al moll de Llevant i a Cala Figuera, 74 més que els actuals. Amb aquesta ampliació, l'entitat disposa d'un 50 % més d'amarraments que abans.",
-    "El contracte tindrà una durada de 30 anys, una inversió a llarg termini per al desenvolupament portuari de la zona. La mesura pretén millorar l'oferta d'atracament per a embarcacions recreatives i potenciar el turisme nàutic a Menorca."
-   ]
-  },
-  "facts": [
-   {
-    "es": "La Autoridad Portuaria concedió al Club Marítimo de Mahón 234 amarramientos, 74 más que los actuales",
-    "ca": "L'Autoritat Portuària va atorgar al Club Marítim de Maó 234 amarraments, 74 més que els actuals",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "El aumento representa un 50 % más de amarramientos respecto a la capacidad anterior",
-    "ca": "L'augment representa un 50 % més d'amarraments respecte a la capacitat anterior",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "El contrato tendrá una duración de 30 años",
-    "ca": "El contracte tindrà una durada de 30 anys",
-    "sources": [
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:36:14.384Z",
-  "slug": "el-port-de-mahon-ampliara-74-amarramientos-en-cala-figuera-d0d09",
-  "status": "single",
-  "image": {
-   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/20403-port.jpg",
-   "sourceId": "ib3",
-   "articleUrl": "https://ib3.org/el-port-de-mao-guanyara-74-amarraments-nous-a-cala-figuera"
-  }
- },
- {
-  "id": "st9ed3874d56",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T20:15:19.000Z",
-  "articles": [
-   {
-    "id": "575f6163f1c7",
-    "url": "https://www.arabalears.cat/politica/votar-pp-trobar-proposta-d-habitatge-front-ampli-bona_1_5924027.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "“Puc votar el PP i trobar que una proposta d’habitatge de Front Ampli és bona”",
-    "published": "2026-11-26T20:15:50.000Z"
-   },
-   {
-    "id": "bd227655d2c1",
-    "url": "https://www.arabalears.cat/politica/veu-dels-nous-votants-no-imposar-cap-religio-cultura-no-hi-manera-correcta-estimar_1_5924040.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "La veu dels nous votants: “No s’ha d’imposar cap religió ni cultura, i no hi ha una manera correcta d’estimar”",
-    "published": "2026-11-26T20:15:19.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T20:15:50.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-27T00:36:18.817Z",
-  "islands": [
-   "baleares"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "El voto de Ricardo Mellor, 20 años, destaca la prioridad del vivienda en las Islas Baleares",
-   "summary": "El joven votante Ricardo Mellor, nacido en 2006, apoyó a Ara Més-Front Ampli y subrayó la necesidad de que el Estado regule el mercado inmobiliario para proteger el acceso a la vivienda en las islas.",
-   "body": [
-    "El 26 de noviembre de 2026, Ricardo Mellor, de 20 años, emitió su voto a favor de Ara Més-Front Ampli. En su declaración, enfatizó que el gobierno español debe priorizar la vivienda, especialmente en las Islas Baleares, donde la llegada de compradores extranjeros con alto poder adquisitivo agrava la situación de los residentes.",
-    "Mellor argumentó que, bajo un modelo capitalista, es imprescindible que el Estado intervenga en el mercado inmobiliario para garantizar el acceso a la vivienda, considerada cada vez más amenazada. Su posición refleja la preocupación compartida por muchos jóvenes de su entorno.",
-    "Según el medio Ara Balears, el joven votante destaca la importancia de una intervención estatal más fuerte para equilibrar el mercado y proteger a los habitantes de las islas.",
-    "El mensaje de Mellor resuena en un contexto donde la vivienda sigue siendo un tema central en la agenda política de las Islas Baleares."
-   ]
-  },
-  "ca": {
-   "title": "El vot de Ricardo Mellor, 20 anys, destaca la prioritat de la habitatge a les Illes Balears",
-   "summary": "El jove votant Ricardo Mellor, nascut el 2006, va donar suport a Ara Més-Front Ampli i va subratllar la necessitat que l'Estat reguli el mercat immobiliari per protegir l'accés a la habitatge a les illes.",
-   "body": [
-    "El 26 de novembre de 2026, Ricardo Mellor, de 20 anys, va emetre el seu vot a favor d'Ara Més-Front Ampli. En la seva declaració, va destacar que el govern espanyol ha de prioritzar la habitatge, especialment a les Illes Balears, on l'arribada de compradors estrangers amb gran poder adquisitiu agreuja la situació dels residents.",
-    "Mellor va argumentar que, sota un model capitalista, és imprescindible que l'Estat intervingui en el mercat immobiliari per garantir l'accés a la habitatge, considerada cada vegada més amenaçada. La seva posició reflecteix la preocupació compartida per molts joves del seu entorn.",
-    "Segons el mitjà Ara Balears, el jove votant destaca la importància d'una intervenció estatal més forta per equilibrar el mercat i protegir els habitants de les illes.",
-    "El missatge de Mellor ressona en un context on la habitatge continua sent un tema central a l'agenda política de les Illes Balears."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Ricardo Mellor, nacido en 2006, votó a favor de Ara Més-Front Ampli",
-    "ca": "Ricardo Mellor, nascut el 2006, va votar a favor d'Ara Més-Front Ampli",
-    "sources": [
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Mellor destaca la necesidad de que el Estado regule el mercado inmobiliario en las Islas Baleares",
-    "ca": "Mellor destaca la necessitat que l'Estat reguli el mercat immobiliari a les Illes Balears",
-    "sources": [
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:36:18.817Z",
-  "slug": "el-voto-de-ricardo-mellor-20-anos-destaca-la-prioridad-del-vivienda-74d56",
-  "status": "single",
-  "image": {
-   "url": "https://static1.ara.cat/clip/4c400ef9-9f5a-494f-b26a-5ef76c15f75d_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/politica/votar-pp-trobar-proposta-d-habitatge-front-ampli-bona_1_5924027.html"
-  }
- },
- {
-  "id": "st548cac94dd",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T20:05:50.000Z",
-  "articles": [
-   {
-    "id": "5708ef945f68",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/26/ferrer-ferrer-unicornio-izquierda-ibiza-136897304.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Ferrer contra Ferrer y el 'unicornio' de la izquierda en Ibiza: así fue el acto de fin de campaña de Eivissa al Senat",
-    "published": "2026-11-26T20:05:50.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T20:05:50.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-27T00:36:23.697Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Irene Francolí cierra campaña de candidatura conjunta de izquierdas en Ibiza",
-   "summary": "La diputada Irene Francolí aceptó el cierre de campaña de una candidatura de izquierdas al Senado, reuniendo a alrededor de 90 personas en el restaurante Es Cruce, Sant Rafel.",
-   "body": [
-    "El acto, celebrado el jueves, contó con la presencia de los principales responsables de PSOE, Sumar, Esquerra Unida, Ara Eivissa y Podem. Francolí explicó que la reunión se realizó para terminar la campaña y que la propuesta de presentar la candidatura conjunta al Senado le resultó atractiva por la misma razón que uno se acerca a ver un unicornio.",
-    "Durante la velada, la diputada manifestó su cansancio por la campaña, diciendo que \"no puedo más\" y que era necesario cerrar el proceso. El evento tuvo lugar en el restaurante Es Cruce, en Sant Rafel, y reunió a unas 90 personas."
-   ]
-  },
-  "ca": {
-   "title": "Irene Francolí tanca la campanya d’una candidatura de esquerra a l’Ibiza",
-   "summary": "La diputada Irene Francolí va acceptar el tancament de la campanya d’una candidatura conjunta d’esquerra al Senat, reunint aproximadament 90 persones al restaurant Es Cruce, Sant Rafel.",
-   "body": [
-    "L’esdeveniment, celebrat el dijous, va comptar amb la presència dels principals responsables de PSOE, Sumar, Esquerra Unida, Ara Eivissa i Podem. Francolí va explicar que la reunió es va fer per acabar la campanya i que la proposta de presentar la candidatura conjunta al Senat li va resultar atractiva per la mateixa raó que es s’acosta a veure un unicorn.",
-    "Durant la velada, la diputada va expressar el seu cansament per la campanya, dient que \"no puc més\" i que era necessari tancar el procés. L’esdeveniment es va tenir al restaurant Es Cruce, a Sant Rafel, i va reunir unes 90 persones."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Irene Francolí aceptó el cierre de campaña de una candidatura conjunta de izquierdas al Senado",
-    "ca": "Irene Francolí va acceptar el tancament de la campanya d’una candidatura conjunta d’esquerra al Senat",
-    "sources": [
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "El evento reunió a unas 90 personas en el restaurante Es Cruce, Sant Rafel",
-    "ca": "L’esdeveniment va reunir unes 90 persones al restaurant Es Cruce, Sant Rafel",
-    "sources": [
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "Participaron responsables de PSOE, Sumar, Esquerra Unida, Ara Eivissa y Podem",
-    "ca": "Participaren responsables de PSOE, Sumar, Esquerra Unida, Ara Eivissa i Podem",
-    "sources": [
-     "diariodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:36:23.697Z",
-  "slug": "irene-francoli-cierra-campana-de-candidatura-conjunta-de-izquierdas-c94dd",
-  "status": "single",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/123f60ab-65a8-4f99-ae09-08819cf0ab81_16-9-aspect-ratio_default_0_x609y270.jpg",
-   "sourceId": "diariodeibiza",
-   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/26/ferrer-ferrer-unicornio-izquierda-ibiza-136897304.html"
-  }
- },
- {
-  "id": "st4a8a57e9d4",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T20:03:09.000Z",
-  "articles": [
-   {
-    "id": "330f354fd98f",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758639/cuando-canciones-siempre-dibujan-sonrisas-can-misses.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Cuando las canciones de siempre dibujan sonrisas en Can Misses",
-    "published": "2026-11-26T20:03:09.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T20:03:09.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-27T00:36:26.208Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "En el Hospital Can Misses las canciones de siempre sustituyeron los sonidos habituales",
-   "summary": "El jueves, la sala de espera de las unidades de hospitalización de Especialidades Médicas y Traumatología se convirtió en un escenario musical improvisado, donde pacientes, familiares y voluntarios compartieron momentos de alegría.",
-   "body": [
-    "El Hospital Can Misses, en la isla de Ibiza, sustituyó los sonidos habituales de la sala de espera de las unidades de hospitalización de Especialidades Médicas y Traumatología por canciones de toda la vida. El evento, que tuvo lugar el jueves, transformó el espacio en un escenario improvisado donde pacientes, familiares y voluntarios compartieron momentos de alegría, dejando a un lado las preocupaciones propias de una estancia hospitalaria. Según el periódico de Ibiza y Formentera, la iniciativa buscó crear un ambiente más cálido y relajado para los usuarios del centro.",
-    "La actividad contó con la participación de voluntarios que tocaron y cantaron, y los asistentes expresaron su satisfacción con la iniciativa, que se percibe como una forma de mejorar la experiencia hospitalaria. No se han reportado incidentes ni problemas durante el evento."
-   ]
-  },
-  "ca": {
-   "title": "Al Hospital Can Misses les cançons de sempre han substituït els sons habituals",
-   "summary": "El dijous, la sala d'espera de les unitats d'hospitalització de Especialitats Mèdiques i Traumatologia es va convertir en un escenari musical improvisat, on pacients, familiars i voluntaris van compartir moments d'alegria.",
-   "body": [
-    "El Hospital Can Misses, a l'illa d'Ibiza, va substituir els sons habituals de la sala d'espera de les unitats d'hospitalització de Especialitats Mèdiques i Traumatologia per cançons de tota la vida. L'esdeveniment, que es va celebrar el dijous, va transformar l'espai en un escenari improvisat on pacients, familiars i voluntaris van compartir moments d'alegria, deixant de banda les preocupacions pròpies d'una estada hospitalària. Segons el diari d'Ibiza i Formentera, la iniciativa va buscar crear un ambient més càlid i relaxat per als usuaris del centre.",
-    "L'activitat va comptar amb la participació de voluntaris que van tocar i cantar, i els assistents van expressar la seva satisfacció amb la iniciativa, que es percep com una forma d'ameliorar l'experiència hospitalària. No s'han reportat incidents ni problemes durant l'esdeveniment."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El Hospital Can Misses sustituyó los sonidos habituales de la sala de espera de las unidades de hospitalización de Especialidades Médicas y Traumatología por canciones de toda la vida el jueves.",
-    "ca": "Al Hospital Can Misses, a l'illa d'Ibiza, va substituir els sons habituals de la sala d'espera de les unitats d'hospitalització de Especialitats Mèdiques i Traumatologia per cançons de tota la vida el dijous.",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:36:26.208Z",
-  "slug": "en-el-hospital-can-misses-las-canciones-de-siempre-sustituyeron-los-7e9d4",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4864943.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758639/cuando-canciones-siempre-dibujan-sonrisas-can-misses.html"
-  }
- },
- {
-  "id": "st645e4b301e",
-  "createdAt": "2026-11-27T00:32:28.948Z",
-  "firstPublished": "2026-11-26T19:49:00.000Z",
-  "articles": [
-   {
-    "id": "3cd4a501c739",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/26/2758627/salf-sale-pedir-voto-por-centro-palma-paseo-informativo.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "SALF sale a pedir el voto por el centro de Palma con un «paseo informativo»",
-    "published": "2026-11-26T19:49:00.000Z"
-   },
-   {
-    "id": "46ceeeb2343c",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/26/2758627/salf-sale-pedir-voto-por-centro-palma-paseo-informativo.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "SALF sale a pedir el voto por el centro de Palma con un «paseo informativo»",
-    "published": "2026-11-26T19:49:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T19:49:00.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-27T00:36:28.635Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "SALF realiza un paseo informativo en el centro de Palma para solicitar el voto",
-   "summary": "El partido Se Acabó la Fiesta (SALF) llevó a cabo un paseo informativo en el centro de Palma el jueves por la tarde, con el objetivo de pedir el voto. En el cartel del acto se anunció la participación de su candidato al Congreso, Daniel Rodríguez.",
-   "body": [
-    "El partido Se Acabó la Fiesta (SALF) organizó este jueves por la tarde un paseo informativo en el centro de Palma, con la finalidad de solicitar el voto de los electores. El recorrido incluyó la exposición de un cartel en el que se anunciaba la participación de su candidato al Congreso, Daniel Rodríguez. La manifestación se llevó a cabo en la zona céntrica de la ciudad, aunque no se detalló la ruta exacta ni la duración del evento. No se registraron incidentes ni se mencionó la presencia de autoridades locales. La actividad se realizó en el marco de la campaña electoral y se dirigió a la población de Palma y sus alrededores."
-   ]
-  },
-  "ca": {
-   "title": "SALF realitza un passeig informatiu al centre de Palma per demanar el vot",
-   "summary": "El partit Se Acabó la Fiesta (SALF) va fer un passeig informatiu al centre de Palma el dijous a la tarda, amb l'objectiu de demanar el vot. En el cartell de l'acte es va anunciar la participació del seu candidat al Congrés, Daniel Rodríguez.",
-   "body": [
-    "El partit Se Acabó la Fiesta (SALF) va organitzar aquest dijous a la tarda un passeig informatiu al centre de Palma, amb la finalitat de demanar el vot dels electors. El recorregut va incloure l'exposició d'un cartell en el qual es anunciava la participació del seu candidat al Congrés, Daniel Rodríguez. L'activitat es va dur a terme a la zona central de la ciutat, tot i que no es va detallar la ruta exacta ni la durada de l'esdeveniment. No es van registrar incidents ni es va mencionar la presència d'autoritats locals. La manifestació es va realitzar dins del marc de la campanya electoral i es va dirigir a la població de Palma i els seus voltants."
-   ]
-  },
-  "facts": [
-   {
-    "es": "SALF realizó un paseo informativo en el centro de Palma el jueves por la tarde",
-    "ca": "SALF realitza un passeig informatiu al centre de Palma el dijous a la tarda",
-    "sources": [
-     "ultimahora",
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "El cartel del acto anunciaba la participación de su candidato al Congreso, Daniel Rodríguez",
-    "ca": "El cartell de l'acte anunciava la participació del seu candidat al Congrés, Daniel Rodríguez",
-    "sources": [
-     "ultimahora",
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:36:28.635Z",
-  "slug": "salf-realiza-un-paseo-informativo-en-el-centro-de-palma-para-b301e",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4864923.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/26/2758627/salf-sale-pedir-voto-por-centro-palma-paseo-informativo.html"
-  }
  },
  {
   "id": "sta399227dfa",
@@ -135523,93 +135714,6 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/7064d96b-c3b7-41f7-adbf-df5405b49464_16-9-aspect-ratio_default_0_x251y129.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/27/grup-excursionista-mallorca-estudia-acciones-136887698.html"
-  }
- },
- {
-  "id": "st59445fd0d8",
-  "createdAt": "2026-11-25T14:16:19.243Z",
-  "firstPublished": "2026-11-25T10:20:28.000Z",
-  "articles": [
-   {
-    "id": "b90964f8b228",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/25/2757209/ibiza-home-meeting-abre-este-jueves-mas-expositores-nuevo-espacio-arte.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Ibiza Home Meeting abre este jueves con más de 60 expositores y un nuevo espacio de arte",
-    "published": "2026-11-25T10:20:28.000Z"
-   },
-   {
-    "id": "d4b04b2dc03e",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758681/ibiza-home-meeting-reune-mas-expositores-sexta-edicion-recinto-ferial.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Ibiza Home Meeting reúne a más de 60 expositores en su sexta edición en el Recinto Ferial",
-    "published": "2026-11-26T21:14:13.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T21:14:13.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-27T00:35:49.069Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "Ibiza Home Meeting abre el jueves 26 con más de 60 expositores",
-   "summary": "La sexta edición de la feria de arquitectura, construcción y materiales comienza el 26 de noviembre en el recinto ferial FECOEV y se extenderá hasta el 28.",
-   "body": [
-    "La feria Ibiza Home Meeting, dedicada a la arquitectura, la construcción y los materiales, inicia su sexta edición el jueves 26 de noviembre en el recinto ferial FECOEV de Ibiza. El acto de apertura, con corte de cinta, está previsto para las 10:30 horas.",
-    "El evento contará con la participación de más de 60 expositores y ofrecerá, además, un nuevo espacio dedicado al arte. La feria permanecerá abierta al público hasta el sábado 28 de noviembre."
-   ]
-  },
-  "ca": {
-   "title": "Ibiza Home Meeting obre el dijous 26 amb més de 60 expositors",
-   "summary": "La sisena edició de la fira d'arquitectura, construcció i materials comença el 26 de novembre al recinte ferial FECOEV i es prolonga fins al 28.",
-   "body": [
-    "La fira Ibiza Home Meeting, dedicada a l'arquitectura, la construcció i els materials, inicia la seva sisena edició el dijous 26 de novembre al recinte ferial FECOEV d'Eivissa. L'acte d'obertura, amb tall de cinta, està programat per a les 10:30 hores.",
-    "L'esdeveniment comptarà amb la participació de més de 60 expositors i oferirà, a més, un nou espai dedicat a l'art. La fira romandrà oberta al públic fins al dissabte 28 de novembre."
-   ]
-  },
-  "facts": [
-   {
-    "es": "La feria abre el jueves 26 de noviembre en el recinto ferial FECOEV",
-    "ca": "La fira obre el dijous 26 de novembre al recinte ferial FECOEV",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   },
-   {
-    "es": "El corte de cinta está previsto para las 10:30 horas",
-    "ca": "El tall de cinta està programat per a les 10:30 hores",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   },
-   {
-    "es": "Más de 60 expositores participarán",
-    "ca": "Més de 60 expositors participaran",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   },
-   {
-    "es": "La feria se celebrará hasta el sábado 28 de noviembre",
-    "ca": "La fira es prolongarà fins al dissabte 28 de novembre",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:35:49.069Z",
-  "slug": "ibiza-home-meeting-abre-el-jueves-26-con-mas-de-60-expositores-fd0d8",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4862739.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/25/2757209/ibiza-home-meeting-abre-este-jueves-mas-expositores-nuevo-espacio-arte.html"
   }
  },
  {
