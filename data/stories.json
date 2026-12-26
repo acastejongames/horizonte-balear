@@ -1,5 +1,1378 @@
 [
  {
+  "id": "st852633acea",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T14:42:10.000Z",
+  "articles": [
+   {
+    "id": "3158860999cc",
+    "url": "https://ib3.org/record-dajuts-per-estudiar-fora-de-mallorca",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Rècord d’ajuts per estudiar fora de Mallorca",
+    "published": "2026-12-26T14:42:10.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T14:42:10.000Z"
+ },
+ {
+  "id": "st09b8095de5",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T14:22:47.000Z",
+  "articles": [
+   {
+    "id": "329cd8bc9c10",
+    "url": "https://ib3.org/el-sector-nautic-deivissa-ofegat-per-la-manca-damarraments",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El sector nàutic d’Eivissa, ofegat per la manca d’amarraments",
+    "published": "2026-12-26T14:22:47.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T14:22:47.000Z"
+ },
+ {
+  "id": "st7fd7274b7d",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T14:20:41.000Z",
+  "articles": [
+   {
+    "id": "9531dbdcda9f",
+    "url": "https://ib3.org/miquel-vidal-parlar-catala-es-un-dret-pero-no-un-deure",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Miquel Vidal: “Parlar català és un dret, però no un deure”",
+    "published": "2026-12-26T14:20:41.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T14:20:41.000Z"
+ },
+ {
+  "id": "st487ece3d22",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T13:51:17.000Z",
+  "articles": [
+   {
+    "id": "ad04a99a75d0",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/26/pasado-vale-mensaje-vadillo-palma-137840031.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "«Lo que ha pasado ya no nos vale de nada»: el mensaje de Vadillo al Palma Futsal",
+    "published": "2026-12-26T13:51:17.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T13:51:17.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:25:56.572Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Palma Futsal visita a Wanapix Zaragoza en la jornada 14 del Torneo Apertura",
+   "summary": "El equipo de Palma Futsal jugará el domingo a las 18:00 contra el colista Wanapix Zaragoza, tras haber conquistado el título en Cartagena la semana anterior.",
+   "body": [
+    "El Illes Balears Palma Futsal se desplaza este domingo a Zaragoza para enfrentar al Wanapix, que ocupa la última posición en la tabla, en la decimocuarta jornada del Torneo Apertura. El partido está previsto para las 18:00 horas.",
+    "Antonio Vadillo, entrenador del equipo, comentó que la primera sesión de entrenamientos tras el viaje se limitó a una breve charla de tres o cuatro minutos, y que el ambiente interno es positivo gracias a los resultados obtenidos. Destacó que, a partir de ahora, todo lo que viene será \"algo nuevo\"."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal visita el Wanapix Zaragoza a la jornada 14 del Torneig d'Obertura",
+   "summary": "L'equip de Palma Futsal jugarà diumenge a les 18:00 contra el colista Wanapix Zaragoza, després d'haver guanyat el títol a Cartagena la setmana anterior.",
+   "body": [
+    "L'Illes Balears Palma Futsal es desplaça aquest diumenge a Saragossa per enfrontar-se al Wanapix, que ocupa l'última posició a la classificació, a la decim-quarta jornada del Torneig d'Obertura. El partit està programat per les 18:00 hores.",
+    "Antonio Vadillo, entrenador de l'equip, ha explicat que la primera sessió d'entrenaments després del viatge es va limitar a una breu conversa de tres o quatre minuts i que l'ambient intern és positiu gràcies als resultats obtinguts. Ha subratllat que, a partir d'ara, tot el que ve serà \"alguna cosa nova\"."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Partit del Palma Futsal contra Wanapix Zaragoza el 26‑12‑2026 a les 18:00 hores",
+    "ca": "Partit del Palma Futsal contra Wanapix Zaragoza el 26‑12‑2026 a les 18:00 hores",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Jornada 14 del Torneo Apertura",
+    "ca": "Jornada 14 del Torneig d'Obertura",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El Palma Futsal havia guanyat el títol a Cartagena una setmana abans",
+    "ca": "El Palma Futsal havia guanyat el títol a Cartagena una setmana abans",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:25:56.572Z",
+  "slug": "palma-futsal-visita-a-wanapix-zaragoza-en-la-jornada-14-del-torneo-e3d22",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ac3b7b7c-72f5-46b3-aa0b-82be3dbd6657_16-9-aspect-ratio_default_0_x800y355.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/26/pasado-vale-mensaje-vadillo-palma-137840031.html"
+  }
+ },
+ {
+  "id": "stf37bb25e72",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T13:26:00.000Z",
+  "articles": [
+   {
+    "id": "5453290a7c46",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777223/bomberos-sofocan-incendio-coche-autopista-inca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los bomberos sofocan el incendio en un coche en la autopista de Inca",
+    "published": "2026-12-26T13:26:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T13:26:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:25:59.123Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los bomberos sofocan incendio de coche en la autopista de Inca",
+   "summary": "Un vehículo se incendió a mediodía del sábado en la autopista de Inca; los bomberos de Palma lograron apagar las llamas y la Guardia Civil investiga el suceso.",
+   "body": [
+    "Un coche se incendió este sábado a mediodía en la autopista de Inca. Las dotaciones de los bomberos de Palma acudieron de inmediato y lograron sofocar las llamas, que se habían extendido a una zona de pinar cercana. Al llegar al lugar, los efectivos constataron que no había ningún ocupante en el vehículo, que quedó calcinado por completo.",
+    "La Guardia Civil se ha hecho cargo de la investigación para determinar las causas del incendio. No se han comunicado heridos ni daños materiales adicionales fuera del propio automóvil."
+   ]
+  },
+  "ca": {
+   "title": "Els bombers apaguen incendi d'un cotxe a l'autopista d'Inca",
+   "summary": "Un vehicle s'ha incendiat al migdia del dissabte a l'autopista d'Inca; els bombers de Palma han aconseguit apagar les flames i la Guàrdia Civil investiga l'esdeveniment.",
+   "body": [
+    "Un cotxe s'ha incendiat aquest dissabte al migdiu a l'autopista d'Inca. Les dotacions dels bombers de Palma han arribat immediatament i han pogut apagar les flames, que s'havien estès a una zona de pineda propera. En arribar al lloc, els efectius van constatar que no hi havia cap ocupant al vehicle, que ha quedat completament calcinat.",
+    "La Guàrdia Civil s'ha fet càrrec de la investigació per determinar les causes de l'incendi. No s'han comunicat ferits ni danys materials addicionals fora del propi cotxe."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Incendi d'un cotxe a la autopista d'Inca el 26‑12‑2026 a les 12:00",
+    "ca": "Incendi d'un cotxe a l'autopista d'Inca el 26‑12‑2026 a les 12:00",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Intervenció dels bombers de Palma que van apagar les flames",
+    "ca": "Intervenció dels bombers de Palma que van apagar les flames",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "No hi havia ocupants al vehicle, que va quedar calcinat",
+    "ca": "No hi havia ocupants al vehicle, que va quedar calcinat",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La Guardia Civil investiga les causes de l'incendi",
+    "ca": "La Guàrdia Civil investiga les causes de l'incendi",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:25:59.123Z",
+  "slug": "los-bomberos-sofocan-incendio-de-coche-en-la-autopista-de-inca-25e72",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4904241.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777223/bomberos-sofocan-incendio-coche-autopista-inca.html"
+  }
+ },
+ {
+  "id": "st06a2736c52",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T13:18:00.000Z",
+  "articles": [
+   {
+    "id": "f9b8bcc7675b",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/26/425225/santa-maria-del-cami-celebra-diada-mallorca-amb-musica-manifest-ses-cases-des-mestres.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Santa Maria del Camí celebra la Diada de Mallorca amb música i manifest a Ses Cases des Mestres",
+    "published": "2026-12-26T13:18:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T13:18:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:26:01.253Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Santa Maria del Camí celebra la Diada de Mallorca con música y manifestación en Ses Cases des Mestres",
+   "summary": "El sábado 26 de diciembre, a las 20:00 horas, la localidad de Santa Maria del Camí organizó una celebración de la Diada de Mallorca con música y una manifestación en Ses Cases des Mestres.",
+   "body": [
+    "El sábado 26 de diciembre se celebró la Diada de Mallorca en Santa Maria del Camí. A las 20:00 horas, los organizadores dieron inicio a la actividad con actuaciones musicales y una manifestación en el espacio conocido como Ses Cases des Mestres.",
+    "Según la información publicada por dBalears, el evento se desarrolló sin incidentes y contó con la participación de vecinos y grupos locales que interpretaron canciones tradicionales mallorquinas."
+   ]
+  },
+  "ca": {
+   "title": "Santa Maria del Camí celebra la Diada de Mallorca amb música i manifestació a Ses Cases des Mestres",
+   "summary": "Dissabte 26 de desembre, a les 20:00 hores, Santa Maria del Camí va organitzar una celebració de la Diada de Mallorca amb música i una manifestació a Ses Cases des Mestres.",
+   "body": [
+    "Dissabte 26 de desembre es va celebrar la Diada de Mallorca a Santa Maria del Camí. A les 20:00 hores, els organitzadors van donar inici a l'activitat amb actuacions musicales i una manifestació a l'espai anomenat Ses Cases des Mestres.",
+    "Segons la informació publicada per dBalears, l'esdeveniment es va desenvolupar sense incidents i va comptar amb la participació de veïns i grups locals que van interpretar cançons tradicionals mallorquines."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El sábado 26 de diciembre a las 20:00 horas se celebró la Diada de Mallorca en Santa Maria del Camí en Ses Cases des Mestres",
+    "ca": "Dissabte 26 de desembre a les 20:00 hores es va celebrar la Diada de Mallorca a Santa Maria del Camí a Ses Cases des Mestres",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:26:01.253Z",
+  "slug": "santa-maria-del-cami-celebra-la-diada-de-mallorca-con-musica-y-36c52",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267519.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/26/425225/santa-maria-del-cami-celebra-diada-mallorca-amb-musica-manifest-ses-cases-des-mestres.html"
+  }
+ },
+ {
+  "id": "st25b162ada4",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T13:13:57.000Z",
+  "articles": [
+   {
+    "id": "0dbbe7c81ef0",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/26/son-moix-abre-puertas-mallorca-137839353.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Son Moix abre sus puertas: el Mallorca prepara una jornada especial para sus aficionados",
+    "published": "2026-12-26T13:13:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T13:13:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:26:03.794Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Mallorca organizará un entrenamiento a puertas abiertas en Son Moix",
+   "summary": "El club realizará el próximo martes una sesión de entrenamiento abierto al público en el Estadi Son Moix, como parte de las actividades navideñas.",
+   "body": [
+    "El Mallorca ha anunciado que el próximo martes celebrará un entrenamiento a puertas abiertas en el Estadi Mallorca Son Moix. La iniciativa busca acercar al equipo a sus seguidores durante las fiestas navideñas.",
+    "El evento está programado para el martes 27 de diciembre y permitirá a los aficionados observar al equipo en un entorno sin restricciones de acceso."
+   ]
+  },
+  "ca": {
+   "title": "El Mallorca organitzarà un entrenament a portes obertes a Son Moix",
+   "summary": "El club realitzarà dimarts vinent una sessió d'entrenament oberta al públic a l'Estadi Son Moix, com a part de les activitats nadalenques.",
+   "body": [
+    "El Mallorca ha anunciat que dimarts vinent celebrarà un entrenament a portes obertes a l'Estadi Mallorca Son Moix. La iniciativa pretén acostar l'equip als seguidors durant les festes nadalenques.",
+    "L'esdeveniment està programat per al dimarts 27 de desembre i permetrà als aficionats observar l'equip en un entorn sense restriccions d'accés."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Entrenament a portes abiertas el 27 de diciembre en el Estadi Mallorca Son Moix",
+    "ca": "Entrenament a portes obertes el 27 de desembre a l'Estadi Mallorca Son Moix",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:26:03.794Z",
+  "slug": "el-mallorca-organizara-un-entrenamiento-a-puertas-abiertas-en-son-moix-2ada4",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/1f2fb48c-06f4-4832-a964-7e1d348ccc67_16-9-aspect-ratio_default_0_x340y151.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/26/son-moix-abre-puertas-mallorca-137839353.html"
+  }
+ },
+ {
+  "id": "st1697d52d69",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T12:59:10.000Z",
+  "articles": [
+   {
+    "id": "116e74181b15",
+    "url": "https://www.arabalears.cat/societat/set-detinguts-operacio-narcotrafic-arran-d-assalt-violent-robar-droga-mallorca_1_5954173.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Set detinguts en una operació contra el narcotràfic arran d’un assalt violent per robar droga a Mallorca",
+    "published": "2026-12-26T12:59:10.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:59:10.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:26:06.481Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "La Policía Nacional detiene a cinco personas en una operación contra el narcotráfico en Mallorca",
+   "summary": "La investigación, iniciada tras un asalto violento a una vivienda en Palma en agosto, ha culminado con la detención de cinco individuos vinculados a una presunta organización de tráfico de drogas.",
+   "body": [
+    "La Policía Nacional ha detenido a cinco personas en el marco de una operación contra una supuesta organización criminal dedicada al tráfico de estupefacientes en Mallorca. La investigación se originó en agosto pasado, después de un asalto violento a una vivienda de Palma, donde varios individuos ingresaron para robar sustancias alucinógenas a los residentes, práctica conocida por la policía como \"bolcada\".",
+    "Según el comunicado de la autoridad, los detenidos fueron identificados y puestos a disposición judicial. La operación forma parte de los esfuerzos continuados de las fuerzas de seguridad para combatir el narcotráfico en las Islas Baleares."
+   ]
+  },
+  "ca": {
+   "title": "La Policia Nacional deté cinc persones en una operació contra el narcotràfic a Mallorca",
+   "summary": "La investigació, iniciada després d’un assalt violent a una vivenda a Palma a l’agost, ha conclòs amb la detenció de cinc individus vinculats a una presumpta organització de tràfic de drogues.",
+   "body": [
+    "La Policia Nacional ha detingut cinc persones en el marc d’una operació contra una suposada organització criminal dedicada al tràfic d’estupefaents a Mallorca. La investigació va començar a l’agost passat, després d’un assalt violent a una vivenda de Palma, on diversos individus van entrar per robar substàncies al·lucinògenes als residents, pràctica coneguda per la policia com a \"bolcada\".",
+    "Segons el comunicat de l’autoritat, els detinguts van ser identificats i posats a disposició judicial. L’operació forma part dels esforços continus de les forces de seguretat per combatre el narcotràfic a les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cinco personas detenidas en la operación contra el narcotráfico",
+    "ca": "Cinc persones detingudes en l'operació contra el narcotràfic",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La investigación comenzó en agosto tras un asalto violento a una vivienda en Palma",
+    "ca": "La investigació va començar a l'agost després d'un assalt violent a una vivenda a Palma",
+    "sources": [
+     "arabalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:26:06.481Z",
+  "slug": "la-policia-nacional-detiene-a-cinco-personas-en-una-operacion-contra-52d69",
+  "status": "single",
+  "image": {
+   "url": "https://static1.ara.cat/clip/19a27f6e-ab6f-42c1-a45f-509756b3071b_source-aspect-ratio_default_0.jpg",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/societat/set-detinguts-operacio-narcotrafic-arran-d-assalt-violent-robar-droga-mallorca_1_5954173.html"
+  }
+ },
+ {
+  "id": "st6b2f6c7c6c",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T12:52:57.000Z",
+  "articles": [
+   {
+    "id": "85243d678a2d",
+    "url": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Prohens lamenta la muerte de Nadal Bernat: \"Nos ha conmocionado a todos\"",
+    "published": "2026-12-26T12:52:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:52:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:26:09.023Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Marga Prohens lamenta la muerte de Nadal Bernat",
+   "summary": "La presidenta del Govern de les Illes Balears, Marga Prohens, ha expresado su conmoción por el fallecimiento repentino de Nadal Bernat, destacado por su compromiso con el patrimonio cultural y religioso de Mallorca.",
+   "body": [
+    "Marga Prohens, presidenta del Govern de les Illes Balears, ha manifestado su pesar por la muerte inesperada de Nadal Bernat, una figura vinculada al ámbito cultural y religioso de Mallorca. En sus declaraciones, Prohens ha subrayado la importancia del trabajo de Bernat en la defensa y difusión del patrimonio local, describiendo el suceso como una gran conmoción para la comunidad.",
+    "Según el artículo publicado en Mallorcadiario.com, la lamentable pérdida ha sido recibida con profundo dolor por la sociedad mallorquina, que reconoce la dedicación de Bernat a la conservación de los valores históricos y religiosos de la isla."
+   ]
+  },
+  "ca": {
+   "title": "Marga Prohens lamenta la mort de Nadal Bernat",
+   "summary": "La presidenta del Govern de les Illes Balears, Marga Prohens, ha expressat la seva commoció per la mort sobtada de Nadal Bernat, destacat pel seu compromís amb el patrimoni cultural i religiós de Mallorca.",
+   "body": [
+    "Marga Prohens, presidenta del Govern de les Illes Balears, ha manifestat el seu pesar per la mort inesperada de Nadal Bernat, una figura vinculada al àmbit cultural i religiós de Mallorca. En les seves declaracions, Prohens ha subratllat la importància de la tasca de Bernat en la defensa i difusió del patrimoni local, descrivint l'esdeveniment com una gran commoció per a la comunitat.",
+    "Segons l'article publicat a Mallorcadiario.com, la pèrdua ha estat rebuda amb profund dolor per la societat mallorquina, que reconeix la dedicació de Bernat a la conservació dels valors històrics i religiosos de l'illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marga Prohens lamenta la muerte repentina de Nadal Bernat",
+    "ca": "Marga Prohens lamenta la mort sobtada de Nadal Bernat",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Bernat estaba comprometido con el patrimonio cultural y religioso de Mallorca",
+    "ca": "Bernat estava compromès amb el patrimoni cultural i religiós de Mallorca",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:26:09.023Z",
+  "slug": "marga-prohens-lamenta-la-muerte-de-nadal-bernat-c7c6c",
+  "status": "single"
+ },
+ {
+  "id": "st3e9d6f129d",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T12:38:55.000Z",
+  "articles": [
+   {
+    "id": "2a0b81a42f40",
+    "url": "https://ib3.org/falten-espais-que-els-adolescents-se-sentin-seus-a-menorca",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "“Falten espais que els adolescents se sentin seus a Menorca”",
+    "published": "2026-12-26T12:38:55.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T12:38:55.000Z"
+ },
+ {
+  "id": "st8389adc1ce",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T12:25:50.000Z",
+  "articles": [
+   {
+    "id": "75b9eba4e845",
+    "url": "https://www.mallorcadiario.com/el-govern-destina-144-millones-a-los-desplazamientos-de-clubes-deportivos-de-baleares",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Govern destina 1,44 millones a los desplazamientos de clubes deportivos de Baleares",
+    "published": "2026-12-26T12:25:50.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T12:25:50.000Z"
+ },
+ {
+  "id": "st055e68f1a1",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T12:15:19.000Z",
+  "articles": [
+   {
+    "id": "3b03f94d075b",
+    "url": "https://www.arabalears.cat/cultura/aixi-prepara-bescuit-pages-recepta-tradicional-nadal-eivissa_1_5952554.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Així es prepara el bescuit pagès, una recepta tradicional de Nadal a Eivissa",
+    "published": "2026-12-26T12:15:19.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T12:15:19.000Z"
+ },
+ {
+  "id": "st53f3836b65",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T11:48:00.000Z",
+  "articles": [
+   {
+    "id": "de244da6bd9c",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/26/2777187/musico-ibiza-andres-coll-felicita-navidad-los-gotxos-nadal.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El músico de Ibiza Andrés Coll felicita la Navidad con los ‘Gotxos de Nadal’",
+    "published": "2026-12-26T11:48:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T11:48:00.000Z"
+ },
+ {
+  "id": "st2b48d176e4",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T11:34:23.000Z",
+  "articles": [
+   {
+    "id": "9a85a633c1fe",
+    "url": "https://ib3.org/el-port-de-mao-compta-mes-de-85-000-passatgers-de-creuer-durant-2026",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Port de Maó compta amb més de 85.000 passatgers de creuer durant el 2026",
+    "published": "2026-12-26T11:34:23.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T11:34:23.000Z"
+ },
+ {
+  "id": "st16098f7f60",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T11:32:12.000Z",
+  "articles": [
+   {
+    "id": "8a23431a947a",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/internacional/2026/12/26/2777181/tira-dos-bebes-tres-meses-por-ventana-enterarse-las-habia-tenido-una-nueva-pareja.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Tira a dos bebés de tres meses por la ventana al enterarse de que su ex las había tenido con una nueva pareja",
+    "published": "2026-12-26T11:32:12.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T11:32:12.000Z"
+ },
+ {
+  "id": "stb78561642b",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T11:16:57.000Z",
+  "articles": [
+   {
+    "id": "5000c7bd8d5e",
+    "url": "https://ib3.org/dinar-per-sant-esteve-una-tradicio-ben-nostrada",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Dinar per Sant Esteve: una tradició ben nostrada",
+    "published": "2026-12-26T11:16:57.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T11:16:57.000Z"
+ },
+ {
+  "id": "st15620b289e",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T11:16:27.000Z",
+  "articles": [
+   {
+    "id": "d181deb88b88",
+    "url": "https://www.noudiari.es/cultura-ibiza/un-maestro-de-ibiza-rescata-las-historias-del-contrabando-de-posguerra-en-su-nueva-novela/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Un maestro de Ibiza rescata las historias del contrabando de posguerra en su nueva novela",
+    "published": "2026-12-26T11:16:27.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T11:16:27.000Z"
+ },
+ {
+  "id": "st954888bf7e",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:56:04.000Z",
+  "articles": [
+   {
+    "id": "504ab1859fb4",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/cinco-detenidos-palma-trafico-drogas-137835648.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Cinco detenidos en Palma por tráfico de drogas y por asaltar el piso de otros narcos",
+    "published": "2026-12-26T10:56:04.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:56:04.000Z"
+ },
+ {
+  "id": "stf4293b8cda",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:53:44.000Z",
+  "articles": [
+   {
+    "id": "32072f1e8a91",
+    "url": "https://www.arabalears.cat/societat/assassinats-incendis-accidents-mortals-marquen-cronica-negra-2026-balears_1_5954121.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Assassinats, incendis i accidents mortals marquen la crònica negra del 2026 a les Balears",
+    "published": "2026-12-26T10:53:44.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:53:44.000Z"
+ },
+ {
+  "id": "st6cedec1ae9",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:51:38.000Z",
+  "articles": [
+   {
+    "id": "f21cf5a5d822",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777159/carne-patatas-asadas-sopa-mantecados-este-menu-navidad-presos-carcel-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Carne, patatas asadas, sopa o mantecados: este es el menú de Navidad de los presos de la cárcel de Palma",
+    "published": "2026-12-26T10:51:38.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:51:38.000Z"
+ },
+ {
+  "id": "std438d0a103",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:51:00.000Z",
+  "articles": [
+   {
+    "id": "e425d22e7549",
+    "url": "https://www.dbalears.cat/balears/economia/2026/12/26/425223/rafel-nadal-estic-felic-ser-espanyol-pero-quan-arriba-factura-dels-impostos-som-mica-menys.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Rafel Nadal: «Estic feliç de ser espanyol, però quan arriba la factura dels impostos, ho som una mica menys»",
+    "published": "2026-12-26T10:51:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:51:00.000Z"
+ },
+ {
+  "id": "stb3c170a42b",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:49:07.000Z",
+  "articles": [
+   {
+    "id": "89400853b1f2",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/26/2777151/sol-deporte-iluminan-urban-race-del-rafa-nadal-club.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El sol y el deporte iluminan la Urban Race del Rafa Nadal Club",
+    "published": "2026-12-26T10:49:07.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:49:07.000Z"
+ },
+ {
+  "id": "st00eaa2f54e",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:44:40.000Z",
+  "articles": [
+   {
+    "id": "40427d16d486",
+    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/aeropuerto-de-ibiza-1-783-vuelos-durante-las-fiestas/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Aeropuerto de Ibiza: 1.783 vuelos durante las fiestas",
+    "published": "2026-12-26T10:44:40.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:44:40.000Z"
+ },
+ {
+  "id": "st4749a08160",
+  "createdAt": "2026-12-26T15:14:26.472Z",
+  "firstPublished": "2026-12-26T10:44:00.000Z",
+  "articles": [
+   {
+    "id": "16bc1f23a7ff",
+    "url": "https://www.diariodemallorca.es/deportes/2026/12/26/palmer-basket-busca-dar-golpe-137840235.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Palmer Basket busca dar un golpe sobre la mesa en la pista del Menorca",
+    "published": "2026-12-26T14:11:23.000Z"
+   },
+   {
+    "id": "f4b9ef80b5e6",
+    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/12/26/2776959/palmer-basket-mallorca-mide-mejor-version-del-hestia-menorca-derbi-maxima-exigencia.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palmer Basket Mallorca se mide a la mejor versión del Hestia Menorca en un derbi de máxima exigencia",
+    "published": "2026-12-26T10:44:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T14:11:23.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T15:23:08.275Z",
+  "islands": [
+   "mallorca",
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palmer Basket visita al Talis Menorca en un derbi de la Primera FEB",
+   "summary": "El equipo de Son Moix se desplaza a Bintaufa para enfrentarse a un rival en racha ganadora.",
+   "body": [
+    "El Palmer Basket Mallorca disputa este domingo un encuentro clave en la Primera FEB ante el Talis Menorca. El partido, correspondiente a un derbi balear, comenzará a las 12.00 horas en la pista del conjunto menorquín, situado en Bintaufa.",
+    "Según informa Diario de Mallorca, el objetivo del equipo mallorquín es cerrar el año 2026 con una victoria de prestigio. Por su parte, Última Hora destaca que el rival llega en plena dinámica positiva, habiendo ganado cinco de sus últimos seis partidos y encadenando tres triunfos consecutivos.",
+    "El técnico del Palmer Basket, Iñigo Núñez, ha advertido de la magnitud del reto al que se enfrentan, describiendo al Menorca como un equipo en plena ebullición. Este choque pone fin a un tramo de calendario de alta dificultad para el conjunto de Son Moix."
+   ]
+  },
+  "ca": {
+   "title": "El Palmer Basket visita el Talis Menorca en un derbi de la Primera FEB",
+   "summary": "L'equip de Son Moix es desplaça a Bintaufa per enfrontar-se a un rival en ratxa guanyadora.",
+   "body": [
+    "El Palmer Basket Mallorca disputa aquest diumenge un partit clau a la Primera FEB davant el Talis Menorca. L'encontre, corresponent a un derbi balear, començarà a les 12.00 hores a la pista de l'equip menorquí, situat a Bintaufa.",
+    "Segons informa el Diario de Mallorca, l'objectiu de l'equip mallorquí és tancar l'any 2026 amb una victòria de prestigi. Per la seva banda, Última Hora destaca que l'arribada en plena dinàmica positiva, havent guanyat cinc dels seus darrers sis partits i encadenant tres triomfs consecutius.",
+    "L'entrenador del Palmer Basket, Iñigo Núñez, ha advertit de la magnitud del repte al qual s'enfronten, descrivint el Menorca com un equip en plena ebullició. Aquest xoc posa fi a un tram de calendari d'alta dificultat per al conjunt de Son Moix."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El partido se juega el domingo a las 12.00 horas en Bintaufa.",
+    "ca": "El partit es juga el diumenge a les 12.00 hores a Bintaufa.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El Menorca ha ganado cinco de sus últimos seis partidos y lleva tres victorias seguidas.",
+    "ca": "El Menorca ha guanyat cinc dels seus darrers sis partits i porta tres victòries seguides.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Iñigo Núñez es el técnico del Palmer Basket.",
+    "ca": "Iñigo Núñez és l'entrenador del Palmer Basket.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El objetivo del Palmer Basket es cerrar el año 2026 con un triunfo.",
+    "ca": "L'objectiu del Palmer Basket és tancar l'any 2026 amb una victòria.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:23:08.275Z",
+  "slug": "el-palmer-basket-visita-al-talis-menorca-en-un-derbi-de-la-primera-feb-08160",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2974a27a-9052-44bb-83f8-6a5c173241ed_16-9-aspect-ratio_default_0_x335y224.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/26/palmer-basket-busca-dar-golpe-137840235.html"
+  }
+ },
+ {
+  "id": "std2887f86af",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:30:50.000Z",
+  "articles": [
+   {
+    "id": "d9ac23ac646b",
+    "url": "https://www.mallorcadiario.com/baleares-suma-126-nuevos-donantes-de-medula-osea-en-solo-dos-meses",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Baleares suma 126 nuevos donantes de médula ósea en solo dos meses",
+    "published": "2026-12-26T12:49:08.000Z"
+   },
+   {
+    "id": "a81f0e57e3ed",
+    "url": "https://www.europapress.es/illes-balears/noticia-baleares-incorpora-126-nuevos-donantes-medula-osea-registro-oficial-octubre-noviembre-20261226113050.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Baleares incorpora 126 nuevos donantes de médula ósea al registro oficial en octubre y noviembre",
+    "published": "2026-12-26T10:30:50.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:49:08.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:25:07.579Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Baleares incorpora 126 nuevos donantes de médula ósea en octubre y noviembre",
+   "summary": "El registro oficial de donantes de médula ósea registra 126 nuevas incorporaciones en los últimos dos meses, impulsadas por una campaña en la Universidad de las Islas Baleares.",
+   "body": [
+    "Baleares ha añadido 126 nuevos donantes al Registro de Donantes de Médula Ósea (Redmo) durante los meses de octubre y noviembre, según informa Europa Press Baleares. La cifra corresponde a la totalidad de las inscripciones realizadas en ese periodo.",
+    "Según Mallorcadiario.com, esas incorporaciones se deben a una campaña de captación dirigida a la comunidad universitaria de la Universidad de las Islas Baleares (UIB), que logró sumar los 126 donantes en apenas dos meses."
+   ]
+  },
+  "ca": {
+   "title": "Baleares incorpora 126 nous donants de medul·la òssia a l’octubre i novembre",
+   "summary": "El registre oficial de donants de medul·la òssia compta 126 noves incorporacions en els dos últims mesos, impulsades per una campanya a la Universitat de les Illes Balears.",
+   "body": [
+    "Baleares ha afegit 126 nous donants al Registre de Donants de Medul·la Òssia (Redmo) durant els mesos d’octubre i novembre, segons informa Europa Press Balears. La xifra correspon a la totalitat d’inscripcions realitzades en aquest període.",
+    "Segons Mallorcadiario.com, aquestes incorporacions són resultat d’una campanya de captació dirigida a la comunitat universitària de la Universitat de les Illes Balears (UIB), que va aconseguir sumar els 126 donants en només dos mesos."
+   ]
+  },
+  "facts": [
+   {
+    "es": "126 nuevos donantes incorporados al Redmo en octubre y noviembre",
+    "ca": "126 nous donants incorporats al Redmo a l’octubre i novembre",
+    "sources": [
+     "europapress",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "La captación se realizó entre la comunidad universitaria de la UIB",
+    "ca": "La captació es va dur a terme entre la comunitat universitària de la UIB",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:25:07.579Z",
+  "slug": "baleares-incorpora-126-nuevos-donantes-de-medula-osea-en-octubre-y-f86af",
+  "status": "verified",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226113050_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-baleares-incorpora-126-nuevos-donantes-medula-osea-registro-oficial-octubre-noviembre-20261226113050.html"
+  }
+ },
+ {
+  "id": "sta8005d2ff0",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:21:10.000Z",
+  "articles": [
+   {
+    "id": "275b0ef94be2",
+    "url": "https://www.europapress.es/illes-balears/noticia-seis-cada-diez-usuarios-internet-baleares-ya-utiliza-inteligencia-artificial-20261226124348.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Seis de cada diez usuarios de Internet de Baleares ya utiliza inteligencia artificial",
+    "published": "2026-12-26T11:43:48.000Z"
+   },
+   {
+    "id": "d29d645e5474",
+    "url": "https://www.mallorcadiario.com/el-inexorable-avance-en-el-uso-de-la-ia",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El inexorable avance en el uso de la IA",
+    "published": "2026-12-26T10:54:19.000Z"
+   },
+   {
+    "id": "1eaa3c3baada",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/26/inteligencia-artificial-dispara-baleares-seis-137835543.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "El uso de la inteligencia artificial se dispara en Baleares: seis de cada diez internautas ya la utilizan",
+    "published": "2026-12-26T10:21:10.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:43:48.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T15:21:00.321Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El 61% de los internautas de Baleares ya utiliza inteligencia artificial generativa",
+   "summary": "El uso de herramientas de IA generativa ha crecido un 17,1% en un año en el archipiélago, situándose por encima de la media española.",
+   "body": [
+    "El uso de la inteligencia artificial generativa se ha extendido rápidamente entre los usuarios de Internet en Baleares. Según los datos disponibles, el 61% de los internautas de las islas ha empleado alguna herramienta de esta tecnología durante los últimos tres meses.",
+    "Esta cifra sitúa a Baleares por encima de la media nacional, que se sitúa en el 56,1%. El incremento ha sido notable en el último año, con un aumento de 17,1 puntos porcentuales respecto al 43,9% registrado en 2025.",
+    "Los medios consultados coinciden en la tendencia al alza y en las cifras globales, aunque Diario de Ibiza presenta una redacción inicial que parece contener un error tipográfico al mencionar el 6% en lugar del 61% en el cuerpo del texto, mientras que su titular y el resto de fuentes confirman la cifra del 61%."
+   ]
+  },
+  "ca": {
+   "title": "El 61% dels internautes de les Illes Balears ja utilitza intel·ligència artificial generativa",
+   "summary": "L'ús d'eines d'IA generativa ha crescut un 17,1% en un any a l'arxipèlag, situant-se per sobre de la mitjana espanyola.",
+   "body": [
+    "L'ús de la intel·ligència artificial generativa s'ha estès ràpidament entre els usuaris d'Internet a les Illes Balears. Segons les dades disponibles, el 61% dels internautes de les illes ha emprat alguna eina d'aquesta tecnologia durant els últims tres mesos.",
+    "Aquesta xifra situa les Illes Balears per sobre de la mitjana nacional, que se situa en el 56,1%. L'increment ha estat notable en l'últim any, amb un augment de 17,1 punts percentuals respecte al 43,9% registrat el 2025.",
+    "Els mitjans consultats coincideixen en la tendència a l'alça i en les xifres globals, tot i que el Diario de Ibiza presenta una redacció inicial que sembla contenir un error tipogràfic al mencionar el 6% en lloc del 61% al cos del text, mentre que el seu titular i la resta de fonts confirmen la xifra del 61%."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El 61% de los internautas de Baleares usó IA generativa en los últimos tres meses.",
+    "ca": "El 61% dels internautes de les Illes Balears va utilitzar IA generativa en els últims tres mesos.",
+    "sources": [
+     "mallorcadiario",
+     "europapress"
+    ]
+   },
+   {
+    "es": "La media española es del 56,1%.",
+    "ca": "La mitjana espanyola és del 56,1%.",
+    "sources": [
+     "diariodeibiza",
+     "europapress"
+    ]
+   },
+   {
+    "es": "El uso ha aumentado 17,1 puntos porcentuales en un año, desde el 43,9% de 2025.",
+    "ca": "L'ús ha augmentat 17,1 punts percentuals en un any, des del 43,9% del 2025.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-12-26T15:21:00.321Z",
+  "slug": "el-61-de-los-internautas-de-baleares-ya-utiliza-inteligencia-d2ff0",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ab3f0e6c-7ef3-4396-9efe-bbe90c8697e6_16-9-aspect-ratio_default_0_x960y360.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/inteligencia-artificial-dispara-baleares-seis-137835543.html"
+  }
+ },
+ {
+  "id": "st0259d9c447",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:18:30.000Z",
+  "articles": [
+   {
+    "id": "c333c09a9cba",
+    "url": "https://www.mallorcadiario.com/el-asalto-a-una-vivienda-en-palma-destapa-una-banda-de-narcotraficantes-en-mallorca",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El asalto a una vivienda en Palma destapa una banda criminal en Mallorca",
+    "published": "2026-12-26T10:18:30.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:18:30.000Z"
+ },
+ {
+  "id": "st381ef0fe8d",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:16:53.000Z",
+  "articles": [
+   {
+    "id": "8251b936b98f",
+    "url": "https://www.europapress.es/illes-balears/noticia-cae-organizacion-criminal-traficaba-droga-mallorca-cinco-detenidos-vuelco-agosto-20261226111653.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Cae una organización criminal que traficaba con droga en Mallorca: cinco detenidos tras un 'vuelco' en agosto",
+    "published": "2026-12-26T10:16:53.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:16:53.000Z"
+ },
+ {
+  "id": "stec35e0b48f",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:15:00.000Z",
+  "articles": [
+   {
+    "id": "6e60ac9545b9",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777141/tres-detenidos-por-dar-paliza-hombre-para-robarle-seis-kilos-medio-drogas-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Tres detenidos por dar una paliza a un hombre para robarle seis kilos y medio de drogas en Palma",
+    "published": "2026-12-26T10:15:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:15:00.000Z"
+ },
+ {
+  "id": "st12769f118d",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T10:03:06.000Z",
+  "articles": [
+   {
+    "id": "80cbffff0055",
+    "url": "https://ib3.org/el-casta-torna-per-nadal-amb-eclipsi-balear",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Casta torna per Nadal amb ‘Eclipsi balear’",
+    "published": "2026-12-26T10:03:06.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T10:03:06.000Z"
+ },
+ {
+  "id": "st557bada20c",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:59:33.000Z",
+  "articles": [
+   {
+    "id": "84b3eab520ef",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/detenidos-simpa-despues-comer-beber-137838748.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Dos detenidos por hacer un simpa después de comer y beber en un bar de Palma",
+    "published": "2026-12-26T12:57:29.000Z"
+   },
+   {
+    "id": "1f2753c082c3",
+    "url": "https://www.europapress.es/illes-balears/noticia-dos-detenidos-negarse-pagar-cuenta-bar-palma-20261226115548.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Dos detenidos por negarse a pagar la cuenta en un bar de Palma",
+    "published": "2026-12-26T10:55:48.000Z"
+   },
+   {
+    "id": "9389d8888ae9",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777147/dos-hombres-hacen-simpa-bar-palma-aseguran-iba-pagar-amigo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Dos hombres hacen un simpa en un bar de Palma y aseguran que iba a pagar un amigo",
+    "published": "2026-12-26T10:37:57.000Z"
+   },
+   {
+    "id": "9825e633947b",
+    "url": "https://www.mallorcadiario.com/detenidos-dos-individuos-por-intentar-hacer-un-simpa-en-un-bar-de-palma",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Detenidos dos individuos por intentar hacer un 'simpa' en un bar de Palma",
+    "published": "2026-12-26T09:59:33.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:57:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:20:57.110Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos hombres detenidos por intentar no pagar la cuenta en un bar de la calle Manacor en Palma",
+   "summary": "La Policía Nacional ha detenido a dos individuos, de origen ecuatoriano, que intentaron marcharse sin pagar la cena en un establecimiento de la calle Manacor.",
+   "body": [
+    "La Policía Nacional intervino en un bar situado en la calle Manacor de Palma después de que dos hombres, identificados como de origen ecuatoriano, intentaran abandonar el local sin abonar la cena. Según los informes, los detenidos se fueron antes de que terminara la comida y alegaron que un amigo se haría cargo del pago cuando fueron interceptados por la autoridad.",
+    "Los agentes detuvieron a los dos individuos bajo sospecha de un presunto delito de estafa por negarse a pagar la cuenta tras consumir alimentos y bebidas. La detención fue confirmada por varios medios locales, que coinciden en los hechos básicos del caso."
+   ]
+  },
+  "ca": {
+   "title": "Dos homes detinguts per intentar no pagar el compte en un bar del carrer Manacor a Palma",
+   "summary": "La Policia Nacional ha detingut dos individus, d'origen equatorià, que van intentar marxar sense pagar el sopar en un establiment del carrer Manacor.",
+   "body": [
+    "La Policia Nacional va intervenir en un bar situat al carrer Manacor de Palma després que dos homes, identificats com d'origen equatorià, intentessin abandonar el local sense abonar el sopar. Segons els informes, els detinguts se'n van abans que acabés el menjar i van alegar que un amic es faria càrrec del pagament quan van ser interceptats per l'autoritat.",
+    "Els agents van detenir els dos individus sota sospita d'un presumptiu delicte d'estafa per negar-se a pagar el compte després de consumir aliments i begudes. La detenció ha estat confirmada per diversos mitjans locals, que coincideixen en els fets bàsics del cas."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Dos hombres fueron detenidos por la Policía Nacional en Palma",
+    "ca": "Dos homes van ser detinguts per la Policia Nacional a Palma",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora",
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El incidente ocurrió en un bar de la calle Manacor",
+    "ca": "L'incident va ocórrer en un bar del carrer Manacor",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora",
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los detenidos son de origen ecuatoriano y se les acusa de estafa",
+    "ca": "Els detinguts són d'origen equatorià i se'ls acusa d'estafa",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:20:57.110Z",
+  "slug": "dos-hombres-detenidos-por-intentar-no-pagar-la-cuenta-en-un-bar-de-la-da20c",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/b507df13-2502-4437-a49a-76d2411fdeb1_16-9-aspect-ratio_default_0_x766y383.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/detenidos-simpa-despues-comer-beber-137838748.html"
+  }
+ },
+ {
+  "id": "st6af0b0a76f",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:55:04.000Z",
+  "articles": [
+   {
+    "id": "3dbae6178555",
+    "url": "https://www.arabalears.cat/opinio/licitem-inspeccio-turistica_129_5953954.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Licitem la inspecció turística",
+    "published": "2026-12-26T09:55:04.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:55:04.000Z"
+ },
+ {
+  "id": "st20b71401f8",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:54:00.000Z",
+  "articles": [
+   {
+    "id": "a32295ba924b",
+    "url": "https://www.europapress.es/illes-balears/noticia-prohens-traslada-pesame-muerte-provicario-general-mallorca-nadal-bernat-20261226105400.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Prohens traslada su pésame por la muerte del provicario general de Mallorca, Nadal Bernat",
+    "published": "2026-12-26T09:54:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:54:00.000Z"
+ },
+ {
+  "id": "st902802a971",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:52:27.000Z",
+  "articles": [
+   {
+    "id": "60882c708435",
+    "url": "https://www.arabalears.cat/societat/comercos-mallorca-obrir-aquest-dissabte-festiu-nadal_1_5954088.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Els comerços de Mallorca poden obrir aquest dissabte festiu de Nadal",
+    "published": "2026-12-26T09:52:27.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:52:27.000Z"
+ },
+ {
+  "id": "st346d701b75",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:45:00.000Z",
+  "articles": [
+   {
+    "id": "bc13fa149e01",
+    "url": "https://www.menorca.info/menorca/local/2026/12/26/2777113/pacientes-ponen-nota-trato-humano-del-mateu-orfila-estos-son-servicios-mas-agradecidos.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Los pacientes ponen nota al trato humano del Mateu Orfila: estos son los servicios más agradecidos",
+    "published": "2026-12-26T09:45:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:45:00.000Z"
+ },
+ {
+  "id": "st3359061508",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:37:57.000Z",
+  "articles": [
+   {
+    "id": "12a3c8709790",
+    "url": "https://www.mallorcadiario.com/muere-ahogado-un-nino-de-cuatro-anos-en-una-piscina-de-mallorca-el-dia-de-navidad",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Muere ahogado un niño de cuatro años en una piscina de Mallorca el día de Navidad",
+    "published": "2026-12-26T11:47:23.000Z"
+   },
+   {
+    "id": "81c84fde4fa0",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/muere-nino-cuatro-anos-ahogado-137837216.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Muere un niño de cuatro años ahogado en una piscina de Sant Llorenç des Cardassar",
+    "published": "2026-12-26T11:42:30.000Z"
+   },
+   {
+    "id": "92b9a76f7b97",
+    "url": "https://www.arabalears.cat/societat/mor-nin-quatre-anys-ofegat-piscina-son-carrio_1_5954144.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Mor un nin de quatre anys ofegat a una piscina de Son Carrió",
+    "published": "2026-12-26T11:18:30.000Z"
+   },
+   {
+    "id": "b4b7a23dd101",
+    "url": "https://www.elmundo.es/baleares/2026/12/26/6b2fa21dfdddffd20b8b4581.html",
+    "sourceId": "elmundobaleares",
+    "lang": "es",
+    "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió, en Mallorca",
+    "published": "2026-12-26T11:16:47.000Z"
+   },
+   {
+    "id": "e80af56fa95d",
+    "url": "https://www.diariodeibiza.es/sucesos/2026/12/26/muere-ahogado-nino-cuatro-anos-piscina-casa-san-carrio-mallorca-137837066.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Muere un niño de cuatro años ahogado en una piscina de Sant Llorenç des Cardassar (Mallorca)",
+    "published": "2026-12-26T11:15:02.000Z"
+   },
+   {
+    "id": "7ee6605c775e",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777167/nino-cuatro-anos-muere-tras-ahogarse-piscina-dia-navidad-sant-llorenc-des-cardassar.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un niño de cuatro años muere tras ahogarse en una piscina el día de Navidad en Sant Llorenç des Cardassar",
+    "published": "2026-12-26T11:14:00.000Z"
+   },
+   {
+    "id": "9356270e33ec",
+    "url": "https://www.europapress.es/illes-balears/noticia-muere-ahogado-nino-cuatro-anos-caer-piscina-casa-son-carrio-20261226114346.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Muere ahogado un niño de cuatro años tras caer a una piscina en una casa de Son Carrió",
+    "published": "2026-12-26T10:43:46.000Z"
+   },
+   {
+    "id": "d085c33246ce",
+    "url": "https://ib3.org/mor-negat-un-nin-de-quatre-anys-a-la-piscina-duna-casa-a-son-carrio",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Mor negat un nin de quatre anys a la piscina d’una casa a Son Carrió",
+    "published": "2026-12-26T09:37:57.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T11:47:23.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-26T15:18:30.253Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Muere ahogado un niño de cuatro años en una piscina de Son Carrió el día de Navidad",
+   "summary": "Un niño de cuatro años falleció ahogado en la piscina de una vivienda de Son Carrió, en Sant Llorenç des Cardassar, el viernes de Navidad.",
+   "body": [
+    "El menor se ahogó en la piscina de una casa situada en la urbanización Son Carrió, del municipio de Sant Llorenç des Cardassar, el viernes 24 de diciembre. Según la Guardia Civil, el accidente ocurrió poco antes de las 18:00 horas, cuando el niño cayó al agua mientras estaba con su familia.",
+    "Diversas fuentes coinciden en que la víctima era de nacionalidad marroquí y que estaba acompañada por su madre. Mientras que algunos medios indican que también estaban presentes sus tres hermanos, otros señalan que sólo había dos hermanos en el momento del suceso. La vecina que acudió en su ayuda trasladó al niño al hospital de Manacor, donde falleció.",
+    "El caso está siendo investigado por la Guardia Civil, que ha confirmado los datos básicos del accidente y está recabando las declaraciones de los testigos presentes."
+   ]
+  },
+  "ca": {
+   "title": "Mor un nin de quatre anys ofegat a la piscina de Son Carrió el dia de Nadal",
+   "summary": "Un nen de quatre anys ha mort ofegat a la piscina d’una casa a Son Carrió, a Sant Llorenç des Cardassar, el divendres de Nadal.",
+   "body": [
+    "El menor s’ofegà a la piscina d’un habitatge situat a la urbanització Son Carrió, del municipi de Sant Llorenç des Cardassar, el divendres 24 de desembre. La Guàrdia Civil ha indicat que l’incident va tenir lloc poc abans de les 18 h, quan el nen va caure a l’aigua mentre es trobava amb la seva família.",
+    "Les fonts coincideixen que la víctima era de nacionalitat marroquina i que estava acompanyada per la seva mare. Algunes informen que també hi havia tres germans, mentre que altres esmenten només dos germans al moment de l’accident. Una veïna que va assistir‑lo el va portar al hospital de Manacor, on va morir.",
+    "El cas està sota investigació de la Guàrdia Civil, que ha confirmat les dades bàsiques de l’incident i està recollint les declaracions dels testimonis presents."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Niño de cuatro años falleció ahogado en una piscina en Son Carrió (Sant Llorenç des Cardassar)",
+    "ca": "Nen de quatre anys mort ofegat a la piscina de Son Carrió (Sant Llorenç des Cardassar)",
+    "sources": [
+     "ib3",
+     "europapress",
+     "ultimahora",
+     "diariodeibiza",
+     "elmundobaleares",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El accidente ocurrió poco antes de las 18:00 horas del día de Navidad",
+    "ca": "L'accident va tenir lloc poc abans de les 18 h del dia de Nadal",
+    "sources": [
+     "elmundobaleares",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "La víctima era de nacionalidad marroquí",
+    "ca": "La víctima era de nacionalitat marroquina",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Presencia de la madre y de los hermanos (dos o tres según fuentes)",
+    "ca": "Presència de la mare i dels germans (dos o tres segons les fonts)",
+    "sources": [
+     "ib3",
+     "ultimahora",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-12-26T15:18:30.253Z",
+  "slug": "muere-ahogado-un-nino-de-cuatro-anos-en-una-piscina-de-son-carrio-el-61508",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4fee9734-fa4c-45e2-a8ac-5c8ee295bd5e_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/muere-nino-cuatro-anos-ahogado-137837216.html"
+  }
+ },
+ {
+  "id": "st4be44b73e6",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:31:41.000Z",
+  "articles": [
+   {
+    "id": "d9f2947ec4c8",
+    "url": "https://www.europapress.es/illes-balears/noticia-derrumbes-incendios-asesinatos-accidentes-mortales-escriben-cronica-negra-2026-baleares-20261226103141.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Derrumbes, incendios, asesinatos y accidentes mortales escriben la crónica negra de 2026 en Baleares",
+    "published": "2026-12-26T09:31:41.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:31:41.000Z"
+ },
+ {
+  "id": "ste92c2a5046",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:30:55.000Z",
+  "articles": [
+   {
+    "id": "e70a554a7b4c",
+    "url": "https://www.mallorcadiario.com/el-sabor-de-la-vida",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El sabor de la vida",
+    "published": "2026-12-26T09:30:55.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:30:55.000Z"
+ },
+ {
+  "id": "st8cc7aee733",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:18:22.000Z",
+  "articles": [
+   {
+    "id": "067b265ec529",
+    "url": "https://www.diariodeibiza.es/sucesos/2026/12/26/blablacar-droga-gana-adeptos-region-murcia-narcotrafico-137834972.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "El 'Blablacar' de la droga gana adeptos en la Región de Murcia: grandes cantidades de estupefacientes se transportan por carretera en coches particulares para tratar de burlar a la Policía",
+    "published": "2026-12-26T09:18:22.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:18:22.000Z"
+ },
+ {
   "id": "st54ef21d75d",
   "createdAt": "2026-12-26T08:36:34.066Z",
   "firstPublished": "2026-12-26T08:27:35.000Z",
@@ -19,10 +1392,26 @@
     "lang": "es",
     "title": "Alarma por un incendio en un aparcamiento disuasorio de Ibiza",
     "published": "2026-12-26T08:27:35.000Z"
+   },
+   {
+    "id": "84834d8886a2",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/26/detenido-joven-incendio-declarado-aparcamiento-137834650.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Detenido un joven tras el incendio de un coche en un aparcamiento disuasorio de Ibiza",
+    "published": "2026-12-26T09:20:05.000Z"
+   },
+   {
+    "id": "e05e1433993f",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/26/2777089/aparatoso-incendio-calcina-varios-coches-aparcamiento-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Un aparatoso incendio calcina varios coches en un aparcamiento de Ibiza",
+    "published": "2026-12-26T08:45:28.000Z"
    }
   ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-26T08:31:29.000Z",
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T09:20:05.000Z",
   "model": "groq/qwen/qwen3.8-27b",
   "writtenAt": "2026-12-26T08:36:38.807Z",
   "islands": [
@@ -86,7 +1475,8 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/75a2f3ef-0376-4149-ba0d-cccab24c5394_16-9-aspect-ratio_default_0_x138y68.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/alarma-incendio-aparcamiento-disuasorio-ibiza-137834099.html"
-  }
+  },
+  "writeErrors": 1
  },
  {
   "id": "stda234bcf49",
@@ -100,10 +1490,74 @@
     "lang": "es",
     "title": "Predicción meteorológica para este sábado 26 de diciembre en Baleares",
     "published": "2026-12-26T08:20:52.000Z"
+   },
+   {
+    "id": "b4e60f186abd",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/26/2777125/buen-tiempo-deja-estampa-calma-costa-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El buen tiempo deja una estampa de calma en la costa de Ibiza",
+    "published": "2026-12-26T09:59:27.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T08:20:52.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:59:27.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T15:25:10.871Z",
+  "islands": [
+   "baleares",
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El tiempo estable y las máximas en ligero descenso marcan el sábado en Baleares",
+   "summary": "Las islas celebran la Segunda Fiesta de Navidad con cielos poco nubosos o despejados y temperaturas agradables. En Ibiza, el mar se presenta prácticamente en calma.",
+   "body": [
+    "Baleares vive este sábado, 26 de diciembre, una jornada de estabilidad meteorológica coincidiendo con la Segunda Fiesta de Navidad. Según la información publicada por Mallorcadiario, los cielos se muestran poco nubosos o despejados, con un ligero descenso de las temperaturas máximas respecto a días anteriores.",
+    "En la isla de Ibiza, el Periódico de Ibiza y Formentera destaca el buen tiempo y las temperaturas agradables para estas fechas. El medio recoge imágenes de la playa de Ses Figueretes, donde se observa un mar prácticamente en calma, con apenas movimiento del agua y una costa que transmite tranquilidad."
+   ]
+  },
+  "ca": {
+   "title": "El temps estable i les màximes en lleuger descens marquen el dissabte a les Illes",
+   "summary": "Les Illes celebren la Segona Festa de Nadal amb cels poc ennuvolats o despejats i temperatures agradables. A Eivissa, el mar es presenta pràcticament en calma.",
+   "body": [
+    "Baleares viu aquest dissabte, 26 de desembre, una jornada d'estabilitat meteorològica coincidint amb la Segona Festa de Nadal. Segons la informació publicada per Mallorcadiario, els cels es mostren poc ennuvolats o despejats, amb un lleuger descens de les temperatures màximes respecte als dies anteriors.",
+    "A l'illa d'Eivissa, el Periòdic d'Eivissa i Formentera destaca el bon temps i les temperatures agradables per a aquestes dates. El mitjà recull imatges de la platja de Ses Figueretes, on s'observa un mar pràcticament en calma, amb a penes moviment de l'aigua i una costa que transmet tranquil·litat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cielos poco nubosos o despejados y ligero descenso de las máximas en Baleares.",
+    "ca": "Cels poc ennuvolats o despejats i lleuger descens de les màximes a les Illes.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Jornada de tiempo estable y temperaturas agradables en Ibiza.",
+    "ca": "Jornada de temps estable i temperatures agradables a Eivissa.",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Mar prácticamente en calma en la playa de Ses Figueretes (Ibiza).",
+    "ca": "Mar pràcticament en calma a la platja de Ses Figueretes (Eivissa).",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-26T15:25:10.871Z",
+  "slug": "el-tiempo-estable-y-las-maximas-en-ligero-descenso-marcan-el-sabado-bcf49",
+  "status": "verified",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/social/4904093.jpg",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/26/2777125/buen-tiempo-deja-estampa-calma-costa-ibiza.html"
+  }
  },
  {
   "id": "staa58d5dce6",
@@ -142,51 +1596,93 @@
     "lang": "es",
     "title": "Un ciclista, herido tras empotrarse contra un autobús de la EMT en Palma",
     "published": "2026-12-26T08:04:59.000Z"
+   },
+   {
+    "id": "cedf4aa3aa5c",
+    "url": "https://www.arabalears.cat/societat/ferit-ciclista-circulava-sentit-contrari-llums-despres-xocar-autobus-palma_1_5954182.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Ferit un ciclista que circulava en sentit contrari i sense llums després de xocar amb un autobús a Palma",
+    "published": "2026-12-26T14:46:33.000Z"
+   },
+   {
+    "id": "a09b13b755e2",
+    "url": "https://www.europapress.es/illes-balears/noticia-herido-ciclista-invadir-carril-contrario-chocar-contra-autobus-emt-palma-20261226104552.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Herido un ciclista tras invadir el carril contrario y chocar contra un autobús de la EMT en Palma",
+    "published": "2026-12-26T09:45:52.000Z"
+   },
+   {
+    "id": "35ceb1b40265",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/herido-ciclista-luces-palma-invadir-137834581.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Herido un ciclista sin luces en Palma al invadir el carril contrario y chocar contra un autobús",
+    "published": "2026-12-26T09:33:12.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-26T08:09:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-26T08:42:51.296Z",
+  "lastArticleAt": "2026-12-26T14:46:33.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-26T15:18:32.566Z",
   "islands": [
    "mallorca"
   ],
-  "topic": "sociedad",
+  "topic": "sucesos",
   "es": {
-   "title": "Un ciclista herido tras colisionar con un autobús de la EMT en la carretera de Llucmajor",
-   "summary": "Un ciclista sin luces invadió el carril contrario y chocó contra un autobús de la EMT; fue trasladado al hospital Son Llàtzer con una posible fractura de pómulo.",
+   "title": "Un ciclista herido al chocar contra un autobús de la EMT en la carretera de Llucmajor",
+   "summary": "Un ciclista resultó herido la noche del lunes 21 de diciembre tras invadir el carril contrario y colisionar con un autobús municipal en Palma.",
    "body": [
-    "Un ciclista sin luces ni elementos reflectantes invadió el carril contrario de la carretera de Llucmajor y colisionó con un autobús de la EMT, según informan varios medios locales. La colisión dejó al ciclista herido y requirió su traslado al hospital Son Llàtzer, donde se le diagnosticó una posible fractura en el pómulo.",
-    "La investigación del accidente quedó a cargo de la Unidad de Vehículos de Accidentes (UVAC) de la Policía Local, que está recopilando los datos del suceso. No se han comunicado más detalles sobre el estado de salud del ciclista ni sobre posibles sanciones al conductor del autobús."
+    "El accidente se produjo a las 23.15 horas en la carretera de Llucmajor, según informó la Policía Local. La víctima circulaba sin luces ni elementos reflectantes y se introdujo en el carril contrario, donde impactó contra un autobús de la Empresa Municipal de Transportes (EMT) que se dirigía a las cocheras.",
+    "El ciclista sufrió una posible fractura en el pómulo y fue trasladado en ambulancia al hospital Son Llàtzer. La Unidad de Vehículos de Accidentes (UVAC) de la Policía Local se ha hecho cargo de la investigación del siniestro."
    ]
   },
   "ca": {
-   "title": "Un ciclista ferit després de xocar amb un autobús de l'EMT a la carretera de Llucmajor",
-   "summary": "Un ciclista sense llums va invadir el carril contrari i va xocar amb un autobús de l'EMT; ha estat traslladat a l'hospital Son Llàtzer amb una possible fractura de pòmul.",
+   "title": "Un ciclista ferit en xocar contra un autobús de l'EMT a la carretera de Llucmajor",
+   "summary": "Un ciclista va resultar ferit la nit de dilluns 21 de desembre després de envair el carril contrari i xocar contra un autobús municipal a Palma.",
    "body": [
-    "Un ciclista sense llums ni elements reflectants va invadir el carril contrari de la carretera de Llucmajor i va xocar amb un autobús de l'EMT, segons informen diversos mitjans locals. La col·lisió ha deixat el ciclista ferit i ha requerit el seu trasllat a l'hospital Son Llàtzer, on se li ha diagnosticat una possible fractura al pòmul.",
-    "La investigació de l'accident ha quedat a càrrec de la Unitat de Vehicles d'Accidents (UVAC) de la Policia Local, que està recollint les dades del succés. No s'han comunicat més detalls sobre l'estat de salut del ciclista ni sobre possibles sancions al conductor del autobús."
+    "L'accident va tenir lloc a les 23.15 hores a la carretera de Llucmajor, segons va informar la Policia Local. La víctima circulava sense llums ni elements reflectants i va envair el carril contrari, on va xocar contra un autobús de l'EMT que es dirigia a les cotxeres.",
+    "El ciclista va patir una possible fractura al pòmulo i va ser traslladat en ambulància a l'hospital Son Llàtzer. La Unitat de Vehicles d'Accidents (UVAC) de la Policia Local s'ha fet càrrec de la investigació del sinistre."
    ]
   },
   "facts": [
    {
-    "es": "El ciclista iba sin luces ni elementos reflectantes y chocó contra un autobús de la EMT en la carretera de Llucmajor",
-    "ca": "El ciclista anava sense llums ni elements reflectants i va xocar amb un autobús de l'EMT a la carretera de Llucmajor",
+    "es": "El accidente ocurrió la noche del 21 de diciembre a las 23.15 horas.",
+    "ca": "L'accident va tenir lloc la nit del 21 de desembre a les 23.15 hores.",
+    "sources": [
+     "arabalears"
+    ]
+   },
+   {
+    "es": "El ciclista circulaba sin luces ni elementos reflectantes.",
+    "ca": "El ciclista circulava sense llums ni elements reflectants.",
     "sources": [
      "mallorcadiario",
-     "ultimahora"
+     "ultimahora",
+     "diariodemallorca",
+     "arabalears"
     ]
    },
    {
-    "es": "Fue trasladado al hospital Son Llàtzer con una posible fractura en el pómulo",
-    "ca": "Va ser traslladat a l'hospital Son Llàtzer amb una possible fractura al pòmul",
+    "es": "La víctima sufrió una posible fractura en el pómulo.",
+    "ca": "La víctima va patir una possible fractura al pòmulo.",
     "sources": [
-     "ultimahora"
+     "ultimahora",
+     "diariodemallorca"
     ]
    },
    {
-    "es": "La UVAC de la Policía Local está investigando el accidente",
-    "ca": "La UVAC de la Policia Local està investigant l'accident",
+    "es": "Fue trasladado al hospital Son Llàtzer.",
+    "ca": "Va ser traslladat a l'hospital Son Llàtzer.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La UVAC de la Policía Local investiga el accidente.",
+    "ca": "La UVAC de la Policia Local investiga l'accident.",
     "sources": [
      "ultimahora"
     ]
@@ -194,7 +1690,7 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-26T08:42:51.296Z",
+  "updatedAt": "2026-12-26T15:18:32.566Z",
   "slug": "un-ciclista-herido-tras-colisionar-con-un-autobus-de-la-emt-en-la-50abb",
   "status": "verified",
   "image": {
@@ -1717,6 +3213,14 @@
     "id": "e6c10a1c741a",
     "url": "https://www.ultimahora.es/noticias/local/2026/12/25/2777033/ara-mes-participara-ronda-consultas-felipe-nuestro-mandato-emana-urnas-ninguna-corona.html",
     "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Ara Més no participará en la ronda de consultas con Felipe VI: «Nuestro mandato emana de las urnas, no de ninguna corona»",
+    "published": "2026-12-25T18:59:00.000Z"
+   },
+   {
+    "id": "eade5fb434b4",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/25/2777033/ara-mes-participara-ronda-consultas-felipe-nuestro-mandato-emana-urnas-ninguna-corona.html",
+    "sourceId": "menorcainfo",
     "lang": "es",
     "title": "Ara Més no participará en la ronda de consultas con Felipe VI: «Nuestro mandato emana de las urnas, no de ninguna corona»",
     "published": "2026-12-25T18:59:00.000Z"
@@ -14877,10 +16381,18 @@
     "lang": "es",
     "title": "Can Coix acoge la Mini Maratón de Sant Bartomeu",
     "published": "2026-12-23T18:59:18.000Z"
+   },
+   {
+    "id": "029ffe3c82dd",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/26/2777203/dani-planells-patricia-quiros-conquistan-mini-maraton-sant-bartomeu.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Dani Planells y Patricia Quirós conquistan la Mini Maratón de Sant Bartomeu",
+    "published": "2026-12-26T12:42:00.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-23T18:59:18.000Z",
+  "lastArticleAt": "2026-12-26T12:42:00.000Z",
   "model": "groq/qwen/qwen3.8-27b",
   "writtenAt": "2026-12-23T21:37:23.932Z",
   "islands": [
@@ -32997,10 +34509,50 @@
     "lang": "es",
     "title": "El Diverespai vuelve a Ibiza por Navidad: juegos, talleres y mucho más",
     "published": "2026-12-21T11:52:30.000Z"
+   },
+   {
+    "id": "db08afd5be94",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/26/navidad-ibiza-divernadal-llena-magia-137841956.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Navidad en Ibiza: Divernadal llena de magia, juegos y diversión el polideportivo de Sant Jordi",
+    "published": "2026-12-26T15:06:23.000Z"
+   },
+   {
+    "id": "ea862b03512f",
+    "url": "https://www.noudiari.es/local-ibiza/el-diverespai-abre-sus-puertas-en-ibiza-con-5-000-metros-cuadrados-de-juegos-y-actividades-hasta-el-3-de-enero/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "El Diverespai abre sus puertas en Ibiza con 5.000 metros cuadrados de juegos y actividades hasta el 3 de enero",
+    "published": "2026-12-26T15:01:24.000Z"
+   },
+   {
+    "id": "afb32358df33",
+    "url": "https://ib3.org/el-diverespai-omple-de-diversio-el-nadal-a-eivissa",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "El Diverespai omple de diversió el Nadal a Eivissa",
+    "published": "2026-12-26T14:17:00.000Z"
+   },
+   {
+    "id": "7bbc3a4a3590",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/26/madre-diverespai-ibiza-tocara-cansar-137836025.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Una madre en el Diverespai de Ibiza: «Tocará cansar al niño»",
+    "published": "2026-12-26T13:19:25.000Z"
+   },
+   {
+    "id": "f00a4d227b93",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/26/2777163/diverespai-abre-puertas-ibiza-hasta-enero.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Diverespai abre sus puertas en Ibiza hasta el 3 de enero",
+    "published": "2026-12-26T11:05:48.000Z"
    }
   ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-21T16:02:40.000Z",
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-26T15:06:23.000Z",
   "model": "groq/qwen/qwen3.8-27b",
   "writtenAt": "2026-12-22T01:26:43.062Z",
   "islands": [
@@ -33070,7 +34622,8 @@
   },
   "distinctFrom": [
    "st39e8094e50"
-  ]
+  ],
+  "writeErrors": 1
  },
  {
   "id": "stb063dd4490",
@@ -37396,7 +38949,8 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/e88c36df-531d-41e2-838d-75efa531e207_16-9-aspect-ratio_default_0_x507y253.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/20/concurso-belenes-ibiza-ganadores-137687601.html"
-  }
+  },
+  "writeErrors": 1
  },
  {
   "id": "st86f68b90bd",
@@ -39079,10 +40633,18 @@
     "lang": "es",
     "title": "Exigencia de explicaciones en la Policía Local de Ciutadella",
     "published": "2026-12-21T02:59:01.000Z"
+   },
+   {
+    "id": "bec420e5d04f",
+    "url": "https://www.menorca.info/menorca/local/2026/12/26/2776921/policia-local-ciutadella-seis-dias-mas-turno-noche-hasta-nochevieja.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Policía Local de Ciutadella, seis días más sin turno de noche hasta Nochevieja",
+    "published": "2026-12-26T12:30:00.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-21T02:59:01.000Z",
+  "lastArticleAt": "2026-12-26T12:30:00.000Z",
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-20T15:14:00.426Z",
   "islands": [
@@ -47024,26 +48586,6 @@
   }
  },
  {
-  "id": "st7e2beac798",
-  "createdAt": "2026-12-19T11:54:00.295Z",
-  "firstPublished": "2026-12-19T09:42:58.000Z",
-  "articles": [
-   {
-    "id": "bdd412a86e46",
-    "url": "https://www.mallorcadiario.com/el-gobierno-entrega-a-pp-y-vox-2-200-paginas-de-documentacion-para-el-traspaso-de-poderes",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "El Gobierno entrega a PP y Vox 2.200 páginas de documentación para el traspaso de poderes",
-    "published": "2026-12-19T09:42:58.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T09:42:58.000Z",
-  "model": "gemini/gemini-flash-latest",
-  "writtenAt": "2026-12-19T12:04:46.116Z",
-  "hidden": true
- },
- {
   "id": "st9347008ba0",
   "createdAt": "2026-12-19T11:54:00.295Z",
   "firstPublished": "2026-12-19T09:42:50.000Z",
@@ -47307,26 +48849,6 @@
   "distinctFrom": [
    "stf2d3b8272b"
   ]
- },
- {
-  "id": "st3029c910ed",
-  "createdAt": "2026-12-19T11:54:00.295Z",
-  "firstPublished": "2026-12-19T09:26:43.000Z",
-  "articles": [
-   {
-    "id": "dc30c3ed52a8",
-    "url": "https://www.arabalears.cat/societat/aquest-nadal-ports-balears-s-omplen-vida_1_5947500.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Aquest Nadal, els ports de les Balears s’omplen de vida",
-    "published": "2026-12-19T09:26:43.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-19T09:26:43.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-19T12:08:51.045Z",
-  "hidden": true
  },
  {
   "id": "st1c81424383",
@@ -131549,295 +133071,6 @@
   ]
  },
  {
-  "id": "st90d47386f3",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T14:49:53.000Z",
-  "articles": [
-   {
-    "id": "a2fd72fea559",
-    "url": "https://www.diariodeibiza.es/formentera/2026/11/26/formentera-jovenes-reclaman-transporte-publico-136887026.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Los jóvenes de Formentera reclaman más transporte público, instalaciones deportivas y seguridad",
-    "published": "2026-11-26T15:24:04.000Z"
-   },
-   {
-    "id": "73429a8097f0",
-    "url": "https://www.periodicodeibiza.es/pitiusas/formentera/2026/11/26/2758305/jovenes-formentera-exponen-preocupaciones-propuestas-pleno.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los jóvenes de Formentera exponen sus preocupaciones y propuestas en el pleno",
-    "published": "2026-11-26T14:49:53.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:24:04.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:48:20.433Z",
-  "islands": [
-   "formentera"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Jóvenes de Formentera presentan propuestas en el Pleno del Consell de Participación",
-   "summary": "Alumnos de varios centros educativos expusieron sus demandas de transporte, deporte y seguridad en la sesión del Pleno del Consell de Participación de la Infancia y la Juventud celebrada el 25 de noviembre.",
-   "body": [
-    "El Consell Insular de Formentera acogió el pasado miércoles 25 de noviembre una nueva sesión del Pleno del Consell de Participación de la Infancia y la Juventud. En el encuentro participaron estudiantes de distintos centros de la isla, quienes dirigieron sus intervenciones directamente a los responsables políticos.",
-    "Los jóvenes solicitaron la ampliación de los horarios de los autobuses de la zona de la Mola, la mejora de las instalaciones deportivas y un refuerzo de la seguridad en los espacios públicos. Las propuestas fueron recogidas por los miembros del Consell y se incorporarán al debate institucional para su posible ejecución."
-   ]
-  },
-  "ca": {
-   "title": "Joves de Formentera presenten propostes al Ple del Consell de Participació",
-   "summary": "Alumnes de diversos centres educatius van exposar les seves demandes de transport, esport i seguretat en la sessió del Ple del Consell de Participació de la Infància i Joventut celebrada el 25 de novembre.",
-   "body": [
-    "El Consell Insular de Formentera va acollir el passat dimecres 25 de novembre una nova sessió del Ple del Consell de Participació de la Infància i Joventut. En l'esdeveniment van participar estudiants de diferents centres de l'illa, que van dirigir les seves intervencions directament als responsables polítics.",
-    "Els joves van sol·licitar l'ampliació dels horaris dels autobusos de la zona de la Mola, la millora de les instal·lacions esportives i un reforç de la seguretat en els espais públics. Les propostes van ser recollides pels membres del Consell i s'incorporaran al debat institucional per a la seva possible execució."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Sesión del Pleno del Consell de Participació de la Infància i la Joventud el 25 de noviembre",
-    "ca": "Sessió del Ple del Consell de Participació de la Infància i Joventut el 25 de novembre",
-    "sources": [
-     "periodicodeibiza",
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "Participación de alumnos de varios centros educativos de Formentera",
-    "ca": "Participació d'alumnes de diversos centres educatius de Formentera",
-    "sources": [
-     "periodicodeibiza",
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "Demandas de ampliar horarios de autobuses de la Mola, mejorar instalaciones deportivas y reforzar seguridad en espacios públicos",
-    "ca": "Demanda d'ampliar horaris d'autobusos de la Mola, millorar instal·lacions esportives i reforçar seguretat en espais públics",
-    "sources": [
-     "diariodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:48:20.433Z",
-  "slug": "jovenes-de-formentera-presentan-propuestas-en-el-pleno-del-consell-de-386f3",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/9afdf78e-0380-4117-b5ca-fbb3a76bdbf7_16-9-aspect-ratio_default_0_x1000y444.jpg",
-   "sourceId": "diariodeibiza",
-   "articleUrl": "https://www.diariodeibiza.es/formentera/2026/11/26/formentera-jovenes-reclaman-transporte-publico-136887026.html"
-  }
- },
- {
-  "id": "sta1ebad75c3",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T14:45:57.000Z",
-  "articles": [
-   {
-    "id": "16976c49ef54",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/26/2758323/inca-presenta-presupuesto-municipal-record-millones-euros.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Inca presenta un presupuesto municipal de récord: 46,8 millones de euros",
-    "published": "2026-11-26T15:10:27.000Z"
-   },
-   {
-    "id": "1e367f439fb6",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/11/26/inca-destina-5-millones-inversiones-136870839.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Inca destina 5 millones a inversiones para reformar los Molins y la avenida de Reis Catòlics",
-    "published": "2026-11-26T14:45:57.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:10:27.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:48:49.659Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Inca destina 5,02 millones a la reforma de los Molins y la avenida de Reis Catòlics",
-   "summary": "El Ayuntamiento de Inca invertirá 5,02 millones de euros en 2027 para la reforma del barrio de los Molins y la remodelación de la avenida de Reis Catòlics, dentro de un presupuesto municipal récord de 46,801,064 euros.",
-   "body": [
-    "El Ajuntament d’Inca ha aprobado un pressupost municipal per a l’exercici 2027 que ascendeix a 46.801.064 euros, la xifra més alta de la història de la capital del Raiguer, amb un increment del 9,81 % respecte a l’any anterior i mantenint la deute a zero, segons informa Última Hora.",
-    "Dins d’aquest pressupost, el consistori destinarà 5,02 milions d’euros a inversions reals, un augment del 22,12 % respecte a l’exercici anterior. Les principals actuacions inclouen la reforma del barri dels Molins, la remodelació de l’avenida de Reis Catòlics i diverses millores en la xarxa d’abastament d’aigua, tal com detalla el Diario de Mallorca."
-   ]
-  },
-  "ca": {
-   "title": "Inca destina 5,02 milions a la reforma dels Molins i l'avenida de Reis Catòlics",
-   "summary": "L'Ajuntament d'Inca invertirà 5,02 milions d'euros el 2027 per reformar el barri dels Molins i remodelar l'avenida de Reis Catòlics, dins d'un pressupost municipal rècord de 46.801.064 euros.",
-   "body": [
-    "L'Ajuntament d'Inca ha aprovat un pressupost municipal per a l'exercici 2027 que ascendeix a 46.801.064 euros, la xifra més alta de la història de la capital del Raiguer, amb un increment del 9,81 % respecte a l'any anterior i mantenint el deute a zero, segons informa Última Hora.",
-    "Dins d'aquest pressupost, el consistori destinarà 5,02 milions d'euros a inversions reals, un augment del 22,12 % respecte a l'exercici anterior. Les principals actuacions inclouen la reforma del barri dels Molins, la remodelació de l'avenida de Reis Catòlics i diverses millores en la xarxa d'abastament d'aigua, tal com detalla el Diario de Mallorca."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Inca destinará 5,02 millones de euros a inversiones reales en 2027",
-    "ca": "Inca destinarà 5,02 milions d'euros a inversions reals el 2027",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El presupuesto municipal para 2027 asciende a 46.801.064 euros",
-    "ca": "El pressupost municipal per al 2027 ascendeix a 46.801.064 euros",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "El presupuesto crece un 9,81 % respecto al año anterior",
-    "ca": "El pressupost creix un 9,81 % respecte a l'any anterior",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Las inversiones representan un 22,12 % más que el ejercicio anterior",
-    "ca": "Les inversions representen un 22,12 % més que l'exercici anterior",
-    "sources": [
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:48:49.659Z",
-  "slug": "inca-destina-5-02-millones-a-la-reforma-de-los-molins-y-la-avenida-de-d75c3",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/8a4b7890-b8cb-4de6-afc5-610faa920bc9_16-9-aspect-ratio_default_0_x882y441.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/26/inca-destina-5-millones-inversiones-136870839.html"
-  }
- },
- {
-  "id": "stac03fcea3f",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T14:44:26.000Z",
-  "articles": [
-   {
-    "id": "b0e80e510989",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758301/sant-joan-aprueba-gestion-directa-piscina-municipal-gimnasio-pista-padel.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Sant Joan aprueba la gestión directa de la piscina municipal, el gimnasio y una pista de pádel",
-    "published": "2026-11-26T14:44:26.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T14:44:26.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:50:06.246Z",
-  "islands": [
-   "ibiza",
-   "formentera"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El Ayuntamiento de Sant Joan aprueba la gestión directa de la piscina, gimnasio y pista de pádel",
-   "summary": "El Pleno del Ayuntamiento de Sant Joan de Labritja ha decidido que el consistorio asuma la gestión de la piscina municipal cubierta, el gimnasio y una pista de pádel, sustituyendo al operador actual Gestiesport.",
-   "body": [
-    "El Pleno del Ayuntamiento de Sant Joan de Labritja aprobó el jueves la propuesta para que el consistorio asuma directamente la gestión de la piscina municipal cubierta, el gimnasio asociado y una pista de pádel. La medida busca garantizar la continuidad del servicio que actualmente presta Gestiesport y permitir al Ayuntamiento organizar y supervisar la prestación con sus propios recursos.",
-    "Según la resolución, el cambio de modelo permitirá al Ayuntamiento organizar con sus propios medios la prestación del servicio y supervisar directamente su funcionamiento, con el objetivo de mantener la calidad y disponibilidad de las instalaciones para la ciudadanía."
-   ]
-  },
-  "ca": {
-   "title": "L'Ajuntament de Sant Joan aprova la gestió directa de la piscina, gimnàs i pista de pàdel",
-   "summary": "El Ple de l'Ajuntament de Sant Joan de Labritja ha decidit que l'ajuntament assumeixi la gestió de la piscina municipal coberta, el gimnàs i una pista de pàdel, substituint l'operador actual Gestiesport.",
-   "body": [
-    "El Ple de l'Ajuntament de Sant Joan de Labritja va aprovar aquest dijous la proposta perquè el consistori assumeixi directament la gestió de la piscina municipal coberta, el gimnàs associat i una pista de pàdel. La mesura té com a objectiu garantir la continuïtat del servei que actualment presta Gestiesport i permetre a l'Ajuntament organitzar i supervisar la prestació amb els seus propis recursos.",
-    "Segons la resolució, el canvi de model permetrà a l'Ajuntament organitzar amb els seus propis mitjans la prestació del servei i supervisar directament el seu funcionament, amb la finalitat de mantenir la qualitat i disponibilitat de les instal·lacions per a la ciutadania."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El Pleno del Ayuntamiento de Sant Joan de Labritja aprobó la gestión directa de la piscina municipal cubierta, el gimnasio y una pista de pádel",
-    "ca": "El Ple de l'Ajuntament de Sant Joan de Labritja va aprovar la gestió directa de la piscina municipal coberta, el gimnàs i una pista de pàdel",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:50:06.246Z",
-  "slug": "el-ayuntamiento-de-sant-joan-aprueba-la-gestion-directa-de-la-piscina-cea3f",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4864397.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758301/sant-joan-aprueba-gestion-directa-piscina-municipal-gimnasio-pista-padel.html"
-  }
- },
- {
-  "id": "st8945d3e518",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T14:40:33.000Z",
-  "articles": [
-   {
-    "id": "7ba601cc8444",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758297/santa-eularia-aprueba-cartera-basica-servicios-sociales-para-dar-conocer-recursos-disponibles-ciudadania.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Santa Eulària aprueba su Cartera Básica de Servicios Sociales para dar a conocer los recursos disponibles a la ciudadanía",
-    "published": "2026-11-26T14:40:33.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T14:40:33.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:50:10.631Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El Ayuntamiento de Santa Eulària aprueba su Cartera Básica de Servicios Sociales",
-   "summary": "El pleno del Ayuntamiento de Santa Eulària des Riu ha aprobado la Cartera Básica de Servicios Sociales, un documento que recoge las prestaciones y recursos del departamento de Bienestar Social para facilitar su acceso a la ciudadanía.",
-   "body": [
-    "El pleno del Ayuntamiento de Santa Eulària des Riu ha aprobado inicialmente la Cartera Básica de Servicios Sociales del municipio. Este documento recoge y ordena el conjunto de prestaciones, programas y recursos que el departamento de Bienestar Social pone a disposición de la población, con el objetivo de facilitar su conocimiento y acceso.",
-    "Con la aprobación, el Ayuntamiento busca mejorar la transparencia y la eficiencia en la gestión de los servicios sociales, ofreciendo a los vecinos una guía clara de los recursos disponibles y los procedimientos para solicitarlos."
-   ]
-  },
-  "ca": {
-   "title": "L'Ajuntament de Santa Eulària aprova la seva Cartera Bàsica de Serveis Socials",
-   "summary": "El ple de l'Ajuntament de Santa Eulària des Riu ha aprovat la Cartera Bàsica de Serveis Socials, un document que recull les prestacions i recursos del departament de Benestar Social per facilitar-ne l'accés a la ciutadania.",
-   "body": [
-    "El ple de l'Ajuntament de Santa Eulària des Riu ha aprovat inicialment la Cartera Bàsica de Serveis Socials del municipi. Aquest document recull i ordena el conjunt de prestacions, programes i recursos que el departament de Benestar Social posa a disposició de la població, amb l'objectiu de facilitar-ne el coneixement i l'accés.",
-    "Amb l'aprovació, l'Ajuntament pretén millorar la transparència i l'eficiència en la gestió dels serveis socials, oferint als veïns una guia clara dels recursos disponibles i els procediments per sol·licitar-los."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El pleno del Ayuntamiento de Santa Eulària des Riu aprobó la Cartera Básica de Servicios Sociales",
-    "ca": "El ple de l'Ajuntament de Santa Eulària des Riu va aprovar la Cartera Bàsica de Serveis Socials",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:50:10.631Z",
-  "slug": "el-ayuntamiento-de-santa-eularia-aprueba-su-cartera-basica-de-3e518",
-  "status": "single",
-  "image": {
-   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4864395.webp",
-   "sourceId": "periodicodeibiza",
-   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758297/santa-eularia-aprueba-cartera-basica-servicios-sociales-para-dar-conocer-recursos-disponibles-ciudadania.html"
-  },
-  "distinctFrom": [
-   "st0cbd552055"
-  ]
- },
- {
   "id": "stb6827a3611",
   "createdAt": "2026-11-26T15:45:53.140Z",
   "firstPublished": "2026-11-26T14:08:03.000Z",
@@ -131957,242 +133190,6 @@
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/politica/jec-conclou-ib3-vulnerar-llei-electoral-l-entrevista-22-minuts-canadas-vox_1_5923949.html"
   }
- },
- {
-  "id": "stb8be6463aa",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T13:12:31.000Z",
-  "articles": [
-   {
-    "id": "c95a4a1ab9a4",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/26/2758075/acampar-per-habitar-reclama-ajuntament-medidas-urgentes-para-frenar-crisis-vivienda-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Acampar per Habitar cuestiona las declaraciones del regidor de Seguridad Ciudadana sobre el abandono voluntario del asentamiento",
-    "published": "2026-11-26T13:12:31.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T13:12:31.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:54:29.914Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "vivienda",
-  "es": {
-   "title": "El pleno del Ajuntament de Palma debate la crisis de vivienda tras la intervención de Acampar per Habitar",
-   "summary": "En la sesión ordinaria de noviembre, el Ayuntamiento de Palma escuchó a la plataforma Acampar per Habitar, que exigió medidas urgentes para la vivienda y defendió el derecho a la protesta.",
-   "body": [
-    "El pleno ordinario del Ajuntament de Palma se celebró el jueves 26 de noviembre, cumpliendo con la agenda del mes. Durante la sesión, diversas entidades presentaron sus reivindicaciones, entre ellas la plataforma Acampar per Habitar, que tomó la palabra para denunciar la crisis de la vivienda en la ciudad.",
-    "Acampar per Habitar solicitó al consistorio medidas urgentes, la defensa del derecho a la protesta y una mayor movilización de recursos públicos para garantizar el acceso a una vivienda digna. La intervención se enmarca en la discusión de políticas locales sobre la falta de vivienda y la gestión de asentamientos informales."
-   ]
-  },
-  "ca": {
-   "title": "El ple del Ajuntament de Palma debat la crisi de l'habitatge després de la intervenció d'Acampar per Habitar",
-   "summary": "En la sessió ordinària de novembre, l'Ajuntament de Palma va escoltar la plataforma Acampar per Habitar, que va exigir mesures urgents per a l'habitatge i va defensar el dret a la protesta.",
-   "body": [
-    "El ple ordinari de l'Ajuntament de Palma es va celebrar el dijous 26 de novembre, d'acord amb l'agenda del mes. Durant la sessió, diverses entitats van presentar les seves reivindicacions, entre les quals la plataforma Acampar per Habitar, que va prendre la paraula per denunciar la crisi de l'habitatge a la ciutat.",
-    "Acampar per Habitar va sol·licitar a l'ajuntament mesures urgents, la defensa del dret a la protesta i una major mobilització de recursos públics per garantir l'accés a una llar digna. La intervenció s'emmarca en el debat sobre les polítiques locals davant la manca d'habitatge i la gestió d'assentaments informals."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El pleno ordinario del Ajuntament de Palma se celebró el jueves 26 de noviembre de 2026",
-    "ca": "El ple ordinari de l'Ajuntament de Palma es va celebrar el dijous 26 de novembre de 2026",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Acampar per Habitar intervino para reclamar medidas urgentes frente a la crisis de la vivienda",
-    "ca": "Acampar per Habitar va intervenir per reclamar mesures urgents davant la crisi de l'habitatge",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "La plataforma exigió defensa del derecho a la protesta y mayor movilización de recursos públicos",
-    "ca": "La plataforma va exigir la defensa del dret a la protesta i una major mobilització de recursos públics",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:54:29.914Z",
-  "slug": "el-pleno-del-ajuntament-de-palma-debate-la-crisis-de-vivienda-tras-la-463aa",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4864289.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/11/26/2758075/acampar-per-habitar-reclama-ajuntament-medidas-urgentes-para-frenar-crisis-vivienda-palma.html"
-  }
- },
- {
-  "id": "stcdd3cb9224",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T13:11:30.000Z",
-  "articles": [
-   {
-    "id": "87b2c28028ea",
-    "url": "https://ib3.org/creixen-els-empadronaments-il-legals-a-la-majoria-de-poblacions-de-mallorca",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Creixen els empadronaments il.legals a la majoria de poblacions de Mallorca",
-    "published": "2026-11-26T13:11:30.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T13:11:30.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:54:31.814Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Una familia de Palma descubre tres empadronamientos ilegales en su domicilio",
-   "summary": "Al recibir la tarjeta censal para las próximas elecciones generales, una familia palmera constató que tres personas estaban registradas como residentes en su vivienda sin su conocimiento.",
-   "body": [
-    "Una familia de Palma recibió la tarjeta censal destinada a los votantes de las elecciones generales y, al revisarla, se percató de que tres personas aparecían empadronadas en su domicilio. Según el informe, una de ellas era española y las otras dos, extranjeras, no eran conocidas por los propietarios.",
-    "Las autoridades han señalado que este tipo de empadronamientos irregulares se utilizan habitualmente para solicitar ayudas ciudadanas, aunque no se han especificado los casos concretos de fraude en este episodio."
-   ]
-  },
-  "ca": {
-   "title": "Una família de Palma descobreix tres empadronaments il·legals al seu domicili",
-   "summary": "En rebre la targeta censal per a les eleccions generals, una família palmera va constatar que tres persones estaven registrades com a residents del seu habitatge sense el seu coneixement.",
-   "body": [
-    "Una família de Palma va rebre la targeta censal destinada als votants de les eleccions generals i, en revisar-la, va adonar-se que tres persones apareixien empadronades al seu domicili. Segons l’informe, una d’elles era espanyola i les altres dues, estrangeres, no eren conegudes pels propietaris.",
-    "Les autoritats han assenyalat que aquest tipus d’empadronaments irregulars s’utilitzen habitualment per sol·licitar ajudes ciutadanes, encara que no s’han especificat els casos concrets de frau en aquest episodi."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Tres persones empadronades en el domicilio sin conocimiento de la familia (una española y dos extranjeras)",
-    "ca": "Tres persones empadronades al domicili sense coneixement de la família (una espanyola i dues estrangeres)",
-    "sources": [
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:54:31.814Z",
-  "slug": "una-familia-de-palma-descubre-tres-empadronamientos-ilegales-en-su-b9224",
-  "status": "single",
-  "image": {
-   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20431362_1.webp",
-   "sourceId": "ib3",
-   "articleUrl": "https://ib3.org/creixen-els-empadronaments-il-legals-a-la-majoria-de-poblacions-de-mallorca"
-  }
- },
- {
-  "id": "st8807a4e15b",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T12:32:55.000Z",
-  "articles": [
-   {
-    "id": "e3b0f5979c64",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/26/atracadores-punta-cuchillo-establecimiento-arrestados-136886033.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Dos atracadores a punta de cuchillo de un establecimiento arrestados en Palma tras llevarse eldinero de la caja registradora",
-    "published": "2026-11-26T15:23:45.000Z"
-   },
-   {
-    "id": "fa030600df63",
-    "url": "https://www.mallorcadiario.com/dos-detenidos-por-desvalijar-la-caja-de-un-local-a-punta-de-cuchillo-en-la-soledat",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Dos detenidos por desvalijar la caja de un local a punta de cuchillo en La Soledat",
-    "published": "2026-11-26T13:25:19.000Z"
-   },
-   {
-    "id": "b6291f4b6206",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758175/dos-arrestados-por-sustraer-300-euros-caja-registradora-tienda-palma-esto-atraco-dame-todo-dinero-rajo.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Dos arrestados por sustraer 300 euros de la caja registradora de una tienda en Palma: «Esto es un atraco, dame todo el dinero o te rajo»",
-    "published": "2026-11-26T12:32:55.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:23:45.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:47:16.532Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Dos detenidos por robo con cuchillo en una tienda de La Soledat, Palma",
-   "summary": "La Policía Nacional arrestó a dos hombres tras un asalto a la caja registradora de un comercio del barrio de La Soledat, donde uno amenazó con un cuchillo y se llevó unos 300 euros.",
-   "body": [
-    "Dos hombres de origen español fueron detenidos en Palma por la Policía Nacional tras un robo violento en una tienda del barrio de La Soledat. Uno de los asaltantes amenazó a la responsable del establecimiento con un cuchillo, gritando «esto es un atraco, dame el dinero o te rajo», y se llevó aproximadamente 300 euros de la caja registradora. El otro asaltante intentó huir, pero fue retenido por un transeúnte que lo detuvo antes de que escapara.",
-    "Posteriormente, la Policía Nacional capturó al segundo sospechoso días después, vinculándolo al mismo hecho de robo con violencia e intimidación. Según la información disponible, uno de los detenidos tenía una reclamación judicial pendiente."
-   ]
-  },
-  "ca": {
-   "title": "Dos detinguts per robatori amb ganivet a una botiga de La Soledat, Palma",
-   "summary": "La Policia Nacional va arrestar dos homes després d’un assalt a la caixa registradora d’un comerç del barri de La Soledat, on un d’ells va amenaçar amb un ganivet i va portar uns 300 euros.",
-   "body": [
-    "Dos homes d’origen espanyol van ser detinguts a Palma per la Policia Nacional després d’un robatori violent en una botiga del barri de La Soledat. Un dels assaltants va amenaçar la responsable del local amb un ganivet, cridant «això és un atrac, dóna’m el diners o et tallo», i va portar aproximadament 300 euros de la caixa registradora. L’altre assaltant va intentar fugir, però va ser retret per un transeünt que el va impedir escapar.",
-    "Posteriorment, la Policia Nacional va capturar el segon sospitós dies després, vinculant-lo al mateix fet de robatori amb violència i intimidació. Segons la informació disponible, un dels detinguts tenia una reclamació judicial pendent."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Dos hombres fueron detenidos por la Policía Nacional en Palma",
-    "ca": "Dos homes van ser detinguts per la Policia Nacional a Palma",
-    "sources": [
-     "ultimahora",
-     "mallorcadiario",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El robo tuvo lugar en una tienda del barrio de La Soledat",
-    "ca": "El robatori va tenir lloc en una botiga del barri de La Soledat",
-    "sources": [
-     "ultimahora",
-     "mallorcadiario",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Uno de los asaltantes amenazó con un cuchillo y se llevó unos 300 euros",
-    "ca": "Un dels assaltants va amenaçar amb un ganivet i va portar uns 300 euros",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El segundo sospechoso fue retenido por un transeúnte antes de huir",
-    "ca": "El segon sospitós va ser retret per un transeünt abans de fugir",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:47:16.532Z",
-  "slug": "dos-detenidos-por-robo-con-cuchillo-en-una-tienda-de-la-soledat-palma-4e15b",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/32603fc2-b725-4ef4-9844-5056b5ea7703_16-9-aspect-ratio_default_0_x301y112.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/26/atracadores-punta-cuchillo-establecimiento-arrestados-136886033.html"
-  },
-  "distinctFrom": [
-   "st414e9e4bdb",
-   "stf2964f91f8",
-   "sta8a7da46df"
-  ]
  },
  {
   "id": "sta5613913ea",
@@ -132431,86 +133428,6 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/8366a282-899c-4ff1-b1e6-5d017e6fa68e_16-9-aspect-ratio_default_0_x1024y457.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/26/cicatriz-incendio-formentor-vista-espacio-sentinel-dvl-136876811.html"
-  }
- },
- {
-  "id": "st0cbd552055",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T12:04:01.000Z",
-  "articles": [
-   {
-    "id": "432a5ef872f7",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/26/ibiza-santa-eularia-centro-de-salud-136878048.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Plenos de Ibiza: Santa Eulària dobla la parcela para el nuevo centro de salud, aún sin concurso de ideas",
-    "published": "2026-11-26T12:39:37.000Z"
-   },
-   {
-    "id": "53562d2d6af2",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758159/santa-eularia-aprueba-reclamar-soluciones-provisionales-para-descongestionar-centro-salud-mientras-construye-nuevo.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Santa Eulària aprueba reclamar soluciones provisionales para descongestionar el centro de salud mientras se construye el nuevo",
-    "published": "2026-11-26T12:04:01.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T12:39:37.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:49:34.023Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "sanidad",
-  "es": {
-   "title": "El pleno de Santa Eulària aprueba medidas provisionales para descongestionar el centro de salud",
-   "summary": "El Ayuntamiento de Santa Eulària des Riu ha aprobado la propuesta del Grupo Municipal Socialista para buscar soluciones urgentes ante la saturación del centro de salud mientras se avanza en la construcción del nuevo edificio.",
-   "body": [
-    "El Pleno del Ayuntamiento de Santa Eulària des Riu aprobó la iniciativa del Grupo Municipal Socialista que pide soluciones provisionales para aliviar la falta de espacio y la saturación del actual centro de salud, una problemática que, según los propios concejales, se arrastra desde hace años y afecta tanto a la atención de los pacientes como a las condiciones de trabajo del personal sanitario.",
-    "En la misma sesión, la edil de Acción Social, Antonia Picó, señaló que el tema se ha debatido dos veces, recordando la falta de avance en la obra del nuevo centro de salud, cuya parcela ya ha sido duplicada pero que aún no ha iniciado el concurso de ideas. Todas las formaciones, incluido el equipo de gobierno, reconocen la saturación del centro actual."
-   ]
-  },
-  "ca": {
-   "title": "El ple del consistori de Santa Eulària aprova mesures provisionals per descongestionar el centre de salut",
-   "summary": "El consistori de Santa Eulària des Riu ha aprovat la proposta del Grup Municipal Socialista per buscar solucions urgents davant la saturació del centre de salut mentre avança la construcció del nou edifici.",
-   "body": [
-    "El Ple del Consistori de Santa Eulària des Riu va aprovar la iniciativa del Grup Municipal Socialista que demana solucions provisionals per alleujar la manca d'espai i la saturació del centre de salut actual, una problemàtica que, segons els mateixos regidors, s'arrossega des de fa anys i afecta tant l'atenció dels pacients com les condicions de treball del personal sanitari.",
-    "En la mateixa sessió, l'edil d'Acció Social, Antonia Picó, va assenyalar que el tema s'ha debatut dues vegades, recordant la falta d'avanç en l'obra del nou centre de salut, la qual ja ha vist duplicada la parcel·la però encara no ha iniciat el concurs d'idees. Totes les formacions, inclòs l'equip de govern, reconeixen la saturació del centre actual."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El pleno aprobó la propuesta del Grupo Municipal Socialista para reclamar soluciones urgentes ante la saturación del centro de salud",
-    "ca": "El ple va aprovar la proposta del Grup Municipal Socialista per reclamar solucions urgents davant la saturació del centre de salut",
-    "sources": [
-     "periodicodeibiza"
-    ]
-   },
-   {
-    "es": "Todas las formaciones, incluido el equipo de gobierno, reconocen la saturación del centro actual",
-    "ca": "Totes les formacions, inclòs l'equip de govern, reconeixen la saturació del centre actual",
-    "sources": [
-     "diariodeibiza"
-    ]
-   },
-   {
-    "es": "La parcela del nuevo centro de salud ha sido duplicada pero aún no hay concurso de ideas",
-    "ca": "La parcel·la del nou centre de salut ha estat duplicada però encara no hi ha concurs d'idees",
-    "sources": [
-     "diariodeibiza"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:49:34.023Z",
-  "slug": "el-pleno-de-santa-eularia-aprueba-medidas-provisionales-para-52055",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/91156b4b-7f3b-4b5f-96f9-ca763195ebba_16-9-aspect-ratio_default_0_x1000y444.jpg",
-   "sourceId": "diariodeibiza",
-   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/26/ibiza-santa-eularia-centro-de-salud-136878048.html"
   }
  },
  {
@@ -132792,181 +133709,6 @@
   "distinctFrom": [
    "stfe5e0afd58"
   ]
- },
- {
-  "id": "st6e2ea3d479",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T11:44:00.000Z",
-  "articles": [
-   {
-    "id": "87b9fbaa2496",
-    "url": "https://www.diariodemallorca.es/part-forana/2026/11/26/policia-local-llucmajor-planta-agentes-136876726.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "La Policía Local de Llucmajor se planta: los agentes no harán más horas extra si no cobran las pendientes",
-    "published": "2026-11-26T12:01:44.000Z"
-   },
-   {
-    "id": "b926c2b84c0e",
-    "url": "https://www.ultimahora.es/noticias/part-forana/2026/11/26/2758145/sindicatos-policiales-llucmajor-denuncian-impago-horas-extra.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Los sindicatos policiales de Llucmajor denuncian el impago de horas extra",
-    "published": "2026-11-26T11:44:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T12:01:44.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:49:35.892Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Los sindicatos policiales de Llucmajor denuncian el impago de horas extra",
-   "summary": "Los sindicatos CCOO, UGT, CSIF y SPPME han reclamado el pago de las horas extraordinarias realizadas por la Policía Local de Llucmajor, que según indican no han sido abonadas este mes.",
-   "body": [
-    "Los sindicatos CCOO, UGT, CSIF y SPPME presentaron el jueves una denuncia contra el Ayuntamiento de Llucmajor por el impago de las horas extraordinarias realizadas por los agentes de la Policía Local. Según los representantes sindicales, las cantidades correspondientes a esos servicios no se han abonado durante el presente mes y la administración municipal no ha fijado una fecha para su liquidación.",
-    "Ante esta situación, la propia Policía Local ha comenzado a organizarse para no aceptar nuevos servicios extraordinarios hasta que se resuelva el pago pendiente. Los sindicatos reclaman al consistorio una respuesta clara y una solución rápida para que se abonen las horas adeudadas.",
-    "Ambas fuentes coinciden en que el Ayuntamiento no ha comunicado una fecha concreta de pago y en que los cuatro sindicatos implicados son CCOO, UGT, CSIF y SPPME."
-   ]
-  },
-  "ca": {
-   "title": "Els sindicats policials de Llucmajor denuncien el impagament d'hores extres",
-   "summary": "Els sindicats CCOO, UGT, CSIF i SPPME han reclamat el pagament de les hores extraordinàries realitzades per la Policia Local de Llucmajor, que segons indiquen no s'han abonat aquest mes.",
-   "body": [
-    "Els sindicats CCOO, UGT, CSIF i SPPME van presentar dijous una denúncia contra l'Ajuntament de Llucmajor per l'impagament de les hores extraordinàries realitzades pels agents de la Policia Local. Segons els representants sindicals, les quantitats corresponents a aquests serveis no s'han abonat durant el mes en curs i l'administració municipal no ha fixat una data per a la seva liquidació.",
-    "Davant aquesta situació, la pròpia Policia Local ha començat a organitzar-se per no acceptar nous serveis extraordinaris fins que es resolgui el pagament pendent. Els sindicats reclamen a l'ajuntament una resposta clara i una solució ràpida perquè es paguin les hores degudes.",
-    "Ambdues fonts coincideixen que l'Ajuntament no ha comunicat una data concreta de pagament i que els quatre sindicats implicats són CCOO, UGT, CSIF i SPPME."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Los sindicatos CCOO, UGT, CSIF y SPPME denunciaron el impago de horas extra de la Policía Local de Llucmajor",
-    "ca": "Els sindicats CCOO, UGT, CSIF i SPPME van denunciar l'impagament d'hores extres de la Policia Local de Llucmajor",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El Ayuntamiento no ha fijado una fecha de pago",
-    "ca": "L'Ajuntament no ha fixat una data de pagament",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Los agentes de la Policía Local podrían dejar de hacer horas extra hasta que se paguen",
-    "ca": "Els agents de la Policia Local podrien deixar de fer hores extres fins que es paguin",
-    "sources": [
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:49:35.892Z",
-  "slug": "los-sindicatos-policiales-de-llucmajor-denuncian-el-impago-de-horas-3d479",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/4adfaf66-7e4d-4771-98e6-12b4b9ce6acf_16-9-aspect-ratio_default_0_x158y155.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/11/26/policia-local-llucmajor-planta-agentes-136876726.html"
-  }
- },
- {
-  "id": "st4b96f0197a",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T11:35:00.000Z",
-  "articles": [
-   {
-    "id": "04e23f80e10a",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/26/joven-ebrio-carne-embiste-ciclomotores-136875217.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Un joven ebrio y sin carné embiste a dos ciclomotores en Palma e intenta huir",
-    "published": "2026-11-26T12:00:09.000Z"
-   },
-   {
-    "id": "e28c7f3eab85",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758095/conductor-carnet-iba-ebrio-queda-dormido-volante-colisiona-contra-dos-motos-aparcadas-palma.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Un conductor sin carnet y que iba ebrio se queda dormido al volante y colisiona contra dos motos aparcadas en Palma",
-    "published": "2026-11-26T11:35:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T12:00:09.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-26T15:49:40.282Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Un conductor de 29 años sin carnet y ebrio colisiona con dos motos en Palma",
-   "summary": "Un joven de 29 años, sin permiso de conducir y bajo los efectos del alcohol, se quedó dormido al volante y chocó contra dos motocicletas estacionadas en Palma. La Policía Local investiga el caso y se desconoce si intentó huir.",
-   "body": [
-    "Un conductor español de 29 años, sin carnet y ebrio, fue detenido por la Policía Local de Palma tras colisionar con dos motocicletas estacionadas en la zona del antiguo caso de la capital balear. Según la policía, el vehículo se quedó dormido al volante durante la madrugada y provocó la destrucción de las dos motos.",
-    "El sospechoso, acusado de delitos contra la seguridad vial por circular bajo los efectos del alcohol y sin haber obtenido nunca el permiso de conducir, tiene antecedentes por hechos similares en 2022, según la fuente de Última Hora. En cambio, Diario de Mallorca añade que el joven intentó huir tras el accidente, aunque no menciona antecedentes previos. La investigación sigue en curso y se espera que se presenten cargos formales contra el conductor."
-   ]
-  },
-  "ca": {
-   "title": "Un conductor de 29 anys sense carnet i embriagat col·lisiona amb dues motos a Palma",
-   "summary": "Un jove de 29 anys, sense permís de conduir i sota els efectes de l'alcohol, es quedà dormit al volant i va col·lisionar amb dues motocicletes estacionades a Palma. La Policia Local investiga el cas i no es sap si va intentar fugir.",
-   "body": [
-    "Un conductor espanyol de 29 anys, sense carnet i embriagat, va ser detingut per la Policia Local de Palma després de col·lisionar amb dues motocicletes estacionades a la zona de l'antiga zona del cas de la capital balear. Segons la policia, el vehicle es va quedar dormit al volant durant la nit i va provocar la destrucció de les dues motos.",
-    "El sospitós, acusat de delictes contra la seguretat vial per circular sota els efectes de l'alcohol i sense haver obtingut mai el permís de conduir, té antecedents per fets similars el 2022, segons la font d'Última Hora. En canvi, el Diari de Mallorca afegeix que el jove va intentar fugir després de l'accident, tot i que no menciona antecedents previs. La investigació continua i s'espera que es presentin càrrecs formals contra el conductor."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Edad del conductor: 29 años",
-    "ca": "Edat del conductor: 29 anys",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Conductor sin carnet y ebrio",
-    "ca": "Conductor sense carnet i embriagat",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Colisión con dos motocicletas estacionadas en Palma",
-    "ca": "Col·lisió amb dues motocicletes estacionades a Palma",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Investigación policial en curso",
-    "ca": "Investigació policial en curs",
-    "sources": [
-     "ultimahora",
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": true,
-  "updatedAt": "2026-11-26T15:49:40.282Z",
-  "slug": "un-conductor-de-29-anos-sin-carnet-y-ebrio-colisiona-con-dos-motos-en-0197a",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/c69fa612-30a9-4fd1-8aa1-4e2ae1acfd4b_16-9-aspect-ratio_default_0_x600y500.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/11/26/joven-ebrio-carne-embiste-ciclomotores-136875217.html"
-  }
  },
  {
   "id": "st0cbf14e1d9",
@@ -134659,95 +135401,6 @@
   "mergedInto": "staf188856a4"
  },
  {
-  "id": "stc968d4ba1c",
-  "createdAt": "2026-11-26T05:25:47.780Z",
-  "firstPublished": "2026-11-26T05:01:19.000Z",
-  "articles": [
-   {
-    "id": "0e3805110aa6",
-    "url": "https://www.diariodemallorca.es/palma/2026/11/26/casa-47-acusa-ayuntamiento-palma-136851801.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Casa 47 acusa al Ayuntamiento de Palma de obstaculizar la tramitación de Son Busquets",
-    "published": "2026-11-26T05:01:25.000Z"
-   },
-   {
-    "id": "589a336c088f",
-    "url": "https://www.diariodemallorca.es/palma/2026/11/26/gobierno-entrega-cort-proyecto-son-136844022.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El Gobierno entrega a Cort su proyecto para Son Busquets: 831 viviendas protegidas, colegio, centro de salud y una gran plaza-jardín",
-    "published": "2026-11-26T05:01:19.000Z"
-   },
-   {
-    "id": "ef31a0e5f8ad",
-    "url": "https://www.diariodemallorca.es/palma/2026/11/26/cort-pedira-cambiar-completo-proyecto-136885787.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Cort pedirá cambiar por completo el proyecto de Son Busquets si Feijóo llega a la Moncloa: \"No queremos un gran gueto en Palma\"",
-    "published": "2026-11-26T14:57:13.000Z"
-   },
-   {
-    "id": "c9ccc8c1b80a",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/26/2758265/cort-rechaza-modelo-casa-para-son-busquets-propone-barracones-para-ninos-enfermos.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Cort rechaza el modelo de Casa 47 para Son Busquets: «Propone barracones para niños y enfermos»",
-    "published": "2026-11-26T14:30:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T14:57:13.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:49:03.756Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "vivienda",
-  "es": {
-   "title": "El Govern presenta proyecto de 831 viviendas en Son Busquets y el Ajuntament lo rechaza",
-   "summary": "El Govern ha entregado al Ajuntament de Palma una propuesta de 831 viviendas protegidas y equipamientos en el antiguo cuartel de Son Busquets, pero el consistorio municipal la ha descartado por considerarla desequilibrada.",
-   "body": [
-    "El Govern ha remitido al Ajuntament de Palma el proyecto elaborado por Casa 47 para transformar el antiguo cuartel de Son Busquets en un nuevo barrio. La iniciativa contempla la construcción de 831 viviendas de protección oficial, un colegio, un centro de salud, comercios y amplias zonas verdes, sobre una superficie urbanizable de 110.833 metros cuadrados, con edificios de entre cuatro y nueve plantas.",
-    "Sin embargo, el Ajuntament ha rechazado el modelo residencial propuesto. Según el regidor de Urbanismo, Óscar Fidalgo, el proyecto no garantiza un desarrollo urbano equilibrado ni responde a las reivindicaciones de la administración municipal y de las entidades vecinales, añadiendo que «nos negamos a que niños y enfermos sean alojados en barracones»."
-   ]
-  },
-  "ca": {
-   "title": "El Govern presenta projecte de 831 habitatges a Son Busquets i l'Ajuntament el rebutja",
-   "summary": "El Govern ha entregat a l'Ajuntament de Palma una proposta de 831 habitatges protegits i equipaments a l'antic quarter de Son Busquets, però el consistori municipal l'ha descartat per considerar-la desequilibrada.",
-   "body": [
-    "El Govern ha remitit a l'Ajuntament de Palma el projecte elaborat per Casa 47 per transformar l'antic quarter de Son Busquets en un nou barri. La iniciativa contempla la construcció de 831 habitatges de protecció oficial, un col·legi, un centre de salut, comerços i àmplies zones verdes, sobre una superfície urbanitzable de 110.833 metres quadrats, amb edificis de quatre a nou plantes.",
-    "No obstant això, l'Ajuntament ha rebutjat el model residencial proposat. Segons el regidor d'Urbanisme, Òscar Fidalgo, el projecte no garanteix un desenvolupament urbà equilibrat ni respon a les reivindicacions de l'administració municipal i de les entitats veïnal, afegint que «ens neguem que nens i malalts siguin allotjats en barracons»."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El proyecto contempla 831 viviendas de protección oficial, un colegio, un centro de salud y comercios en 110.833 m²",
-    "ca": "El projecte contempla 831 habitatges de protecció oficial, un col·legi, un centre de salut i comerços en 110.833 m²",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El Ajuntament de Palma ha rechazado el modelo propuesto por Casa 47, alegando falta de equilibrio urbano",
-    "ca": "L'Ajuntament de Palma ha rebutjat el model proposat per Casa 47, alegant falta d'equilibri urbà",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:49:03.756Z",
-  "slug": "el-govern-presenta-proyecto-de-831-viviendas-en-son-busquets-y-el-4ba1c",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/9fb4c4af-d59e-4778-a354-308cd5725550_16-9-aspect-ratio_default_0_x400y177.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/palma/2026/11/26/casa-47-acusa-ayuntamiento-palma-136851801.html"
-  }
- },
- {
   "id": "sta8a7da46df",
   "createdAt": "2026-11-26T05:25:47.780Z",
   "firstPublished": "2026-11-26T05:01:15.000Z",
@@ -134866,196 +135519,6 @@
   "distinctFrom": [
    "stf2964f91f8"
   ]
- },
- {
-  "id": "std3738c6fcf",
-  "createdAt": "2026-11-26T15:45:53.140Z",
-  "firstPublished": "2026-11-26T05:01:02.000Z",
-  "articles": [
-   {
-    "id": "abe417bb18e4",
-    "url": "https://ib3.org/preocupacio-al-mon-cientific-i-pesquer-per-un-possible-vessament",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Preocupació al món científic i pesquer per un possible vessament",
-    "published": "2026-11-26T13:40:31.000Z"
-   },
-   {
-    "id": "c25cd5c70b6e",
-    "url": "https://www.arabalears.cat/societat/atac-informatic-afectar-mes-1-000-usuaris-servei-d-ajuda-domicili-balears_1_5923912.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Un atac informàtic podria afectar més de 1.000 usuaris del Servei d’Ajuda a Domicili de les Balears",
-    "published": "2026-11-26T13:33:58.000Z"
-   },
-   {
-    "id": "c8ec50cd7689",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/ciberataque-domusvi-pudo-descubierto-datos-136843763.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Un ciberataque a DomusVi pudo dejar al descubierto datos de 1.105 usuarios del servicio de ayuda a domicilio en Balears",
-    "published": "2026-11-26T05:01:02.000Z"
-   },
-   {
-    "id": "4e16cb17ebb4",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/atribuye-ciberataque-puesto-riesgo-datos-136850584.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "¿Quién se atribuye el ciberataque que ha puesto en riesgo los datos de personas en situación de dependencia?",
-    "published": "2026-11-26T15:00:25.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:00:25.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-27T00:35:33.909Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Un ciberataque a DomusVi expone datos de más de mil usuarios del SAD en Baleares",
-   "summary": "Un ataque informático ocurrido el 10 de noviembre permitió el acceso a información bancaria y sanitaria de al menos 1.105 usuarios del Servicio de Ayuda a Domicilio gestionado por DomusVi en Baleares.",
-   "body": [
-    "El pasado 10 de noviembre la empresa DomusVi sufrió un ciberataque que, según la información recabada, dio acceso a terceros a datos personales, bancarios y sanitarios de usuarios del Servicio de Ayuda a Domicilio (SAD) en las Islas Baleares. La Conselleria de Familias, Bienestar Social y Atención a la Dependencia ha confirmado que el número de posibles afectados supera el millar, concretando en 1.105 usuarios potencialmente comprometidos.",
-    "La Conselleria ha mantenido contacto con DomusVi y con la Agencia Española de Protección de Datos para gestionar la incidencia y evaluar las medidas de mitigación. Según fuentes del departamento, encabezado por Sandra Fernández, la información proviene también de la agencia de prensa Europa Press. El Govern balear tiene concertada con DomusVi parte de este servicio público de atención a personas en situación de dependencia."
-   ]
-  },
-  "ca": {
-   "title": "Un atac informàtic a DomusVi revela dades de més d’un miler d’usuaris del SAD a les Balears",
-   "summary": "Un atac informàtic del 10 de novembre ha permès l'accés a informació bancària i sanitària d'almenys 1.105 usuaris del Servei d'Ajuda a Domicili gestionat per DomusVi a les Balears.",
-   "body": [
-    "El 10 de novembre passat la companyia DomusVi va patir un atac informàtic que va permetre a tercers accedir a dades personals, bancàries i sanitàries d'usuaris del Servei d'Ajuda a Domicili (SAD) a les Illes Balears. La Conselleria de Famílies, Benestar Social i Atenció a la Dependència ha confirmat que el nombre de possibles afectats supera el miler, especificant 1.105 usuaris potencialment compromesos.",
-    "La Conselleria ha mantingut contacte amb DomusVi i amb l'Agència Espanyola de Protecció de Dades per gestionar la incidència i valorar les mesures de mitigació. Segons fonts del departament, encapçalat per Sandra Fernández, la informació també prové de l'agència de premsa Europa Press. El Govern balear té concertada amb DomusVi part d'aquest servei públic d'atenció a persones en situació de dependència."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Al menos 1.105 usuarios del SAD podrían haber visto comprometidos sus datos",
-    "ca": "Almenys 1.105 usuaris del SAD podrien haver vist compromeses les seves dades",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "El ciberataque tuvo lugar el 10 de noviembre",
-    "ca": "L'atac informàtic va tenir lloc el 10 de novembre",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "La Conselleria de Familias, Bienestar Social y Atención a la Dependencia está gestionando la incidencia",
-    "ca": "La Conselleria de Famílies, Benestar Social i Atenció a la Dependència està gestionant la incidència",
-    "sources": [
-     "diariodemallorca",
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-27T00:35:33.909Z",
-  "slug": "un-ciberataque-a-domusvi-podria-afectar-a-mas-de-1-000-usuarios-del-c6fcf",
-  "status": "verified",
-  "image": {
-   "url": "https://static1.ara.cat/clip/9d42a399-2826-4447-87e5-460c25743d2e_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/societat/atac-informatic-afectar-mes-1-000-usuaris-servei-d-ajuda-domicili-balears_1_5923912.html"
-  }
- },
- {
-  "id": "steab1637997",
-  "createdAt": "2026-11-26T05:25:47.780Z",
-  "firstPublished": "2026-11-26T05:01:02.000Z",
-  "articles": [
-   {
-    "id": "c8ec50cd7689",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/ciberataque-domusvi-pudo-descubierto-datos-136843763.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Un ciberataque a DomusVi pudo dejar al descubierto datos de 1.105 usuarios del servicio de ayuda a domicilio en Balears",
-    "published": "2026-11-26T05:01:02.000Z"
-   },
-   {
-    "id": "4e16cb17ebb4",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/atribuye-ciberataque-puesto-riesgo-datos-136850584.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "¿Quién se atribuye el ciberataque que ha puesto en riesgo los datos de personas en situación de dependencia?",
-    "published": "2026-11-26T15:00:25.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:00:25.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-11-26T15:49:58.533Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Un ciberataque a DomusVi pudo haber expuesto datos de 1.105 usuarios del servicio de ayuda a domicilio en Mallorca",
-   "summary": "El 10 de noviembre, DomusVi sufrió un ataque informático que permitió a terceros acceder a información bancaria y sanitaria de usuarios del servicio de ayuda a domicilio en la isla.",
-   "body": [
-    "El ataque, detectado el 10 de noviembre, afectó a la empresa DomusVi, que gestiona el servicio de ayuda a domicilio (SAD) en Mallorca. Según la conselleria de Familias, Bienestar Social y Atención a la Dependencia, más de mil usuarios podrían haber visto comprometida su información bancaria y sanitaria.",
-    "El Govern tiene una relación contractual con DomusVi para la prestación de este servicio público de atención a personas en situación de dependencia. La conselleria ha informado de la magnitud del incidente y de las medidas que se están tomando para mitigar los riesgos.",
-    "El número exacto de usuarios afectados se estima en 1.105, aunque la conselleria ha señalado que la cifra puede variar. Se están llevando a cabo investigaciones para determinar el alcance completo del ataque y las posibles vulnerabilidades explotadas."
-   ]
-  },
-  "ca": {
-   "title": "Un ciberatac a DomusVi podria haver exposat dades de 1.105 usuaris del servei d’ajuda a domicili a Mallorca",
-   "summary": "El 10 de novembre, DomusVi va patir un atac informàtic que va permetre a tercers accedir a informació bancària i sanitària d’usuaris del servei d’ajuda a domicili a l’illa.",
-   "body": [
-    "L’atac, detectat el 10 de novembre, va afectar l’empresa DomusVi, que gestiona el servei d’ajuda a domicili (SAD) a Mallorca. Segons la conselleria de Famílies, Benestar Social i Atenció a la Dependència, més d’un mil usuari podria haver tingut compromesa la seva informació bancària i sanitària.",
-    "El Govern té una relació contractual amb DomusVi per a la prestació d’aquest servei públic d’atenció a persones en situació de dependència. La conselleria ha informat de la magnitud de l’incident i de les mesures que s’estan prenent per mitigar els riscos.",
-    "El nombre exacte d’usuaris afectats es calcula en 1.105, tot i que la conselleria ha indicat que la xifra pot variar. S’estan realitzant investigacions per determinar l’abast complet de l’atac i les possibles vulnerabilitats explotades."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El ataque ocurrió el 10 de noviembre",
-    "ca": "L’atac va tenir lloc el 10 de novembre",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Más de 1.105 usuarios podrían haber sido afectados",
-    "ca": "Més de 1.105 usuaris podrien haver estat afectats",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "DomusVi gestiona el servicio de ayuda a domicilio en Mallorca",
-    "ca": "DomusVi gestiona el servei d’ajuda a domicili a Mallorca",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "El Govern tiene contrato con DomusVi para el servicio público de atención a la dependencia",
-    "ca": "El Govern té contracte amb DomusVi per al servei públic d’atenció a la dependència",
-    "sources": [
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:49:58.533Z",
-  "slug": "un-ciberataque-a-domusvi-pudo-haber-expuesto-datos-de-1-105-usuarios-37997",
-  "status": "single",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/12d17742-15c6-404a-b7f9-402366033479_16-9-aspect-ratio_default_0.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/26/ciberataque-domusvi-pudo-descubierto-datos-136843763.html"
-  },
-  "hidden": true,
-  "mergedInto": "std3738c6fcf"
  },
  {
   "id": "st0ae722e81c",
@@ -135525,79 +135988,6 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/8382e186-56f4-4f13-b42d-7dd561a7d17d_16-9-aspect-ratio_default_0_x600y266.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/palma/2026/11/26/delegacion-sostiene-subida-sueldo-policias-136846540.html"
-  }
- },
- {
-  "id": "st65a94ea569",
-  "createdAt": "2026-11-26T05:25:47.780Z",
-  "firstPublished": "2026-11-26T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "d8eac2c57442",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/26/2757635/cort-defiende-ante-denuncia-por-banderolas-feijoo-mantenido-modelo-2024.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Cort se defiende ante la denuncia por las banderolas de Feijóo: se ha mantenido el modelo de 2024",
-    "published": "2026-11-26T03:48:01.000Z"
-   },
-   {
-    "id": "f14ac35cfec5",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/11/26/2758299/mes-pide-reprobacion-del-alcalde-palma-por-banderolas-feijoo.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Més pide la reprobación del alcalde de Palma por las banderolas de Feijoó",
-    "published": "2026-11-26T15:03:24.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T15:03:24.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T05:28:10.146Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Cort defiende la colocación de banderolas de Feijóo en Palma",
-   "summary": "El alcalde de Palma, José Luis Cort, ha respondido a la denuncia del PSIB y Més ante la Junta Electoral, alegando que el modelo de banderolas se mantiene igual que en las elecciones europeas de 2024 y que la retirada de soportes en farolas responde a una recomendación técnica.",
-   "body": [
-    "El Ayuntamiento de Palma ha replicado este miércoles ante la Junta Electoral a las denuncias presentadas por el PSIB y Més respecto a la instalación de banderolas del candidato del PP, Alberto Núñez Feijóo, en la avenida de Avenidas. El alcalde, José Luis Cort, asegura que el modelo utilizado es el mismo que se empleó en las elecciones europeas de 2024 y que, por tanto, no ha existido ningún cambio súbito o arbitrario en la señalización electoral.",
-    "Cort ha precisado que la eliminación de los soportes en las farolas se debe a una recomendación de los técnicos municipales, motivada por razones de seguridad. Con esta explicación, el consistorio busca justificar la disposición de la campaña y descartar cualquier irregularidad en el proceso electoral."
-   ]
-  },
-  "ca": {
-   "title": "Cort defensa les banderoles de Feijóo a Palma",
-   "summary": "L’alcalde de Palma, José Luis Cort, ha contestat a la denúncia del PSIB i Més davant la Junta Electoral, argumentant que el model de banderoles es manté igual que a les eleccions europees de 2024 i que la retirada de suports a les fanals respon a una recomanació tècnica.",
-   "body": [
-    "L'Ajuntament de Palma ha replicat aquest dimecres davant la Junta Electoral a les denúncies presentades pel PSIB i Més sobre la instal·lació de banderoles del candidat del PP, Alberto Núñez Feijóo, a l'avinguda d'Avenides. L'alcalde, José Luis Cort, assegura que el model utilitzat és el mateix que es va emprar a les eleccions europees de 2024 i que, per tant, no hi ha hagut cap canvi sobtat o arbitrari en la senyalització electoral.",
-    "Cort ha precisat que l'eliminació dels suports a les fanals es deu a una recomanació dels tècnics municipals, motivada per raons de seguretat. Amb aquesta explicació, l'ajuntament pretén justificar la disposició de la campanya i descartar qualsevol irregularitat en el procés electoral."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Cort afirma que el modelo de banderolas es el mismo que en las europeas de 2024",
-    "ca": "Cort afirma que el model de banderoles és el mateix que a les europees de 2024",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "La retirada de soportes en farolas se debe a una recomendación técnica por seguridad",
-    "ca": "L'eliminació de suports a les fanals es deu a una recomanació tècnica per seguretat",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T05:28:10.146Z",
-  "slug": "cort-defiende-la-colocacion-de-banderolas-de-feijoo-en-palma-ea569",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4863401.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/26/2757635/cort-defiende-ante-denuncia-por-banderolas-feijoo-mantenido-modelo-2024.html"
   }
  },
  {
