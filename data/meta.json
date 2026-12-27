@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-12-26T23:44:57.018Z",
- "lastPublishAt": "2026-12-26T23:44:57.018Z",
+ "lastRun": "2026-12-27T02:57:15.396Z",
+ "lastPublishAt": "2026-12-27T02:57:15.396Z",
  "run": {
   "fetched": 253,
-  "new": 20,
-  "clustered": 20,
+  "new": 0,
+  "clustered": 0,
   "written": 25,
-  "archived": 7,
-  "minutes": 8.8
+  "archived": 1,
+  "minutes": 6.5
  },
  "sources": {
   "ultimahora": {
@@ -78,12 +78,12 @@
  },
  "aiUsage": {
   "groq/openai/gpt-oss-120b": {
-   "calls": 30,
-   "tokens": 50656
+   "calls": 27,
+   "tokens": 45103
   },
   "groq/qwen/qwen3.8-27b": {
-   "calls": 2,
-   "tokens": 4864
+   "calls": 6,
+   "tokens": 10199
   }
  }
 }

@@ -55,7 +55,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/f11c1091-a12c-4fef-bb87-3dcb640ebcd5_16-9-aspect-ratio_default_0_x609y270.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/nuevas-generaciones-toman-palabra-xacota-ibiza-137846311.html"
-  }
+  },
+  "distinctFrom": [
+   "st6ddaddb9e9"
+  ]
  },
  {
   "id": "st9c3644f123",
@@ -153,7 +156,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/1e1f9ddc-2e5d-4db3-9f19-ea37061e79af_16-9-aspect-ratio_default_0_x716y319.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/deportes/2026/12/26/fibwi-mallorca-despide-2026-olvidar-137847066.html"
-  }
+  },
+  "distinctFrom": [
+   "steb0336efaa"
+  ]
  },
  {
   "id": "st9d3e413eaa",
@@ -211,7 +217,10 @@
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/36865-compres.jpg",
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/comercos-oberts-per-baratar-els-regals-que-el-pare-noel-no-ha-encertat"
-  }
+  },
+  "distinctFrom": [
+   "st902802a971"
+  ]
  },
  {
   "id": "st6ddaddb9e9",
@@ -1491,7 +1500,12 @@
   "contradiction": false,
   "updatedAt": "2026-12-26T23:41:07.334Z",
   "slug": "hmetc-incorpora-el-simulador-dinamico-delta-s3-de-ansible-motion-d5a64",
-  "status": "single"
+  "status": "single",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/simulador-conduccion-carretera-virtual.jpeg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/hmetc-incorpora-un-simulador-dinamico-para-acelerar-el-desarrollo-virtual-de-vehiculos"
+  }
  },
  {
   "id": "st487ece3d22",
@@ -1800,9 +1814,64 @@
     "published": "2026-12-26T13:01:49.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-26T13:01:49.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:22.177Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los niños de s'Arracó y Port d'Andratx reciben la visita del Paje Real",
+   "summary": "Este sábado, los menores de s'Arracó y del Port d'Andratx fueron atendidos por el Paje Real, quien recogió sus cartas para los Reyes Magos de Oriente.",
+   "body": [
+    "Los niños de los barrios de s'Arracó y del Port d'Andratx, en Mallorca, recibieron este sábado la visita del Paje Real. La figura, tradicionalmente encargada de recoger las cartas de los pequeños, estuvo presente en ambas localidades para escuchar los deseos de los menores y trasladarlos a los Reyes Magos de Oriente.",
+    "Según informa Europa Press Baleares, la actividad se desarrolló sin incidentes y contó con la participación de varios niños que entregaron sus cartas al representante del trono navideño. La visita forma parte de las celebraciones previas a la festividad de los Reyes, que se celebrará el 6 de enero."
+   ]
+  },
+  "ca": {
+   "title": "Els nens de s'Arracó i del Port d'Andratx reben la visita del Paje Real",
+   "summary": "Aquest dissabte, els menors de s'Arracó i del Port d'Andratx van ser atesos pel Paje Real, que va recollir les seves cartes per als Reis Mags d'Orient.",
+   "body": [
+    "Els nens dels barris de s'Arracó i del Port d'Andratx, a Mallorca, van rebre aquest dissabte la visita del Paje Real. La figura, tradicionalment encarregada de recollir les cartes dels petits, va estar present a ambdues localitats per escoltar els desitjos dels menors i traslladar-los als Reis Mags d'Orient.",
+    "Segons informa Europa Press Balears, l'activitat es va desenvolupar sense incidents i va comptar amb la participació de diversos nens que van lliurar les seves cartes al representant del tron nadalenc. La visita forma part de les celebracions prèvies a la festivitat dels Reis, que se celebrarà el 6 de gener."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los niños de s'Arracó y del Port d'Andratx recibieron la visita del Paje Real el 26 de diciembre de 2026",
+    "ca": "Els nens de s'Arracó i del Port d'Andratx van rebre la visita del Paje Real el 26 de desembre de 2026",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "El Paje Real recogió las cartas de los niños para enviarlas a los Reyes Magos de Oriente",
+    "ca": "El Paje Real va recollir les cartes dels nens per enviar-les als Reis Mags d'Orient",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "La actividad se realizó sin incidentes y forma parte de las celebraciones previas al Día de los Reyes (6 de enero)",
+    "ca": "L'activitat es va desenvolupar sense incidents i forma part de les celebracions prèvies al Dia dels Reis (6 de gener)",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:51:22.177Z",
+  "slug": "los-ninos-de-s-arraco-y-port-d-andratx-reciben-la-visita-del-paje-real-9b5e4",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226140149_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-sarraco-port-dandratx-reciben-visita-paje-real-20261226140149.html"
+  }
  },
  {
   "id": "st1697d52d69",
@@ -1869,73 +1938,10 @@
    "articleUrl": "https://www.arabalears.cat/societat/set-detinguts-operacio-narcotrafic-arran-d-assalt-violent-robar-droga-mallorca_1_5954173.html"
   },
   "distinctFrom": [
-   "sted9abbf043"
+   "sted9abbf043",
+   "st0259d9c447",
+   "st954888bf7e"
   ]
- },
- {
-  "id": "st6b2f6c7c6c",
-  "createdAt": "2026-12-26T15:14:26.473Z",
-  "firstPublished": "2026-12-26T12:52:57.000Z",
-  "articles": [
-   {
-    "id": "85243d678a2d",
-    "url": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Prohens lamenta la muerte de Nadal Bernat: \"Nos ha conmocionado a todos\"",
-    "published": "2026-12-26T12:52:57.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-26T12:52:57.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-26T15:26:09.023Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Marga Prohens lamenta la muerte de Nadal Bernat",
-   "summary": "La presidenta del Govern de les Illes Balears, Marga Prohens, ha expresado su conmoción por el fallecimiento repentino de Nadal Bernat, destacado por su compromiso con el patrimonio cultural y religioso de Mallorca.",
-   "body": [
-    "Marga Prohens, presidenta del Govern de les Illes Balears, ha manifestado su pesar por la muerte inesperada de Nadal Bernat, una figura vinculada al ámbito cultural y religioso de Mallorca. En sus declaraciones, Prohens ha subrayado la importancia del trabajo de Bernat en la defensa y difusión del patrimonio local, describiendo el suceso como una gran conmoción para la comunidad.",
-    "Según el artículo publicado en Mallorcadiario.com, la lamentable pérdida ha sido recibida con profundo dolor por la sociedad mallorquina, que reconoce la dedicación de Bernat a la conservación de los valores históricos y religiosos de la isla."
-   ]
-  },
-  "ca": {
-   "title": "Marga Prohens lamenta la mort de Nadal Bernat",
-   "summary": "La presidenta del Govern de les Illes Balears, Marga Prohens, ha expressat la seva commoció per la mort sobtada de Nadal Bernat, destacat pel seu compromís amb el patrimoni cultural i religiós de Mallorca.",
-   "body": [
-    "Marga Prohens, presidenta del Govern de les Illes Balears, ha manifestat el seu pesar per la mort inesperada de Nadal Bernat, una figura vinculada al àmbit cultural i religiós de Mallorca. En les seves declaracions, Prohens ha subratllat la importància de la tasca de Bernat en la defensa i difusió del patrimoni local, descrivint l'esdeveniment com una gran commoció per a la comunitat.",
-    "Segons l'article publicat a Mallorcadiario.com, la pèrdua ha estat rebuda amb profund dolor per la societat mallorquina, que reconeix la dedicació de Bernat a la conservació dels valors històrics i religiosos de l'illa."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Marga Prohens lamenta la muerte repentina de Nadal Bernat",
-    "ca": "Marga Prohens lamenta la mort sobtada de Nadal Bernat",
-    "sources": [
-     "mallorcadiario"
-    ]
-   },
-   {
-    "es": "Bernat estaba comprometido con el patrimonio cultural y religioso de Mallorca",
-    "ca": "Bernat estava compromès amb el patrimoni cultural i religiós de Mallorca",
-    "sources": [
-     "mallorcadiario"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-26T15:26:09.023Z",
-  "slug": "marga-prohens-lamenta-la-muerte-de-nadal-bernat-c7c6c",
-  "status": "single",
-  "image": {
-   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/mujer-hablando-ante-microfonos-y-atril.jpg",
-   "sourceId": "mallorcadiario",
-   "articleUrl": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos"
-  }
  },
  {
   "id": "st3e9d6f129d",
@@ -2250,7 +2256,10 @@
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/58587-mah.jpg",
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/el-port-de-mao-compta-mes-de-85-000-passatgers-de-creuer-durant-2026"
-  }
+  },
+  "distinctFrom": [
+   "ste855ae1417"
+  ]
  },
  {
   "id": "st16098f7f60",
@@ -2499,7 +2508,13 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/ccf08206-2426-4a3d-bb87-cf798fdf84cb_16-9-aspect-ratio_default_0_x424y159.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/cinco-detenidos-palma-trafico-drogas-137835648.html"
-  }
+  },
+  "distinctFrom": [
+   "st0259d9c447",
+   "st575b448b6b",
+   "stec35e0b48f",
+   "sted9abbf043"
+  ]
  },
  {
   "id": "stf4293b8cda",
@@ -2571,7 +2586,10 @@
    "url": "https://static1.ara.cat/clip/eac8be8e-7090-45db-8e10-47c3a61d62cd_source-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/assassinats-incendis-accidents-mortals-marquen-cronica-negra-2026-balears_1_5954121.html"
-  }
+  },
+  "distinctFrom": [
+   "st4be44b73e6"
+  ]
  },
  {
   "id": "st6cedec1ae9",
@@ -3122,7 +3140,13 @@
   "contradiction": false,
   "updatedAt": "2026-12-26T23:43:28.216Z",
   "slug": "la-policia-nacional-detiene-a-miembros-de-una-banda-criminal-tras-9c447",
-  "status": "single"
+  "status": "single",
+  "distinctFrom": [
+   "sted9abbf043",
+   "st575b448b6b",
+   "stec35e0b48f",
+   "ste37714168f"
+  ]
  },
  {
   "id": "st381ef0fe8d",
@@ -3138,9 +3162,50 @@
     "published": "2026-12-26T10:16:53.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-26T10:16:53.000Z",
-  "writeErrors": 1
+  "writeErrors": 1,
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:35.846Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Cinco detenidos por presunto tráfico de droga en Mallorca",
+   "summary": "La Policía Nacional ha detenido a cinco personas bajo la acusación de pertenecer a una organización criminal dedicada al tráfico de drogas en la isla.",
+   "body": [
+    "La Policía Nacional informó que, tras un operativo realizado en agosto, se detuvo a cinco individuos que supuestamente forman parte de una organización criminal dedicada al tráfico de estupefacientes en Mallorca. Las detenciones se produjeron en el marco de una investigación que había comenzado a principios de año y que ha permitido identificar a los presuntos implicados.",
+    "Según el comunicado de la autoridad, los detenidos serán puestos a disposición judicial para que se investigue su presunta participación en la red de tráfico. No se han facilitado más detalles sobre los cargos concretos ni sobre la cantidad de droga incautada."
+   ]
+  },
+  "ca": {
+   "title": "Cinc detinguts per presumptiu tràfic de droga a Mallorca",
+   "summary": "La Policia Nacional ha detingut cinc persones acusades de pertànyer a una organització criminal dedicada al tràfic de drogues a l'illa.",
+   "body": [
+    "La Policia Nacional ha comunicat que, després d'un operatiu realitzat al mes d'agost, s'han detingut cinc individus que presumptament formen part d'una organització criminal dedicada al tràfic d'estupefaents a Mallorca. Les detencions s'han produït dins el marc d'una investigació iniciada a principis d'any i que ha permès identificar els presumptes implicats.",
+    "Segons el comunicat de l'autoritat, els detinguts seran posats a disposició judicial perquè s'investigui la seva presumpte participació en la xarxa de tràfic. No s'han facilitat més detalls sobre els càrrecs concrets ni sobre la quantitat de droga confiscada."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Cinco personas detenidas por presunto tráfico de drogas en Mallorca",
+    "ca": "Cinc persones detingudes per presumptiu tràfic de droga a Mallorca",
+    "sources": [
+     "europapress"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:51:35.846Z",
+  "slug": "cinco-detenidos-por-presunto-trafico-de-droga-en-mallorca-0fe8d",
+  "status": "single",
+  "image": {
+   "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226111653_800.jpg",
+   "sourceId": "europapress",
+   "articleUrl": "https://www.europapress.es/illes-balears/noticia-cae-organizacion-criminal-traficaba-droga-mallorca-cinco-detenidos-vuelco-agosto-20261226111653.html"
+  }
  },
  {
   "id": "stec35e0b48f",
@@ -3219,7 +3284,14 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/social/4904115.jpg",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/26/2777141/tres-detenidos-por-dar-paliza-hombre-para-robarle-seis-kilos-medio-drogas-palma.html"
-  }
+  },
+  "distinctFrom": [
+   "stda20c35cd2",
+   "st575b448b6b",
+   "ste37714168f",
+   "st557bada20c",
+   "sted9abbf043"
+  ]
  },
  {
   "id": "st12769f118d",
@@ -3452,6 +3524,79 @@
   "status": "single"
  },
  {
+  "id": "st6b2f6c7c6c",
+  "createdAt": "2026-12-26T15:14:26.473Z",
+  "firstPublished": "2026-12-26T09:54:00.000Z",
+  "articles": [
+   {
+    "id": "85243d678a2d",
+    "url": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Prohens lamenta la muerte de Nadal Bernat: \"Nos ha conmocionado a todos\"",
+    "published": "2026-12-26T12:52:57.000Z"
+   },
+   {
+    "id": "a32295ba924b",
+    "url": "https://www.europapress.es/illes-balears/noticia-prohens-traslada-pesame-muerte-provicario-general-mallorca-nadal-bernat-20261226105400.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Prohens traslada su pésame por la muerte del provicario general de Mallorca, Nadal Bernat",
+    "published": "2026-12-26T09:54:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T12:52:57.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:00.205Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Marga Prohens lamenta la muerte del provicario general de Mallorca, Nadal Bernat",
+   "summary": "La presidenta del Govern, Marga Prohens, ha expresado su pésame por el fallecimiento de Nadal Bernat, provicario general de la Diócesis de Mallorca y rector de la parroquia de Santa Creu de Palma.",
+   "body": [
+    "La presidenta del Govern balear, Marga Prohens, trasladó su pésame tras la muerte del provicario general de la Diócesis de Mallorca, Nadal Bernat. Según la información de Europa Press Baleares, Bernat también ejercía como rector de la parroquia de Santa Creu de Palma.",
+    "Mallorcadiario.com confirmó que la muerte de Nadal Bernat fue repentina y destacó su compromiso con el patrimonio cultural y religioso de la isla, señalando que la noticia ha conmocionado a la comunidad mallorquina."
+   ]
+  },
+  "ca": {
+   "title": "Marga Prohens lamenta la mort del provicari general de Mallorca, Nadal Bernat",
+   "summary": "La presidenta del Govern, Marga Prohens, ha expressat el seu pesar per la defunció de Nadal Bernat, provicari general de la Diócesi de Mallorca i rector de la parròquia de Santa Creu de Palma.",
+   "body": [
+    "La presidenta del Govern balear, Marga Prohens, ha traslladat el seu pesar després de la mort del provicari general de la Diócesi de Mallorca, Nadal Bernat. Segons Europa Press Balears, Bernat també exercia com a rector de la parròquia de Santa Creu de Palma.",
+    "Mallorcadiario.com ha confirmat que la mort de Nadal Bernat va ser sobtada i ha ressaltat el seu compromís amb el patrimoni cultural i religiós de l’illa, indicant que la notícia ha commogut la comunitat mallorquina."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marga Prohens trasladó su pésame por la muerte de Nadal Bernat, provicario general de la Diócesis de Mallorca y rector de la parroquia de Santa Creu de Palma",
+    "ca": "Marga Prohens ha traslladat el seu pesar per la mort de Nadal Bernat, provicari general de la Diócesi de Mallorca i rector de la parròquia de Santa Creu de Palma",
+    "sources": [
+     "europapress"
+    ]
+   },
+   {
+    "es": "La muerte de Nadal Bernat fue repentina y ha conmocionado a la comunidad, según Mallorcadiario.com",
+    "ca": "La mort de Nadal Bernat va ser sobtada i ha commogut la comunitat, segons Mallorcadiario.com",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:51:00.205Z",
+  "slug": "marga-prohens-lamenta-la-muerte-de-nadal-bernat-c7c6c",
+  "status": "verified",
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/mujer-hablando-ante-microfonos-y-atril.jpg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/prohens-lamenta-la-muerte-de-nadal-bernat-nos-ha-conmocionado-a-todos"
+  }
+ },
+ {
   "id": "st20b71401f8",
   "createdAt": "2026-12-26T15:14:26.473Z",
   "firstPublished": "2026-12-26T09:54:00.000Z",
@@ -3507,7 +3652,9 @@
    "url": "https://img.europapress.es/fotoweb/fotonoticia_20261226105400_800.jpg",
    "sourceId": "europapress",
    "articleUrl": "https://www.europapress.es/illes-balears/noticia-prohens-traslada-pesame-muerte-provicario-general-mallorca-nadal-bernat-20261226105400.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st6b2f6c7c6c"
  },
  {
   "id": "st902802a971",
@@ -3565,7 +3712,13 @@
    "url": "https://static1.ara.cat/clip/60c3987a-a487-47f2-ac3f-9e3da08cf447_source-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/comercos-mallorca-obrir-aquest-dissabte-festiu-nadal_1_5954088.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "stc449ec50f9",
+  "distinctFrom": [
+   "stda234bcf49",
+   "st3c9dd4e222"
+  ]
  },
  {
   "id": "st346d701b75",
@@ -3863,8 +4016,11 @@
     "published": "2026-12-26T09:30:55.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:30:55.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:30:55.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:51:37.597Z",
+  "hidden": true
  },
  {
   "id": "st8cc7aee733",
@@ -3880,8 +4036,11 @@
     "published": "2026-12-26T09:18:22.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T09:18:22.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T09:18:22.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:44.952Z",
+  "hidden": true
  },
  {
   "id": "st54ef21d75d",
@@ -4101,8 +4260,11 @@
     "published": "2026-12-26T08:19:47.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T08:19:47.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T08:19:47.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:52.522Z",
+  "hidden": true
  },
  {
   "id": "st723ea50abb",
@@ -4245,8 +4407,63 @@
     "published": "2026-12-26T08:01:49.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T08:01:49.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T08:01:49.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:51:58.165Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "39 nadadores compiten en la XV Copa Nadal Illa d’Eivissa",
+   "summary": "La XV edición de la Copa Nadal Illa d’Eivissa reunió a 39 participantes que nadaron 350 metros en Sant Antoni.",
+   "body": [
+    "La Navidad también se celebró en el mar en Ibiza con la XV edición de la Copa Nadal Illa d’Eivissa. Un total de 39 nadadores y nadadoras se congregaron en la zona de Sant Antoni para disputar una prueba de 350 metros de distancia.",
+    "El evento, que combina deporte y ambiente festivo, se desarrolló en una jornada marcada por la diversión y la tradición navideña, consolidándose como una cita recurrente del calendario deportivo de la isla."
+   ]
+  },
+  "ca": {
+   "title": "39 nedadors competeixen a la XV Copa Nadal Illa d’Eivissa",
+   "summary": "La XV edició de la Copa Nadal Illa d’Eivissa va reunir 39 participants que van nedar 350 metres a Sant Antoni.",
+   "body": [
+    "El Nadal també es va celebrar al mar a Eivissa amb la XV edició de la Copa Nadal Illa d’Eivissa. Un total de 39 nedadors i nedadores es van reunir a la zona de Sant Antoni per disputar una prova de 350 metres de distància.",
+    "L’esdeveniment, que combina esport i ambient festiu, es va desenvolupar en una jornada marcada per la diversió i la tradició nadalenca, consolidant-se com una cita recurrent del calendari esportiu de l’illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "39 nadadores participaron en la prueba",
+    "ca": "39 nedadors van participar a la prova",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La distancia recorrida fue de 350 metros",
+    "ca": "La distància recorreguda va ser de 350 metres",
+    "sources": [
+     "noudiari"
+    ]
+   },
+   {
+    "es": "La competición tuvo lugar en Sant Antoni, Ibiza",
+    "ca": "La competició es va celebrar a Sant Antoni, Eivissa",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:51:58.165Z",
+  "slug": "39-nadadores-compiten-en-la-xv-copa-nadal-illa-d-eivissa-39cde",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/12/317A8220-scaled.jpg",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/39-nadadores-desafian-el-frio-en-la-copa-nadal/"
+  }
  },
  {
   "id": "st3b775fb414",
@@ -4262,8 +4479,11 @@
     "published": "2026-12-26T06:00:14.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T06:00:14.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T06:00:14.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:52:07.414Z",
+  "hidden": true
  },
  {
   "id": "st6e8d4eb221",
@@ -4279,8 +4499,56 @@
     "published": "2026-12-26T05:01:35.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:35.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:35.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:52:15.021Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "La comunidad de regantes de Sa Rota prevé duplicar sus usuarios",
+   "summary": "Miguel Colomar, presidente de la Comunidad de Regantes de Santa Eulària, indica que el número de agricultores que utilizan la balsa de Sa Rota podría duplicarse el próximo año.",
+   "body": [
+    "Según el Diario de Ibiza, la balsa de Sa Rota empezó a llenarse de agua en julio de 2024, tras dos décadas sin poder usarse por la alta salinidad del efluente de la depuradora. Actualmente, la comunidad de regantes cuenta con 18 o 19 usuarios y espera que el número aumente en el futuro cercano.",
+    "El presidente Miguel Colomar afirma que “seguramente, el año que viene habrá algunos más”, lo que sugiere la posibilidad de duplicar la cifra actual de usuarios, siempre que se mantengan las condiciones de calidad del agua para el riego agrícola."
+   ]
+  },
+  "ca": {
+   "title": "La comunitat de regants de Sa Rota preveu duplicar els seus usuaris",
+   "summary": "Miguel Colomar, president de la Comunitat de Regants de Santa Eulària, indica que el nombre d’agricultors que utilitzen la bassa de Sa Rota podria duplicar‑se l’any vinent.",
+   "body": [
+    "Segons el Diario d’Eivissa, la bassa de Sa Rota va començar a omplir‑se d’aigua al juliol de 2024, després de dues dècades sense poder‑se utilitzar per la alta salinitat de l’aigua de la depuradora. Actualment, la comunitat de regants compta amb 18 o 19 usuaris i preveu que aquesta xifra augmenti en un futur proper.",
+    "El president Miguel Colomar afirma que “segurament, l’any que ve hi haurà alguns més”, la qual cosa indica la possibilitat de duplicar el nombre actual d’usuaris, sempre que es mantinguin les condicions de qualitat de l’aigua per al regadiu agrícola."
+   ]
+  },
+  "facts": [
+   {
+    "es": "18 o 19 usuarios actuales de la balsa de Sa Rota",
+    "ca": "18 o 19 usuaris actuals de la bassa de Sa Rota",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Inicio del llenado en julio de 2024 tras 20 años sin uso",
+    "ca": "Inici del ompliment al juliol de 2024 després de 20 anys sense ús",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:52:15.021Z",
+  "slug": "la-comunidad-de-regantes-de-sa-rota-preve-duplicar-sus-usuarios-eb221",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9546cfda-ff55-4563-a7e7-f12b9a6b3571_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/agricultura-ibiza-comunidad-balsa-sa-137718921.html"
+  }
  },
  {
   "id": "stdf20dbd89b",
@@ -4296,8 +4564,70 @@
     "published": "2026-12-26T05:01:25.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:25.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:25.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:52:18.288Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "Una clínica dental de Palma cierra sin avisar y deja a pacientes sin terminar su tratamiento",
+   "summary": "Un centro odontológico situado en la avenida Jaime III de Palma ha cerrado sus puertas de forma abrupta, dejando a decenas de clientes con tratamientos a medio terminar y pagos anticipados.",
+   "body": [
+    "Una clínica dental dirigida por un odontólogo alemán, ubicada en la avenida Jaime III de Palma, ha cerrado su actividad sin facilitar información alguna a sus pacientes. Según el Diario de Mallorca, el consultorio se encuentra prácticamente desmantelado desde la calle, lo que ha generado preocupación entre los usuarios.",
+    "Se estima que el cierre ha afectado a decenas de clientes que aún no han finalizado sus tratamientos. Algunos de ellos ya han presentado denuncias ante Consumo, temiendo perder el dinero que habían adelantado por los servicios sin que se haya resuelto su problema dental."
+   ]
+  },
+  "ca": {
+   "title": "Una clínica dental de Palma tanca sense avisar i deixa pacients sense acabar el tractament",
+   "summary": "Un centre odontològic situat a l'avinguda Jaume III de Palma ha tancat les seves portes de manera abrupta, deixant desenes de clients amb tractaments a mitges i pagaments anticipats.",
+   "body": [
+    "Una clínica dental dirigida per un odontòleg alemany, situada a l'avinguda Jaume III de Palma, ha tancat la seva activitat sense facilitar cap informació als seus pacients. Segons el Diario de Mallorca, el consultori es troba pràcticament desmuntat des de la via pública, cosa que ha generat preocupació entre els usuaris.",
+    "S'estima que el tancament ha afectat desenes de clients que encara no han finalitzat els seus tractaments. Alguns d'ells ja han presentat denúncies davant Consum, temen perdre els diners que havien avançat pels serveis sense que s'hagi resolt el seu problema dental."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La clínica está situada en la avenida Jaime III de Palma y es dirigida por un odontólogo alemán.",
+    "ca": "La clínica està situada a l'avinguda Jaume III de Palma i és dirigida per un odontòleg alemany.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El cierre se produjo sin informar a los pacientes y el local aparece desmantelado.",
+    "ca": "El tancament es va produir sense informar els pacients i el local apareix desmuntat.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Se teme que el cierre afecte a decenas de clientes con tratamientos pendientes.",
+    "ca": "S'ha temut que el tancament afecti desenes de clients amb tractaments pendents.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Algunos pacientes han presentado denuncia ante Consumo por pagos anticipados.",
+    "ca": "Alguns pacients han presentat denúncia davant Consum per pagaments anticipats.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:52:18.288Z",
+  "slug": "una-clinica-dental-de-palma-cierra-sin-avisar-y-deja-a-pacientes-sin-bd89b",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/4e635652-13a2-4a76-b870-c01ae8a3b72d_16-9-aspect-ratio_default_0_x720y270.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/26/clinica-dental-palma-cierra-deja-137747926.html"
+  }
  },
  {
   "id": "st997bb39497",
@@ -4397,8 +4727,49 @@
     "published": "2026-12-26T05:01:21.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:21.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:21.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:52:25.992Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Baleares registra una media de 36 ciberdelitos diarios",
+   "summary": "Según datos publicados, las islas balears afrontan una creciente ola de ciberataques que afecta a entidades públicas y al sector turístico.",
+   "body": [
+    "En los últimos meses, especialmente en noviembre y diciembre, se ha detectado una media de 36 ciberdelitos al día en las Islas Baleares, según el Diario de Mallorca. La vulnerabilidad frente a ataques informáticos impulsados por la inteligencia artificial ha alcanzado niveles sin precedentes, afectando a organismos como Renfe, la Agencia Tributaria, la DGT, LaLiga, Aena y Redsys, la principal infraestructura de pagos digitales de España.",
+    "Otros sectores también se han visto comprometidos. El turismo, principal motor económico de la región, ha sufrido incidentes en plataformas como Booking y en empresas locales como Iberostar, generando preocupación entre usuarios y operadores del sector."
+   ]
+  },
+  "ca": {
+   "title": "Baleares registra una mitjana de 36 ciberdelictes diaris",
+   "summary": "Segons les dades publicades, les illes balears afronten una creixent onada de ciberatacs que afecta entitats públiques i el sector turístic.",
+   "body": [
+    "En els últims mesos, especialment a novembre i desembre, s'ha detectat una mitjana de 36 ciberdelictes al dia a les Illes Balears, segons el Diario de Mallorca. La vulnerabilitat davant atacs informàtics impulsats per la intel·ligència artificial ha arribat a nivells sense precedents, afectant organismes com Renfe, l'Agència Tributària, la DGT, LaLiga, Aena i Redsys, la principal infraestructura de pagaments digitals d'Espanya.",
+    "Altres sectors també s'han vist compromesos. El turisme, motor econòmic principal de la regió, ha patit incidents a plataformes com Booking i en empreses locals com Iberostar, generant preocupació entre usuaris i operadors del sector."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Media de 36 ciberdelitos diarios en Baleares",
+    "ca": "Mitjana de 36 ciberdelictes diaris a les Illes Balears",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:52:25.992Z",
+  "slug": "baleares-registra-una-media-de-36-ciberdelitos-diarios-ade62",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/8ad4319d-f46c-4220-a1c2-741d6939aa4e_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/26/baleares-amenaza-digital-islas-registran-137765427.html"
+  }
  },
  {
   "id": "st63b01a6aaa",
@@ -4414,8 +4785,56 @@
     "published": "2026-12-26T05:01:19.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:19.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:19.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:52:39.044Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Jade Jagger inaugura la Galería Mediterránea en Playa den Bossa",
+   "summary": "La artista británica Jade Jagger presentó su colección de joyas y pinturas en la nueva Galería Mediterránea de Ibiza.",
+   "body": [
+    "Jade Jagger, artista y diseñadora británica, abrió la Galería Mediterránea situada en la calle Mediterránea de Playa den Bossa, Ibiza. El evento contó con la presencia de coleccionistas, amigos, residentes y clientes, que pudieron conocer la colección de joyas ‘Medicine Chest’, compuesta por anillos, brazaletes, colgantes, pendientes y rosarios de piedras traslúcidas.",
+    "La exposición también dedica un amplio espacio a la pintura, mostrando acuarelas y óleos de pequeño y medio formato que siguen la misma línea estética de la colección ‘The Medicine Chest’. Según el Diario de Ibiza, la muestra destaca tanto por sus piezas de joyería como por las obras pictóricas, reforzando la relación entre ambas disciplinas."
+   ]
+  },
+  "ca": {
+   "title": "Jade Jagger inaugura la Galeria Mediterrània a Playa den Bossa",
+   "summary": "L'artista britànica Jade Jagger presenta la seva col·lecció de joies i pintures a la nova Galeria Mediterrània d'Eivissa.",
+   "body": [
+    "Jade Jagger, artista i dissenyadora britànica, ha obert la Galeria Mediterrània situada al carrer Mediterrània, a Playa den Bossa, Eivissa. L'esdeveniment ha reunit col·leccionistes, amics, residents i clients, que han pogut conèixer la col·lecció de joies ‘Medicine Chest’, formada per anells, polseres, penjolls, arracades i rosaris de pedres translúcides.",
+    "L'exposició també ofereix un ampli espai a la pintura, mostrant aquarel·les i olis de petit i mitjà format que segueixen la mateixa línia estètica de la col·lecció ‘The Medicine Chest’. Segons el Diario de Ibiza, la mostra destaca tant per les seves peces de joieria com per les obres pictòriques, reforçant la relació entre ambdues disciplines."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Jade Jagger abrió la Galería Mediterránea en la calle Mediterránea, Playa den Bossa, Ibiza",
+    "ca": "Jade Jagger va obrir la Galeria Mediterrània al carrer Mediterrània, Playa den Bossa, Eivissa",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La exposición incluye la colección de joyas ‘Medicine Chest’ y pinturas de acuarela y óleo",
+    "ca": "L'exposició inclou la col·lecció de joies ‘Medicine Chest’ i pintures d'aquarel·la i oli",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:52:39.044Z",
+  "slug": "jade-jagger-inaugura-la-galeria-mediterranea-en-playa-den-bossa-a6aaa",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/5d7bc818-feaa-4ea6-9cbc-a52aa5fd544b_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/jade-jagger-abre-galeria-arte-137828590.html"
+  }
  },
  {
   "id": "st7a3bd8d89f",
@@ -4431,8 +4850,65 @@
     "published": "2026-12-26T05:01:18.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:18.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:18.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:52:51.879Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "El Laboratorio de Criminalística de la Guardia Civil investiga un incendio en un aparcamiento subterráneo de Mallorca",
+   "summary": "El subteniente Miguel Ángel Naranjo, jefe del Laboratorio de Criminalística de la Guardia Civil en Mallorca, analiza los vestigios de un incendio que consumió varios vehículos en un aparcamiento subterráneo, alcanzando temperaturas de horno industrial.",
+   "body": [
+    "El subteniente Miguel Ángel Naranjo, responsable del Laboratorio de Criminalística de la Guardia Civil de Mallorca, ha explicado que las investigaciones de incendios son especialmente complejas, pues requieren localizar rastros microscópicos que a simple vista pasan desapercibidos.",
+    "En el caso reciente, el fuego se desató en un aparcamiento subterráneo donde ardieron varios vehículos. Según Naranjo, la temperatura alcanzada fue comparable a la de un horno industrial, lo que dificulta aún más la identificación de pruebas.",
+    "El equipo especializado del laboratorio se encuentra trabajando en la escena para recoger cualquier indicio que pueda esclarecer el origen del siniestro y determinar posibles responsabilidades."
+   ]
+  },
+  "ca": {
+   "title": "El Laboratori de Criminalística de la Guàrdia Civil investiga un incendi en un aparcament subterrani de Mallorca",
+   "summary": "El subtenent Miguel Ángel Naranjo, cap del Laboratori de Criminalística de la Guàrdia Civil a Mallorca, analitza els vestigis d'un incendi que va consumir diversos vehicles en un aparcament subterrani, arribant a temperatures d'horn industrial.",
+   "body": [
+    "El subtenent Miguel Ángel Naranjo, responsable del Laboratori de Criminalística de la Guàrdia Civil de Mallorca, ha explicat que les investigacions d'incendis són especialment complexes, ja que cal localitzar rastres microscòpics que a simple vista passen desapercebuts.",
+    "En el cas recent, el foc s'ha desencadenat en un aparcament subterrani on han cremat diversos vehicles. Segons Naranjo, la temperatura assolida era comparable a la d'un horn industrial, la qual cosa complica encara més la identificació de proves.",
+    "L'equip especialitzat del laboratori està treballant a l'escenari per recollir qualsevol indici que pugui aclarir l'origen del sinistre i determinar possibles responsabilitats."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El subteniente Miguel Ángel Naranjo es jefe del Laboratorio de Criminalística de la Guardia Civil de Mallorca",
+    "ca": "El subtenent Miguel Ángel Naranjo és cap del Laboratori de Criminalística de la Guàrdia Civil de Mallorca",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El incendio se produjo en un aparcamiento subterráneo donde ardieron varios vehículos",
+    "ca": "L'incendi es va produir en un aparcament subterrani on van cremar diversos vehicles",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La temperatura alcanzó niveles comparables a un horno industrial",
+    "ca": "La temperatura va assolir nivells comparables a un horn industrial",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:52:51.879Z",
+  "slug": "el-laboratorio-de-criminalistica-de-la-guardia-civil-investiga-un-8d89f",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/01ac83d7-f460-4fed-a681-b136e0405008_16-9-aspect-ratio_default_0_x400y177.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/26/laboratorio-criminalistica-guardia-civil-rastro-137828268.html"
+  }
  },
  {
   "id": "st7060b63623",
@@ -4449,7 +4925,8 @@
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:12.000Z"
+  "lastArticleAt": "2026-12-26T05:01:12.000Z",
+  "writeErrors": 1
  },
  {
   "id": "st35d0abacce",
@@ -4465,8 +4942,70 @@
     "published": "2026-12-26T05:01:11.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:11.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:11.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:53:03.808Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "IB-Salut adjudica por 4,19 millones la ampliación del centro de salud de Formentera",
+   "summary": "El Servicio de Salud de Balears ha adjudicado las obras para duplicar las consultas de atención primaria en Formentera y modernizar las especialidades del hospital insular.",
+   "body": [
+    "El nuevo centro de salud de Formentera estará operativo tras el verano de 2028, según ha informado el Diario de Ibiza. Esta actuación permitirá duplicar las consultas de atención primaria disponibles para los vecinos de la isla.",
+    "El proyecto, adjudicado por el Servicio de Salud de Balears (IB-Salut), tiene un presupuesto de 4,19 millones de euros. Además de la ampliación de la atención primaria, las obras incluyen la modernización y mejora de las instalaciones destinadas a las especialidades que se prestan actualmente en el hospital insular."
+   ]
+  },
+  "ca": {
+   "title": "IB-Salut adjudica per 4,19 milions l'ampliació del centre de salut de Formentera",
+   "summary": "El Servei de Salut de les Illes Balears ha adjudicat les obres per duplicar les consultes d'atenció primària a Formentera i modernitzar les especialitats de l'hospital insular.",
+   "body": [
+    "El nou centre de salut de Formentera estarà operatiu després de l'estiu de 2028, segons ha informat el Diari d'Eivissa. Aquesta actuació permetrà duplicar les consultes d'atenció primària disponibles per als veïns de la illa.",
+    "El projecte, adjudicat pel Servei de Salut de les Illes Balears (IB-Salut), té un pressupost de 4,19 milions d'euros. A més de l'ampliació de l'atenció primària, les obres inclouen la modernització i la millora de les instal·lacions destinades a les especialitats que s'ofereixen actualment a l'hospital insular."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las obras del nuevo centro de salud de Formentera están valoradas en 4,19 millones de euros.",
+    "ca": "Les obres del nou centre de salut de Formentera estan valorades en 4,19 milions d'euros.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La ampliación duplicará las consultas de atención primaria en la isla.",
+    "ca": "L'ampliació duplicarà les consultes d'atenció primària a la illa.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "El centro estará listo tras el verano de 2028.",
+    "ca": "El centre estarà llest després de l'estiu de 2028.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Las obras incluyen la modernización de las instalaciones de especialidades del hospital insular.",
+    "ca": "Les obres inclouen la modernització de les instal·lacions d'especialitats de l'hospital insular.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:03.808Z",
+  "slug": "ib-salut-adjudica-por-4-19-millones-la-ampliacion-del-centro-de-salud-bacce",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/5d2034a9-0d32-4c19-bef6-9480e30eb0a0_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/nuevo-centro-salud-formentera-estara-137822631.html"
+  }
  },
  {
   "id": "stebc8af5c17",
@@ -4482,8 +5021,49 @@
     "published": "2026-12-26T05:01:08.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:08.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:08.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:53:15.054Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El ayuntamiento de Sóller aprueba nuevo catálogo de patrimonio municipal",
+   "summary": "El Ayuntamiento de Sóller ha autorizado la elaboración de un nuevo catálogo de elementos y espacios protegidos, que actualizará la relación de bienes patrimoniales del municipio tras casi treinta años sin cambios.",
+   "body": [
+    "El Ayuntamiento de Sóller ha dado luz verde a la creación de un nuevo catálogo municipal de patrimonio. El objetivo es actualizar la lista de bienes patrimoniales del municipio, que no se había revisado en casi tres décadas.",
+    "Con este catálogo se pretende establecer las condiciones necesarias para garantizar la conservación de los elementos y espacios protegidos, mejorando la gestión y protección del patrimonio local."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Sóller aprova un nou catàleg de patrimoni municipal",
+   "summary": "L'Ajuntament de Sóller ha autoritzat l'elaboració d'un nou catàleg d'elements i espais protegits, que actualitzarà la relació de béns patrimonials del municipi després de gairebé trenta anys sense canvis.",
+   "body": [
+    "L'Ajuntament de Sóller ha donat el vistiplau a la creació d'un nou catàleg municipal de patrimoni. L'objectiu és actualitzar la llista de béns patrimonials del municipi, que no s'havia revisat en gairebé tres dècades.",
+    "Amb aquest catàleg es pretén establir les condicions necessàries per garantir la conservació dels elements i espais protegits, millorant la gestió i protecció del patrimoni local."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Ayuntamiento de Sóller ha aprobado la elaboración de un nuevo catálogo municipal de elementos y espacios protegidos",
+    "ca": "L'Ajuntament de Sóller ha aprovat l'elaboració d'un nou catàleg municipal d'elements i espais protegits",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:15.054Z",
+  "slug": "el-ayuntamiento-de-soller-aprueba-nuevo-catalogo-de-patrimonio-f5c17",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/82c320e1-43ae-4210-bb79-a4661327c2f6_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/26/soller-tendra-nuevo-catalogo-patrimonio-137813107.html"
+  }
  },
  {
   "id": "st46d24c3632",
@@ -4499,8 +5079,56 @@
     "published": "2026-12-26T05:01:07.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:07.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:07.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:53:21.330Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Posibles responsabilidades penales por daños en la iglesia de Banyalbufar",
+   "summary": "Las filtraciones de agua que llevan más de dos años afectando a la iglesia de la Natividad de María en Banyalbufar podrían derivar en responsabilidades penales, según advierte el Diario de Mallorca.",
+   "body": [
+    "La iglesia de la Natividad de María, situada en Banyalbufar (Mallorca), lleva más de dos años sufriendo filtraciones de agua que han provocado un deterioro significativo de su patrimonio histórico. El Diario de Mallorca señala que la situación no solo afecta al edificio religioso, sino que también genera interrogantes sobre la posible negligencia o actuación deliberada en la conservación del inmueble.",
+    "El medio indica que, de demostrarse que los daños han sido causados por una actuación negligente o intencional, podrían abrirse procesos penales contra los responsables. Hasta el momento, no se han identificado cargos ni personas implicadas, y la cuestión sigue abierta a la investigación jurídica correspondiente."
+   ]
+  },
+  "ca": {
+   "title": "Possibles responsabilitats penals per danys a l'església de Banyalbufar",
+   "summary": "Les filtracions d'aigua que porten més de dos anys afectant l'església de la Nativitat de Maria a Banyalbufar podrien derivar en responsabilitats penals, segons avisa el Diario de Mallorca.",
+   "body": [
+    "L'església de la Nativitat de Maria, situada a Banyalbufar (Mallorca), porta més de dos anys patint filtracions d'aigua que han provocat un deteriorament significatiu del seu patrimoni històric. El Diario de Mallorca assenyala que la situació no només afecta l'edifici religiós, sinó que també genera interrogants sobre una possible negligència o actuació deliberada en la conservació de l'immoble.",
+    "El mitjà indica que, si es demostra que els danys han estat causats per una actuació negligent o intencional, podrien obrir-se processos penals contra els responsables. Fins al moment, no s'han identificat càrrecs ni persones implicades, i la qüestió continua oberta a la investigació jurídica corresponent."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Filtraciones de agua afectan a la iglesia de la Natividad de María en Banyalbufar desde hace más de dos años",
+    "ca": "Filtracions d'aigua afecten l'església de la Nativitat de Maria a Banyalbufar des de fa més de dos anys",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Posibles responsabilidades penales si se demuestra negligencia o actuación deliberada",
+    "ca": "Possibles responsabilitats penals si es demostra negligència o actuació deliberada",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:21.330Z",
+  "slug": "posibles-responsabilidades-penales-por-danos-en-la-iglesia-de-c3632",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2c042560-35ae-4f07-9075-491fd4d6d1f4_16-9-aspect-ratio_default_0_x297y586.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/26/danos-patrimonio-historico-iglesia-banyalbufar-137808641.html"
+  }
  },
  {
   "id": "st448b7ea951",
@@ -4516,8 +5144,56 @@
     "published": "2026-12-26T05:01:07.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T05:01:07.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T05:01:07.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:53:35.602Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "Una familia ibicenca pierde prioridad para vivienda pública tras mudarse",
+   "summary": "Una familia que vivió toda su vida en Ibiza y se trasladó a Sant Antoni hace tres años ya no cuenta con preferencia para acceder a una vivienda pública en ninguno de los dos municipios.",
+   "body": [
+    "Según el Diario de Ibiza, la normativa del Instituto Balear de la Vivienda (Ibavi) exige cinco años de residencia continuada en un municipio para obtener prioridad en la adjudicación de un alquiler protegido. La familia, que abandonó su piso de alquiler en Ibiza hace tres años para instalarse en Sant Antoni, no cumple este requisito en ninguno de los dos lugares.",
+    "En Ibiza perdió la prioridad porque interrumpió su residencia, y en Sant Antoni no la tiene porque aún no ha acumulado los cinco años exigidos por el Ibavi. Por ello, la familia se encuentra sin preferencia para acceder a una vivienda pública en ambos municipios."
+   ]
+  },
+  "ca": {
+   "title": "Una família ibicenca perd la prioritat per a una vivenda pública després de mudar‑se",
+   "summary": "Una família que ha viscut tota la vida a Eivissa i s’ha traslladat a Sant Antoni fa tres anys ja no compta amb preferència per accedir a una vivenda pública en cap dels dos municipis.",
+   "body": [
+    "Segons el Diario de Ibiza, la normativa de l'Institut Balear de l'Habitatge (Ibavi) requereix cinc anys de residència continuada en un municipi per obtenir prioritat en l'adjudicació d'un lloguer protegit. La família, que va abandonar el seu pis dloguer a Eivissa fa tres anys per instal·lar‑se a Sant Antoni, no compleix aquest requisit en cap dels dos llocs.",
+    "A Eivissa va perdre la prioritat perquè va interrompre la residència, i a Sant Antoni no la té perquè encara no ha acumulat els cinc anys exigits per l'Ibavi. Per això, la família es troba sense preferència per accedir a una vivenda pública en ambdós municipis."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La normativa del Ibavi exige cinco años de residencia continuada para prioridad en alquiler protegido",
+    "ca": "La normativa de l'Ibavi requereix cinc anys de residència continuada per prioritat en lloguer protegit",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La familia dejó su piso en Ibiza hace tres años y se instaló en Sant Antoni",
+    "ca": "La família va abandonar el seu pis a Eivissa fa tres anys i es va instal·lar a Sant Antoni",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:35.602Z",
+  "slug": "una-familia-ibicenca-pierde-prioridad-para-vivienda-publica-tras-ea951",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/e6e35fc9-eecc-4210-9a80-04fa5f37d498_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/26/vivir-vida-ibiza-garantiza-preferencia-137799098.html"
+  }
  },
  {
   "id": "st78ec964776",
@@ -4561,8 +5237,63 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:53:38.510Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Un niño de 11 años interpretará la voz de la Sibil·la en la iglesia de Santa Eulàlia",
+   "summary": "La tradicional Festa de la Sibil·la de Palma contará con la participación de un joven de 11 años que pondrá voz al personaje central del concierto.",
+   "body": [
+    "La iglesia de Santa Eulàlia de Palma acogerá el próximo 26 de diciembre, a las 19.30 horas, la Festa de la Sibil·la, uno de los conciertos navideños más multitudinarios y esperados de la isla de Mallorca.",
+    "Según informa Última Hora, un niño de 11 años será quien ponga voz a la Sibil·la en esta edición, un evento que reúne a un público fiel cada año en esta fecha."
+   ]
+  },
+  "ca": {
+   "title": "Un noi de 11 anys posarà veu a la Sibil·la a l'església de Santa Eulàlia",
+   "summary": "La tradicional Festa de la Sibil·la de Palma comptarà amb la participació d'un jove de 11 anys que posarà veu al personatge central del concert.",
+   "body": [
+    "L'església de Santa Eulàlia de Palma acollirà el proper 26 de desembre, a les 19.30 hores, la Festa de la Sibil·la, un dels concerts de Nadal més multitudinaris i esperats de Mallorca.",
+    "Segons informa Última Hora, un noi de 11 anys serà qui posarà veu a la Sibil·la en aquesta edició, un esdeveniment que reuneix un públic fidel cada any en aquesta data."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El concierto se celebrará el 26 de diciembre a las 19.30 horas en la iglesia de Santa Eulàlia de Palma.",
+    "ca": "El concert se celebrarà el 26 de desembre a les 19.30 hores a l'església de Santa Eulàlia de Palma.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Un niño de 11 años pondrá voz a la Sibil·la.",
+    "ca": "Un noi de 11 anys posarà veu a la Sibil·la.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El evento es descrito como uno de los más multitudinarios y esperados de la Navidad en Mallorca.",
+    "ca": "L'esdeveniment és descrit com un dels més multitudinaris i esperats del Nadal a Mallorca.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:38.511Z",
+  "slug": "un-nino-de-11-anos-interpretara-la-voz-de-la-sibilla-en-la-iglesia-de-07d9c",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903973.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/26/2777047/nino-anos-pondra-voz-sibil-uno-conciertos-mas-esperados-navidad-mallorca.html"
+  }
  },
  {
   "id": "ste1c3f665a4",
@@ -4578,8 +5309,63 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:53:49.351Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Torneig de Dramatúrgia de les Illes Balears vuelve a Palma con cuatro autores",
+   "summary": "Del 8 al 15 de enero se celebrará la decimotercera edición del Torneig de Dramatúrgia en Palma, con la participación de Héctor Seoane, Mélanie Werder, Rosa Marsillí y Sebastián Moreno, y la decisión del público sobre el ganador.",
+   "body": [
+    "La decimotercera edición del Torneig de Dramatúrgia de les Illes Balears se celebrará en Palma los días 8, 9 y 15 de enero. El evento, organizado por Produccions de Ferro, tiene como objetivo promocionar la escritura teatral contemporánea de la región y ofrecer visibilidad y oportunidades a los dramaturgos locales.",
+    "Participarán cuatro autores: Héctor Seoane, Mélanie Werder, Rosa Marsillí y Sebastián Moreno. En cada jornada, el público asistente será quien elija al ganador, siguiendo la dinámica de que la palabra sube al ring y el público tiene la última palabra."
+   ]
+  },
+  "ca": {
+   "title": "El Torneig de Dramatúrgia de les Illes Balears torna a Palma amb quatre autors",
+   "summary": "Del 8 al 15 de gener es celebrarà la decimotercera edició del Torneig de Dramatúrgia a Palma, amb la participació d’Héctor Seoane, Mélanie Werder, Rosa Marsillí i Sebastián Moreno, i la decisió del públic sobre el guanyador.",
+   "body": [
+    "La decimo‑tercera edició del Torneig de Dramatúrgia de les Illes Balears es celebrarà a Palma els dies 8, 9 i 15 de gener. L’esdeveniment, organitzat per Produccions de Ferro, té com a objectiu promocionar l’escriptura teatral contemporània de la regió i oferir visibilitat i oportunitats als dramaturgs locals.",
+    "Participaran quatre autors: Héctor Seoane, Mélanie Werder, Rosa Marsillí i Sebastián Moreno. En cada jornada, el públic assistent serà qui triï el guanyador, seguint la dinàmica que la paraula puja al ring i el públic té l’última paraula."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El torneig es celebrarà els dies 8, 9 i 15 de gener a Palma",
+    "ca": "El torneig es celebrarà els dies 8, 9 i 15 de gener a Palma",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Organitza Produccions de Ferro",
+    "ca": "Organitza Produccions de Ferro",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Participen quatre autors: Héctor Seoane, Mélanie Werder, Rosa Marsillí i Sebastián Moreno",
+    "ca": "Participen quatre autors: Héctor Seoane, Mélanie Werder, Rosa Marsillí i Sebastián Moreno",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:49.351Z",
+  "slug": "el-torneig-de-dramaturgia-de-les-illes-balears-vuelve-a-palma-con-665a4",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903971.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/26/2777045/dramaturgia-sube-ring-palma-cuatro-autores-publico-decide-ganador.html"
+  }
  },
  {
   "id": "st4cd002cf6b",
@@ -4595,8 +5381,63 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:53:59.498Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Se celebra la Festa de l’Estendard conmemorando la entrada del rey Jaume en Palma",
+   "summary": "Este jueves, último día del año, se celebra la Festa de l’Estendard en Palma, que recuerda la conquista de Mallorca por el rey catalán Jaume a los 21 años.",
+   "body": [
+    "Este jueves, último día del año, la ciudad de Palma celebra la Festa de l’Estendard, una tradición que conmemora la entrada del rey Jaume en la capital mallorquina. La celebración coincide con las campanadas y el consumo de uvas típicas de la Nochevieja.",
+    "Según la información de Última Hora, Jaume, con apenas 21 años, sitió la ciudad durante casi cuatro meses. Durante el asedio, se envenenó el suministro de agua y se lanzaron por encima de las murallas las cabezas de los sarracenos, una táctica destinada a intimidar a los musulmanes que habían habitado la zona durante más de tres siglos."
+   ]
+  },
+  "ca": {
+   "title": "Es celebra la Festa de l’Estendard en commemoració de l’entrada del rei Jaume a Palma",
+   "summary": "Aquest dijous, darrer dia de l’any, es celebra la Festa de l’Estendard a Palma, que recorda la conquesta de Mallorca pel rei català Jaume amb 21 anys.",
+   "body": [
+    "Aquest dijous, darrer dia de l’any, la ciutat de Palma celebra la Festa de l’Estendard, una tradició que commemora l’entrada del rei Jaume a la capital mallorquina. La celebració coincideix amb les campanades i el consum de raïms típics de la Nit de Cap d’Any.",
+    "Segons la informació d’Última Hora, Jaume, amb només 21 anys, va assetjar la ciutat durant gairebé quatre mesos. Durant el setge, es va enverinar el subministrament d’aigua i es van llançar per damunt de les muralles els caps dels sarraïns, una tàctica destinada a intimidar els musulmans que havien habitat la zona durant més de tres segles."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Festa de l’Estendard celebrada el 31 de desembre a Palma",
+    "ca": "Festa de l’Estendard celebrada el 31 de desembre a Palma",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Conmemora l'entrada del rei Jaume a la ciutat a l'edat de 21 anys",
+    "ca": "Conmemora l'entrada del rei Jaume a la ciutat a l'edat de 21 anys",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El setge va durar gairebé quatre mesos i es van utilitzar tàctiques d'enuig d'aigua i llançament de caps",
+    "ca": "El setge va durar gairebé quatre mesos i es van utilitzar tàctiques d'enuig d'aigua i llançament de caps",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:53:59.498Z",
+  "slug": "se-celebra-la-festa-de-l-estendard-conmemorando-la-entrada-del-rey-2cf6b",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/autor/social/antoni-martorell-reyne-s/10903.jpg",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/opinion/tribuna/2026/12/26/2776985/independencia-mallorca.html"
+  }
  },
  {
   "id": "st15e355d71f",
@@ -4612,8 +5453,56 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:14.524Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "La tasa de reciclaje en Algaida alcanza el 77,4 % en 2026",
+   "summary": "Según el balance anual del área de Medi Ambient, tres de cada cuatro kilos de residuos recogidos en Algaida son reciclables, situando la tasa de reciclaje en 77,4 % y el rechazo en 22,6 %.",
+   "body": [
+    "El informe publicado por el área de Medi Ambient de Algaida muestra que, durante el año 2026, el 77,4 % de los residuos gestionados correspondieron a fracciones reciclables. Este dato representa un aumento respecto a años anteriores y sitúa al municipio por encima de la media nacional.",
+    "Por otro lado, el mismo balance indica que el 22,6 % de los residuos fueron clasificados como rechazo, es decir, no aptos para el reciclaje. La información ha sido difundida por el periódico Última Hora el 26 de diciembre de 2026."
+   ]
+  },
+  "ca": {
+   "title": "La taxa de reciclatge a Algaida arriba al 77,4 % el 2026",
+   "summary": "Segons el balanç anual de l’àrea de Medi Ambient, tres de cada quatre quilos de residus recollits a Algaida són reciclables, situant la taxa de reciclatge al 77,4 % i el rebuig al 22,6 %.",
+   "body": [
+    "L’informe publicat per l’àrea de Medi Ambient d’Algaida mostra que, durant l’any 2026, el 77,4 % dels residus gestionats corresponen a fraccions reciclables. Aquesta xifra representa un augment respecte a anys anteriors i situa el municipi per damunt de la mitjana nacional.",
+    "D’altra banda, el mateix balanç indica que el 22,6 % dels residus van ser classificats com a rebuig, és a dir, no aptes per al reciclatge. La informació ha estat difosa pel diari Última Hora el 26 de desembre de 2026."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Tasa de reciclaje del 77,4 % en Algaida en 2026",
+    "ca": "Taxa de reciclatge del 77,4 % a Algaida el 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Rechazo del 22,6 % de los residuos en Algaida en 2026",
+    "ca": "Rebuig del 22,6 % dels residus a Algaida el 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:54:14.524Z",
+  "slug": "la-tasa-de-reciclaje-en-algaida-alcanza-el-77-4-en-2026-5d71f",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903441.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/26/2776845/tasa-reciclaje-algaida-llega-hasta-2026.html"
+  }
  },
  {
   "id": "st421e9aa32d",
@@ -4629,8 +5518,11 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:16.193Z",
+  "hidden": true
  },
  {
   "id": "sta8ecf233b9",
@@ -4646,8 +5538,63 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:21.896Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Ajuntament de Sant Joan impulsa la rehabilitación del Teatre des Centre",
+   "summary": "El Ayuntamiento de Sant Joan lanzará un concurso de ideas para recuperar el Teatre des Centre, cerrado desde hace casi medio siglo, y transformarlo en un espacio multicultural.",
+   "body": [
+    "Sant Joan avanza en la recuperación de uno de los edificios más emblemáticos del municipio, el Teatre des Centre, que lleva cerrado aproximadamente cincuenta años. El Consistorio ha firmado un convenio de colaboración con el Col·legi Oficial d’Arquitectes de les Illes Balears (COAIB) para iniciar el proceso de rehabilitación.",
+    "Para definir el proyecto, el Ayuntamiento convocará un concurso de ideas que buscará transformar el antiguo teatro en un espacio multicultural, siguiendo el modelo aplicado en municipios como Llucmajor y Sóller, que han reutilizado sus viejos teatros con éxito."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Sant Joan impulsa la rehabilitació del Teatre des Centre",
+   "summary": "L'Ajuntament de Sant Joan obrirà un concurs d'idees per recuperar el Teatre des Centre, tancat des de fa gairebé mig segle, i convertir-lo en un espai multicultural.",
+   "body": [
+    "Sant Joan avança en la recuperació d'un dels edificis més emblemàtics del municipi, el Teatre des Centre, que porta tancat aproximadament cinquanta anys. L'Ajuntament ha signat un conveni de col·laboració amb el Col·legi Oficial d'Arquitectes de les Illes Balears (COAIB) per iniciar el procés de rehabilitació.",
+    "Per definir el projecte, l'Ajuntament convocarà un concurs d'idees que buscarà transformar l'antic teatre en un espai multicultural, seguint el model aplicat en municipis com Llucmajor i Sóller, que han reutilitzat els seus antics teatres amb èxit."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Teatre des Centre de Sant Joan lleva cerrado casi medio siglo",
+    "ca": "El Teatre des Centre de Sant Joan porta tancat gairebé mig segle",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El Ajuntament ha formalizado un convenio con el COAIB para la rehabilitación",
+    "ca": "L'Ajuntament ha formalitzat un conveni amb el COAIB per a la rehabilitació",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se convocará un concurso de ideas para definir la transformación del edificio",
+    "ca": "Es convocarà un concurs d'idees per definir la transformació de l'edifici",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:54:21.896Z",
+  "slug": "el-ajuntament-de-sant-joan-impulsa-la-rehabilitacion-del-teatre-des-233b9",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903431.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/26/2776837/teatre-des-centre-sant-joan-encara-recuperacion-tras-medio-siglo-cerrado.html"
+  }
  },
  {
   "id": "st0b9468b928",
@@ -4663,8 +5610,49 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:37.240Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Deià enfrenta reservas de agua de menos de dos días en verano",
+   "summary": "El diagnóstico elaborado por Aliança per l’Aigua para Regenera Deià indica que el municipio solo dispone de reservas de agua para menos de dos días durante los picos de consumo estival.",
+   "body": [
+    "Según el informe encargado por Regenera Deià, la entidad Aliança per l’Aigua ha detectado que el suministro de agua en el municipio de Deià, Mallorca, cuenta con reservas suficientes para menos de dos días en los momentos de mayor consumo, típicos del verano. La escasez se ve agravada por la dependencia de camiones cisterna para complementar el abastecimiento.",
+    "El documento, que forma parte del ciclo integral del agua, señala estas dos debilidades como los principales retos a superar. Servirá como base para definir las medidas que el municipio adoptará con el fin de afrontar la escasez hídrica que sufre cada verano."
+   ]
+  },
+  "ca": {
+   "title": "Deià enfronta reserves d’aigua de menys de dos dies a l’estiu",
+   "summary": "El diagnòstic elaborat per Aliança per l’Aigua per a Regenera Deià indica que el municipi només disposa de reserves d’aigua per a menys de dos dies durant els pics de consum estiuenc.",
+   "body": [
+    "Segons l’informe encarregat per Regenera Deià, l’entitat Aliança per l’Aigua ha detectat que el subministrament d’aigua al municipi de Deià, Mallorca, compta amb reserves suficients per a menys de dos dies en els moments de major consum, típics de l’estiu. La escassetat s’agreuja per la dependència de camions cisterna per complementar el subministrament.",
+    "El document, que forma part del cicle integral de l’aigua, assenyala aquestes dues debilitats com els principals reptes a superar. Servirà com a base per definir les mesures que el municipi adoptarà per afrontar la escassetat hídrica que pateix cada estiu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Reservas de agua para menos de dos días en los picos de consumo veraniego",
+    "ca": "Reserves d’aigua per a menys de dos dies en els pics de consum estiuenc",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:54:37.240Z",
+  "slug": "deia-enfrenta-reservas-de-agua-de-menos-de-dos-dias-en-verano-8b928",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903397.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/26/2776809/deia-solo-tiene-reservas-agua-para-menos-dos-dias-picos-del-verano.html"
+  }
  },
  {
   "id": "stfa27c64a5c",
@@ -4680,8 +5668,70 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:54:40.638Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Consell subvenciona con 983.000 euros la primera fase de la reforma de Ca ses Monges",
+   "summary": "El Ayuntamiento de Llubí recibirá fondos del Consell Insular para iniciar la rehabilitación del antiguo convento, que albergará servicios sociales y culturales.",
+   "body": [
+    "El antiguo convento de Ca ses Monges, situado en Llubí, obtendrá una subvención de 983.040 euros por parte del Consell para ejecutar la primera fase de su reforma integral. Esta actuación forma parte de la convocatoria de subvenciones de inversiones municipales (SIM) para los ejercicios 2026 y 2027, en la que el proyecto ha resultado beneficiario.",
+    "Según los datos publicados, el Consistorio solicitó inicialmente una cantidad de 1.044.540,52 euros para la actuación. El edificio rehabilitado está previsto que albergue un centro de día, una biblioteca y un espacio destinado a los jóvenes del municipio, lo que supondrá un paso más para recuperar la actividad del inmueble."
+   ]
+  },
+  "ca": {
+   "title": "El Consell subvenciona amb 983.000 euros la primera fase de la reforma de Ca ses Monges",
+   "summary": "L'Ajuntament de Llubí rebrà fons del Consell Insular per iniciar la rehabilitació de l'antic convent, que acollirà serveis socials i culturals.",
+   "body": [
+    "L'antic convent de Ca ses Monges, situat a Llubí, obtindrà una subvenció de 983.040 euros per part del Consell per executar la primera fase de la seva reforma integral. Aquesta actuació forma part de la convocatòria de subvencions d'inversions municipals (SIM) per als exercicis 2026 i 2027, en la qual el projecte ha resultat beneficiari.",
+    "Segons les dades publicades, l'Ajuntament va sol·licitar inicialment una quantitat de 1.044.540,52 euros per a l'actuació. L'edifici rehabilitat està previst que aculli un centre de dia, una biblioteca i un espai destinat als joves del municipi, la qual cosa suposarà un pas més per recuperar l'activitat de l'immoble."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La subvención concedida por el Consell es de 983.040 euros.",
+    "ca": "La subvenció atorgada pel Consell és de 983.040 euros.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La solicitud inicial del Ayuntamiento fue de 1.044.540,52 euros.",
+    "ca": "La sol·licitud inicial de l'Ajuntament va ser de 1.044.540,52 euros.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El edificio albergará un centro de día, una biblioteca y un espacio juvenil.",
+    "ca": "L'edifici acollirà un centre de dia, una biblioteca i un espai juvenil.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La actuación forma parte de la convocatoria SIM 2026-2027.",
+    "ca": "L'actuació forma part de la convocatòria SIM 2026-2027.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:54:40.638Z",
+  "slug": "el-consell-subvenciona-con-983-000-euros-la-primera-fase-de-la-64a5c",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4903395.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/part-forana/2026/12/26/2776807/rehabilitacion-ses-monges-llubi-logra-fondos-para-primera-fase.html"
+  }
  },
  {
   "id": "stb5fd52d875",
@@ -4697,8 +5747,11 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:43.929Z",
+  "hidden": true
  },
  {
   "id": "st6d3a091b47",
@@ -4714,8 +5767,56 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:54:47.008Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Rotary Club Mallorca celebra su centésimo aniversario con cena de Navidad",
+   "summary": "El club organizó una cena navideña en el Hotel Palma Melià Marina, marcando su centésimo aniversario y destacando su papel social y cultural en la isla.",
+   "body": [
+    "El Rotary Club Mallorca celebró su centésimo aniversario durante la cena de Navidad que tuvo lugar en el Hotel Palma Melià Marina. La velada, descrita como una importante celebración, reunió a los miembros del club y a sus invitados en un entorno festivo.",
+    "Según la información del propio club, el evento forma parte de un año de reuniones, conmemoraciones y actividades organizadas por la entidad, que busca reforzar su presencia en el ámbito social y cultural de Mallorca."
+   ]
+  },
+  "ca": {
+   "title": "El Rotary Club Mallorca celebra el seu centèssim aniversari amb sopar de Nadal",
+   "summary": "El club va organitzar un sopar de Nadal a l'Hotel Palma Melià Marina, marcant el seu centèssim aniversari i subratllant el seu paper social i cultural a l'illa.",
+   "body": [
+    "El Rotary Club Mallorca va celebrar el seu centèssim aniversari durant el sopar de Nadal que es va celebrar a l'Hotel Palma Melià Marina. La vetllada, descrita com una celebració important, va reunir els membres del club i els seus convidats en un ambient festiu.",
+    "Segons la informació del propi club, l'esdeveniment forma part d'un any de reunions, commemoracions i activitats organitzades per l'entitat, que pretén reforçar la seva presència en l'àmbit social i cultural de Mallorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Rotary Club Mallorca celebró su centésimo aniversario",
+    "ca": "El Rotary Club Mallorca va celebrar el seu centèssim aniversari",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La cena de Navidad se realizó en el Hotel Palma Melià Marina",
+    "ca": "El sopar de Nadal es va realitzar a l'Hotel Palma Melià Marina",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:54:47.008Z",
+  "slug": "el-rotary-club-mallorca-celebra-su-centesimo-aniversario-con-cena-de-91b47",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902887.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/vips/zona-vip/2026/12/26/2776569/rotary-club-mallorca-fiesta.html"
+  }
  },
  {
   "id": "ste24612c656",
@@ -4731,8 +5832,49 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:55:05.321Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El Cercle d’Economia de Mallorca organiza la V Trobada del Talent Balear en Palma",
+   "summary": "El V Encuentro del Talent Balear se celebró en el Palau de Congressos de Palma bajo el lema “¿Cómo desarrollar el talento que necesita Balears?”.",
+   "body": [
+    "El Cercle d’Economia de Mallorca llevó a cabo la V Trobada del Talent Balear en el Palau de Congressos de Palma. El evento, cuyo lema fue “¿Cómo desarrollar el talento que necesita Balears?”, reunió a expertos y representantes para analizar la capacidad de la sociedad balear de generar, desarrollar, atraer y retener el talento de las nuevas generaciones.",
+    "Durante la jornada se debatió el papel del talento en la transformación económica y social de las Islas, destacando la necesidad de impulsar políticas que favorezcan la innovación y la retención de profesionales jóvenes en el archipiélago."
+   ]
+  },
+  "ca": {
+   "title": "El Cercle d’Economia de Mallorca organitza la V Trobada del Talent Balear a Palma",
+   "summary": "La V trobada del Talent Balear es va celebrar al Palau de Congressos de Palma amb el lema “Com desenvolupar el talent que necessiten les Illes?.”",
+   "body": [
+    "El Cercle d’Economia de Mallorca va dur a terme la V Trobada del Talent Balear al Palau de Congressos de Palma. L’esdeveniment, amb el lema “Com desenvolupar el talent que necessiten les Illes?”, va reunir experts i representants per analitzar la capacitat de la societat balear per generar, desenvolupar, atraure i retenir el talent de les noves generacions.",
+    "Durant la jornada es va debatre el paper del talent en la transformació econòmica i social de les Illes, subratllant la necessitat d’impulsar polítiques que afavoreixin la innovació i la retenció de professionals joves a l’arxipèlag."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Cercle d’Economia de Mallorca organizó la V Trobada del Talent Balear en el Palau de Congressos de Palma",
+    "ca": "El Cercle d’Economia de Mallorca va organitzar la V Trobada del Talent Balear al Palau de Congressos de Palma",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:55:05.321Z",
+  "slug": "el-cercle-d-economia-de-mallorca-organiza-la-v-trobada-del-talent-2c656",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902857.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/vips/zona-vip/2026/12/26/2776563/trobada-talent-balear-cercle.html"
+  }
  },
  {
   "id": "stdad908fca6",
@@ -4748,8 +5890,56 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-27T02:57:08.820Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Mallorca String Quartet celebra su concierto navideño en Es Baluard",
+   "summary": "El cuarteto de cuerdas interpretó su tradicional concierto de Navidad el sábado pasado en el museo Es Baluard de Palma, combinando música de cámara con el ambiente festivo.",
+   "body": [
+    "El Mallorca String Quartet ofreció su concierto de Navidad el sábado en el recinto del museo Es Baluard, en Palma de Mallorca. El programa, pensado para transmitir la sensibilidad y la calidez propias de la época, se desarrolló en un entorno donde el arte contemporáneo y la música se entrelazan.",
+    "El cuarteto está formado por las violinistas Nina Heidenreich y Ariadna Ferrer, la violista Hanga Fehér y el violonchelista Llorenç Rosell. Según el informe de Última Hora, la velada estuvo marcada por la elegancia de la música de cámara y el espíritu navideño que buscaba emocionar al público."
+   ]
+  },
+  "ca": {
+   "title": "El Mallorca String Quartet celebra el seu concert de Nadal a l'Es Baluard",
+   "summary": "El quartet de cordes va interpretar el seu concert tradicional de Nadal el dissabte passat a l'es museu Es Baluard de Palma, combinant música de cambra amb l'ambient festiu.",
+   "body": [
+    "El Mallorca String Quartet va oferir el seu concert de Nadal el dissabte al recinte del museu Es Baluard, a Palma de Mallorca. El programa, pensat per transmetre la sensibilitat i la calor pròpies de l'època, es va desenvolupar en un entorn on l'art contemporani i la música s'entrellacen.",
+    "El quartet està format per les violinistes Nina Heidenreich i Ariadna Ferrer, la violista Hanga Fehér i el violoncel·lista Llorenç Rosell. Segons l'informe d'Última Hora, la vetllada va estar marcada per l'elegància de la música de cambra i l'esperit nadalenc que buscava emocionar el públic."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Concierto de Navidad del Mallorca String Quartet en Es Baluard el sábado pasado",
+    "ca": "Concert de Nadal del Mallorca String Quartet a l'Es Baluard el dissabte passat",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Integrantes: Nina Heidenreich y Ariadna Ferrer (violín), Hanga Fehér (viola), Llorenç Rosell (violonchelo)",
+    "ca": "Integrants: Nina Heidenreich i Ariadna Ferrer (violí), Hanga Fehér (viola), Llorenç Rosell (violoncel)",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:57:08.820Z",
+  "slug": "el-mallorca-string-quartet-celebra-su-concierto-navideno-en-es-baluard-8fca6",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902821.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/vips/zona-vip/2026/12/26/2776553/mallorca-string-quartet-concierto.html"
+  }
  },
  {
   "id": "st6afffb14d7",
@@ -4765,8 +5955,63 @@
     "published": "2026-12-26T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-26T03:48:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-26T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-27T02:57:11.254Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Consorcio del Castillo de San Carlos impulsa un nuevo plan director",
+   "summary": "La entidad integrada por el Ministerio de Defensa, el Govern, el Consell de Mallorca y el Ajuntament de Palma ha iniciado la elaboración de un plan para potenciar la fortaleza de Portopí.",
+   "body": [
+    "El Consorcio del Castillo de San Carlos ha puesto en marcha la elaboración de un nuevo plan director con el objetivo de potenciar la dimensión cultural y turística de la histórica fortaleza situada en Portopí, Palma.",
+    "Según informa Última Hora, este organismo está integrado por el Ministerio de Defensa, el Govern balear, el Consell de Mallorca y el Ajuntament de Palma. La iniciativa busca revitalizar el enclave mediante una planificación estratégica que refuerce su atractivo para visitantes y residentes."
+   ]
+  },
+  "ca": {
+   "title": "El Consorcio del Castell de Sant Carles impulsa un nou pla director",
+   "summary": "L'entitat integrada pel Ministeri de Defensa, el Govern, el Consell de Mallorca i l'Ajuntament de Palma ha iniciat l'elaboració d'un pla per potenciar la fortalesa de Portopí.",
+   "body": [
+    "El Consorcio del Castell de Sant Carles ha posat en marxa l'elaboració d'un nou pla director amb l'objectiu de potenciar la dimensió cultural i turística de la històrica fortalesa situada a Portopí, a Palma.",
+    "Segons informa Última Hora, aquest organisme està integrat pel Ministeri de Defensa, el Govern balear, el Consell de Mallorca i l'Ajuntament de Palma. La iniciativa busca revitalitzar l'enclavament mitjançant una planificació estratègica que reforci el seu atractiu per a visitants i residents."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Consorcio del Castillo de San Carlos ha iniciado la elaboración de un nuevo plan director.",
+    "ca": "El Consorcio del Castell de Sant Carles ha iniciat l'elaboració d'un nou pla director.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El plan busca potenciar la dimensión cultural y turística de la fortaleza de Portopí.",
+    "ca": "El pla busca potenciar la dimensió cultural i turística de la fortalesa de Portopí.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El Consorcio está integrado por el Ministerio de Defensa, el Govern, el Consell de Mallorca y el Ajuntament de Palma.",
+    "ca": "El Consorcio està integrat pel Ministeri de Defensa, el Govern, el Consell de Mallorca i l'Ajuntament de Palma.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-27T02:57:11.254Z",
+  "slug": "el-consorcio-del-castillo-de-san-carlos-impulsa-un-nuevo-plan-director-b14d7",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4902819.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/26/2776549/llega-esperado-plan-para-revitalizar-castillo-san-carlos.html"
+  }
  },
  {
   "id": "st79d8687979",
@@ -10415,43 +11660,60 @@
     "lang": "es",
     "title": "Festivos de apertura comercial en Mallorca: ¿abren las tiendas el 26 de diciembre?",
     "published": "2026-12-25T03:48:01.000Z"
+   },
+   {
+    "id": "60882c708435",
+    "url": "https://www.arabalears.cat/societat/comercos-mallorca-obrir-aquest-dissabte-festiu-nadal_1_5954088.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "Els comerços de Mallorca poden obrir aquest dissabte festiu de Nadal",
+    "published": "2026-12-26T09:52:27.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-25T03:48:01.000Z",
+  "lastArticleAt": "2026-12-26T09:52:27.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-26T01:48:07.393Z",
+  "writtenAt": "2026-12-27T02:51:10.919Z",
   "islands": [
    "mallorca"
   ],
-  "topic": "economia",
+  "topic": "sociedad",
   "es": {
-   "title": "Los comercios de Mallorca podrán abrir el 26 de diciembre de 2026",
-   "summary": "El Govern autoriza la apertura comercial el sábado 26 de diciembre, día festivo incluido en el calendario de 2026, mientras que en 2027 la fecha quedará fuera del calendario acordado.",
+   "title": "Los comercios de Mallorca podrán abrir el sábado 26 de diciembre pese a ser festivo",
+   "summary": "El Govern autoriza la apertura comercial el 26 de diciembre de 2026, día festivo de la Segunda Fiesta de Navidad, mientras que en 2027 la fecha quedará fuera del calendario acordado.",
    "body": [
-    "Los comercios de Mallorca y del resto de las Illes Balears podrán abrir el sábado 26 de diciembre de 2026, una jornada festiva incluida en el calendario de domingos y festivos de apertura comercial autorizado por el Govern. La medida permite que, pese a ser día festivo laboral, las tiendas operen según lo previsto en la normativa de apertura comercial para ese año.",
-    "En 2027, sin embargo, el 26 de diciembre quedará fuera del calendario acordado por patronales, sindicatos y administraciones, por lo que no se autorizará la apertura comercial en esa fecha. La decisión de 2026 coincide con la Segunda Fiesta de Navidad y forma parte de la planificación anual de actividades comerciales en las islas."
+    "Los establecimientos comerciales de Mallorca y del resto de las Illes Balears podrán atender al público el sábado 26 de diciembre de 2026, a pesar de tratarse de una jornada festiva incluida en el calendario laboral. La autorización proviene del calendario de domingos y festivos de apertura comercial aprobado por el Govern para ese año.",
+    "En 2027, según la información disponible, la misma fecha quedará excluida del calendario acordado entre patronales, sindicatos y administraciones, por lo que no se prevé la apertura comercial en esa ocasión."
    ]
   },
   "ca": {
-   "title": "Els comerços de Mallorca podran obrir el 26 de desembre de 2026",
-   "summary": "El Govern autoritza l'obertura comercial el dissabte 26 de desembre, dia festiu inclòs al calendari de 2026, mentre que el 2027 la data quedarà fora del calendari acordat.",
+   "title": "Els comerços de Mallorca podran obrir el dissabte 26 de desembre tot i ser festiu",
+   "summary": "El Govern autoritza l'obertura comercial el 26 de desembre de 2026, dia festiu de la Segona Festa de Nadal, mentre que el 2027 la data quedarà fora del calendari acordat.",
    "body": [
-    "Els comerços de Mallorca i de la resta de les Illes Balears podran obrir el dissabte 26 de desembre de 2026, una jornada festiva inclosa al calendari de diumenges i festius d'obertura comercial autoritzat pel Govern. La mesura permet que, tot i ser dia festiu laboral, les botigues operin segons el que preveu la normativa d'obertura comercial per a aquest any.",
-    "El 2027, en canvi, el 26 de desembre quedarà fora del calendari acordat per patronals, sindicats i administracions, de manera que no s'autoritzarà l'obertura comercial en aquesta data. La decisió de 2026 coincideix amb la Segona Festa de Nadal i forma part de la planificació anual d'activitats comercials a les illes."
+    "Els establiments comercials de Mallorca i de la resta de les Illes Balears podran atendre el públic el dissabte 26 de desembre de 2026, encara que sigui una jornada festiva inclosa en el calendari laboral. Aquesta autorització forma part del calendari de diumenges i festius d'obertura comercial aprovat pel Govern per a aquest any.",
+    "El 2027, segons la informació disponible, la mateixa data quedarà exclosa del calendari acordat entre patronals, sindicats i administracions, de manera que no es preveu l'obertura comercial en aquella ocasió."
    ]
   },
   "facts": [
    {
-    "es": "Los comercios de Mallorca y Baleares podrán abrir el 26‑12‑2026 pese a ser festivo",
-    "ca": "Els comerços de Mallorca i les Illes Balears podran obrir el 26‑12‑2026 tot i ser festiu",
+    "es": "Los comercios pueden abrir el 26‑12‑2026 pese a ser festivo",
+    "ca": "Els comerços poden obrir el 26‑12‑2026 tot i ser festiu",
     "sources": [
-     "ultimahora"
+     "ultimahora",
+     "arabalears"
     ]
    },
    {
-    "es": "En 2027 el 26‑12 quedará fuera del calendario de apertura comercial",
-    "ca": "El 2026‑12‑26 quedarà fora del calendari d'obertura comercial el 2027",
+    "es": "El día coincide con la Segunda Fiesta de Navidad",
+    "ca": "El dia coincideix amb la Segona Festa de Nadal",
+    "sources": [
+     "ultimahora",
+     "arabalears"
+    ]
+   },
+   {
+    "es": "En 2027 la fecha quedará fuera del calendario acordado",
+    "ca": "El 2027 la data quedarà fora del calendari acordat",
     "sources": [
      "ultimahora"
     ]
@@ -10459,9 +11721,9 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-26T01:48:07.393Z",
+  "updatedAt": "2026-12-27T02:51:10.919Z",
   "slug": "los-comercios-de-mallorca-podran-abrir-el-26-de-diciembre-de-2026-c50f9",
-  "status": "single",
+  "status": "verified",
   "image": {
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4895427.avif",
    "sourceId": "ultimahora",
@@ -25329,74 +26591,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/24/2776467/menorca-recupera-trafico-pasajeros-mercancias-visperas-navidad-1.html"
   }
- },
- {
-  "id": "st8bd2842df9",
-  "createdAt": "2026-12-24T01:49:53.027Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "393b063dee8a",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/23/2775617/comida-caliente-buena-compania-cena-navidena-cruz-roja-ibiza.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Comida caliente y buena compañía en la cena navideña de Cruz Roja en Ibiza",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
- },
- {
-  "id": "st42093f9abd",
-  "createdAt": "2026-12-24T01:49:53.027Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "e0485edb5d3a",
-    "url": "https://www.periodicodeibiza.es/opinion/gritos-susurros/2026/12/23/2775523/vox-cambiado-dos-asesores-parlamentarios.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Vox ha cambiado a sus dos asesores parlamentarios",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
- },
- {
-  "id": "st969b11f6ba",
-  "createdAt": "2026-12-24T01:49:53.027Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "254c3dadd635",
-    "url": "https://www.periodicodeibiza.es/opinion/mirador/2026/12/23/2775519/baleares-sigue-teniendo-como-asignatura-pendiente-competitvidad.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Baleares sigue teniendo como asignatura pendiente la competitvidad",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
- },
- {
-  "id": "stcc6c11eb08",
-  "createdAt": "2026-12-24T01:49:53.027Z",
-  "firstPublished": "2026-12-23T02:58:01.000Z",
-  "articles": [
-   {
-    "id": "931a07ce3369",
-    "url": "https://www.periodicodeibiza.es/opinion/firmas-del-dia/2026/12/23/2775509/catala-educacio-eivissa-avis-del-consell-europa.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Català a l’educació a Eivissa: Avís del Consell d’Europa",
-    "published": "2026-12-23T02:58:01.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-23T02:58:01.000Z"
  },
  {
   "id": "st609a62d0b1",
@@ -134641,305 +135835,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/26/accidente-med-emre-prestige-expertos-136877562.html"
   }
- },
- {
-  "id": "st2a91a50584",
-  "createdAt": "2026-11-26T05:25:47.780Z",
-  "firstPublished": "2026-11-26T05:01:21.000Z",
-  "articles": [
-   {
-    "id": "3294d1c2ce2e",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/26/gastan-850-000-euros-pregunta-136850565.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "\"¿Por qué se gastan 850.000 euros sin saber para qué?\", se pregunta la oposición de Sant Joan",
-    "published": "2026-11-26T05:01:21.000Z"
-   },
-   {
-    "id": "d0b4465c2537",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758273/pablo-rodriguez-marilles-peligro-esta-petrolero-siga-deriva.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "«El peligro está en que el petrolero naufragado en Ibiza siga a la deriva»",
-    "published": "2026-11-26T14:17:00.000Z"
-   },
-   {
-    "id": "d67d2830ac8f",
-    "url": "https://ib3.org/dos-helicopters-i-un-mercant-van-salvar-la-tripulacio-del-med-emre",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Dos helicòpters i un mercant van salvar la tripulació del ‘Med Emre’",
-    "published": "2026-11-26T14:10:41.000Z"
-   },
-   {
-    "id": "2bdbfd0b7b60",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758269/primeras-imagenes-del-buque-naufragado-ibiza-asi-encuentra-med-emre.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Impactantes primeras imágenes del buque naufragado con 7.000 toneladas de combustible en Ibiza: así se encuentra el ‘Med Emre’",
-    "published": "2026-11-26T14:04:00.000Z"
-   },
-   {
-    "id": "1dd16a29fe55",
-    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/es-practicamente-inviable-evacuar-el-combustible-del-barco-volcado-segun-experto/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "Es «prácticamente inviable» evacuar el combustible del barco volcado, según experto",
-    "published": "2026-11-26T13:50:59.000Z"
-   },
-   {
-    "id": "7f6dfa58d57a",
-    "url": "https://www.elmundo.es/baleares/2026/11/27/6b089132e4d4d82d528b458d.html",
-    "sourceId": "elmundobaleares",
-    "lang": "es",
-    "title": "La amenaza del buque turco naufragado frente a Ibiza: volcó en sólo media hora tras una entrada masiva de agua en pleno temporal",
-    "published": "2026-11-26T23:49:56.000Z"
-   },
-   {
-    "id": "704602aed6a6",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758671/med-emre-mantiene-flote-ibiza-mientras-estudia-posible-remolque-puerto-aun-por-determinar.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Alerta por el naufragio de un buque lleno de gasóleo a 20 millas de Ibiza: se estudia su remolque a puerto",
-    "published": "2026-11-26T20:58:00.000Z"
-   },
-   {
-    "id": "c9dee342f62f",
-    "url": "https://ib3.org/el-med-emre-queda-subjecte-al-clara-campoamor-mentre-sanalitza-el-pla-de-salvament",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El Med Emre queda subjecte al Clara Campoamor mentre s’analitza el pla de salvament",
-    "published": "2026-11-26T19:40:05.000Z"
-   },
-   {
-    "id": "17ad3c524ab8",
-    "url": "https://www.europapress.es/comunitat-valenciana/noticia-mancha-minima-residuos-med-emre-desaparece-confirma-no-hay-contaminacion-zona-naufragio-20261126203159.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "La mancha \"mínima\" de residuos del 'Med Emre' desaparece y se confirma que no hay contaminación en la zona del naufragio",
-    "published": "2026-11-26T19:31:59.000Z"
-   },
-   {
-    "id": "fe51c7423c0e",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/26/heridos-leves-naufragio-barco-ibiza-136895822.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Los dos heridos leves en el naufragio del barco en Ibiza reciben el alta en Can Misses",
-    "published": "2026-11-26T19:25:34.000Z"
-   },
-   {
-    "id": "1b78b1c43e84",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758603/dos-heridos-del-naufragio-del-med-emre-atendidos-can-misses-reciben-alta.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los dos heridos del naufragio en Ibiza del Med Emre atendidos en Can Misses reciben el alta",
-    "published": "2026-11-26T19:21:00.000Z"
-   },
-   {
-    "id": "fbd6186ac04e",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758561/pescadores-pendientes-evolucion-situacion-del-med-emre.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Los pescadores de Ibiza pendientes de la evolución de la situación del Med Emre",
-    "published": "2026-11-26T18:33:42.000Z"
-   },
-   {
-    "id": "1f1b13bed2f8",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/26/ibiza-posidonia-tortugas-cetaceos-naufragio-136893679.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "La posidonia, las tortugas y los cetáceos de Ibiza, amenazados por un posible vertido de combustible",
-    "published": "2026-11-26T18:06:49.000Z"
-   },
-   {
-    "id": "2a552399185f",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758497/expertos-sobre-naufragio-del-med-emre-ibiza-recuerdo-nada-igual-mas-probable-hunda.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Expertos sobre el naufragio del Med Emre en Ibiza: «No recuerdo nada igual; lo más probable es que se hunda»",
-    "published": "2026-11-26T17:44:00.000Z"
-   },
-   {
-    "id": "261288f91788",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/26/socib-descarta-vertido-simulado-alcance-136890847.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El SOCIB descarta que el vertido simulado alcance Mallorca y sitúa la mancha al este y noreste de Ibiza",
-    "published": "2026-11-26T17:15:55.000Z"
-   },
-   {
-    "id": "4f3d756b86f3",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758409/hay-mantener-reforzar-medios-desplegados-preparandose-para-peor.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "«Hay que mantener y reforzar los medios ya desplegados, preparándose para lo peor»",
-    "published": "2026-11-26T17:12:00.000Z"
-   },
-   {
-    "id": "34bdcc6ab531",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758441/simulaciones-cientificas-alejan-costa-ibiza-posible-vertido-del-barco-volcado.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Las simulaciones científicas alejan de la costa de Ibiza el posible vertido del barco volcado",
-    "published": "2026-11-26T17:00:00.000Z"
-   },
-   {
-    "id": "e936f8fecc30",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2758403/expertos-aseguran-traves-simulacion-posible-vertido-del-med-emre-ibiza-podria-acercar-costa-menos-horas.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Expertos aseguran a través de una simulación que un posible vertido del Med Emre en Ibiza se podría acercar a la costa en menos de 35 horas",
-    "published": "2026-11-26T16:05:22.000Z"
-   },
-   {
-    "id": "5c3bc5efcf2b",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758383/prohens-valora-barco-sigue-flote-ofrece-puerto-sant-antoni-para-gestionar-emergencia.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Prohens valora que el barco «sigue a flote» y ofrece el puerto de Sant Antoni para gestionar la emergencia",
-    "published": "2026-11-26T15:58:00.000Z"
-   },
-   {
-    "id": "3844606f41d5",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2758017/gobierno-pide-imagenes-satelite-para-vigilar-zona-del-accidente-del-med-emre.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Gobierno pide imágenes de satélite para vigilar la zona del accidente del Med Emre",
-    "published": "2026-11-26T10:28:00.000Z"
-   },
-   {
-    "id": "253c52d22897",
-    "url": "https://www.menorca.info/balears/noticias/2026/11/26/2758017/gobierno-pide-imagenes-satelite-para-vigilar-zona-del-accidente-del-med-emre.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El Gobierno pide imágenes de satélite para vigilar la zona del accidente del Med Emre",
-    "published": "2026-11-26T10:28:00.000Z"
-   },
-   {
-    "id": "ebbcb81a6960",
-    "url": "https://www.noudiari.es/local-ibiza/el-buque-med-emre-permanece-a-la-deriva-y-volcado-en-superficie-a-19-millas-de-ibiza/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "El buque Med Emre permanece a la deriva y volcado en superficie a 19 millas de Ibiza",
-    "published": "2026-11-26T10:19:05.000Z"
-   },
-   {
-    "id": "d462faa8c804",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2757979/aemet-preve-viento-hasta-marejada-zona-del-naufragio-del-carguero-durante-noche.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "AEMET prevé viento de hasta 40 km/h y marejada en la zona del naufragio del carguero durante la noche",
-    "published": "2026-11-26T10:10:00.000Z"
-   },
-   {
-    "id": "71cceda2fe83",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2757985/naufragio-del-med-emre-afecta-momento-transporte-maritimo-puerto-ibiza.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El naufragio del Med Emre no afecta, de momento, al transporte marítimo en el puerto de Ibiza",
-    "published": "2026-11-26T10:05:00.000Z"
-   },
-   {
-    "id": "2708d0215091",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2757973/pablo-rodriguez-director-marilles-hay-vertido-ideal-seria-extraer-combustible-mangueras.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Pablo Rodríguez, director de Marilles: «Si no hay vertido lo ideal sería extraer el combustible con mangueras»",
-    "published": "2026-11-26T09:59:00.000Z"
-   },
-   {
-    "id": "8ffcb6bd2f06",
-    "url": "https://www.menorca.info/balears/noticias/2026/11/26/2757973/pablo-rodriguez-director-marilles-hay-vertido-ideal-seria-extraer-combustible-mangueras.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Pablo Rodríguez, director de Marilles: «Si no hay vertido lo ideal sería extraer el combustible con mangueras»",
-    "published": "2026-11-26T09:59:00.000Z"
-   },
-   {
-    "id": "f81cbe8e49fc",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/11/26/2757929/expertos-intentan-reconstruir-como-sido-impacto-del-buque-contra-fondo-marino.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Los expertos destacan que el buque podría quedar hundido en una zona de más de 1.000 metros de profundidad",
-    "published": "2026-11-26T09:46:00.000Z"
-   },
-   {
-    "id": "6900ec33416d",
-    "url": "https://www.menorca.info/balears/noticias/2026/11/26/2757929/expertos-intentan-reconstruir-como-sido-impacto-del-buque-contra-fondo-marino.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Los expertos destacan que el buque podría quedar hundido en una zona de más de 1.000 metros de profundidad",
-    "published": "2026-11-26T09:46:00.000Z"
-   },
-   {
-    "id": "3f151fc745ab",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/11/26/2757951/hundimiento-del-med-emre-revive-ibiza-recuerdo-del-vertido-del-don-pedro.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "El naufragio del ‘Med Emre’ revive en Ibiza el recuerdo del vertido del ‘Don Pedro’",
-    "published": "2026-11-26T09:44:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-26T23:49:56.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-26T15:47:00.916Z",
-  "islands": [
-   "ibiza"
-  ],
-  "topic": "sucesos",
-  "es": {
-   "title": "El buque cisterna Med Emre naufraga frente a Ibiza y su combustible es difícil de evacuar",
-   "summary": "El buque Med Emre encalla a 25 millas náuticas de Ibiza, permaneciendo parcialmente a la superficie y con 7.000 toneladas de combustible que, según expertos, resulta prácticamente inviable extraer.",
-   "body": [
-    "El buque cisterna Med Emre sufrió un accidente el miércoles por la noche a unos 25 millas náuticas (aproximadamente 46 km) de la costa de Ibiza, según informó Salvamento Marítimo. Las primeras imágenes aéreas mostraron la nave todavía por encima de la superficie y completamente volcada.",
-    "El profesor Emilio Rodríguez Díaz, de la Universidad de Cádiz, calificó de \"prácticamente inviable\" la evacuación del combustible que transporta la embarcación, debido a la complejidad de la operación. La tripulación fue rescatada por dos helicópteros y un mercante, que respondieron al llamado de socorro emitido a las 22:36 del día anterior."
-   ]
-  },
-  "ca": {
-   "title": "El vaixell cisterna Med Emre naufraga davant d'Eivissa i el seu combustible és difícil d'evacuar",
-   "summary": "El vaixell Med Emre encalla a 25 milles nàutiques d'Eivissa, restant parcialment a la superfície i amb 7.000 tones de combustible que, segons experts, és pràcticament inviable d'extreure.",
-   "body": [
-    "El vaixell cisterna Med Emre va patir un accident la nit del dimecres a unes 25 milles nàutiques (aproximadament 46 km) de la costa d'Eivissa, segons informa Salvament Marítim. Les primeres imatges aèries van mostrar la nau encara per sobre de la superfície i completament vessada.",
-    "El professor Emilio Rodríguez Díaz, de la Universitat de Cadis, va qualificar d'\"pràcticament inviable\" l'evacuació del combustible que transporta la embarcació, per la complexitat de l'operació. La tripulació va ser salvada per dos helicòpters i un mercant, que van respondre a la crida de socors emesa a les 22:36 del dia anterior."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El buque Med Emre naufragó a 25 millas náuticas de Ibiza, permaneciendo parcialmente a la superficie y volcado",
-    "ca": "El vaixell Med Emre naufraga a 25 milles nàutiques d'Eivissa, restant parcialment a la superfície i vessat",
-    "sources": [
-     "periodicodeibiza",
-     "ib3"
-    ]
-   },
-   {
-    "es": "El combustible a bordo son 7.000 toneladas y su evacuación es prácticamente inviable según el profesor Emilio Rodríguez Díaz",
-    "ca": "El combustible a bord són 7.000 tones i la seva evacuació és pràcticament inviable segons el professor Emilio Rodríguez Díaz",
-    "sources": [
-     "noudiari"
-    ]
-   },
-   {
-    "es": "La tripulación fue rescatada por dos helicópteros y un mercante tras lanzar un MAY‑DAY a las 22:36",
-    "ca": "La tripulació va ser salvada per dos helicòpters i un mercant després de llançar un MAY‑DAY a les 22:36",
-    "sources": [
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-26T15:47:00.916Z",
-  "slug": "el-buque-cisterna-med-emre-naufraga-frente-a-ibiza-y-su-combustible-50584",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/22b407d0-ba77-46d1-aaf0-07b7d4055fd1_16-9-aspect-ratio_default_0_x863y383.jpg",
-   "sourceId": "diariodeibiza",
-   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/11/26/gastan-850-000-euros-pregunta-136850565.html"
-  },
-  "hidden": true,
-  "mergedInto": "staf188856a4"
  },
  {
   "id": "sta8a7da46df",
