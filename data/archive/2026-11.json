@@ -59584,5 +59584,70 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/27/2758547/personal-escoletas-concertado-cobrara-equiparacion-salarial-partir-del-enero.html"
   }
+ },
+ {
+  "id": "st62f7ae6a7d",
+  "createdAt": "2026-11-28T01:55:07.441Z",
+  "firstPublished": "2026-11-27T22:19:19.000Z",
+  "articles": [
+   {
+    "id": "f5ed573ce2f9",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/27/2759433/farmaceuticos-celebran-patrona-reivindicando-papel-sanidad-publica.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los farmacéuticos celebran su patrona reivindicando su papel en la sanidad pública",
+    "published": "2026-11-27T22:19:19.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-27T22:19:19.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-28T02:00:37.806Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sanidad",
+  "es": {
+   "title": "El Col·legi Oficial de Farmacèutics de les Illes Balears celebra a la patrona la Inmaculada Concepción",
+   "summary": "El COFIB organizó una ceremonia en la sala Marivent del Hotel Valparaíso para reconocer la labor farmacèutica y premiar a colegiados con 25 y 50 años de trayectoria.",
+   "body": [
+    "El Col·legi Oficial de Farmacèutics de les Illes Balears (COFIB) celebró este martes su patrona, la Inmaculada Concepción, en la sala Marivent del Hotel Valparaíso, en Mallorca. El acto puso de relieve la importancia de la labor farmacèutica en la sanidad pública, especialment en l'atenció primaria i la salut pública.",
+    "Durante la velada se entregaron premios y reconeixements a los colegiados que cumplen 25 y 50 años de servei, recibiendo insígnies de plata i oro, respectivamente. La celebración subrayó el papel de los farmacèutics en el sistema comunitari i en la atenció a la població."
+   ]
+  },
+  "ca": {
+   "title": "El Col·legi Oficial de Farmacèutics de les Illes Balears celebra la patrona Inmaculada Concepció",
+   "summary": "El COFIB va organitzar una cerimònia a la sala Marivent de l'Hotel Valparaíso per reconèixer la labor farmacèutica i premiar els col·legiadors amb 25 i 50 anys d'antiguitat.",
+   "body": [
+    "El Col·legi Oficial de Farmacèutics de les Illes Balears (COFIB) va celebrar aquest dimarts la seva patrona, la Immaculada Concepció, a la sala Marivent de l'Hotel Valparaíso, a Mallorca. L'acte va posar de relleu la importància de la tasca farmacèutica en la sanitat pública, especialment en l'atenció primària i la salut pública.",
+    "Durant la vetllada es van lliurar premis i reconeixements als col·legiadors que compleixen 25 i 50 anys de servei, rebent insígnies d'argent i d'or, respectivament. La celebració va subratllar el paper dels farmacèutics en el sistema comunitari i en l'atenció a la població."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El COFIB celebró su patrona la Inmaculada Concepción en la sala Marivent del Hotel Valparaíso, Mallorca",
+    "ca": "El COFIB va celebrar la seva patrona la Immaculada Concepció a la sala Marivent de l'Hotel Valparaíso, Mallorca",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Se entregaron insignias de oro y plata a colegiados con 50 y 25 años de trayectoria",
+    "ca": "Es van lliurar insígnies d'or i d'argent a col·legiadors amb 50 i 25 anys d'antiguitat",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-28T02:00:37.806Z",
+  "slug": "el-collegi-oficial-de-farmaceutics-de-les-illes-balears-celebra-a-la-e6a7d",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4866801.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/27/2759433/farmaceuticos-celebran-patrona-reivindicando-papel-sanidad-publica.html"
+  }
  }
 ]
