@@ -64042,5 +64042,633 @@
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/bloc-electoral-vespre-24-11-2026"
   }
+ },
+ {
+  "id": "st814684761f",
+  "createdAt": "2026-11-29T00:00:45.563Z",
+  "firstPublished": "2026-11-28T21:56:40.000Z",
+  "articles": [
+   {
+    "id": "3635d24769cb",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/28/azulmarino-arrolla-ensino-triple-doble-136970166.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Azulmarino arrolla al Ensino con un triple doble de Klara Holm",
+    "published": "2026-11-28T22:28:49.000Z"
+   },
+   {
+    "id": "bf2e58fbf279",
+    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/11/28/2759855/azulmarino-sigue-sonando.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Azulmarino sigue soñando",
+    "published": "2026-11-28T21:56:40.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T22:28:49.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-29T00:01:15.593Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Azulmarino Basket Mallorca vence al Ensino (95-61) y suma su octava victoria",
+   "summary": "El equipo palmesano se impuso con claridad en Son Moix gracias a un gran primer tiempo, lo que le permite mantenerse en la parte alta de la clasificación de la Liga Femenina Endesa.",
+   "body": [
+    "El Azulmarino Basket Mallorca ha derrotado este sábado al Durán Maquinaria Ensino por 95-61 en el pabellón de Son Moix. El encuentro se resolvió rápidamente debido a la intensa ofensiva del equipo local durante la primera mitad, lo que impidió que el rival compitiera por el triunfo en ningún momento del duelo.",
+    "Con este resultado, las palmesanas encadenan su cuarta victoria consecutiva y alcanzan las ocho victorias en las primeras nueve jornadas de la temporada. Según Diario de Mallorca, el equipo destaca como la revelación de este inicio de campeonato y se mantiene en la zona alta de la tabla.",
+    "La crónica de Diario de Mallorca resalta la actuación de Klara Holm, quien firmó un triple doble, mientras que Última Hora subraya el dominio absoluto del Azulmarino en el primer acto del partido."
+   ]
+  },
+  "ca": {
+   "title": "L'Azulmarino Basket Mallorca venç a l'Ensino (95-61) i suma la vuita victòria",
+   "summary": "L'equip palmesà s'ha imposat amb claredat a Son Moix gràcies a una gran primera meitat, cosa que li permet mantenir-se a la part alta de la classificació de la Lliga Femenina Endesa.",
+   "body": [
+    "L'Azulmarino Basket Mallorca ha derrotat aquest dissabte el Durán Maquinaria Ensino per 95-61 al pavelló de Son Moix. El partit es va resoldre ràpidament a causa de la intensa ofensiva de l'equip local durant la primera meitat, la qual cosa va impedir que l'adversari competís pel triomf en cap moment de l'encontre.",
+    "Amb aquest resultat, les palmesanes encadenen la quarta victòria consecutiva i arriben a les vuit victòries en les primeres nou jornades de la temporada. Segons el Diario de Mallorca, l'equip destaca com la revelació d'aquest inici de campionat i es manté a la zona alta de la taula.",
+    "La crònica del Diario de Mallorca ressalta l'actuació de Klara Holm, que va signar un triple doble, mentre que Última Hora subratlla el domini absolut de l'Azulmarino en el primer acte del partit."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Azulmarino Basket Mallorca ganó al Durán Maquinaria Ensino por 95-61.",
+    "ca": "L'Azulmarino Basket Mallorca va guanyar al Durán Maquinaria Ensino per 95-61.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido se disputó en Son Moix el sábado 28 de noviembre de 2026.",
+    "ca": "El partit es va disputar a Son Moix el dissabte 28 de novembre de 2026.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El equipo suma su octava victoria en las primeras nueve jornadas.",
+    "ca": "L'equip suma la vuita victòria en les primeres nou jornades.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Klara Holm firmó un triple doble, según Diario de Mallorca.",
+    "ca": "Klara Holm va signar un triple doble, segons el Diario de Mallorca.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T00:01:15.593Z",
+  "slug": "el-azulmarino-basket-mallorca-vence-al-ensino-95-61-y-suma-su-octava-4761f",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/88b94651-b818-4254-8e60-6e48e5957155_16-9-aspect-ratio_default_0_x570y365.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/28/azulmarino-arrolla-ensino-triple-doble-136970166.html"
+  },
+  "distinctFrom": [
+   "st6ae4a77dcf"
+  ]
+ },
+ {
+  "id": "stb6eaeb4de2",
+  "createdAt": "2026-11-29T00:00:45.564Z",
+  "firstPublished": "2026-11-28T21:47:00.000Z",
+  "articles": [
+   {
+    "id": "e82bfa34254a",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/28/farah-bousairi-retiene-corona-europea-136969203.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Farah El Bousairi retiene su corona europea y apunta al Mundial",
+    "published": "2026-11-28T21:53:44.000Z"
+   },
+   {
+    "id": "06684eedf79a",
+    "url": "https://www.diariodemallorca.es/fotos/2026/11/28/farah-bousairi-retiene-cinturon-europeo-136970040.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Farah El Bousairi retiene el cinturón europeo en el Germans Escalas",
+    "published": "2026-11-28T21:51:15.000Z"
+   },
+   {
+    "id": "1e8a4a23f8cf",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/11/28/2759869/farah-europa-emperatriz-del-boxeo-continental.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Farah I de Europa, emperatriz del boxeo continental",
+    "published": "2026-11-28T21:47:00.000Z"
+   },
+   {
+    "id": "a700e7cd4126",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/11/28/2759869/farah-europa-emperatriz-del-boxeo-continental.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Farah I de Europa, emperatriz del boxeo continental",
+    "published": "2026-11-28T21:47:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:53:44.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-29T00:01:36.454Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Farah El Bousairi retiene el título europeo de peso supermosca",
+   "summary": "La boxeadora mallorquina Farah El Bousairi defendió con éxito su cinturón continental al vencer a la británica Julia Lee en el Polideportivo Germans Escalas de Palma.",
+   "body": [
+    "El sábado 28 de noviembre de 2026, Farah El Bousairi consolidó su posición como campeona europea de peso supermosca al derrotar a la invicta Julia Lee. Según Última Hora, la victoria reafirma su trono y la convierte en la primera en vencer a la británica, que llevaba el apodo de \"la mallorquina de por vida\" por la magnitud del triunfo.",
+    "El Diario de Mallorca indica que el combate se decidió por unanimidad de los tres jueces, tras una pelea en la que la española fue imponiendo su ritmo y potencia a medida que avanzaban los asaltos. El enfrentamiento tuvo lugar en el Polideportivo Municipal Germans Escalas de Palma, y la victoria abre la puerta a futuros desafíos, incluido un posible título mundial."
+   ]
+  },
+  "ca": {
+   "title": "Farah El Bousairi reté el títol europeu de pes supermosca",
+   "summary": "La boxeadora mallorquina Farah El Bousairi va defensar amb èxit el seu cinturó continental en vèncer la britànica Julia Lee al Poliesportiu Germans Escalas de Palma.",
+   "body": [
+    "Dissabte 28 de novembre de 2026, Farah El Bousairi va consolidar la seva posició com a campiona europea de pes supermosca en derrotar la invicta Julia Lee. Segons Última Hora, la victòria reafirma el seu tron i la converteix en la primera en vèncer la britànica, que havia adquirit el sobrenom de \"la mallorquina de per vida\" per la magnitud del triomf.",
+    "El Diari de Mallorca indica que el combat es va decidir per unanimitat dels tres jutges, després d’una lluita en la qual la espanyola va imposar el seu ritme i potència a mesura que avançaven els rounds. L’enfrontament es va celebrar al Poliesportiu Municipal Germans Escalas de Palma, i la victòria obre la porta a futurs reptes, inclòs un possible títol mundial."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Farah El Bousairi venció a Julia Lee y retuvo el título europeo de peso supermosca",
+    "ca": "Farah El Bousairi va vèncer Julia Lee i va retenir el títol europeu de pes supermosca",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El combate tuvo lugar en el Polideportivo Municipal Germans Escalas de Palma",
+    "ca": "El combat es va celebrar al Poliesportiu Municipal Germans Escalas de Palma",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La decisión fue unánime de los jueces",
+    "ca": "La decisió va ser per unanimitat dels jutges",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T00:01:36.454Z",
+  "slug": "farah-el-bousairi-retiene-el-titulo-europeo-de-peso-supermosca-b4de2",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/07868989-ad94-4590-baab-5247ab0ee8db_16-9-aspect-ratio_default_0_x741y454.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/28/farah-bousairi-retiene-corona-europea-136969203.html"
+  }
+ },
+ {
+  "id": "staa58b8ce20",
+  "createdAt": "2026-11-29T00:00:45.564Z",
+  "firstPublished": "2026-11-28T21:28:00.000Z",
+  "articles": [
+   {
+    "id": "51ac8b4decb2",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/28/conectabalear-manacor-sucumbe-pista-guaguas-136968886.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El ConectaBalear Manacor sucumbe en la pista del líder",
+    "published": "2026-11-28T21:28:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:28:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-29T00:02:12.019Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El ConectaBalear Manacor sufre una derrota 3-0 contra Guaguas",
+   "summary": "El ConectaBalear Manacor fue derrotado por Guaguas en la Superliga Masculina, con un marcador de 3-0 tras poco más de una hora de juego.",
+   "body": [
+    "El conjunto dirigido por Sergio Camarero no pudo responder al inicio del partido y cayó ante Guaguas, que se impuso rápidamente. La contienda duró poco más de una hora y concluyó con un marcador de 3-0 a favor del líder de la Superliga Masculina.",
+    "Según el Diario de Mallorca, el ConectaBalear Manacor había llegado al encuentro con la intención de plantear más problemas al líder, pero la superioridad de Guaguas se impuso desde el primer minuto."
+   ]
+  },
+  "ca": {
+   "title": "El ConectaBalear Manacor pateix una derrota 3-0 contra Guaguas",
+   "summary": "El ConectaBalear Manacor va ser derrotat per Guaguas a la Superliga Masculina, amb un marcador de 3-0 després d'una hora i mica de joc.",
+   "body": [
+    "L'equip dirigit per Sergio Camarero no va poder respondre a l'inici del partit i va caure davant Guaguas, que es va imposar ràpidament. La partida va durar una mica més d'una hora i va acabar amb un marcador de 3-0 a favor del líder de la Superliga Masculina.",
+    "Segons el Diario de Mallorca, el ConectaBalear Manacor havia arribat al xoc amb la intenció de plantejar més problemes al líder, però la superioritat de Guaux es va imposar des del primer minut."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Resultado 3-0 a favor de Guaguas",
+    "ca": "Resultat 3-0 a favor de Guaux",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Entrenador del ConectaBalear Manacor: Sergio Camarero",
+    "ca": "Entrenador del ConectaBalear Manacor: Sergio Camarero",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T00:02:12.019Z",
+  "slug": "el-conectabalear-manacor-sufre-una-derrota-3-0-contra-guaguas-8ce20",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/315d9205-5f10-448b-a8aa-3b8aad9399c9_16-9-aspect-ratio_default_0_x1024y455.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/28/conectabalear-manacor-sucumbe-pista-guaguas-136968886.html"
+  }
+ },
+ {
+  "id": "st4d8bacbfc7",
+  "createdAt": "2026-11-29T00:00:45.564Z",
+  "firstPublished": "2026-11-28T21:13:00.000Z",
+  "articles": [
+   {
+    "id": "18a434549230",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/28/2759863/gasifred-conquista-melilla-mantiene-invicto.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "El Gasifred conquista Melilla y se mantiene invicto",
+    "published": "2026-11-28T21:13:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:13:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-29T00:02:21.067Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Gasifred vence al Melistar 3-2 y sigue invicto",
+   "summary": "El conjunto ibicenco superó al equipo local de Melilla en un partido disputado el sábado, manteniendo su condición de invicto en la clasificación.",
+   "body": [
+    "El Gasifred, equipo de Ibiza y Formentera, ganó el duelo contra el Melistar por 3-2 el pasado sábado, consolidando su racha sin derrotas en la tabla. Según el periódico, los azulinos remontaron en la segunda mitad y resistieron el empuje del equipo local hasta el final del encuentro.",
+    "Con este triunfo, el equipo ibicenco suma tres puntos valiosos que le permiten seguir liderando la clasificación sin haber perdido ningún partido hasta la fecha."
+   ]
+  },
+  "ca": {
+   "title": "El Gasifred venç el Melistar 3-2 i segueix invicte",
+   "summary": "L'equip ibicenc supera l'equip local de Melilla en un partit disputat dissabte, mantenint la seva condició d'invicte a la classificació.",
+   "body": [
+    "El Gasifred, equip d'Eivissa i Formentera, va guanyar el duell contra el Melistar per 3-2 el passat dissabte, consolidant la seva ratxa sense derrotes a la taula. Segons el diari, els blaus van remuntar a la segona meitat i van resistir l'impuls de l'equip local fins al final del partit.",
+    "Amb aquesta victòria, l'equip ibicenc suma tres punts valuosos que li permeten seguir liderant la classificació sense haver perdut cap partit fins a la data."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Gasifred venció al Melistar 3-2 el sábado",
+    "ca": "El Gasifred va guanyar al Melistar 3-2 dissabte",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El equipo mantiene su condición de invicto en la clasificación",
+    "ca": "L'equip manté la seva condició d'invicte a la classificació",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T00:02:21.067Z",
+  "slug": "el-gasifred-vence-al-melistar-3-2-y-sigue-invicto-cbfc7",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4868033.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/28/2759863/gasifred-conquista-melilla-mantiene-invicto.html"
+  },
+  "distinctFrom": [
+   "st6ae4a77dcf"
+  ]
+ },
+ {
+  "id": "st4e8c7e9ae3",
+  "createdAt": "2026-11-29T00:00:45.564Z",
+  "firstPublished": "2026-11-28T18:57:00.000Z",
+  "articles": [
+   {
+    "id": "eb3d8d70a605",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/28/2759781/palma-futsal-diez.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un Palma Futsal de diez",
+    "published": "2026-11-28T18:57:00.000Z"
+   },
+   {
+    "id": "e3776fbc31ed",
+    "url": "https://www.mallorcadiario.com/el-palma-futsal-iguala-un-record-historico-de-la-liga-con-diez-victorias-en-diez-partidos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Palma Futsal iguala un récord histórico de la Liga con diez victorias en diez partidos",
+    "published": "2026-11-28T21:31:06.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:31:06.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-29T07:13:59.984Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palma Futsal iguala el récord histórico de diez victorias en diez partidos",
+   "summary": "El Illes Balears Palma Futsal consiguió su décima victoria consecutiva en la Primera División tras ganar 5-1 al Viña Albali Valdepeñas en Son Moix.",
+   "body": [
+    "El Illes Balears Palma Futsal logró su décima victoria consecutiva en la fase inicial de la Primera División, con un triunfo por 5-1 frente al Viña Albali Valdepeñas en el Son Moix este viernes. Con este resultado, el equipo completó un pleno de diez victorias en las diez primeras jornadas del Torneo Apertura, el mejor arranque de su historia.",
+    "El logro iguala el récord absoluto de victorias consecutivas al inicio de la liga, que hasta ahora solo ostentaba el Inter de Jesús Candelas, conocido como «La Máquina Verde», desde la campaña 2004/05. Ambas fuentes coinciden en los datos del marcador, el rival y la igualdad del récord."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal iguala el rècord històric de deu victòries en deu partits",
+   "summary": "L'Illes Balears Palma Futsal va aconseguir la seva dècima victòria consecutiva a la Primera Divisió després d'enderrocar 5-1 el Viña Albali Valdepeñas al Son Moix.",
+   "body": [
+    "L'Illes Balears Palma Futsal va guanyar el seu desè partit consecutiu en la fase inicial de la Primera Divisió, amb un resultat de 5-1 contra el Viña Albali Valdepeñas al Son Moix aquest divendres. Amb aquest èxit, el club completà un ple de deu victòries en les deu primeres jornades del Torneig d'Obertura, el millor començament de la seva història.",
+    "Aquesta fita iguala el rècord absolut de victòries consecutives al començament de la lliga, que fins ara només posseïa l'Inter de Jesús Candelas, conegut com «La Màquina Verda», des de la temporada 2004/05. Les dues fonts coincideixen en el marcador, l'oponent i la igualtat del rècord."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Décima victoria consecutiva (10-0) en la Primera División",
+    "ca": "Desena victòria consecutiva (10-0) a la Primera Divisió",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Resultado 5-1 contra Viña Albali Valdepeñas en Son Moix",
+    "ca": "Resultat 5-1 contra Viña Albali Valdepeñas al Son Moix",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Iguala el rècord del Inter de Jesús Candelas (2004/05)",
+    "ca": "Iguala el rècord de l'Inter de Jesús Candelas (2004/05)",
+    "sources": [
+     "ultimahora",
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T07:13:59.984Z",
+  "slug": "palma-futsal-logra-diez-victorias-consecutivas-en-la-apertura-e9ae3",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4867901.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/28/2759781/palma-futsal-diez.html"
+  },
+  "distinctFrom": [
+   "st6f2fe22635",
+   "std9fc78a607"
+  ],
+  "hidden": true,
+  "mergedInto": "stf8df13461a"
+ },
+ {
+  "id": "std9fc78a607",
+  "createdAt": "2026-11-28T01:55:07.442Z",
+  "firstPublished": "2026-11-27T20:06:00.000Z",
+  "articles": [
+   {
+    "id": "4f7e6ab3cacf",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/27/2759467/palma-futsal-cede-terreno.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal no cede terreno",
+    "published": "2026-11-27T20:06:00.000Z"
+   },
+   {
+    "id": "daecf8572139",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/28/palma-futsal-sella-billete-copa-136967182.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Palma Futsal sella su billete para la Copa de España de Zaragoza",
+    "published": "2026-11-28T20:04:38.000Z"
+   },
+   {
+    "id": "9b333176e583",
+    "url": "https://www.mallorcadiario.com/el-palma-futsal-sella-su-decimotercera-clasificacion-consecutiva-para-la-copa-de-espana",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Palma Futsal sella su decimotercera clasificación consecutiva para la Copa de España",
+    "published": "2026-11-28T21:24:35.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:24:35.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-29T07:13:50.577Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palma Futsal asegura su plaza en la Copa de España tras vencer al Valdepeñas",
+   "summary": "El conjunto balear ha sellado su clasificación para el torneo de Zaragoza con una racha perfecta en el Torneo Apertura.",
+   "body": [
+    "El Illes Balears Palma Futsal ha confirmado su presencia en la Copa de España 2027 tras los resultados de la jornada. Según el Diario de Mallorca, el equipo dirigido por Antonio Vadillo ya tiene asegurada una plaza entre los seis primeros del Torneo Apertura a falta de cinco jornadas, acumulando 30 puntos de 30 posibles.",
+    "La victoria se logró el viernes en el Palau d’Esports de Son Moix ante el Viña Albali Valdepeñas. Existe una discrepancia en el marcador final: mientras Última Hora informa de un triunfo por 2-0, el Diario de Mallorca y mallorcadiario.com citan un resultado de 5-1 a favor de los baleares.",
+    "Según mallorcadiario.com, este resultado certifica la decimotercera clasificación consecutiva del club para esta competición, consolidando su dominio en la Liga Prime Futsal."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal assegura la seva plaça a la Copa d'Espanya després de vèncer el Valdepeñas",
+   "summary": "El conjunt balear ha sellat la seva classificació per al torneig de Saragossa amb una ratxa perfecta al Torneig d'Obertura.",
+   "body": [
+    "L'Illes Balears Palma Futsal ha confirmat la seva presència a la Copa d'Espanya 2027 després dels resultats de la jornada. Segons el Diario de Mallorca, l'equip dirigit per Antonio Vadillo ja té assegurada una plaça entre els sis primers del Torneig d'Obertura a falta de cinc jornades, amb 30 punts de 30 possibles.",
+    "La victòria es va aconseguir el divendres al Palau d'Esports de Son Moix davant el Viña Albali Valdepeñas. Hi ha una discrepància en el marcador final: mentre Última Hora informa d'un triomf per 2-0, el Diario de Mallorca i mallorcadiario.com citen un resultat de 5-1 a favor dels baleàrics.",
+    "Segons mallorcadiario.com, aquest resultat certifica la tretzena classificació consecutiva del club per a aquesta competició, consolidant el seu domini a la Lliga Prime Futsal."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Palma Futsal se clasifica para la Copa de España 2027.",
+    "ca": "El Palma Futsal es classifica per a la Copa d'Espanya 2027.",
+    "sources": [
+     "diariodemallorca",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El equipo tiene 30 puntos de 30 posibles y 56 goles a favor por 22 en contra.",
+    "ca": "L'equip té 30 punts de 30 possibles i 56 gols a favor per 22 en contra.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Es la decimotercera clasificación consecutiva para la Copa de España.",
+    "ca": "És la tretzena classificació consecutiva per a la Copa d'Espanya.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El partido se jugó el viernes en el Palau d’Esports de Son Moix.",
+    "ca": "El partit es va jugar el divendres al Palau d'Esports de Son Moix.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": true,
+  "updatedAt": "2026-11-29T07:13:50.577Z",
+  "slug": "el-palma-futsal-vence-al-valdepenas-por-2-0-en-son-moix-8a607",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4866755.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/27/2759467/palma-futsal-cede-terreno.html"
+  },
+  "distinctFrom": [
+   "stf8df13461a",
+   "st6f2fe22635",
+   "stccb2706eae"
+  ]
+ },
+ {
+  "id": "stf8df13461a",
+  "createdAt": "2026-11-27T00:32:28.948Z",
+  "firstPublished": "2026-11-26T16:38:00.000Z",
+  "articles": [
+   {
+    "id": "2c98e31fc589",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/26/2758425/palma-futsal-quiere-decima.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Palma Futsal quiere la décima",
+    "published": "2026-11-26T16:38:00.000Z"
+   },
+   {
+    "id": "f7d120681ff2",
+    "url": "https://www.diariodemallorca.es/deportes/2026/11/27/palma-futsal-sigue-intratable-encadena-136946782.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Palma Futsal sigue intratable y encadena su décima victoria consecutiva",
+    "published": "2026-11-27T20:52:30.000Z"
+   },
+   {
+    "id": "eb3d8d70a605",
+    "url": "https://www.ultimahora.es/deportes/palma-futsal/2026/11/28/2759781/palma-futsal-diez.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Un Palma Futsal de diez",
+    "published": "2026-11-28T18:57:00.000Z"
+   },
+   {
+    "id": "e3776fbc31ed",
+    "url": "https://www.mallorcadiario.com/el-palma-futsal-iguala-un-record-historico-de-la-liga-con-diez-victorias-en-diez-partidos",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Palma Futsal iguala un récord histórico de la Liga con diez victorias en diez partidos",
+    "published": "2026-11-28T21:31:06.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-11-28T21:31:06.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-11-29T16:39:51.560Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Palma Futsal vence al Valdepeñas (5-1) e iguala el récord de diez victorias seguidas",
+   "summary": "El Illes Balears Palma Futsal se impuso al Viña Albali Valdepeñas en Son Moix para consolidar su liderato en la Liga Prime Futsal.",
+   "body": [
+    "El Illes Balears Palma Futsal sumó su décima victoria consecutiva en la Liga Prime Futsal al derrotar por 5-1 al Viña Albali Valdepeñas en un partido disputado el viernes en Son Moix. El conjunto mallorquín, dirigido por Antonio Vadillo, dominó el encuentro desde el inicio y certificó su condición de líder en solitario del Torneo Apertura.",
+    "Con este resultado, el equipo balear iguala el récord histórico del Inter de diez victorias en los diez primeros partidos de la liga, según informa Mallorcadiario. El Palma Futsal llega a esta cita tras disputar seis partidos en apenas dos semanas, incluyendo la Copa Intercontinental y la victoria sobre el Inter JP Financial.",
+    "El equipo mallorquín cuenta con 27 puntos de 27 posibles, lo que le sitúa siete puntos por delante del FC Barcelona, segundo clasificado con un partido pendiente ante el Noia, según datos de Última Hora."
+   ]
+  },
+  "ca": {
+   "title": "El Palma Futsal guanya al Valdepeñas (5-1) i iguala el rècord de deu victòries seguides",
+   "summary": "L'Illes Balears Palma Futsal va vèncer el Viña Albali Valdepeñas a Son Moix per consolidar el seu liderat a la Liga Prime Futsal.",
+   "body": [
+    "L'Illes Balears Palma Futsal ha sumat la desena victòria consecutiva a la Liga Prime Futsal en derrotar per 5-1 el Viña Albali Valdepeñas en un partit disputat el divendres a Son Moix. L'equip mallorquí, dirigit per Antonio Vadillo, va dominar el duel des de l'inici i va certificar la seva condició de líder en solitari del Torneig d'Obertura.",
+    "Amb aquest resultat, l'equip balear iguala el rècord històric de l'Inter de deu victòries en els deu primers partits de la lliga, segons informa Mallorcadiario. El Palma Futsal arriba a aquesta cita després de disputar sis partits en només dues setmanes, incloent-hi la Copa Intercontinental i la victòria sobre l'Inter JP Financial.",
+    "L'equip mallorquí compta amb 27 punts de 27 possibles, cosa que el situa set punts per davant del FC Barcelona, segon classificat amb un partit pendent davant el Noia, segons dades d'Última Hora."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Palma Futsal ganó 5-1 al Viña Albali Valdepeñas.",
+    "ca": "El Palma Futsal va guanyar 5-1 al Viña Albali Valdepeñas.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El equipo iguala el récord histórico del Inter de 10 victorias consecutivas al inicio de la liga.",
+    "ca": "L'equip iguala el rècord històric de l'Inter de deu victòries consecutives a l'inici de la lliga.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El Palma Futsal lidera la clasificación con 27 puntos, siete por delante del Barça.",
+    "ca": "El Palma Futsal lidera la classificació amb 27 punts, set per davant del Barça.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El partido se disputó el viernes a las 19:30 en Son Moix.",
+    "ca": "El partit es va disputar el divendres a les 19:30 a Son Moix.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-29T16:39:51.560Z",
+  "slug": "el-palma-futsal-vence-al-vina-albali-valdepenas-y-celebra-su-decima-3461a",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/331a8ca9-a454-42e1-9521-e72c269929b6_16-9-aspect-ratio_default_0_x1209y804.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/deportes/2026/11/27/palma-futsal-sigue-intratable-encadena-136946782.html"
+  },
+  "distinctFrom": [
+   "st6f2fe22635"
+  ]
  }
 ]

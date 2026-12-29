@@ -1,13 +1,13 @@
 {
- "lastRun": "2026-12-28T20:54:55.544Z",
- "lastPublishAt": "2026-12-28T20:54:55.544Z",
+ "lastRun": "2026-12-29T03:47:38.259Z",
+ "lastPublishAt": "2026-12-29T03:47:38.259Z",
  "run": {
-  "fetched": 272,
-  "new": 165,
+  "fetched": 281,
+  "new": 85,
   "clustered": 120,
   "written": 25,
-  "archived": 35,
-  "minutes": 9.7
+  "archived": 7,
+  "minutes": 10.5
  },
  "sources": {
   "ultimahora": {
@@ -18,7 +18,7 @@
   "diariodemallorca": {
    "ok": 4,
    "failed": 0,
-   "items": 40
+   "items": 45
   },
   "cronicabalear": {
    "ok": 0,
@@ -48,7 +48,7 @@
   "dbalears": {
    "ok": 1,
    "failed": 0,
-   "items": 17
+   "items": 21
   },
   "ib3": {
    "ok": 1,
@@ -78,20 +78,20 @@
  },
  "aiUsage": {
   "groq/openai/gpt-oss-120b": {
-   "calls": 18,
-   "tokens": 33811
-  },
-  "groq/qwen/qwen3.8-27b": {
-   "calls": 5,
-   "tokens": 13998
+   "calls": 32,
+   "tokens": 66941
   },
   "groq/openai/gpt-oss-20b": {
-   "calls": 2,
-   "tokens": 9878
+   "calls": 1,
+   "tokens": 4796
   },
   "gemini/gemini-flash-latest": {
-   "calls": 10,
-   "tokens": 21773
+   "calls": 2,
+   "tokens": 6706
+  },
+  "groq/qwen/qwen3.8-27b": {
+   "calls": 4,
+   "tokens": 8563
   }
  }
 }
