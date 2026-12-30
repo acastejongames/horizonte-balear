@@ -1,5 +1,1315 @@
 [
  {
+  "id": "st750cb172cd",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T08:26:11.000Z",
+  "articles": [
+   {
+    "id": "10012496e069",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/ibiza-trafico-movilidad-consell-ayuntamiento-137926077.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Cambios de tráfico de Ibiza: dos calles se abrirán para mejorar la movilidad en la avenida de Sant Josep",
+    "published": "2026-12-30T08:26:11.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T08:26:11.000Z"
+ },
+ {
+  "id": "st54a86325f5",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T08:16:27.000Z",
+  "articles": [
+   {
+    "id": "fbf2d24e62bf",
+    "url": "https://www.diariodemallorca.es/palma/2026/12/30/vuelve-mono-babelin-cort-semanas-despues-retirada-dvl-137925806.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Vuelve el mono de Babelín a Cort tras más de dos semanas de ausencia: este fue el motivo de su retirada",
+    "published": "2026-12-30T08:16:27.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T08:16:27.000Z"
+ },
+ {
+  "id": "sted596c4906",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T08:12:45.000Z",
+  "articles": [
+   {
+    "id": "09bd91bd8c44",
+    "url": "https://www.mallorcadiario.com/controles-alcohol-drogas-nochevieja-baleares",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Baleares afronta la Nochevieja con más controles de alcohol y drogas en carretera",
+    "published": "2026-12-30T08:12:45.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T08:12:45.000Z"
+ },
+ {
+  "id": "st3729160ec9",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T07:54:17.000Z",
+  "articles": [
+   {
+    "id": "adaa8ee247aa",
+    "url": "https://www.menorca.info/opinion/blogs/2026/12/30/2779211/projecte-son-blanc.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Projecte de Son Blanc",
+    "published": "2026-12-30T07:54:17.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T07:54:17.000Z"
+ },
+ {
+  "id": "st064268f951",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:01:05.000Z",
+  "articles": [
+   {
+    "id": "40a5a0319372",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/ciberataque-dgt-gestorias-mallorca-137914101.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El ciberataque a la DGT paraliza las gestorías de Mallorca, que temen un colapso cuando se reanuden los trámites tras las fiestas",
+    "published": "2026-12-30T05:01:05.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:01:05.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:43:41.196Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "Las gestorías de Palma permanecen cerradas por el ciberataque a la DGT",
+   "summary": "Una semana después de la suspensión de los servicios telemáticos de la DGT, los gestores administrativos de Mallorca siguen sin poder realizar trámites de vehículos.",
+   "body": [
+    "El ciberataque sufrido por la Dirección General de Tráfico (DGT) el pasado 22 de diciembre ha provocado la paralización de las gestorías en Mallorca. Según informa Diario de Mallorca, los profesionales administrativos continúan sin acceso a los sistemas del organismo, lo que les impide completar matriculaciones, cambios de titularidad ni bajas de vehículos.",
+    "Ante esta situación, algunas oficinas han decidido mantenerse cerradas hasta nuevo aviso. Un mensaje visible en la puerta de una gestoría de Palma indicaba: \"Debido al ciberataque de la DGT y al impedimiento de poder hacer cualquier trámite, nos mantenemos cerrados hasta nuevo aviso\".",
+    "Los afectados temen un posible colapso en el volumen de trámites pendientes cuando se reanuden los servicios, especialmente tras el periodo de fiestas navideñas."
+   ]
+  },
+  "ca": {
+   "title": "Les gestories de Palma roman tancades per l'atac cibernètic a la DGT",
+   "summary": "Una setmana després de la suspensió dels serveis telemàtics de la DGT, els gestors administratius de Mallorca encara no poden realitzar tràmits de vehicles.",
+   "body": [
+    "L'atac cibernètic patit per la Direcció General de Trànsit (DGT) el passat 22 de desembre ha provocat la paralització de les gestories a Mallorca. Segons informa el Diario de Mallorca, els professionals administratius continuen sense accés als sistemes de l'organisme, cosa que els impedeix completar matrícules, canvis de titularitat ni baixes de vehicles.",
+    "Davant d'aquesta situació, algunes oficines han decidit mantenir-se tancades fins a nou avís. Un missatge visible a la porta d'una gestoria de Palma indicava: \"Degut a l'atac cibernètic de la DGT i a l'impediment de poder fer cap tràmit, ens mantenim tancats fins a nou avís\".",
+    "Els afectats temen un possible col·lapse en el volum de tràmits pendents quan es reanumin els serveis, especialment després del període de festes nadalenques."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La DGT suspendió sus servicios telemáticos el 22 de diciembre debido a un ciberataque.",
+    "ca": "La DGT va suspendre els seus serveis telemàtics el 22 de desembre a causa d'un atac cibernètic.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Las gestorías de Palma no pueden realizar matriculaciones, cambios de titularidad ni bajas de vehículos.",
+    "ca": "Les gestories de Palma no poden realitzar matrícules, canvis de titularitat ni baixes de vehicles.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Una gestoría de Palma se mantiene cerrada hasta nuevo aviso.",
+    "ca": "Una gestoria de Palma es manté tancada fins a nou avís.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:43:41.196Z",
+  "slug": "las-gestorias-de-palma-permanecen-cerradas-por-el-ciberataque-a-la-dgt-8f951",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2183fe26-457e-4d46-9f19-0ea01d1189df_16-9-aspect-ratio_default_0_x512y256.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/30/ciberataque-dgt-gestorias-mallorca-137914101.html"
+  }
+ },
+ {
+  "id": "st19daae645d",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:01:01.000Z",
+  "articles": [
+   {
+    "id": "bf1c39409240",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/condenada-abogada-falsificar-diligencia-inventandose-137915098.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Condenada una abogada por falsificar una diligencia inventándose una causa y la fecha de juicio en Palma",
+    "published": "2026-12-30T05:01:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:01:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:44:35.040Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Una magistrada de Palma condena a una abogada por falsificar una diligencia judicial",
+   "summary": "Una abogada ha sido condenada en Palma a 22 meses de cárcel por inventar un procedimiento y una fecha de juicio. La resolución incluye además la imposición de dos multas.",
+   "body": [
+    "Una magistrada de Palma ha dictado una condena de 22 meses de prisión contra una letrada por haber falsificado una diligencia de ordenación en el año 2023. La resolución judicial también contempla la imposición de dos sanciones económicas.",
+    "Según recoge la sentencia, los hechos delictivos consistieron en la invención intencionada de un número de procedimiento inexistente, así como en la creación de una fecha ficticia para la celebración del juicio."
+   ]
+  },
+  "ca": {
+   "title": "Una magistrada de Palma condemna una advocada per falsificar una diligència judicial",
+   "summary": "Una advocada ha estat condemnada a Palma a 22 mesos de presó per inventar un procediment i una data de judici. La resolució inclou a més la imposició de dues multes.",
+   "body": [
+    "Una magistrada de Palma ha dictat una condemna de 22 mesos de presó contra una lletrada per haver falsificat una diligència d'ordenació l'any 2023. La resolució judicial també preveu la imposició de dues sancions econòmiques.",
+    "Segons recull la sentència, els fets delictius van consistir en la invenció intencionada d'un número de procediment inexistent, així com en la creació d'una data fictícia per a la celebració del judici."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Condena de 22 meses de prisión y dos multas para una abogada.",
+    "ca": "Condemna de 22 mesos de presó i dues multes per a una advocada.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La letrada falsificó una diligencia inventando un procedimiento y fecha de juicio en 2023.",
+    "ca": "La lletrada va falsificar una diligència inventant un procediment i data de judici el 2023.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:44:35.040Z",
+  "slug": "una-magistrada-de-palma-condena-a-una-abogada-por-falsificar-una-e645d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/2d6d63de-e465-42a3-b6f0-f4ebaf9336c9_16-9-aspect-ratio_default_0_x889y395.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/30/condenada-abogada-falsificar-diligencia-inventandose-137915098.html"
+  }
+ },
+ {
+  "id": "ste40ed0fab9",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:00:53.000Z",
+  "articles": [
+   {
+    "id": "be2c49cbaff3",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/ibiza-despues-uvas-son-fiestas-137921188.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "¿Dónde vamos en Ibiza después de las uvas?: estas son todas las fiestas de Nochevieja",
+    "published": "2026-12-30T05:00:53.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:53.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:44:36.495Z",
+  "hidden": true
+ },
+ {
+  "id": "st94ffbb1b6d",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:00:46.000Z",
+  "articles": [
+   {
+    "id": "5654a461f854",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/llama-atencion-constatacion-parte-tecnicos-137918699.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Llama la atención: La constatación por parte de los técnicos de Ports IB de que el carril bici del paseo marítimo de Sant Antoni no lleva a ninguna parte",
+    "published": "2026-12-30T05:00:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:46.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:46:01.890Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "movilidad",
+  "es": {
+   "title": "Ports IB propone eliminar el carril bici del paseo marítimo de Sant Antoni",
+   "summary": "Los técnicos del ente portuario plantean retirar la vía ciclista debido a su falta de continuidad y al riesgo que supone para los peatones. El proyecto de reforma acumula más de quince meses de retraso.",
+   "body": [
+    "Los técnicos de Ports IB han determinado que el carril bici ubicado en el paseo marítimo de Sant Antoni carece de conexión en ambos extremos. Ante esta falta de continuidad, la propuesta planteada es su supresión definitiva para evitar situaciones de peligro hacia las personas que transitan a pie por la zona.",
+    "Asimismo, el proceso administrativo para la redacción del proyecto ha acumulado más de quince meses de demora en su adjudicación. De acuerdo con los plazos previstos en la planificación inicial, los trabajos sobre el terreno ya deberían haber comenzado."
+   ]
+  },
+  "ca": {
+   "title": "Ports IB proposa eliminar el carril bici del passeig marítim de Sant Antoni",
+   "summary": "Els tècnics de l'ens portuari plantegen retirar la via ciclista a causa de la manca de continuïtat i del risc per als vianants. El projecte de reforma acumula més de quinze mesos de retard.",
+   "body": [
+    "Els tècnics de Ports IB han determinat que el carril bici situat al passeig marítim de Sant Antoni no té connexió a cap dels dos extrems. Davant d'aquesta manca de continuïtat, la proposta plantejada és suprimir-lo de manera definitiva per evitar situacions de perill cap a les persones que caminen per la zona.",
+    "Així mateix, el procés administratiu per a la redacció del projecte ha acumulat més de quinze mesos de demora en la seva adjudicació. Segons els terminis establerts a la planificació inicial, els treballs sobre el terreny ja haurien d'estar en marxa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los técnicos de Ports IB constatan que el carril bici de Sant Antoni carece de continuidad por ambos extremos.",
+    "ca": "Els tècnics de Ports IB constaten que el carril bici de Sant Antoni no té continuïtat a cap dels dos extrems.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La solución propuesta por los técnicos es suprimir el carril bici al considerar que genera peligro para los peatones.",
+    "ca": "La solució proposada pels tècnics és suprimir el carril bici en considerar que genera perill per als vianants.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La redacción del proyecto ha tardado más de quince meses en adjudicarse, acumulando retrasos frente al calendario inicial.",
+    "ca": "La redacció del projecte ha trigat més de quinze mesos a adjudicar-se, acumulant retards respecte al calendari inicial.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:46:01.890Z",
+  "slug": "ports-ib-propone-eliminar-el-carril-bici-del-paseo-maritimo-de-sant-b1b6d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/dfc2d34d-4240-4107-99f9-bd261e9efdc9_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/30/llama-atencion-constatacion-parte-tecnicos-137918699.html"
+  }
+ },
+ {
+  "id": "stcf825f2f24",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:00:46.000Z",
+  "articles": [
+   {
+    "id": "24ae87569968",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/estampa-puerto-ibiza-seis-meses-137918697.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "La misma estampa en el puerto de Ibiza seis meses después",
+    "published": "2026-12-30T05:00:46.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:46.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:46:03.809Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Personas sin hogar siguen ocupando la costa junto al Muro en Ibiza",
+   "summary": "Imágenes recientes muestran que lonas y enseres continúan instalados en la zona rocosa bajo la caseta de la Marina, más de seis meses después de la primera información.",
+   "body": [
+    "La costa rocosa situada junto al Muro y la plaza de sa Riba, bajo la caseta de la Marina, sigue sirviendo de refugio a personas sin hogar en la ciudad de Ibiza. Según informa el Diario de Ibiza, las imágenes tomadas hace unos días muestran la presencia de lonas, bicicletas y otros enseres a escasos metros del mar.",
+    "Esta situación persiste más de seis meses después de que el mismo medio informara por primera vez de la ocupación de este espacio. La estampa descrita en la actualidad es similar a la documentada en la época anterior, manteniéndose la presencia de estos elementos en la zona."
+   ]
+  },
+  "ca": {
+   "title": "Persones sense llar continuen ocupant la costa al costat del Muro a Eivissa",
+   "summary": "Imatges recents mostren que llona i estris continuen instal·lats a la zona rocosa sota la caseta de la Marina, més de sis mesos després de la primera informació.",
+   "body": [
+    "La costa rocosa situada al costat del Muro i la plaça de sa Riba, sota la caseta de la Marina, continua servint de refugi a persones sense llar a la ciutat d'Eivissa. Segons informa el Diario de Ibiza, les imatges preses fa uns dies mostren la presència de llona, bicicletes i altres estris a pocs metres de la mar.",
+    "Aquesta situació persisteix més de sis mesos després que el mateix mitjà informés per primera vegada de l'ocupació d'aquest espai. L'estampa descrita actualment és similar a la documentada en l'època anterior, mantenint-se la presència d'aquests elements a la zona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La zona afectada es la costa rocosa junto al Muro y la plaza de sa Riba, bajo la caseta de la Marina.",
+    "ca": "La zona afectada és la costa rocosa al costat del Muro i la plaça de sa Riba, sota la caseta de la Marina.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Se observan lonas, bicicletas y otros enseres a escasos metros del mar.",
+    "ca": "S'observen llona, bicicletes i altres estris a pocs metres de la mar.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "La situación se mantiene más de seis meses después de la primera información publicada.",
+    "ca": "La situació es manté més de sis mesos després de la primera informació publicada.",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:46:03.809Z",
+  "slug": "personas-sin-hogar-siguen-ocupando-la-costa-junto-al-muro-en-ibiza-f2f24",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/70a163dc-ad1c-42e9-b2c9-6fe2c83302aa_16-9-aspect-ratio_default_1550263.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/30/estampa-puerto-ibiza-seis-meses-137918697.html"
+  }
+ },
+ {
+  "id": "stff2245722d",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:00:41.000Z",
+  "articles": [
+   {
+    "id": "39e720a0f6b2",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/plan-aeropuerto-ibiza-totalmente-incompatible-137915188.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "\"El plan para el aeropuerto de Ibiza es totalmente incompatible con nuestro discurso de contención\"",
+    "published": "2026-12-30T05:00:41.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:41.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:46:48.418Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El presidente del Consell de Ibiza rechaza ampliar el aeropuerto y decidirá su candidatura a principios de año",
+   "summary": "Vicent Marí considera que la dimensión actual del aeródromo es la adecuada y anunciará entre enero y febrero si opta a un tercer mandato al frente de la institución insular.",
+   "body": [
+    "El presidente del Consell de Ibiza, Vicent Marí, ha expresado su postura contraria a los planes previstos para el aeropuerto de la isla, al considerar que no se corresponden con la línea de contención que defiende la institución.",
+    "Según ha trasladado a Diario de Ibiza, Marí sostiene que el tamaño actual del recinto aeroportuario es el idóneo y que las actuaciones deben centrarse únicamente en la mejora de las instalaciones ya existentes.",
+    "Asimismo, respecto a su futuro político, el dirigente ha avanzado que comunicará durante los meses de enero o febrero si finalmente opta a encabezar la candidatura para presidir el gobierno insular por tercera vez."
+   ]
+  },
+  "ca": {
+   "title": "El president del Consell d'Eivissa rebutja ampliar l'aeroport i decidirà la seva candidatura a principi d'any",
+   "summary": "Vicent Marí considera que la dimensió actual de l'aeròdrom és l'adequada i anunciarà entre el gener i el febrer si opta a un tercer mandat al capdavant de la institució insular.",
+   "body": [
+    "El president del Consell d'Eivissa, Vicent Marí, ha manifestat la seva posició contrària als plans previstos per a l'aeroport de l'illa, en considerar que no s'ajusten a la línia de contenció que defensa la institució.",
+    "Segons ha explicat a Diario de Ibiza, Marí sosté que la mida actual del recinte aeroportuari és l'adient i que les actuacions s'han de limitar a la millora de les instal·lacions existents.",
+    "Així mateix, pel que fa al seu futur polític, el dirigent ha avançat que comunicarà durant els mesos de gener o febrer si finalment opta a encapçalar la candidatura per presidir el govern insular per tercera vegada."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Vicent Marí anunciará en enero o febrero si se postula a un tercer mandato en el Consell de Ibiza",
+    "ca": "Vicent Marí anunciarà al gener o al febrer si es postula a un tercer mandat al Consell d'Eivissa",
+    "sources": [
+     "diariodeibiza"
+    ]
+   },
+   {
+    "es": "Marí considera adecuada la dimensión actual del aeropuerto y aboga únicamente por mejorar las instalaciones existentes",
+    "ca": "Marí considera adequada la dimensió actual de l'aeroport i aposta únicament per millorar les instal·lacions existents",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:46:48.418Z",
+  "slug": "el-presidente-del-consell-de-ibiza-rechaza-ampliar-el-aeropuerto-y-5722d",
+  "status": "single",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/dc7d0b4b-5351-485c-8d6c-d98601f98f59_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/30/plan-aeropuerto-ibiza-totalmente-incompatible-137915188.html"
+  }
+ },
+ {
+  "id": "st37039d6654",
+  "createdAt": "2026-12-30T08:37:18.537Z",
+  "firstPublished": "2026-12-30T05:00:38.000Z",
+  "articles": [
+   {
+    "id": "205cf7602e71",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/vicent-mari-presidente-consell-ibiza-137914431.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Vicent Marí, presidente del Consell de Ibiza: \"Un tercio de las casas que se comercializaban ilegalmente en Ibiza han pasado al mercado residencial\"",
+    "published": "2026-12-30T05:00:38.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:38.000Z"
+ },
+ {
+  "id": "st1aff682083",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:35.000Z",
+  "articles": [
+   {
+    "id": "96111f72be76",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/son-cuatro-solares-sant-josep-137902121.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Estos son los cuatro solares donde Sant Josep quiere levantar 1.122 viviendas \"para residentes\"",
+    "published": "2026-12-30T05:00:35.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:35.000Z"
+ },
+ {
+  "id": "st784049d32f",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:34.000Z",
+  "articles": [
+   {
+    "id": "8540dccd0872",
+    "url": "https://www.diariodeibiza.es/opinion/2026/12/30/marta-torres-molina-navidad-rompe-sonometros-ibiza-137902872.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "La Navidad rompe sonómetros en Ibiza",
+    "published": "2026-12-30T05:00:34.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:34.000Z"
+ },
+ {
+  "id": "st4a3b31df9a",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:31.000Z",
+  "articles": [
+   {
+    "id": "d7505ee6608e",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/belen-alvite-educam-mon-no-existeix-137896926.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Belén Alvite, directora del Cepca: «Educam per a un món que no existeix»",
+    "published": "2026-12-30T05:00:31.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:31.000Z"
+ },
+ {
+  "id": "st1331095f69",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:30.000Z",
+  "articles": [
+   {
+    "id": "adb07049f7d2",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/30/ibiza-socorristas-playas-concurso-publico-137633840.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Ibiza vuelve a buscar socorristas para sus playas tras el fracaso del anterior concurso",
+    "published": "2026-12-30T05:00:30.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:30.000Z"
+ },
+ {
+  "id": "st0f92b838b7",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:28.000Z",
+  "articles": [
+   {
+    "id": "ee78f5b999cc",
+    "url": "https://www.mallorcadiario.com/asesinatos-violaciones-eco-sentencias-balance-judicial-2026-mallorca",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Asesinatos, violaciones y el eco de las sentencias: el balance judicial de 2026 en Mallorca",
+    "published": "2026-12-30T05:00:28.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:28.000Z"
+ },
+ {
+  "id": "st7a10b8d1e0",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:00.000Z",
+  "articles": [
+   {
+    "id": "2bc1eaf4d133",
+    "url": "https://www.noudiari.es/local-ibiza/la-fiscal-de-area-de-ibiza-senala-que-el-ocio-nocturno-y-la-crisis-de-la-vivienda-marcan-la-delincuencia-en-la-isla/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "La Fiscal de Área de Ibiza señala que el ocio nocturno y la crisis de la vivienda marcan la delincuencia en la isla",
+    "published": "2026-12-30T05:00:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:00.000Z"
+ },
+ {
+  "id": "st397657d3ec",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T05:00:00.000Z",
+  "articles": [
+   {
+    "id": "178537234f53",
+    "url": "https://www.noudiari.es/opinion-ibiza/fer-de-les-festes-i-de-lany-que-ve-una-illa-millor-per-inma-saranova-directora-dibiza-formentera-preservation/",
+    "sourceId": "noudiari",
+    "lang": "es",
+    "title": "Fer de les festes, i de l’any que ve, una illa millor, per Inma Saranova, directora d’Ibiza & Formentera Preservation",
+    "published": "2026-12-30T05:00:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T05:00:00.000Z"
+ },
+ {
+  "id": "sted66d8a6d2",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "11c53e784ee7",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/30/2779079/hallan-cadaver-hombre-anos-llevaba-menos-cuatro-dias-muerto-casa-arenal.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Hallan el cadáver de un hombre de 70 años que llevaba al menos cuatro días muerto en su casa de s’Arenal",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st6423dcae96",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "b9e8347604be",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/30/2779063/cita-primera-para-abrir-nuevo-ano.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Una cita de Primera para abrir el nuevo año",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stfd17b2f878",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "c847d0dc064b",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/12/30/2779051/llibres-colom-nueva-etapa-celebra-una-fiesta.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Llibres Colom da el ‘sus’ a su nueva etapa y lo celebra con una fiesta",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stb6f40b9f83",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "106138c5c115",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/12/30/2779049/actor-leonardo-sbaraglia-recala-palma-dias-perfectos.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El actor Leonardo Sbaraglia recala en Palma con ‘Los días perfectos’",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stbefdf6145a",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "3c96b5522940",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2779047/vox-aparta-canadas-deja-melina-merki-como-unica-negociadora-govern.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Vox aparta a Cañadas y deja a Melina Merki como única negociadora con el Govern",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st85f8ec6fea",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "1f497c05ca73",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/30/2779031/andratx-proyecta-reforma-integral-del-casal-joves-teulera.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Andratx proyecta la reforma integral del Casal de Joves de Sa Teulera",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st912f407f7c",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "e70657699cab",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/30/2778973/ciudad-queda-este-2026-las-tradicionales-campanadas-fin-ano.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Manacor se queda sin campanadas",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st133bb13394",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "445c1dff2427",
+    "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/30/2778935/vacaciones-permiten-realizar-obras-muy-reclamadas-ceip-pere-rossello-oliver.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Las vacaciones permiten realizar obras muy reclamadas en el CEIP Pere Rosselló i Oliver",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stc1b112c0ca",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "00d766f21cba",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778919/aena-encarece-obra-electrica-evitara-apagones-aeropuerto.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "AENA encarece un 78 % la obra eléctrica que evitará apagones en el aeropuerto de Son Sant Joan",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st9ce6ed5d43",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "51c25ecb3332",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778917/pollenca-antartida-experiencia-espera-medico-mallorquin-jaume-ponce.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "De Pollença a la Antártida, la experiencia que espera al médico mallorquín Jaume Ponce",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st5573d891c6",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "c081efa75a6a",
+    "url": "https://www.ultimahora.es/opinion/tribuna/2026/12/30/2778907/cuando-quedarse-casa-tambien-cuidar-navidad-frente-virus-respiratorios.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Cuando quedarse en casa también es cuidar: la Navidad frente a los virus respiratorios",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "sta91b1e1710",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "4339e20de728",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/30/2778883/llamativos-restos-acto-vandalico-fachada-del-consolat-mar.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los llamativos restos de un acto vandálico en la fachada del Consolat de Mar",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st67146899e0",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "bdb34d0dd703",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/30/2778835/limpian-despejan-vertedero-autovia-manacor-altura-son-gual.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Limpian y despejan el vertedero de la autovía de Manacor a la altura de Son Gual",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stab12f7fd70",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "f967b59a1c94",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778809/ataque-armado-contra-objetivo-militar-territorio-cubano-ilegal-pero-trump-actua-total-impunidad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Margalida Capellà Roig: «Ni Estados Unidos ni Cuba reconocen los órganos de Justicia internacional, la vía jurisdiccional es imposible»",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st5728a74ab9",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "664a2d34d67f",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778617/por-fin-hizo-luz-alumbrado-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Por fin se hizo la luz, el alumbrado de Palma cumple 215 años",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stc6a13ba06d",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "562bd7162b0d",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778579/mallorca-busca-jovenes-para-participar-intercambio-europeo-todos-gastos-pagados.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Mallorca busca jóvenes para participar en un intercambio europeo con todos los gastos pagados",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "stf68b3b1925",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "2c111e3564fc",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/30/2701215/familia-mallorca-convierte-coches-teledirigidos-maquinas-derrapar.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La familia de Mallorca que convierte los coches teledirigidos en máquinas de derrapar",
+    "published": "2026-12-30T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "sta02d22b2f6",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:00.000Z",
+  "articles": [
+   {
+    "id": "398a7d1c93c8",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/12/30/2778969/oscar-bernacer-triunfa-netflix-eixam-aspira-goya-als-poalets.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Óscar Bernàcer triunfa en Netflix con ‘Eixam’ y aspira al Goya con ‘No als poalets’",
+    "published": "2026-12-30T03:48:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:00.000Z"
+ },
+ {
+  "id": "stf4cb2684d3",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:00.000Z",
+  "articles": [
+   {
+    "id": "9c9c879bd7ae",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/30/2778413/bobby-fischer-mallorca-plena-guerra-fria-interzonal-lanzo-titulo-mundial-leyenda-del-ajedrez.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Bobby Fischer y Mallorca en plena Guerra Fría: el Interzonal que le lanzó al título mundial y a la leyenda del ajedrez",
+    "published": "2026-12-30T03:48:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:00.000Z"
+ },
+ {
+  "id": "ste77ad4bd9f",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T03:48:00.000Z",
+  "articles": [
+   {
+    "id": "9df95e034ec8",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/30/2753383/nochevieja-palma-asi-seran-campanadas-cort.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Nochevieja en Palma: todo lo que tienes que saber de las Campanadas en Cort",
+    "published": "2026-12-30T03:48:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:00.000Z"
+ },
+ {
+  "id": "st2767322f19",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "5f5bf0a3ff66",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2779013/vivienda-vive-escalada-inasumible-precio-crece-desde-estallo-burbuja.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La vivienda vive una escalada inasumible y el precio crece un 121 % desde que estalló la burbuja",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "bca3730e263c",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/30/2779013/vivienda-vive-escalada-inasumible-precio-crece-desde-estallo-burbuja.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La vivienda vive una escalada inasumible y el precio crece un 121 % desde que estalló la burbuja",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "std7f1c5d564",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "af3e6ffbcee3",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778939/gasolina-llega-fin-ano-precio-mas-bajo-desde-crisis-oriente-medio.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La gasolina llega a fin de año con su precio más bajo desde la crisis de Oriente Medio",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "ac74d1c642d5",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/30/2778939/gasolina-llega-fin-ano-precio-mas-bajo-desde-crisis-oriente-medio.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La gasolina llega a fin de año con su precio más bajo desde la crisis de Oriente Medio",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stbb3cc00e79",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "0ec0b65f6c4d",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/30/2778073/rituales-nochevieja-trucos-para-atraer-suerte-dinero-amor-2027.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Rituales de Nochevieja: los trucos para atraer la suerte, el dinero y el amor en 2027",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "8c39683c494b",
+    "url": "https://www.menorca.info/actualidad/dudas-respuestas/2026/12/30/2778073/rituales-nochevieja-trucos-para-atraer-suerte-dinero-amor-2027.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Rituales de Nochevieja: los trucos para atraer la suerte, el dinero y el amor en 2027",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st8f42afe5ba",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "35465bf86ab8",
+    "url": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/30/2776631/oficial-gobierno-cambia-normas-partir-del-enero-2027-sube-importe-pensiones-minimas-jubilacion.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Ya es oficial: el Gobierno cambia las normas y, a partir del 1 de enero de 2027, sube el importe de las pensiones mínimas de jubilación",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "392dd58fcd48",
+    "url": "https://www.menorca.info/actualidad/dudas-respuestas/2026/12/30/2776631/oficial-gobierno-cambia-normas-partir-del-enero-2027-sube-importe-pensiones-minimas-jubilacion.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Ya es oficial: el Gobierno cambia las normas y, a partir del 1 de enero de 2027, sube el importe de las pensiones mínimas de jubilación",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st3293d73a6d",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "8cba0d180906",
+    "url": "https://www.ultimahora.es/xaloc/tendencias/2026/12/30/2776529/burrito-mas-viral-tiktok-boniato-lleva-aguacate-queso.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El burrito más viral de Tiktok es de boniato y lleva aguacate y queso",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "e7298dc5f9d6",
+    "url": "https://www.menorca.info/actualidad/virales-1/2026/12/30/2776529/burrito-mas-viral-tiktok-boniato-lleva-aguacate-queso.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El burrito más viral de Tiktok es de boniato y lleva aguacate y queso",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st9e45b44c08",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ce0152f52418",
+    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/30/2779107/bernat-hay-navidad.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "En Bernat, todo un icono de la Navidad en Maó que sobrevive al paso de tiempo",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st437ed8124b",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "cdceb9a38648",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/12/30/2779099/incendio-cobertizo-del-cami-son-aiet-moviliza-bomberos-ciutadella.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Un incendio originado en un cobertizo del Camí de Son Aiet moviliza a los bomberos de Ciutadella",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stb5a3fc84c2",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "850c67f00efb",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/30/2779097/ocim-deleita-ingresados-del-mateu-orfila-concierto-fin-ano.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La OCIM deleita a los ingresados del ‘Mateu Orfila’ con su concierto de Fin de Año",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stdd4d14d611",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "e0e390297ee8",
+    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/30/2779085/brindis-impensable-bintalfa.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Un brindis impensable en Bintalfa: llegar a las campanadas igual que el último Hestia",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st72d4a9d386",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "2b46c41d077c",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779067/conexion-electrica-para-buques-esta-punto-para-entrar-servicio.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La conexión eléctrica para 'enchufar' los ferris a tierra está a punto para entrar en servicio",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st2e1ef20c1c",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "254d19ef9c12",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779057/partida-ayudas-para-estancias-centros-terapeuticos-queda-corta.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Las ayudas para pagar estancias en centros terapéuticos de fuera de Menorca se quedan cortas",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st488e289615",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "f66ceda790b2",
+    "url": "https://www.menorca.info/deportes/voleibol/2026/12/30/2779029/avarca-menorca-afronta-dos-meses-decisivos-para-conquistar-liga-iberdrola-copa-reina.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Avarca afronta dos meses decisivos para conquistar la Liga Iberdrola y la Copa de la Reina",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st3d1d1bb7a7",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "b87e537cdc93",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779025/habana-puerto-durante-medio-siglo-dio-comer-zapateros-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Habana, el puerto que durante medio siglo dio de comer a los zapateros de Menorca",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st3ada906433",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "022539ca0afc",
+    "url": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/30/2779009/hace-casi-semana-apareciera-calle-sant-jordi-del-centro-mao.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Que hace casi una semana apareciera en la calle Sant Josep del centro de Maó…",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stc389ee8b54",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "e751b409acc3",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/30/2779001/pasion-vega-cine-almodovar-canciones-son-casi-como-personaje.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Pasión Vega: «En el cine de Almodóvar, las canciones son casi como un personaje»",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st3006a8f1f4",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "fca6209fb570",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/12/30/2778977/policia-nacional-obligada-indemnizar-agente-ciutadella-iba-paisano-por-vestuario.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Policía Nacional, obligada a indemnizar a un agente de Ciutadella que iba de paisano por el vestuario",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stae1408301a",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "34432ce45604",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/30/2778951/sergi-bagur-cierra-2026-una-plata-internacional-world-tennis-beach-gran-canaria.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Sergi Bagur cierra 2026 con una plata internacional en el World Tennis Beach de Gran Canaria",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "st3eb76ea3cd",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "de0419d527fb",
+    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/30/2778927/menorca-estrenara-2027-primera-liga-baloncesto-veteranos-seis-municipios-participantes.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca estrenará en 2027 su primera liga de baloncesto de veteranos con seis municipios",
+    "published": "2026-12-30T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
+ },
+ {
+  "id": "stc7997a20de",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "0c41d061bbb7",
+    "url": "https://www.ultimahora.es/opinion/editorial/2026/12/30/2779169/vivienda-priorizar-derecho-residencial-balears.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Vivienda: priorizar el derecho residencial en Balears",
+    "published": "2026-12-30T03:48:01.000Z"
+   },
+   {
+    "id": "92731a995b37",
+    "url": "https://www.menorca.info/opinion/editorial/2026/12/30/2779129/politica-vivienda-priorizar-derecho-residentes-balears.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Política de vivienda: priorizar el derecho de los residentes en Balears",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "9c6a30825612",
+    "url": "https://www.periodicodeibiza.es/opinion/editorial/2026/12/30/2779131/vivienda-priorizar-derecho-residencial-baleares.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Vivienda: priorizar el derecho residencial en Baleares",
+    "published": "2026-12-30T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z"
+ },
+ {
+  "id": "st79c55c0931",
+  "createdAt": "2026-12-30T08:37:18.538Z",
+  "firstPublished": "2026-12-30T02:58:01.000Z",
+  "articles": [
+   {
+    "id": "955008647ec8",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/30/2779157/sant-jordi-mueve-ritmo-country-casetas-navidenas.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sant Jordi se mueve a ritmo de country en sus casetas navideñas",
+    "published": "2026-12-30T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-30T02:58:01.000Z"
+ },
+ {
   "id": "st118c05783f",
   "createdAt": "2026-12-30T01:19:29.161Z",
   "firstPublished": "2026-12-29T20:29:16.000Z",
@@ -181,7 +1491,10 @@
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20746641_1.webp",
    "sourceId": "ib3",
    "articleUrl": "https://ib3.org/cap-dany-amb-seny-i-seguretat-consubal-alerta-dels-locals-no-preparats-per-acollir-festes"
-  }
+  },
+  "distinctFrom": [
+   "st070daba0f6"
+  ]
  },
  {
   "id": "st8a33c54671",
@@ -262,7 +1575,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4908303.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/29/2779143/medio-centenar-personas-reunen-ibiza-apoyo-cuba.html"
-  }
+  },
+  "distinctFrom": [
+   "sta140613640"
+  ]
  },
  {
   "id": "stc461cbfc0f",
@@ -414,7 +1730,11 @@
    "url": "https://db.gsstatic.es/sfAttachPlugin/267599.webp",
    "sourceId": "dbalears",
    "articleUrl": "https://www.dbalears.cat/balears/habitatge/2026/12/29/425301/mort-home-posa-relleu-greu-problema-barraquisme-palma.html"
-  }
+  },
+  "distinctFrom": [
+   "st31fc5a977a",
+   "stf531b2767c"
+  ]
  },
  {
   "id": "st2bf4b37bd2",
@@ -551,7 +1871,11 @@
    "url": "https://static1.ara.cat/clip/985f3587-f469-4b5b-8e5f-fead89abd2c9_source-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/municipi-renova-l-espai-public-millorar-qualitat-vida-dels-veins_1_5946577.html"
-  }
+  },
+  "distinctFrom": [
+   "stc5a194490d",
+   "st3b8db62509"
+  ]
  },
  {
   "id": "st7ef833530e",
@@ -573,10 +1897,26 @@
     "lang": "ca",
     "title": "El Govern reconeix a Maó 73 víctimes franquistes de la Guerra Civil",
     "published": "2026-12-29T20:12:12.000Z"
+   },
+   {
+    "id": "b75f6bfdfac8",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779069/cala-figuera-graba-memoria-victimas-del-atlante-animo-juzgar-pasado.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cala Figuera graba la memoria de las víctimas del 'Atlante' «sin ánimo de juzgar el pasado»",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "5910c631d606",
+    "url": "https://www.menorca.info/opinion/firmas-del-dia/2026/12/30/2778509/els-nostres-morts-els-morts-dels-altres.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Els nostres morts i els morts dels altres",
+    "published": "2026-12-30T02:59:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-29T20:12:12.000Z",
+  "lastArticleAt": "2026-12-30T02:59:01.000Z",
   "model": "groq/openai/gpt-oss-20b",
   "writtenAt": "2026-12-30T01:20:25.631Z",
   "islands": [
@@ -719,10 +2059,81 @@
     "lang": "es",
     "title": "MegaSport amplía su equipamiento deportivo con 92 nuevas máquinas de entrenamiento",
     "published": "2026-12-29T18:23:08.000Z"
+   },
+   {
+    "id": "e798c1783163",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/30/2779177/megasport-incorpora-nuevas-maquinas-entrenamiento-equipamiento-deportivo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "MegaSport incorpora 92 nuevas máquinas de entrenamiento a su equipamiento deportivo",
+    "published": "2026-12-30T07:12:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T18:23:08.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T07:12:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-30T08:41:16.151Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "MegaSport incorpora 92 nuevas máquinas de entrenamiento a sus instalaciones",
+   "summary": "El club deportivo MegaSport, perteneciente al Grupo Cursach, ha añadido 92 equipos de entrenamiento a su oferta, ampliando la zona exterior de fuerza de 800 m².",
+   "body": [
+    "MegaSport ha incorporado 92 nuevas máquinas de entrenamiento a sus instalaciones en Mallorca. Los equipos, de las marcas Gym80, Panatta, Nautilus y Life Fitness, llegan tras la reciente apertura de una zona exterior de fuerza de 800 m².",
+    "Según el medio Última Hora, el club ya contaba con más de 500 máquinas antes de esta inversión, lo que refuerza su compromiso de ofrecer a los socios un equipamiento de alto nivel."
+   ]
+  },
+  "ca": {
+   "title": "MegaSport incorpora 92 noves màquines d’entrenament a les seves instal·lacions",
+   "summary": "El club esportiu MegaSport, del Grup Cursach, ha afegit 92 equips d’entrenament a la seva oferta, ampliant la zona exterior de força de 800 m².",
+   "body": [
+    "MegaSport ha incorporat 92 noves màquines d’entrenament a les seves instal·lacions a Mallorca. Els equips, de les marques Gym80, Panatta, Nautilus i Life Fitness, arriben després de la recent obertura d’una zona exterior de força de 800 m².",
+    "Segons el diari Última Hora, el club ja comptava amb més de 500 màquines abans d’aquesta inversió, reforçant el seu compromís d’oferir als socis un equipament d’alt nivell."
+   ]
+  },
+  "facts": [
+   {
+    "es": "92 nuevas máquinas de entrenamiento",
+    "ca": "92 noves màquines d’entrenament",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Marcas: Gym80, Panatta, Nautilus y Life Fitness",
+    "ca": "Marques: Gym80, Panatta, Nautilus i Life Fitness",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Zona exterior de fuerza de 800 m²",
+    "ca": "Zona exterior de força de 800 m²",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Más de 500 máquinas antes de la incorporación",
+    "ca": "Més de 500 màquines abans de la incorporació",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:41:16.151Z",
+  "slug": "megasport-incorpora-92-nuevas-maquinas-de-entrenamiento-a-sus-9a950",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4908365.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/sociedad/2026/12/30/2779177/megasport-incorpora-nuevas-maquinas-entrenamiento-equipamiento-deportivo.html"
+  }
  },
  {
   "id": "stc76d595cc3",
@@ -1130,51 +2541,69 @@
     "lang": "es",
     "title": "Ibiza suspende la recogida de enseres voluminosos en Nochevieja y Año Nuevo",
     "published": "2026-12-29T16:34:02.000Z"
+   },
+   {
+    "id": "a4d4e055859b",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/30/2779155/mucha-atencion-suspendida-recogida-muebles-otros-enseres-ibiza-nochevieja-ano-nuevo.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Mucha atención: suspendida la recogida de muebles y otros enseres en Ibiza en Nochevieja y Año Nuevo",
+    "published": "2026-12-30T02:58:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-29T19:00:18.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-29T19:58:06.890Z",
+  "lastArticleAt": "2026-12-30T02:58:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:39:35.294Z",
   "islands": [
    "ibiza"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "Ibiza suspende la recogida de enseres voluminosos en Nochevieja y Año Nuevo",
-   "summary": "El Ayuntamiento de Ibiza ha anunciado la suspensión del servicio de recogida de objetos voluminosos los días 31 de diciembre de 2026 y 1 de enero de 2027, coincidiendo con las fiestas de fin de año.",
+   "title": "El Ayuntamiento de Ibiza suspende la recogida de enseres voluminosos en Nochevieja y Año Nuevo",
+   "summary": "El servicio de recogida de muebles y objetos voluminosos por barrios no operará los días 31 de diciembre de 2026 y 1 de enero de 2027.",
    "body": [
-    "El Ayuntamiento de Ibiza informó que el servicio de recogida de enseres voluminosos por barrios quedará suspendido los 31 de diciembre de 2026 y el 1 de enero de 2027. La medida se adoptó para evitar interrupciones durante las celebraciones de Nochevieja y Año Nuevo.",
-    "Según el medio Noudiari, la suspensión coincide con la tradición en algunos lugares, como Nápoles o Sicilia, de desechar objetos voluminosos en la víspera de Año Nuevo. Sin embargo, la información de Noudiari se limita a describir la costumbre y no aporta datos adicionales sobre la suspensión del servicio en Ibiza."
+    "El Ayuntamiento de Ibiza ha comunicado la suspensión del servicio de recogida de enseres voluminosos por barrios durante las fiestas de fin de año. Esta medida afectará específicamente a los días 31 de diciembre de 2026 y 1 de enero de 2027, coincidiendo con las celebraciones de Nochevieja y Año Nuevo.",
+    "La decisión municipal busca gestionar la logística del servicio en fechas de alta demanda y festividad. Según informa Noudiari, esta suspensión es relevante para quienes planean deshacerse de muebles u objetos antiguos, dado que en otras regiones de Europa, como Nápoles o Sicilia, es tradición arrojarlos por la ventana en Nochevieja, práctica que no está permitida ni recogida en Ibiza en estas fechas."
    ]
   },
   "ca": {
-   "title": "Ibiza suspèn la recollida d’enseres voluminosos en la Nit de Cap d’Any i l’Any Nou",
-   "summary": "L'Ajuntament d'Ibiza ha anunciat la suspensió del servei de recollida d'objectes voluminosos els dies 31 de desembre de 2026 i 1 de gener de 2027, coincidint amb les festes de cap d'any.",
+   "title": "L'Ajuntament d'Eivissa suspendrà la recollida d'enseres voluminosos a Cap d'Any",
+   "summary": "El servei de recollida de mobles i objectes voluminosos per barris no operarà els dies 31 de desembre de 2026 i 1 de gener de 2027.",
    "body": [
-    "L'Ajuntament d'Ibiza ha comunicat que el servei de recollida d’enseres voluminosos per barris quedarà suspès el 31 de desembre de 2026 i el 1 de gener de 2027. La decisió s'ha pres per evitar interrupcions durant les celebracions de la Nit de Cap d'Any i l'Any Nou.",
-    "Segons Noudiari, la suspensió coincideix amb la tradició en alguns llocs, com Nàpols o Sicília, de llençar objectes voluminosos a la vora de la nit de Cap d'Any. No obstant això, aquest mitjà només descriu la costumança i no aporta dades addicionals sobre la suspensió del servei a Ibiza."
+    "L'Ajuntament d'Eivissa ha comunicat la suspensió del servei de recollida d'enseres voluminosos per barris durant les festivitats de final d'any. Aquesta mesura afectarà específicament els dies 31 de desembre de 2026 i 1 de gener de 2027, coincidint amb les celebracions de Cap d'Any i el primer dia de l'any.",
+    "La decisió municipal pretén gestionar la logística del servei en dates de alta demanda i festiu. Segons informa Noudiari, aquesta suspensió és rellevant per a qui tingui previst desfer-se de mobles o objectes antics, atès que en altres regions d'Europa, com Nàpols o Sicília, és tradició llençar-los per la finestra a Cap d'Any, pràctica que no està permesa ni recollida a Eivissa en aquestes dates."
    ]
   },
   "facts": [
    {
-    "es": "El servicio de recogida de enseres voluminosos quedará suspendido el 31‑12‑2026 y el 01‑01‑2027",
-    "ca": "El servei de recollida d’enseres voluminosos quedarà suspès el 31‑12‑2026 i el 01‑01‑2027",
+    "es": "El Ayuntamiento de Ibiza suspende la recogida de enseres voluminosos por barrios.",
+    "ca": "L'Ajuntament d'Eivissa suspendrà la recollida d'enseres voluminosos per barris.",
     "sources": [
-     "diariodeibiza"
+     "diariodeibiza",
+     "periodicodeibiza"
     ]
    },
    {
-    "es": "La suspensión se produce durante las celebraciones de Nochevieja y Año Nuevo",
-    "ca": "La suspensió es produeix durant les celebracions de la Nit de Cap d’Any i l’Any Nou",
+    "es": "La suspensión se aplica los días 31 de diciembre de 2026 y 1 de enero de 2027.",
+    "ca": "La suspensió s'aplica els dies 31 de desembre de 2026 i 1 de gener de 2027.",
     "sources": [
-     "diariodeibiza"
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "La medida coincide con las celebraciones de Nochevieja y Año Nuevo.",
+    "ca": "La mesura coincideix amb les celebracions de Cap d'Any i el primer dia de l'any.",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-29T19:58:06.890Z",
+  "updatedAt": "2026-12-30T08:39:35.294Z",
   "slug": "ibiza-suspende-la-recogida-de-enseres-voluminosos-en-nochevieja-y-ano-af06b",
   "status": "verified",
   "image": {
@@ -1198,10 +2627,75 @@
     "lang": "es",
     "title": "El Pla recibe casi 600.000 euros para costear el suministro de agua en camiones cisterna",
     "published": "2026-12-29T16:30:00.000Z"
+   },
+   {
+    "id": "5999899d6f36",
+    "url": "https://www.diariodemallorca.es/part-forana/2026/12/30/pla-teme-grave-crisis-hidrica-137913196.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Pla teme una grave crisis hídrica en 2027 tras gastar 600.000 euros en camiones cisterna",
+    "published": "2026-12-30T05:00:38.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T16:30:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:38.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:42:29.729Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "El Govern otorga 667.000 euros para financiar el transporte de agua en camiones cisterna",
+   "summary": "La Conselleria de la Mar i del Cicle de l'Aigua concede ayudas a cuatro entidades locales de Mallorca para paliar los costes del suministro hídrico por la sequía.",
+   "body": [
+    "El Govern balear ha aprobado una partida de 667.710,59 euros destinada a compensar los gastos por el transporte de agua mediante camiones cisterna durante 2026. Estas ayudas se dirigen a municipios de menos de 5.000 habitantes que se encuentran en situación de alerta o prealerta a causa de la sequía.",
+    "La Mancomunitat del Pla es la principal perceptora de estos fondos, con una asignación de 592.681,79 euros, lo que representa cerca del 89 % de la cuantía global concedida. El resto de las ayudas se distribuye entre los ayuntamientos de Banyalbufar, Deià y Puigpunyent, que también recurrieron a este sistema de abastecimiento de emergencia."
+   ]
+  },
+  "ca": {
+   "title": "El Govern atorga 667.000 euros per finançar el transport d'aigua en camions cisterna",
+   "summary": "La Conselleria de la Mar i del Cicle de l'Aigua concedeix ajuts a quatre entitats locals de Mallorca per pal·liar els costos del subministrament hídric per la sequera.",
+   "body": [
+    "El Govern balear ha aprovat una partida de 667.710,59 euros destinada a compensar les despeses pel transport d'aigua mitjançant camions cisterna durant el 2026. Aquests ajuts s'adrecen a municipis de menys de 5.000 habitants que es troben en situació d'alerta o prealerta a causa de la sequera.",
+    "La Mancomunitat del Pla és la principal perceptora d'aquests fons, amb una assignació de 592.681,79 euros, fet que representa prop del 89 % de la quantia global concedida. La resta dels ajuts es distribueix entre els ajuntaments de Banyalbufar, Deià i Puigpunyent, que també varen recórrer a aquest sistema de proveïment d'emergència."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Govern concede ayudas por un importe total de 667.710 euros para sufragar el suministro de agua en camiones cisterna.",
+    "ca": "El Govern concedeix ajuts per un import total de 667.710 euros per sufragar el subministrament d'aigua en camions cisterna.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La Mancomunitat del Pla recibe 592.681,79 euros, cerca del 89 % de los fondos.",
+    "ca": "La Mancomunitat del Pla rep 592.681,79 euros, prop del 89 % dels fons.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Los ayuntamientos de Banyalbufar, Deià y Puigpunyent también figuran entre los beneficiarios.",
+    "ca": "Els ajuntaments de Banyalbufar, Deià i Puigpunyent també figuren entre els beneficiaris.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:42:29.729Z",
+  "slug": "el-govern-otorga-667-000-euros-para-financiar-el-transporte-de-agua-de0da",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/20e89263-9d46-439d-83a6-d5147473c07c_16-9-aspect-ratio_default_0_x476y179.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/part-forana/2026/12/30/pla-teme-grave-crisis-hidrica-137913196.html"
+  }
  },
  {
   "id": "std52da88e47",
@@ -1215,10 +2709,82 @@
     "lang": "es",
     "title": "El Teatre Principal de Palma agota las entradas para el espectáculo familiar 'Gota'",
     "published": "2026-12-29T16:27:17.000Z"
+   },
+   {
+    "id": "b86766120781",
+    "url": "https://www.ultimahora.es/noticias/cultura/2026/12/30/2779053/gota-logra-octavo-sold-out-temporada-para-principal-palma.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "‘Gota’ logra el octavo ‘sold out’ de la temporada para el Principal de Palma",
+    "published": "2026-12-30T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T16:27:17.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:42:31.763Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Teatre Principal de Palma agota las entradas para el espectáculo familiar 'Gota'",
+   "summary": "La obra 'Gota' ha conseguido el octavo agotamiento de localidades de la temporada en el teatro palmesano.",
+   "body": [
+    "El Teatre Principal de Palma ha colgado el cartel de entradas agotadas por octava vez esta temporada. Según informa Última Hora, el espectáculo que ha logrado este respaldo del público es 'Gota', que ya no dispone de localidades para las funciones previstas para el sábado 2 y el domingo 3 de enero.",
+    "Se trata de una propuesta familiar creada por Yves Sheriff, dirigida por Leandre Ribera e interpretada por Txema Muñoz. La obra está recomendada para niños a partir de seis años.",
+    "Mallorcadiario añade que la propuesta ha recibido numerosos premios, entre los que destacan el Max y el premio Fetén, ambos otorgados al mejor espectáculo de calle de 2026."
+   ]
+  },
+  "ca": {
+   "title": "El Teatre Principal de Palma esgota les entrades per a l'espectacle familiar 'Gota'",
+   "summary": "L'obra 'Gota' ha aconseguit la vuitena vegada que s'esgoten les localitats d'aquesta temporada al teatre palmesà.",
+   "body": [
+    "El Teatre Principal de Palma ha penjat el cartell d'entrades esgotades per vuitena vegada aquesta temporada. Segons informa Última Hora, l'espectacle que ha aconseguit aquest suport del públic és 'Gota', que ja no té localitats disponibles per a les funcions previstes el dissabte 2 i la diumenge 3 de gener.",
+    "Es tracta d'una proposta familiar creada per Yves Sheriff, dirigida per Leandre Ribera i interpretada per Txema Muñoz. L'obra està recomanada per a nens a partir de sis anys.",
+    "Mallorcadiario afegeix que la proposta ha rebut nombrosos premis, entre els quals destaquen el Max i el premi Fetén, atorgats a la millor obra de carrer de 2026."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Es el octavo agotamiento de entradas de la temporada en el Teatre Principal de Palma.",
+    "ca": "És la vuitena vegada que s'esgoten les entrades de la temporada al Teatre Principal de Palma.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Las funciones agotadas son para el sábado 2 y el domingo 3 de enero.",
+    "ca": "Les funcions esgotades són per al dissabte 2 i la diumenge 3 de gener.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La obra es creada por Yves Sheriff, dirigida por Leandre Ribera e interpretada por Txema Muñoz.",
+    "ca": "L'obra és creada per Yves Sheriff, dirigida per Leandre Ribera i interpretada per Txema Muñoz.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La obra ha ganado el Max y el premio Fetén al mejor espectáculo de calle de 2026.",
+    "ca": "L'obra ha guanyat el Max i el premi Fetén a la millor obra de carrer de 2026.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:42:31.763Z",
+  "slug": "el-teatre-principal-de-palma-agota-las-entradas-para-el-espectaculo-88e47",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4908081.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/cultura/2026/12/30/2779053/gota-logra-octavo-sold-out-temporada-para-principal-palma.html"
+  }
  },
  {
   "id": "sta8932f41d4",
@@ -1419,10 +2985,18 @@
     "lang": "es",
     "title": "Son Blanc: una estación marítima a la altura del primer puerto de Menorca por tráfico de pasajeros",
     "published": "2026-12-29T14:55:00.000Z"
+   },
+   {
+    "id": "fe4814dfa8a1",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779059/estacion-maritima-para-600000-pasajeros-ano-ports-desvela-gran-proyecto-para-son-blanc.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Una estación marítima para 600.000 pasajeros al año: Ports desvela su gran proyecto para Son Blanc",
+    "published": "2026-12-30T02:59:01.000Z"
    }
   ],
   "needsWrite": true,
-  "lastArticleAt": "2026-12-29T14:55:00.000Z"
+  "lastArticleAt": "2026-12-30T02:59:01.000Z"
  },
  {
   "id": "st4fb513c1fc",
@@ -1461,80 +3035,69 @@
     "lang": "es",
     "title": "La Gran Tómbola de Comercio entrega el lingote de oro al ganador de esta edición",
     "published": "2026-12-29T20:53:15.000Z"
+   },
+   {
+    "id": "36eeb0c91d41",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/gran-tombola-comerc-pimeco-cierra-cuadruplicando-premios-137906651.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "La Gran Tómbola del Comerç de PIMECO cierra la edición de este año cuadruplicando premios",
+    "published": "2026-12-30T05:00:00.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-29T20:53:15.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-30T01:20:23.003Z",
+  "lastArticleAt": "2026-12-30T05:00:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-30T08:39:31.269Z",
   "islands": [
    "mallorca"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "PIMECO entrega un lingote de oro de 100 gramos al ganador de la tómbola",
-   "summary": "PIMECO entregó un lingote de 100 gramos de oro a la ganadora de la segunda edición de la tómbola, mientras que otro medio afirma que el premio fue de 10 gramos.",
+   "title": "Pimeco entrega lingote de oro al ganador de la Gran Tómbola",
+   "summary": "El organismo de comercio de Mallorca entregó un lingote de oro al ganador de la segunda edición de la Gran Tómbola, aunque los medios difieren en el peso del premio.",
    "body": [
-    "El organismo PIMECO entregó este martes un lingote de 100 gramos de oro, valorado en 1 200 euros, al ganador de la segunda edición de la tómbola organizada para fomentar el comercio local. Según la fuente ibarica, la competición contó con la participación de unos 400 comercios de 23 municipios.",
-    "Sin embargo, Mallorcadiario.com informa que el premio fue un lingote de 10 gramos, obtenido en un rasca de la carnicería Bonni, y que la entrega contó con la presencia de PIMECO y del Consell de Mallorca. La diferencia en el peso y el valor del lingote constituye una contradicción entre las dos fuentes."
+    "La entidad Pimeco, con el apoyo del Consell de Mallorca, realizó la entrega del lingote de oro al ganador de la Gran Tómbola de Comercio. Según IB3 Notícies, el premio consiste en un lingote de 100 gramos valorado en 1.200 euros. En cambio, Mallorcadiario.com indica que el lingote entregado pesa 10 gramos y se obtuvo mediante un rasca de la carnicería Bonni.",
+    "Ambas fuentes coinciden en que la campaña contó con la participación de unos 400 comercios de 23 municipios de la isla y que se trata de la segunda edición del concurso, cuyo objetivo es fomentar el pequeño y mediano comercio durante la temporada navideña."
    ]
   },
   "ca": {
-   "title": "PIMECO lliura un lingot d’or de 100 grams al guanyador de la tómbola",
-   "summary": "PIMECO ha lliurat un lingot de 100 grams d’or a la segona edició de la tómbola, tot i que un altre mitjà afirma que el premi és de 10 grams.",
+   "title": "Pimeco entrega lingot d’or al guanyador de la Gran Tòmbola",
+   "summary": "L’organisme de comerç de Mallorca ha lliurat un lingot d’or al guanyador de la segona edició de la Gran Tòmbola, tot i que les fonts difereixen en el pes del premi.",
    "body": [
-    "L’organisme PIMECO ha lliurat aquest matí un lingot de 100 grams d’or, valorat en 1.200 euros, al guanyador de la segona edició de la tómbola organitzada per impulsar el comerç local. Segons la font ibarica, la competició va comptar amb la participació d’uns 400 comerços de 23 municipis.",
-    "No obstant això, Mallorcadiario.com informa que el premi va ser un lingot de 10 grams, obtingut en un rasca de la carniceria Bonni, i que la entrega va comptar amb la presència de PIMECO i del Consell de Mallorca. La diferència en el pes i el valor del lingot constitueix una contradicció entre les dues fonts."
+    "L’entitat Pimeco, amb el suport del Consell de Mallorca, va realitzar l’entrega del lingot d’or al guanyador de la Gran Tòmbola de Comerç. Segons IB3 Notícies, el premi consisteix en un lingot de 100 grams valorat en 1.200 euros. En canvi, Mallorcadiario.com indica que el lingot entregat pesa 10 grams i s’ha obtingut mitjançant un rasca de la carnisseria Bonni.",
+    "Ambdues fonts coincideixen que la campanya va comptar amb la participació d’uns 400 comerços de 23 municipis de l’illa i que es tracta de la segona edició del concurs, amb l’objectiu de fomentar el petit i mitjà comerç durant la temporada nadalenca."
    ]
   },
   "facts": [
    {
-    "es": "Peso del lingote: 100 gramos",
-    "ca": "Pes del lingot: 100 grams",
+    "es": "Lingote de oro de 100 gramos, valorado en 1.200 euros",
+    "ca": "Lingot d’or de 100 grams, valorat en 1.200 euros",
     "sources": [
      "ib3"
     ]
    },
    {
-    "es": "Valor del lingote: 1.200 euros",
-    "ca": "Valor del lingot: 1.200 euros",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Participantes: 400 comercios",
-    "ca": "Participants: 400 comerços",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Municipios: 23",
-    "ca": "Municipis: 23",
-    "sources": [
-     "ib3"
-    ]
-   },
-   {
-    "es": "Peso del lingote según Mallorcadiario: 10 gramos",
-    "ca": "Pes del lingot segons Mallorcadiario: 10 grams",
+    "es": "Lingote de oro de 10 gramos entregado en un rasca de la carnicería Bonni",
+    "ca": "Lingot d’or de 10 grams entregat en un rasca de la carnisseria Bonni",
     "sources": [
      "mallorcadiario"
     ]
-   }
-  ],
-  "discrepancies": [
+   },
    {
-    "es": "F1 indica 100 gramos de oro valorados en 1 200 euros; F2 indica 10 gramos de oro obtenido en un rasca de la carnicería Bonni.",
-    "ca": "F1 indica 100 grams d’or valorats en 1.200 euros; F2 indica 10 grams d’or obtingut en un rasca de la carniceria Bonni.",
-    "sources": []
+    "es": "Participación de unos 400 comercios de 23 municipios",
+    "ca": "Participació d’uns 400 comerços de 23 municipis",
+    "sources": [
+     "ib3",
+     "diariodemallorca"
+    ]
    }
   ],
+  "discrepancies": [],
   "contradiction": true,
-  "updatedAt": "2026-12-30T01:20:23.003Z",
+  "updatedAt": "2026-12-30T08:39:31.269Z",
   "slug": "pimeco-entrega-un-lingote-de-oro-de-100-gramos-al-ganador-de-la-00215",
-  "status": "disputed",
+  "status": "verified",
   "image": {
    "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20743474_1.webp",
    "sourceId": "ib3",
@@ -1897,10 +3460,18 @@
     "lang": "es",
     "title": "\"Lo que ha pasado en Cuba nos puede pasar a todos\": Ibiza protesta contra el ataque de Estados Unidos",
     "published": "2026-12-29T20:14:19.000Z"
+   },
+   {
+    "id": "be836667512f",
+    "url": "https://www.menorca.info/menorca/local/2026/12/30/2779113/cubanos-menorca-ante-ataque-trump-tenemos-nada-para-nos-vamos-encerrar.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cubanos de Menorca ante el ataque de Trump: «Si ya no tenemos nada, ¿para qué nos vamos a encerrar?»",
+    "published": "2026-12-30T02:59:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-29T20:14:19.000Z",
+  "lastArticleAt": "2026-12-30T02:59:01.000Z",
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-29T19:57:56.907Z",
   "islands": [
@@ -1986,11 +3557,85 @@
     "lang": "es",
     "title": "La jueza deja en libertad a El Ico tras apuñalar al dueño de un bar de Pere Garau con un destornillador",
     "published": "2026-12-29T12:51:00.000Z"
+   },
+   {
+    "id": "3bdc450bbf9b",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/30/2779103/ico-policias-nacionales-vais-tener-partir-dedos-para-resenarme.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El Ico, a los policías nacionales: «Me vais a tener que partir los dedos para reseñarme»",
+    "published": "2026-12-30T03:48:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T16:30:48.000Z",
-  "writeErrors": 2
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T03:48:01.000Z",
+  "writeErrors": 2,
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:42:45.578Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Un juzgado deja en libertad con orden de alejamiento a 'El Ico' tras agredir al dueño de un bar con un destornillador",
+   "summary": "La jueza de guardia ha decretado la puesta en libertad de Francisco Tomás Fernández Cortés tras ser detenido por clavar presuntamente un destornillador a un hostelero en Palma. El investigado deberá cumplir una orden de alejamiento de 200 metros.",
+   "body": [
+    "Francisco Tomás Fernández Cortés, conocido como 'El Ico' e hijo de La Paca, ha quedado en libertad provisional tras pasar a disposición judicial por varios altercados violentos en locales de Palma. La magistrada le ha impuesto una orden de alejamiento de 200 metros respecto a las víctimas o establecimientos afectados.",
+    "Los hechos denunciados incluyen la agresión con un destornillador al responsable de un bar, que sufrió heridas en la mano derecha, según se recoge en las actuaciones. Asimismo, el titular de un segundo establecimiento señaló haber recibido amenazas de muerte por parte del detenido.",
+    "Durante su comparecencia en el juzgado de guardia, el investigado, de 40 años, estuvo asistido por el letrado Miguel López Bortón y optó por acogerse a su derecho constitucional a no prestar declaración sobre lo ocurrido."
+   ]
+  },
+  "ca": {
+   "title": "Un jutjat deixa en llibertat amb ordre d'allunyament 'El Ico' després d'agredir l'amo d'un bar amb un tornavís",
+   "summary": "La jutgessa de guàrdia ha decretat la posada en llibertat de Francisco Tomás Fernández Cortés després de ser detingut per haver clavat presumptament un tornavís a un hostaler a Palma. L'investigat haurà de complir una ordre d'allunyament de 200 metres.",
+   "body": [
+    "Francisco Tomás Fernández Cortés, conegut com 'El Ico' i fill de La Paca, ha quedat en llibertat provisional després de passar a disposició judicial per diversos altercats violents en locals de Palma. La magistrada li ha imposat una ordre d'allunyament de 200 metres respecte a les víctimes o establiments afectats.",
+    "Els fets denunciats inclouen l'agressió amb un tornavís al responsable d'un bar, que va patir ferides a la mà dreta, segons es recull a les actuacions. Així mateix, el titular d'un segon establiment va assegurar haver rebut amenaces de mort per part del detingut.",
+    "Durant la seva compareixença al jutjat de guàrdia, l'investigat, de 40 anys, va estar assistit pel lletrat Miguel López Bortón i va optar per acollir-se al seu dret constitucional a no prestar declaració sobre el que havia passat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La jueza de guardia dejó en libertad a Francisco Tomás Fernández Cortés con una orden de alejamiento de 200 metros.",
+    "ca": "La jutgessa de guàrdia va deixar en llibertat Francisco Tomás Fernández Cortés amb una ordre d'allunyament de 200 metres.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El detenido hirió con un destornillador en la mano al propietario de un bar.",
+    "ca": "El detingut va ferir amb un tornavís a la mà el propietari d'un bar.",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Francisco Tomás Fernández, de 40 años, se acogió a su derecho a no declarar.",
+    "ca": "Francisco Tomás Fernández, de 40 anys, es va acollir al seu dret a no declarar.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El titular de otro local denunció haber sufrido amenazas de muerte por parte del sospechoso.",
+    "ca": "El titular d'un altre local va denunciar haver patit amenaces de mort per part del sospitós.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:42:45.578Z",
+  "slug": "un-juzgado-deja-en-libertad-con-orden-de-alejamiento-a-el-ico-tras-062e8",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/fa242b0d-bfba-412c-9c20-cfcb1708ae3e_16-9-aspect-ratio_default_0_x800y400.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/29/ico-queda-libre-orden-alejamiento-137914191.html"
+  }
  },
  {
   "id": "st8818f71c7d",
@@ -2181,7 +3826,8 @@
   },
   "distinctFrom": [
    "st01874eca43",
-   "stc5a194490d"
+   "stc5a194490d",
+   "st37693ee7b4"
   ]
  },
  {
@@ -2288,7 +3934,8 @@
   },
   "distinctFrom": [
    "stc00d6d48f0",
-   "st01874eca43"
+   "st01874eca43",
+   "stc04e03b3b6"
   ]
  },
  {
@@ -2463,7 +4110,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/7900ed0a-efba-46ce-975b-0b71b229f880_16-9-aspect-ratio_default_0_x400y177.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/palma/2026/12/29/contratacion-pirotecnia-correfocs-fuegos-artificiales-137918058.html"
-  }
+  },
+  "distinctFrom": [
+   "stc04e03b3b6"
+  ]
  },
  {
   "id": "sta90bd52516",
@@ -3134,7 +4784,10 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4907493.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/baloncesto/2026/12/29/2778675/lysander-bracey-cierra-etapa-fibwi-mallorca-basquet-palma.html"
-  }
+  },
+  "distinctFrom": [
+   "st9c3644f123"
+  ]
  },
  {
   "id": "st7b3d71ded9",
@@ -3755,7 +5408,8 @@
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/29/2778647/consell-ibiza-hace-balance-estrategia-ordenacion-turistica-hemos-conseguido-cambiar-reglas-del-juego.html"
   },
   "distinctFrom": [
-   "st01874eca43"
+   "st01874eca43",
+   "st3afd2c040c"
   ]
  },
  {
@@ -3947,10 +5601,80 @@
     "lang": "es",
     "title": "Comprar una vivienda nueva en Baleares exige más de 20 años de sueldo íntegro",
     "published": "2026-12-29T09:48:55.000Z"
+   },
+   {
+    "id": "8bd58ad40165",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/30/comprar-vivienda-baleares-exige-dedicar-137914009.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Comprar una vivienda en Baleares exige ya dedicar seis de cada diez euros de la renta familiar a la hipoteca",
+    "published": "2026-12-30T05:00:41.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T09:48:55.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-30T05:00:41.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-30T08:41:21.192Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "Comprar una vivienda en Baleares exige dedicar el 61,8% de la renta familiar",
+   "summary": "El esfuerzo para adquirir una vivienda en el archipiélago ha aumentado 7,8 puntos porcentuales en nueve meses, situándose en el 61,8% de la renta disponible.",
+   "body": [
+    "Los hogares de Baleares cierran el año 2026 con la necesidad de destinar 6,2 de cada diez euros de su renta disponible al pago de la hipoteca si desean adquirir una vivienda. Según los datos de la tasadora inmobiliaria Tinsa by Accumin, este esfuerzo se ha disparado 7,8 puntos porcentuales en tan solo nueve meses, pasando del 54% registrado en el primer trimestre al 61,8% con el que las islas despiden diciembre.",
+    "Por su parte, el último informe de Grupo ST señala que el archipiélago registra el peor índice de accesibilidad a la vivienda de España. Según esta fuente, comprar una vivienda nueva en Baleares exige dedicar más de 20 años de sueldo íntegro, lo que refuerza la percepción de una situación crítica en el mercado inmobiliario local."
+   ]
+  },
+  "ca": {
+   "title": "Comprar una vivenda a les Illes Balears exige dedicar el 61,8% de la renda familiar",
+   "summary": "L'esforç per adquirir una vivenda a l'arxipèlag ha augmentat 7,8 punts percentuals en nou mesos, situant-se al 61,8% de la renda disponible.",
+   "body": [
+    "Els llars de les Illes Balears tanquen l'any 2026 amb la necessitat de destinar 6,2 de cada deu euros de la seva renda disponible al pagament de l'hipoteca si volen adquirir una vivenda. Segons les dades de la tasadora immobiliària Tinsa by Accumin, aquest esforç s'ha disparat 7,8 punts percentuals en tan sols nou mesos, passant del 54% registrat al primer trimestre al 61,8% amb el qual les illes despideixen el desembre.",
+    "Per la seva banda, l'últim informe de Grup ST assenyala que l'arxipèlag registra el pitjor índex d'accessibilitat a la vivenda d'Espanya. Segons aquesta font, comprar una vivenda nova a les Illes Balears exigeix dedicar més de 20 anys de sou íntegre, la qual cosa reforça la percepció d'una situació crítica al mercat immobiliari local."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El esfuerzo hipotecario en Baleares es del 61,8% de la renta disponible en diciembre de 2026.",
+    "ca": "L'esforç hipotecari a les Illes Balears és del 61,8% de la renda disponible al desembre de 2026.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El esfuerzo hipotecario aumentó 7,8 puntos porcentuales entre el primer trimestre y diciembre de 2026.",
+    "ca": "L'esforç hipotecari va augmentar 7,8 punts percentuals entre el primer trimestre i el desembre de 2026.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Baleares tiene el peor índice de accesibilidad a la vivienda de España según Grupo ST.",
+    "ca": "Les Illes Balears tenen el pitjor índex d'accessibilitat a la vivenda d'Espanya segons Grup ST.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Comprar una vivienda nueva en Baleares exige más de 20 años de sueldo íntegro.",
+    "ca": "Comprar una vivenda nova a les Illes Balears exige més de 20 anys de sou íntegre.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-30T08:41:21.192Z",
+  "slug": "comprar-una-vivienda-en-baleares-exige-dedicar-el-61-8-de-la-renta-e58a4",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/9905d370-1e59-4a4f-a9a2-8bc2c493a216_16-9-aspect-ratio_default_0_x609y270.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/30/comprar-vivienda-baleares-exige-dedicar-137914009.html"
+  }
  },
  {
   "id": "st22cee97e42",
@@ -4602,7 +6326,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/e986e6c8-fc8c-4221-8d8e-7e540524e438_16-9-aspect-ratio_default_0_x601y225.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/29/robot-submarino-vigilar-posidonia-escaner-137911905.html"
-  }
+  },
+  "distinctFrom": [
+   "st8389adc1ce",
+   "st448330100c"
+  ]
  },
  {
   "id": "stf607bc7d5f",
@@ -4734,7 +6462,10 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4907271.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/29/2778507/mas-1200-personas-han-muerto-este-2026-ruta-argelina-baleares-como-punto-critico-1.html"
-  }
+  },
+  "distinctFrom": [
+   "st4be44b73e6"
+  ]
  },
  {
   "id": "st204fa7be37",
@@ -4836,10 +6567,18 @@
     "lang": "es",
     "title": "Fallece en el hospital el hombre quemado en el incendio de su chabola en el Tirador, en Palma",
     "published": "2026-12-29T12:34:48.000Z"
+   },
+   {
+    "id": "a6ff312dadc4",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/30/vecina-incendio-chabola-palma-muerto-137916475.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Una vecina tras el incendio en una chabola de Palma donde ha muerto un hombre: \"Estaba cantado que esto iba a pasar\"",
+    "published": "2026-12-30T05:00:52.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-29T18:34:15.000Z",
+  "lastArticleAt": "2026-12-30T05:00:52.000Z",
   "model": "groq/qwen/qwen3.8-27b",
   "writtenAt": "2026-12-30T01:19:36.587Z",
   "islands": [
@@ -6611,7 +8350,12 @@
   "status": "single",
   "distinctFrom": [
    "st06a2736c52"
-  ]
+  ],
+  "image": {
+   "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/publico-congregado-bajo-luces-en-club-nocturno-e1798482991705.jpeg",
+   "sourceId": "mallorcadiario",
+   "articleUrl": "https://www.mallorcadiario.com/es-gremi-arranca-2027-con-14-horas-de-musica-electronica-en-ano-nuevo"
+  }
  },
  {
   "id": "stec82b68436",
@@ -8745,7 +10489,11 @@
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4906921.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/29/2778177/aemet-desvela-tiempo-mallorca-para-nochevieja-ano-nuevo.html"
-  }
+  },
+  "distinctFrom": [
+   "stf64f45d337",
+   "sta937f37651"
+  ]
  },
  {
   "id": "stea484c0f84",
@@ -28525,60 +30273,79 @@
     "lang": "es",
     "title": "La industria que queremos",
     "published": "2026-12-25T05:13:26.000Z"
+   },
+   {
+    "id": "587cfb0b5f8a",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/30/2778665/nuevo-plan-industria-contempla-creacion-4400-empleos-2031.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El nuevo Plan de Industria contempla la creación de 4.400 empleos hasta 2031",
+    "published": "2026-12-30T02:59:01.000Z"
+   },
+   {
+    "id": "aa5df34b345d",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/30/2778665/nuevo-plan-industria-contempla-creacion-4400-empleos-2031.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El nuevo Plan de Industria contempla la creación de 4.400 empleos hasta 2031",
+    "published": "2026-12-30T02:59:01.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-25T05:13:26.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-25T09:01:27.002Z",
+  "lastArticleAt": "2026-12-30T02:59:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-30T08:43:39.197Z",
   "islands": [
    "baleares"
   ],
   "topic": "economia",
   "es": {
-   "title": "El Govern presenta el borrador del Plan Director de Industria hasta 2031",
-   "summary": "La administración autonómica ha dado a conocer el documento base para el sector industrial, dotado con 227 millones de euros.",
+   "title": "El nuevo Plan de Industria prevé crear 4.400 empleos y elevar su peso en el PIB balear al 5,5 %",
+   "summary": "El borrador del Plan Estratégico de Industria 2027-2031 cuenta con 227,6 millones de euros para impulsar el sector en las Islas Baleares.",
    "body": [
-    "El Govern ha presentado el borrador del Plan Director de Industria, un documento estratégico que fija las líneas de actuación del sector hasta el año 2031. Esta iniciativa cuenta con una dotación global de 227 millones de euros para su ejecución.",
-    "Entre las medidas previstas, el plan contempla una inversión específica de cuatro millones de euros para el año 2027. Esta partida se destinará exclusivamente a la modernización y la digitalización de las empresas industriales de las Islas Baleares."
+    "El Govern balear ha sacado a exposición pública hasta el próximo 12 de enero el borrador del Plan Estratégico de Industria de las Illes Balears 2027-2031. Este documento proyecta la creación de 4.400 puestos de trabajo y aspira a incrementar la aportación del sector al producto interior bruto de la comunidad, pasando del actual 4,7 % al 5,5 % en el horizonte de 2031.",
+    "La iniciativa contará con un presupuesto de 227,6 millones de euros destinados a un periodo de cinco años. La dotación económica financiará un total de 38 líneas de actuación orientadas a fomentar el crecimiento en tamaño de las compañías industriales isleñas, optimizar sus índices de productividad, respaldar la salida a mercados internacionales y afianzar la generación de empleo cualificado y estable en el archipiélago."
    ]
   },
   "ca": {
-   "title": "El Govern presenta l'esborrany del Pla Director d'Indústria fins al 2031",
-   "summary": "L'administració autonòmica ha donat a conèixer el document base per al sector industrial, dotat amb 227 milions d'euros.",
+   "title": "El nou Pla d'Indústria preveu crear 4.400 llocs de feina i elevar el seu pes en el PIB balear al 5,5 %",
+   "summary": "L'esborrany del Pla Estratègic d'Indústria 2027-2031 compta amb 227,6 milions d'euros per impulsar el sector a les Illes Balears.",
    "body": [
-    "El Govern ha presentat l'esborrany del Pla Director d'Indústria, un document estratègic que fixa les línies d'actuació del sector fins al 2031. Aquesta iniciativa compta amb una dotació global de 227 milions d'euros per a la seva execució.",
-    "Entre les mesures previstes, el pla contempla una inversió específica de quatre milions d'euros per al 2027. Aquesta partida es destinarà exclusivament a la modernització i la digitalització de les empreses industrials de les Illes Balears."
+    "El Govern balear manté en exposició pública fins al pròxim 12 de gener l'esborrany del Pla Estratègic d'Indústria de les Illes Balears 2027-2031. Aquest full de ruta preveu la creació de 4.400 llocs de feina i té l'objectiu d'incrementar el pes del sector industrial en el producte interior brut de l'arxipèlag, que passaria de l'actual 4,7 % al 5,5 % l'any 2031.",
+    "El pla disposa d'un pressupost de 227,6 milions d'euros distribuïts al llarg de cinc anys. Amb aquests fons s'articularan 38 línies d'actuació per augmentar la dimensió de les empreses industrials de les Illes, optimitzar la seva productivitat, facilitar la seva internacionalització i promoure l'ocupació estable i qualificada."
    ]
   },
   "facts": [
    {
-    "es": "El Govern ha presentado el borrador del Plan Director de Industria hasta 2031.",
-    "ca": "El Govern ha presentat l'esborrany del Pla Director d'Indústria fins al 2031.",
+    "es": "El Plan Estratégico de Industria 2027-2031 proyecta la creación de 4.400 empleos y elevar el peso de la industria en el PIB balear del 4,7 % al 5,5 %.",
+    "ca": "El Pla Estratègic d'Indústria 2027-2031 projecta la creació de 4.400 llocs de feina i elevar el pes de la indústria en el PIB balear del 4,7 % al 5,5 %.",
     "sources": [
-     "mallorcadiario"
+     "ultimahora",
+     "menorcainfo"
     ]
    },
    {
-    "es": "El plan está dotado con 227 millones de euros.",
-    "ca": "El pla està dotat amb 227 milions d'euros.",
+    "es": "El borrador del plan está en exposición pública hasta el 12 de enero.",
+    "ca": "L'esborrany del pla està en exposició pública fins al 12 de gener.",
     "sources": [
-     "mallorcadiario"
+     "ultimahora",
+     "menorcainfo"
     ]
    },
    {
-    "es": "Para 2027 se prevén 4 millones para modernización y digitalización.",
-    "ca": "Per al 2027 es preveuen 4 milions per a modernització i digitalització.",
+    "es": "El proyecto cuenta con 227,6 millones de euros para los próximos cinco años y contempla 38 líneas de actuación.",
+    "ca": "El projecte compta amb 227,6 milions d'euros per als pròxims cinc anys i preveu 38 línies d'actuació.",
     "sources": [
-     "mallorcadiario"
+     "ultimahora",
+     "menorcainfo"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-25T09:01:27.002Z",
+  "updatedAt": "2026-12-30T08:43:39.197Z",
   "slug": "el-govern-presenta-el-borrador-del-plan-director-de-industria-hasta-1b639",
-  "status": "single",
+  "status": "verified",
   "image": {
    "url": "https://www.mallorcadiario.com/wp-content/uploads/2026/12/agora-opinion-alejandro-saenz-san-pedro.jpg",
    "sourceId": "mallorcadiario",
@@ -41973,102 +43740,6 @@
   }
  },
  {
-  "id": "st4df815be62",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T06:50:52.000Z",
-  "articles": [
-   {
-    "id": "a5c03e677466",
-    "url": "https://www.menorca.info/opinion/blogs/2026/12/23/2775661/temporal-1.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Temporal",
-    "published": "2026-12-23T06:50:52.000Z"
-   },
-   {
-    "id": "18059b816c70",
-    "url": "https://ib3.org/el-temporal-maritim-condiciona-la-pesca-abans-de-les-festes-de-nadal",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El temporal marítim condiciona la pesca abans de les festes de Nadal",
-    "published": "2026-12-23T14:35:27.000Z"
-   },
-   {
-    "id": "dbc35832f2e0",
-    "url": "https://ib3.org/la-mala-mar-obliga-a-tancar-els-ports-de-mao-i-ciutadella",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "La mala mar obliga a tancar els ports de Maó i Ciutadella",
-    "published": "2026-12-23T13:47:39.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T14:35:27.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:48:14.415Z",
-  "hidden": true
- },
- {
-  "id": "ste3e60a180b",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T06:45:25.000Z",
-  "articles": [
-   {
-    "id": "83833eae72fa",
-    "url": "https://www.arabalears.cat/opinio/flota-esquerrana-rumb-cap-desastre-miquel-payeras_129_5946628.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "La flota esquerrana, rumb cap al desastre",
-    "published": "2026-12-23T06:45:25.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T06:45:25.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-23T08:48:17.376Z",
-  "hidden": true
- },
- {
-  "id": "st6383125402",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T06:30:47.000Z",
-  "articles": [
-   {
-    "id": "b3927ab9ade4",
-    "url": "https://www.diariodemallorca.es/economia/2026/12/23/aagesen-presion-gobierno-pp-vox-escudo-antiapagones-mercado-capacidad-137772557.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Aagesen mete presión al Gobierno de PP y Vox para lanzar ya el nuevo ‘escudo antiapagones’ respaldado por Bruselas",
-    "published": "2026-12-23T06:30:47.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T06:30:47.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-23T08:48:23.289Z",
-  "hidden": true
- },
- {
-  "id": "st4b6598ad5a",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T06:30:38.000Z",
-  "articles": [
-   {
-    "id": "80646a01ffbc",
-    "url": "https://www.arabalears.cat/opinio/sospirs-d-espanya-melcior-comes_129_5946607.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Sospirs d’Espanya",
-    "published": "2026-12-23T06:30:38.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T06:30:38.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:48:44.461Z",
-  "hidden": true
- },
- {
   "id": "st27adf1ae25",
   "createdAt": "2026-12-23T08:42:39.203Z",
   "firstPublished": "2026-12-23T05:31:34.000Z",
@@ -42509,46 +44180,6 @@
   }
  },
  {
-  "id": "st661af3a1aa",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T05:00:19.000Z",
-  "articles": [
-   {
-    "id": "cad47b1afda6",
-    "url": "https://www.diariodeibiza.es/opinion/2026/12/23/joan-lluis-ferrer-timo-limitacion-cruceros-ibiza-137738716.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "El gran timo de la “limitación” de cruceros en Ibiza",
-    "published": "2026-12-23T05:00:19.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T05:00:19.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-23T08:49:55.111Z",
-  "hidden": true
- },
- {
-  "id": "st0c33727bfd",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T05:00:07.000Z",
-  "articles": [
-   {
-    "id": "07af5cb0425c",
-    "url": "https://www.mallorcadiario.com/cayetana-marc-gonzalez",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Cayetana",
-    "published": "2026-12-23T05:00:07.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T05:00:07.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:50:04.171Z",
-  "hidden": true
- },
- {
   "id": "stf4a24b7366",
   "createdAt": "2026-12-23T08:42:39.203Z",
   "firstPublished": "2026-12-23T05:00:00.000Z",
@@ -42612,66 +44243,6 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/23/avisos-cucarachas-requieren-tratamiento-disparan-se-disparan-un-52-en-mallorca-en-2026-137741978.html"
   }
- },
- {
-  "id": "st0a0020216b",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T04:17:50.000Z",
-  "articles": [
-   {
-    "id": "67d0a7ef17cb",
-    "url": "https://ib3.org/mor-clint-eastwood-llegenda-del-cinema-als-96-anys",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Mor Clint Eastwood, llegenda del cinema, als 96 anys",
-    "published": "2026-12-23T07:15:13.000Z"
-   },
-   {
-    "id": "ee4c2e6ab5cd",
-    "url": "https://www.diariodemallorca.es/videos/cultura/2026/12/23/muere-clint-eastwood-96-anos-137772648.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Muere Clint Eastwood a los 96 años",
-    "published": "2026-12-23T06:45:11.000Z"
-   },
-   {
-    "id": "7596fd0a61f7",
-    "url": "https://www.dbalears.cat/balears/obituari/2026/12/23/425145/mort-actor-director-cinema-estatunidenc-clint-eastwood.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Ha mort l'actor i director de cinema estatunidenc Clint Eastwood",
-    "published": "2026-12-23T06:22:00.000Z"
-   },
-   {
-    "id": "d5078cb40b7f",
-    "url": "https://www.ara.cat/cultura/cinema/mor-clint-eastwood-llegenda-cinema-als-96-anys_1_5951966.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Mor Clint Eastwood, l’últim ‘cowboy’ de Hollywood",
-    "published": "2026-12-23T05:57:01.000Z"
-   },
-   {
-    "id": "1ba34dbc3331",
-    "url": "https://www.mallorcadiario.com/muere-clint-eastwood-leyenda-del-cine-de-hollywood-a-los-96-anos",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "Muere Clint Eastwood, leyenda del cine de Hollywood, a los 96 años",
-    "published": "2026-12-23T04:17:50.000Z"
-   },
-   {
-    "id": "b28d2eaab262",
-    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-legado-que-recoge-scott-eastwood-enamorado-de-ibiza-tras-la-muerte-de-su-padre-clint-eastwood-a-los-96-anos/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "El legado que recoge Scott Eastwood, enamorado de Ibiza, tras la muerte de su padre Clint Eastwood a los 96 años",
-    "published": "2026-12-23T11:59:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T11:59:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:43:15.804Z",
-  "hidden": true
  },
  {
   "id": "st787571ace7",
@@ -43088,26 +44659,6 @@
   "distinctFrom": [
    "stffa3b9e407"
   ]
- },
- {
-  "id": "st8596c2e4ed",
-  "createdAt": "2026-12-23T08:42:39.203Z",
-  "firstPublished": "2026-12-23T03:48:01.000Z",
-  "articles": [
-   {
-    "id": "5a4385ef38fe",
-    "url": "https://www.ultimahora.es/noticias/sociedad/2026/12/23/2775611/profecia-atraviesa-siglos-sibil-nuevas-voces-tomaran-templos-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "La profecía que atraviesa los siglos: la Sibil·la y sus nuevas voces tomarán los templos de Mallorca",
-    "published": "2026-12-23T03:48:01.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-23T03:48:01.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-23T08:50:25.254Z",
-  "hidden": true
  },
  {
   "id": "st7f29a86f69",
@@ -133494,662 +135045,6 @@
   }
  },
  {
-  "id": "st471c6f007a",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "bf9b31935ea6",
-    "url": "https://www.menorca.info/menorca/local/2026/11/30/2760471/desilusion-tristeza-psoe-compromiso-recuperacion.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Desilusión y tristeza en el PSOE, con compromiso de recuperación",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:14:32.134Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Desilusión del PSOE Menorca tras resultados electorales en el Cós de Gràcia",
-   "summary": "Una militante veterana del PSOE Menorca expresó su tristeza al abandonar la sede del partido en Maó tras los resultados de las elecciones en el campamento base del Cós de Gràcia.",
-   "body": [
-    "Una militante veterana del PSOE Menorca manifestó su decepción al salir de la sede socialista en Maó, diciendo que no esperaba el resultado obtenido en las elecciones del campamento base del Cós de Gràcia. \"Me había hecho ilusiones; no me esperaba, para nada, este resultado\", afirmó la dirigente.",
-    "El comentario refleja el sentimiento de desilusión y tristeza que, según la propia fuente, se vivió entre los socialistas del Cós de Gràcia tras el escrutinio. No se proporcionan datos numéricos sobre el voto ni información adicional sobre el contexto electoral."
-   ]
-  },
-  "ca": {
-   "title": "Desil·lusió del PSOE Menorca després dels resultats electorals al Cós de Gràcia",
-   "summary": "Una militanta veterana del PSOE Menorca va expressar la seva tristesa en sortir de la seu del partit a Maó després dels resultats de les eleccions al campament base del Cós de Gràcia.",
-   "body": [
-    "Una militanta veterana del PSOE Menorca va manifestar la seva decepció en sortir de la seu socialista a Maó, dient que no esperava el resultat obtingut a les eleccions del campament base del Cós de Gràcia. \"M'havia fet il·lusions; no m'esperava, per res, aquest resultat\", va afirmar la dirigent.",
-    "El comentari reflecteix el sentiment de desil·lusió i tristesa que, segons la mateixa font, es va viure entre els socialistes del Cós de Gràcia després del recompte. No es proporcionen dades numèriques sobre el vot ni informació addicional sobre el context electoral."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Militante veterana del PSOE Menorca expresó su decepción por los resultados electorales en el Cós de Gràcia",
-    "ca": "Militanta veterana del PSOE Menorca va expressar la seva decepció pels resultats electorals al Cós de Gràcia",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:14:32.134Z",
-  "slug": "desilusion-del-psoe-menorca-tras-resultados-electorales-en-el-cos-de-f007a",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4870141.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/menorca/local/2026/11/30/2760471/desilusion-tristeza-psoe-compromiso-recuperacion.html"
-  }
- },
- {
-  "id": "st7d6c396eae",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "398060f15c60",
-    "url": "https://www.menorca.info/menorca/local/2026/11/30/2760449/gran-noche-vox-menorca-por-ciento-votos-estamos-encarrilados.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "La gran noche de Vox en Menorca: «Con el 15 por ciento de los votos estamos encarrilados»",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:14:55.952Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Vox celebra un 15 % de voto en Menorca y anuncia candidaturas municipales",
-   "summary": "El coordinador insular de Vox, Pedro Marqués, declaró que el partido está satisfecho con el 15 % obtenido y que ahora se enfocará en presentar candidatos para las próximas elecciones municipales y al Consell.",
-   "body": [
-    "Pedro Marqués, coordinador insular de Vox en Menorca, afirmó que los resultados obtenidos en la jornada son \"extraordinarios\" y que el partido ha superado los veinte diputados respecto a las elecciones nacionales de 2023, alcanzando más de medio centenar de escaños en el Congreso. Según sus palabras, el voto del partido en la isla se situó en el 15 % de los sufragios.",
-    "\"Ahora, el objetivo es presentar candidatos a las elecciones municipales y al Consell que sean de nivel, tengan credibilidad y mantengan los votos obtenidos hoy\", añadió Marqués, señalando la intención de consolidar la presencia de Vox en la política local."
-   ]
-  },
-  "ca": {
-   "title": "Vox celebra un 15 % de vot en Menorca i anuncia candidatures municipals",
-   "summary": "El coordinador insular de Vox, Pedro Marqués, ha declarat que el partit està satisfet amb el 15 % obtingut i que ara es centrarà a presentar candidats per a les properes eleccions municipals i al Consell.",
-   "body": [
-    "Pedro Marqués, coordinador insular de Vox a Menorca, va afirmar que els resultats obtinguts en la jornada són \"extraordinaris\" i que el partit ha superat més de vint diputats respecte a les eleccions nacionals de 2023, arribant a més de mig centenari de escons al Congrés. Segons les seves paraules, el vot del partit a l'illa es va situar en el 15 % dels sufragis.",
-    "\"Ara, l'objectiu és presentar candidats a les eleccions municipals i al Consell que siguin de nivell, tinguin credibilitat i mantinguin els vots obtinguts avui\", va afegir Marqués, assenyalant la intenció de consolidar la presència de Vox en la política local."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Pedro Marqués, coordinador insular de Vox en Menorca",
-    "ca": "Pedro Marqués, coordinador insular de Vox a Menorca",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "15 % de los votos obtenidos en Menorca",
-    "ca": "15 % dels vots obtinguts a Menorca",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "El objetivo es presentar candidatos a las elecciones municipales y al Consell",
-    "ca": "L'objectiu és presentar candidats a les eleccions municipals i al Consell",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:14:55.952Z",
-  "slug": "vox-celebra-un-15-de-voto-en-menorca-y-anuncia-candidaturas-96eae",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4870067.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/menorca/local/2026/11/30/2760449/gran-noche-vox-menorca-por-ciento-votos-estamos-encarrilados.html"
-  }
- },
- {
-  "id": "ste3ce590a93",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "8a52550be8b4",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760411/ramon-sintes-villalonga-trampolin-municipal-senado-politico-joven.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ramón Sintes Villalonga: el trampolín de lo municipal al Senado de un político joven",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:15:09.401Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Ramón Sintes Villalonga, de concejal a senador de Menorca a los 35 años",
-   "summary": "Ramón Sintes Villalonga, nacido en Ferreries en 1991, ha pasado de la política municipal a la Cámara Alta como senador por Menorca, manteniendo también el cargo de secretario general del PP de la isla.",
-   "body": [
-    "Ramón Sintes Villalonga, originario de Ferreries y nacido en 1991, ha sido elegido senador por Menorca con tan solo 35 años, lo que le lleva de la esfera local a la nacional. Además de su mandato en el Senado, sigue desempeñándose como concejal en el Ayuntamiento de su localidad natal.",
-    "En el partido, Sintes ocupa la posición de secretario general del Partido Popular de Menorca, sustituyendo en el Senado a Cristóbal Marqués, presidente insular del PP, quien lleva más de dos décadas de militancia en la organización."
-   ]
-  },
-  "ca": {
-   "title": "Ramón Sintes Villalonga, de regidor a senador de Menorca als 35 anys",
-   "summary": "Ramón Sintes Villalonga, nascut a Ferreries el 1991, ha passat de la política municipal al Senat com a senador per Menorca, mantenint també el càrrec de secretari general del PP de l'illa.",
-   "body": [
-    "Ramón Sintes Villalonga, originari de Ferreries i nascut el 1991, ha estat elegit senador per Menorca amb només 35 anys, portant-lo de l'àmbit local a l'nacional. A més del seu mandat al Senat, continua exercint com a regidor a l'Ajuntament del seu municipi natal.",
-    "Al partit, Sintes ocupa la posició de secretari general del Partit Popular de Menorca, substituint al Senat a Cristòbal Marqués, president insular del PP, que compta amb més de dues dècades de militància a l'organització."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Ramón Sintes Villalonga nació en Ferreries en 1991",
-    "ca": "Ramón Sintes Villalonga va néixer a Ferreries el 1991",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Tiene 35 años y ha sido elegido senador por Menorca",
-    "ca": "Té 35 anys i ha estat elegit senador per Menorca",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Es concejal en el Ayuntamiento de Ferreries y secretario general del PP de Menorca",
-    "ca": "És regidor a l'Ajuntament de Ferreries i secretari general del PP de Menorca",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Reemplaza en el Senado a Cristóbal Marqués, presidente insular del PP",
-    "ca": "Reemplaça al Senat a Cristòbal Marqués, president insular del PP",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:15:09.402Z",
-  "slug": "ramon-sintes-villalonga-de-concejal-a-senador-de-menorca-a-los-35-anos-90a93",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869943.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760411/ramon-sintes-villalonga-trampolin-municipal-senado-politico-joven.html"
-  }
- },
- {
-  "id": "st59789b2b5c",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "3fd623718817",
-    "url": "https://www.menorca.info/opinion/sorprende-sorprende/2026/11/30/2760319/varios-candidatos-sorprendieran-ayer-votantes.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Que varios candidatos se sorprendieran ayer de que votantes…",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:15:20.089Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Candidatos se sorprenden al recibir votos de desconocidos",
-   "summary": "Varios candidatos manifestaron su asombro al descubrir que votantes que no conocían les habían otorgado su voto, algo inusual en estas elecciones.",
-   "body": [
-    "Varios candidatos expresaron su sorpresa el día de ayer al comprobar que algunos votantes, a los que no conocían, les habían explicado que les habían votado. Según el informe, este tipo de interacción no se había registrado en elecciones anteriores.",
-    "El fenómeno se describió como una novedad en el proceso electoral, señalando que la relación entre candidatos y electores había tomado una forma distinta, con votantes que se acercaron directamente para confirmar su apoyo."
-   ]
-  },
-  "ca": {
-   "title": "Candidats es sorprenen al rebre vots d'estranys",
-   "summary": "Diversos candidats van manifestar el seu sorpresa al descobrir que votants que no coneixien els havien explicat que els havien votat, una situació inusual en aquestes eleccions.",
-   "body": [
-    "Diversos candidats van expressar la seva sorpresa ahir en comprovar que alguns votants, a qui no coneixien, els havien explicat que els havien votat. Segons l'informe, aquest tipus d'interacció no s'havia registrat en eleccions anteriors.",
-    "El fenomen es va descriure com una novetat en el procés electoral, assenyalant que la relació entre candidats i electors havia pres una forma diferent, amb votants que s'acostaven directament per confirmar el seu suport."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Varios candidatos se sorprendieron al recibir votos de votantes que no conocían",
-    "ca": "Diversos candidats es van sorprendre al rebre vots de votants que no coneixien",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:15:20.089Z",
-  "slug": "candidatos-se-sorprenden-al-recibir-votos-de-desconocidos-b2b5c",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869679.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/opinion/sorprende-sorprende/2026/11/30/2760319/varios-candidatos-sorprendieran-ayer-votantes.html"
-  }
- },
- {
-  "id": "stf9dd521554",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "2815f112ff2f",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760267/migjorn-derecha-consigue-distanciarse-mas-puntos-izquierda.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Es Migjorn: La derecha consigue distanciarse más de 5 puntos de la izquierda",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:15:34.937Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El apoyo a la derecha sube más de cinco puntos en Es Migjorn",
-   "summary": "En Es Migjorn, el respaldo a la derecha ha aumentado más de cinco puntos respecto a 2023, impulsado por el crecimiento de Vox y la estabilidad del PP.",
-   "body": [
-    "Según el Diari de Menorca, el apoyo a la derecha en el municipio de Es Migjorn ha crecido más de cinco puntos en comparación con los resultados de 2023. Este incremento se atribuye al aumento del voto a Vox, que habría duplicado su porcentaje, mientras que el Partido Popular ha mantenido su nivel de apoyo sin pérdidas significativas.",
-    "El análisis indica que la derecha se ha distanciado de la izquierda en la zona, consolidando una ventaja que supera los cinco puntos porcentuales respecto al año anterior."
-   ]
-  },
-  "ca": {
-   "title": "El suport a la dreta puja més de cinc punts a Es Migjorn",
-   "summary": "A Es Migjorn, el recolzament a la dreta ha augmentat més de cinc punts respecte a 2023, impulsat per l'augment de Vox i la estabilitat del PP.",
-   "body": [
-    "Segons el Diari de Menorca, el suport a la dreta al municipi d'Es Migjorn ha crescut més de cinc punts en comparació amb els resultats de 2023. Aquest increment s'atribueix a l'augment del vot a Vox, que ha duplicat el seu percentatge, mentre que el Partit Popular ha mantingut el seu nivell de suport sense pèrdues significatives.",
-    "L'anàlisi indica que la dreta s'ha allunyat de l'esquerra a la zona, consolidant una avantatge que supera els cinc punts percentuals respecte a l'any anterior."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El apoyo a la derecha subió más de cinco puntos respecto a 2023; Vox duplicó su porcentaje y el PP mantuvo su nivel",
-    "ca": "El suport a la dreta va pujar més de cinc punts respecte a 2023; Vox va duplicar el seu percentatge i el PP va mantenir el seu nivell",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:15:34.937Z",
-  "slug": "el-apoyo-a-la-derecha-sube-mas-de-cinco-puntos-en-es-migjorn-21554",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869587.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760267/migjorn-derecha-consigue-distanciarse-mas-puntos-izquierda.html"
-  }
- },
- {
-  "id": "st1b4f57f678",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "5d1f8c5aefbb",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760263/ferreries-gana-municipio-donde-vox-tiene-menos-apoyo.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ferreries: El PP gana en el municipio donde Vox tiene menos apoyo",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "e7fa60950819",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760261/mercadal-psoe-aguanta-mercadal-mejor-pp.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Es Mercadal: El PSOE aguanta en Es Mercadal, mejor que el PP",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:15:42.556Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El PP se impone en Ferreries mientras Vox registra su menor apoyo",
-   "summary": "En Ferreries, el Partido Popular gana sin aumentar su porcentaje de voto y Vox obtiene solo el 10,77 % del electorado, su nivel más bajo.",
-   "body": [
-    "El Partido Popular ha conseguido la victoria en el municipio de Ferreries, en Menorca, sin incrementar su porcentaje de voto respecto a elecciones anteriores. Según el informe de Es Diari, el resultado se mantiene estable, aunque suficiente para asegurar la mayoría en el consistorio.",
-    "Por otro lado, el partido Vox ha registrado en Ferreries su menor apoyo electoral, con un 10,77 % de los votos, aproximadamente tres puntos menos que en las pasadas elecciones generales. Estos datos reflejan una variación en el panorama político local, con el PP consolidando su posición y Vox perdiendo terreno."
-   ]
-  },
-  "ca": {
-   "title": "El PP s'imposa a Ferreries mentre Vox registra el seu menor suport",
-   "summary": "A Ferreries, el Partit Popular guanya sense augmentar el seu percentatge de vot i Vox obté només el 10,77 % del electorat, el seu nivell més baix.",
-   "body": [
-    "El Partit Popular ha aconseguit la victòria al municipi de Ferreries, a Menorca, sense incrementar el seu percentatge de vot respecte a eleccions anteriors. Segons l'informe d'Es Diari, el resultat es manté estable, tot i ser suficient per assegurar la majoria a l'ajuntament.",
-    "D'altra banda, el partit Vox ha registrat a Ferreries el seu menor suport electoral, amb un 10,77 % dels vots, aproximadament tres punts menys que a les eleccions generals anteriors. Aquestes dades reflecteixen una variació en el panorama polític local, amb el PP consolidant la seva posició i Vox perdent terreny."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El PP gana en Ferreries sin incrementar su porcentaje de voto",
-    "ca": "El PP guanya a Ferreries sense augmentar el seu percentatge de vot",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Vox obtiene 10,77 % del voto en Ferreries, tres puntos menos que en elecciones generales anteriores",
-    "ca": "Vox obté el 10,77 % del vot a Ferreries, tres punts menys que en eleccions generals anteriors",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:15:42.556Z",
-  "slug": "el-pp-se-impone-en-ferreries-mientras-vox-registra-su-menor-apoyo-7f678",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869583.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760263/ferreries-gana-municipio-donde-vox-tiene-menos-apoyo.html"
-  },
-  "distinctFrom": [
-   "st044c5300cd",
-   "st818d55c264",
-   "std0b37e1a9e",
-   "stef728ea781"
-  ]
- },
- {
-  "id": "st044c5300cd",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "8e62861055f2",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760255/sant-lluis-mas-votado-cede-votos-vox-psoe-acerca.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Sant Lluís: El PP, el más votado, cede votos a Vox y el PSOE se acerca",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "6296aa5f4dc0",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760253/castell-psoe-mantienen-distancia-vox-casi-duplica-votos.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Es Castell: PSOE y PP mantienen la distancia y Vox casi duplica los votos",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "d64041ba4562",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760249/alaior-n.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Alaior: Todos los partidos reducen su porcentaje de voto menos Vox",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "18691b024547",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760247/ciutadella-vox-duplica-votos-ciutadella-superan-por-ciento.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ciutadella: Vox duplica votos en Ciutadella y con el PP superan el 50 por ciento",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "4f64ba71e1f7",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760245/mao-psoe-mantienen-pulso-vox-acerca-izquierda.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Maó: PSOE y PP mantienen el pulso y Vox se acerca a la izquierda",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:15:54.194Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El PP lidera en Sant Lluís y cede votos a Vox mientras el PSOE se acerca",
-   "summary": "El Partido Popular resultó el más votado en Sant Lluís, aunque con apenas 70 votos de ventaja sobre el PSOE, y ambos partidos registraron un menor porcentaje que en 2023.",
-   "body": [
-    "El Partido Popular fue el partido más votado en el municipio de Sant Lluís, aunque su ventaja sobre el PSOE fue de solo 70 votos. Según los datos publicados, ambos partidos obtuvieron un porcentaje inferior al registrado en las elecciones de 2023.",
-    "En este contexto, el PP ha cedido algunos de sus votos a Vox, mientras que el PSOE se ha acercado al resultado del PP, reduciendo la diferencia entre ambos en la contienda local."
-   ]
-  },
-  "ca": {
-   "title": "El PP lidera a Sant Lluís i cedeix vots a Vox mentre el PSOE s’acosta",
-   "summary": "El Partit Popular ha resultat el més votat a Sant Lluís, amb només 70 vots d'avantatge sobre el PSOE, i ambdós partits han registrat un percentatge inferior al de 2023.",
-   "body": [
-    "El Partit Popular ha estat el partit més votat al municipi de Sant Lluís, tot i que la seva avantatge sobre el PSOE ha estat de només 70 vots. Segons les dades publicades, ambdós partits han obtingut un percentatge inferior al registrat a les eleccions del 2023.",
-    "En aquest marc, el PP ha cedit alguns dels seus vots a Vox, mentre que el PSOE s'ha acostat al resultat del PP, reduint la diferència entre ambdós en la contesa local."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El PP fue el partido más votado en Sant Lluís con 70 votos más que el PSOE",
-    "ca": "El PP ha estat el partit més votat a Sant Lluís amb 70 vots més que el PSOE",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Ambos partidos tuvieron un menor porcentaje que en 2023",
-    "ca": "Ambdós partits van tenir un percentatge inferior al de 2023",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "El PP cedió votos a Vox y el PSOE se acercó al PP",
-    "ca": "El PP va cedir vots a Vox i el PSOE s’ha acostat al PP",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:15:54.194Z",
-  "slug": "el-pp-lidera-en-sant-lluis-y-cede-votos-a-vox-mientras-el-psoe-se-300cd",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869579.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760255/sant-lluis-mas-votado-cede-votos-vox-psoe-acerca.html"
-  },
-  "distinctFrom": [
-   "stce2a7672ae",
-   "st818d55c264"
-  ]
- },
- {
-  "id": "st4e5e74d7b2",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "f452af95522e",
-    "url": "https://www.menorca.info/deportes/polideportivo/2026/11/30/2760221/menorca-celebra-toda-semana-deporte-adaptado-actividades-diferentes-municipios.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Menorca celebra toda una semana de deporte adaptado con actividades en diferentes municipios",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:16:07.464Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "deportes",
-  "es": {
-   "title": "Menorca celebra una semana de deporte adaptado en varios municipios",
-   "summary": "Del lunes al viernes la isla acoge la ‘Setmana de l’Esport Adaptat’, organizada por el club Vidalba, con actividades deportivas adaptadas en distintos municipios.",
-   "body": [
-    "La isla de Menorca ha puesto en marcha una semana completa dedicada al deporte adaptado. Desde el lunes y hasta el viernes se desarrollan diferentes actividades deportivas en varios municipios de la isla, bajo el nombre de ‘Setmana de l’Esport Adaptat’.",
-    "El evento está organizado por el club Vidalba, que ha coordinado la programación de distintas especialidades deportivas para personas con discapacidad, con el objetivo de fomentar la inclusión y la práctica deportiva en la comunidad menorquina."
-   ]
-  },
-  "ca": {
-   "title": "Menorca celebra una setmana d'esport adaptat en diversos municipis",
-   "summary": "Des de dilluns fins divendres l'illa acull la ‘Setmana de l'Esport Adaptat’, organitzada pel club Vidalba, amb activitats esportives adaptades en diferents municipis.",
-   "body": [
-    "L'illa de Menorca ha posat en marxa una setmana completa dedicada a l'esport adaptat. Des del dilluns i fins al divendres es desenvolupen diverses activitats esportives en diversos municipis de l'illa, sota el nom de ‘Setmana de l'Esport Adaptat’.",
-    "L'esdeveniment està organitzat pel club Vidalba, que ha coordinat la programació de diferents especialitats esportives per a persones amb discapacitat, amb l'objectiu de fomentar la inclusió i la pràctica esportiva a la comunitat menorquina."
-   ]
-  },
-  "facts": [
-   {
-    "es": "La ‘Setmana de l’Esport Adaptat’ se celebra del lunes al viernes en Menorca",
-    "ca": "La ‘Setmana de l'Esport Adaptat’ es celebra de dilluns a divendres a Menorca",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "El evento está organizado por el club Vidalba",
-    "ca": "L'esdeveniment està organitzat pel club Vidalba",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:16:07.465Z",
-  "slug": "menorca-celebra-una-semana-de-deporte-adaptado-en-varios-municipios-4d7b2",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869489.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/deportes/polideportivo/2026/11/30/2760221/menorca-celebra-toda-semana-deporte-adaptado-actividades-diferentes-municipios.html"
-  }
- },
- {
-  "id": "stf2a4826f1e",
-  "createdAt": "2026-11-30T04:10:50.328Z",
-  "firstPublished": "2026-11-30T02:59:02.000Z",
-  "articles": [
-   {
-    "id": "ea156569071b",
-    "url": "https://www.menorca.info/deportes/ciclismo/2026/11/30/2760203/ruth-moll-conquista-quinta-medalla-mundialista-consecutiva-bronce-mundial-master-ciclocross.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Ruth Moll conquista su quinta medalla mundialista consecutiva con un bronce en el Mundial Máster de ciclocross",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-11-30T04:16:12.613Z",
-  "islands": [
-   "menorca"
-  ],
-  "topic": "deportes",
-  "es": {
-   "title": "Ruth Moll logra su quinta medalla mundialista consecutiva con un bronce en ciclocross",
-   "summary": "La ciclista menorquina del Oviedo se ha clasificado tercera en el Campeonato del Mundo Máster de ciclocross celebrado en Italia.",
-   "body": [
-    "La veterana ciclista Ruth Moll, natural de Ciutadella y miembro del equipo Oviedo, ha conseguido una medalla de bronce en el Campeonato del Mundo Máster de ciclocross. La competición se disputó el domingo en la región italiana de Lombardía, donde la deportista insular compitió ante un nivel de rivalidad muy alto.",
-    "Con este resultado, Moll suma su quinta medalla consecutiva en campeonatos del mundo. La propia ciclista ha expresado su satisfacción por el logro, destacando la dificultad de la prueba y el esfuerzo realizado para alcanzar el podio."
-   ]
-  },
-  "ca": {
-   "title": "Ruth Moll aconsegueix la seva cinquena medalla mundialista consecutiva amb un bronze en ciclocross",
-   "summary": "La ciclista menorquina de l'Oviedo s'ha classificat tercera al Campionat del Món Màster de ciclocross celebrat a Itàlia.",
-   "body": [
-    "La veterana ciclista Ruth Moll, ciutadellenca i membre de l'equip Oviedo, ha aconseguit una medalla de bronze al Campionat del Món Màster de ciclocross. La competició es va disputar el diumenge a la regió italiana de Llombardia, on l'esportista insular va haver de fer front a un nivell de rivalitat molt elevat.",
-    "Amb aquest resultat, Moll suma la seva cinquena medalla consecutiva en campionats del món. La pròpia ciclista ha expressat la seva satisfacció pel fet, destacant la dificultat de la prova i l'esforç realitzat per arribar al podi."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Ruth Moll ha ganado una medalla de bronce en el Mundial Máster de ciclocross.",
-    "ca": "Ruth Moll ha guanyat una medalla de bronze al Mundial Màster de ciclocross.",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "La competición tuvo lugar el domingo en Lombardía, Italia.",
-    "ca": "La competició va tenir lloc el diumenge a Llombardia, Itàlia.",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Es la quinta medalla consecutiva de Moll en campeonatos del mundo.",
-    "ca": "És la cinquena medalla consecutiva de Moll en campionats del món.",
-    "sources": [
-     "menorcainfo"
-    ]
-   },
-   {
-    "es": "Moll es ciclista del equipo Oviedo y es de Ciutadella.",
-    "ca": "Moll és ciclista de l'equip Oviedo i és de Ciutadella.",
-    "sources": [
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:16:12.613Z",
-  "slug": "ruth-moll-logra-su-quinta-medalla-mundialista-consecutiva-con-un-26f1e",
-  "status": "single",
-  "image": {
-   "url": "https://men.gsstatic.es/sfAttachPlugin/4869457.webp",
-   "sourceId": "menorcainfo",
-   "articleUrl": "https://www.menorca.info/deportes/ciclismo/2026/11/30/2760203/ruth-moll-conquista-quinta-medalla-mundialista-consecutiva-bronce-mundial-master-ciclocross.html"
-  }
- },
- {
   "id": "st283f259de8",
   "createdAt": "2026-11-29T22:52:18.365Z",
   "firstPublished": "2026-11-29T22:15:09.000Z",
@@ -134619,96 +135514,6 @@
   ]
  },
  {
-  "id": "st47443f3d89",
-  "createdAt": "2026-11-29T22:52:18.365Z",
-  "firstPublished": "2026-11-29T22:14:16.000Z",
-  "articles": [
-   {
-    "id": "909fae026df8",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2760275/estos-son-nuevos-diputados-baleares-congreso.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Estos son los nuevos diputados de Baleares en el Congreso",
-    "published": "2026-11-29T22:14:16.000Z"
-   },
-   {
-    "id": "8fe03c1e5431",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/29/2760275/estos-son-nuevos-diputados-baleares-congreso.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Estos son los nuevos diputados de Baleares en el Congreso",
-    "published": "2026-11-29T22:14:16.000Z"
-   },
-   {
-    "id": "b509e9b22264",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760391/marc-pons-pons-socialista-larga-trayectoria-estrena-congreso.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Marc Pons Pons: un socialista de larga trayectoria que se estrena en el Congreso",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "95e4990fbd10",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760389/joan-mesquida-mayans-repite-cortes-tras-dar-salto-madrid-legislatura-mas-tensa-trampolin-municipal-senado-politico-joven.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Joan Mesquida Mayans: repite en las Cortes tras dar el salto a Madrid en la legislatura más tensa",
-    "published": "2026-11-30T02:59:02.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-11-30T04:14:21.760Z",
-  "islands": [
-   "baleares"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "Los ocho escaños de Baleares en el Congreso tras las elecciones del 29N",
-   "summary": "El Partido Popular obtuvo tres diputados, mientras que el PSIB‑PSOE y Vox consiguieron dos cada uno y Ara Més‑Front Ampli se alzó con el último escaño.",
-   "body": [
-    "Las elecciones generales celebradas el 29 de noviembre han distribuido los ocho escaños que corresponden a Baleares en el Congreso de los Diputados. El Partido Popular (PP) mantiene su presencia con tres representantes, cifra idéntica a la obtenida en 2023. El PSIB‑PSOE y Vox han mejorado su representación, alcanzando dos diputados cada uno; Vox pasa de un escaño en la legislatura anterior a dos en la actual. Por su parte, la coalición Ara Més‑Front Ampli ha conseguido un escaño, consolidando su presencia en la cámara.",
-    "En la legislatura anterior, el espacio que hoy ocupa Ara Més‑Front Ampli estaba ocupado por Sumar Més, representado por Vicenç Vidal, quien había obtenido un escaño en las elecciones de 2023. Con los resultados de 2026, los socialistas pierden un diputado respecto a la legislatura anterior, mientras que los populares mantienen su nivel de representación."
-   ]
-  },
-  "ca": {
-   "title": "Els vuit escons de les Illes Balears al Congrés després de les eleccions del 29N",
-   "summary": "El Partit Popular ha obtingut tres diputat, mentre que el PSIB‑PSOE i Vox han aconseguit dos cadascun i Ara Més‑Front Ampli s’ha alçat amb l’últim escons.",
-   "body": [
-    "Les eleccions generals celebrades el 29 de novembre han distribuït els vuit escons que corresponen a les Illes Balears al Congrés dels Diputats. El Partit Popular (PP) manté la seva presència amb tres representants, xifra idèntica a la obtinguda el 2023. El PSIB‑PSOE i Vox han millorat la seva representació, arribant a dos diputats cadascun; Vox passa d’un escons a la legislatura anterior a dos en la actual. Per la seva banda, la coalició Ara Més‑Front Ampli ha aconseguit un escons, consolidant la seva presència a la cambra.",
-    "En la legislatura anterior, l’espai que avui ocupa Ara Més‑Front Ampli estava ocupat per Sumar Més, representat per Vicenç Vidal, que havia obtingut un escons a les eleccions de 2023. Amb els resultats de 2026, els socialistes perden un diputat respecte a la legislatura anterior, mentre que els populars mantenen el seu nivell de representació."
-   ]
-  },
-  "facts": [
-   {
-    "es": "PP 3 escaños, PSIB‑PSOE 2, Vox 2, Ara Més‑Front Ampli 1",
-    "ca": "PP 3 escons, PSIB‑PSOE 2, Vox 2, Ara Més‑Front Ampli 1",
-    "sources": [
-     "ultimahora",
-     "menorcainfo"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-11-30T04:14:21.760Z",
-  "slug": "los-ocho-escanos-de-baleares-en-el-congreso-tras-las-elecciones-del-f3d89",
-  "status": "single",
-  "image": {
-   "url": "https://uh.gsstatic.es/sfAttachPlugin/4869677.webp",
-   "sourceId": "ultimahora",
-   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2760275/estos-son-nuevos-diputados-baleares-congreso.html"
-  },
-  "hidden": true,
-  "mergedInto": "st818d55c264",
-  "distinctFrom": [
-   "st3285a046cb",
-   "stec21e9c980",
-   "st9857d5bc38"
-  ]
- },
- {
   "id": "stec21e9c980",
   "createdAt": "2026-11-29T22:52:18.365Z",
   "firstPublished": "2026-11-29T21:10:01.000Z",
@@ -134820,260 +135625,6 @@
    "st818d55c264",
    "ste62808106f",
    "st26f90b63b8"
-  ]
- },
- {
-  "id": "st818d55c264",
-  "createdAt": "2026-11-29T22:52:18.365Z",
-  "firstPublished": "2026-11-29T19:16:50.000Z",
-  "articles": [
-   {
-    "id": "2bdca5b60a54",
-    "url": "https://ib3.org/el-partit-popular-guanya-les-eleccions",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "El Partit Popular guanya les eleccions",
-    "published": "2026-11-29T21:54:36.000Z"
-   },
-   {
-    "id": "0cc0150d3e3a",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/29/pp-gana-elecciones-generales-baleares-136997248.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "El PP gana las elecciones generales en Baleares a poco de cerrar el escrutinio",
-    "published": "2026-11-29T21:45:46.000Z"
-   },
-   {
-    "id": "3122fa1740de",
-    "url": "https://www.mallorcadiario.com/resultados-baleares-elecciones-29n-congreso-senado",
-    "sourceId": "mallorcadiario",
-    "lang": "es",
-    "title": "El PP gana en Baleares con tres escaños y Vox arrebata uno al PSOE",
-    "published": "2026-11-29T21:35:12.000Z"
-   },
-   {
-    "id": "3c6df39fef01",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/pp-gana-elecciones-generales-baleares-136996497.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "El PP gana las elecciones generales en Baleares a poco de cerrar el escrutinio",
-    "published": "2026-11-29T21:34:34.000Z"
-   },
-   {
-    "id": "8785baa239c9",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2760351/consulta-aqui-resultados-elecciones-del-29n-mallorca.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Consulta aquí los resultados de las elecciones del 29N en Mallorca",
-    "published": "2026-11-29T21:27:00.000Z"
-   },
-   {
-    "id": "7bdc303bf48e",
-    "url": "https://www.dbalears.cat/balears/politica/2026/11/29/424469/illes-balears-obte-diputats-psib-vox-ara-mes-conserva-esco.html",
-    "sourceId": "dbalears",
-    "lang": "ca",
-    "title": "Illes Balears: El PP obté 3 diputats, 2 el PSIB i Vox i Ara Més conserva l'escó",
-    "published": "2026-11-29T21:06:00.000Z"
-   },
-   {
-    "id": "1ff1dc241067",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/elecciones-baleares-136990254.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Estos son los diputados electos por Baleares en las Elecciones Generales",
-    "published": "2026-11-29T21:04:24.000Z"
-   },
-   {
-    "id": "8f47e440797a",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/11/30/derecha-derrota-izquierda-balears-cinco-137001190.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "La derecha derrota a la izquierda en Balears por cinco diputados a tres",
-    "published": "2026-11-29T23:08:02.000Z"
-   },
-   {
-    "id": "f3e026614a76",
-    "url": "https://www.arabalears.cat/politica/pp-mante-tres-diputats-balears-vox-guanya-costa-psib-ara-mes-aconsegueix-esco_1_5927405.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "El PP manté els tres diputats a les Balears, Vox en guanya un a costa del PSIB i Ara Més aconsegueix un escó",
-    "published": "2026-11-29T20:45:51.000Z"
-   },
-   {
-    "id": "c67e75f3906b",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/resultados-elecciones-generales-2026-baleares-136990830.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Los resultados de las elecciones generales 2026 en Baleares, en gráficos: consulta los votos y escaños del Congreso y el Senado",
-    "published": "2026-11-29T20:08:08.000Z"
-   },
-   {
-    "id": "1c1c28428f5c",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2758359/fuerza-mas-votada-baleares-vox-arrebata-diputado-psoe-ara-mes-front-ampli-conserva-escano-congreso.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El PP es la fuerza más votada en Baleares, Vox arrebata un diputado al PSOE y Ara Més-Front Ampli conserva su escaño en el Congreso",
-    "published": "2026-11-29T20:06:00.000Z"
-   },
-   {
-    "id": "61d28dae9a86",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/29/2758359/fuerza-mas-votada-baleares-vox-arrebata-diputado-psoe-ara-mes-front-ampli-conserva-escano-congreso.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "El PP es la fuerza más votada en Baleares, Vox arrebata un diputado al PSOE y Ara Més-Front Ampli conserva su escaño en el Congreso",
-    "published": "2026-11-29T20:06:00.000Z"
-   },
-   {
-    "id": "909fae026df8",
-    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2760275/estos-son-nuevos-diputados-baleares-congreso.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Estos son los nuevos diputados de Baleares en el Congreso",
-    "published": "2026-11-29T22:14:16.000Z"
-   },
-   {
-    "id": "8fe03c1e5431",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/29/2760275/estos-son-nuevos-diputados-baleares-congreso.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Estos son los nuevos diputados de Baleares en el Congreso",
-    "published": "2026-11-29T22:14:16.000Z"
-   },
-   {
-    "id": "b509e9b22264",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760391/marc-pons-pons-socialista-larga-trayectoria-estrena-congreso.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Marc Pons Pons: un socialista de larga trayectoria que se estrena en el Congreso",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "95e4990fbd10",
-    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760389/joan-mesquida-mayans-repite-cortes-tras-dar-salto-madrid-legislatura-mas-tensa-trampolin-municipal-senado-politico-joven.html",
-    "sourceId": "menorcainfo",
-    "lang": "es",
-    "title": "Joan Mesquida Mayans: repite en las Cortes tras dar el salto a Madrid en la legislatura más tensa",
-    "published": "2026-11-30T02:59:02.000Z"
-   },
-   {
-    "id": "ab3e8bb20db7",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/11/29/elecciones-generales-29n-disputa-ocho-136990459.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Elecciones generales 29N: así está la disputa por los ocho escaños de Baleares y la lucha por el último diputado",
-    "published": "2026-11-29T19:16:50.000Z"
-   },
-   {
-    "id": "339004c71e5f",
-    "url": "https://www.arabalears.cat/politica/claus-entendre-resultats-electorals-balears_1_5927546.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Les claus per entendre els resultats electorals a Balears",
-    "published": "2026-11-29T23:29:02.000Z"
-   },
-   {
-    "id": "f989d71856f7",
-    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/30/2760467/vox-dispara-ibiza-formentera-ciudadanos-entienden-somos-alternativa-fiable-segura.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "VOX se dispara en Ibiza y Formentera: «Los ciudadanos entienden ya que somos una alternativa fiable y segura»",
-    "published": "2026-11-30T00:40:21.000Z"
-   },
-   {
-    "id": "e7a8ff11c57c",
-    "url": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/la-derecha-amplia-su-dominio-en-baleares-con-la-victoria-del-pp-y-el-crecimiento-de-vox/",
-    "sourceId": "noudiari",
-    "lang": "es",
-    "title": "La derecha amplía su dominio en Baleares con la victoria del PP y el crecimiento de Vox",
-    "published": "2026-11-30T00:39:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-11-30T02:59:02.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-01T06:50:18.936Z",
-  "islands": [
-   "baleares"
-  ],
-  "topic": "politica",
-  "es": {
-   "title": "El PP gana las elecciones en Baleares con tres escaños y Vox arrebata uno al PSOE",
-   "summary": "El Partido Popular se mantiene como la fuerza más votada en el archipiélago, mientras que Vox incrementa su representación a costa del PSIB-PSOE.",
-   "body": [
-    "El Partido Popular ha ganado las elecciones generales celebradas este domingo 29 de noviembre en Baleares, obteniendo tres de los ocho escaños correspondientes al archipiélago en el Congreso de los Diputados. Según los datos de Ara Balears, los populares han alcanzado el 34,51% de los votos con el 90% de las papeletas escrutadas, acumulando 185.166 sufragios. Mallorcadiario.com sitúa la cifra en el 34,47% con un 80% del escrutinio, aunque ambos medios coinciden en la victoria del PP.",
-    "El principal cambio respecto a los comicios de julio de 2023 es el avance de Vox, que arrebata un diputado al PSIB-PSOE. De este modo, la derecha suma cinco representantes en el Congreso, frente a los tres de la izquierda, compuesta por los socialistas y Ara Més-Front Ampli. Este último partido logra conservar su escaño, según confirman Última Hora y Ara Balears.",
-    "A nivel nacional, IB3 Notícies señala que la suma de PP y Vox alcanza una amplia mayoría absoluta de 187 escaños en el Congreso."
-   ]
-  },
-  "ca": {
-   "title": "El PP guanya les eleccions a les Balears amb tres escons i Vox n'arrebata un al PSIB",
-   "summary": "El Partit Popular es manté com la força més votada a l'arxipèlag, mentre que Vox augmenta la seva representació a costa del PSIB-PSOE.",
-   "body": [
-    "El Partit Popular ha guanyat les eleccions generals celebrades aquest diumenge 29 de novembre a les Illes Balears, obtenint tres dels vuit escons corresponents a l'arxipèlag al Congrés dels Diputats. Segons les dades d'Ara Balears, els populars han aconseguit el 34,51% dels vots amb el 90% de les paperetes escrutades, acumulant 185.166 sufragis. Mallorcadiario.com situa la xifra en el 34,47% amb un 80% de l'escomptatge, tot i que ambdós mitjans coincideixen en la victòria del PP.",
-    "El canvi principal respecte a les eleccions de juliol de 2023 és l'avanç de Vox, que arrebata un diputat al PSIB-PSOE. D'aquesta manera, la dreta suma cinc representants al Congrés, davant dels tres de l'esquerra, formada pels socialistes i Ara Més-Front Ampli. Aquest darrer partit aconsegueix conservar el seu escons, segons confirmen Última Hora i Ara Balears.",
-    "A nivell nacional, IB3 Notícies assenyala que la suma de PP i Vox arriba a una àmplia majoria absoluta de 187 escons al Congrés."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El PP obtiene 3 escaños y es la fuerza más votada en Baleares.",
-    "ca": "El PP obté 3 escons i és la força més votada a les Balears.",
-    "sources": [
-     "ultimahora",
-     "arabalears",
-     "mallorcadiario",
-     "noudiari"
-    ]
-   },
-   {
-    "es": "Vox arrebata un escaño al PSIB-PSOE, sumando la derecha 5 diputados.",
-    "ca": "Vox arrebata un escons al PSIB-PSOE, sumant la dreta 5 diputats.",
-    "sources": [
-     "ultimahora",
-     "mallorcadiario",
-     "noudiari"
-    ]
-   },
-   {
-    "es": "Ara Més-Front Ampli conserva su escaño en el Congreso.",
-    "ca": "Ara Més-Front Ampli conserva el seu escons al Congrés.",
-    "sources": [
-     "ultimahora",
-     "arabalears",
-     "noudiari"
-    ]
-   },
-   {
-    "es": "El PP obtiene el 34,51% de los votos (90% escrutado) según Ara Balears, o el 34,47% (80% escrutado) según Mallorcadiario.",
-    "ca": "El PP obté el 34,51% dels vots (90% escrutat) segons Ara Balears, o el 34,47% (80% escrutat) segons Mallorcadiario.",
-    "sources": [
-     "arabalears",
-     "mallorcadiario"
-    ]
-   },
-   {
-    "es": "PP y Vox suman 187 escaños a nivel nacional.",
-    "ca": "PP i Vox sumen 187 escons a nivell nacional.",
-    "sources": [
-     "ib3"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-01T06:50:18.936Z",
-  "slug": "el-pp-lidera-en-baleares-con-tres-escanos-y-vox-gana-uno-al-psoe-5c264",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/6935f37a-d5a8-45ef-979a-5272efc19e58_16-9-aspect-ratio_default_0_x1000y444.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/11/29/pp-gana-elecciones-generales-baleares-136996497.html"
-  },
-  "distinctFrom": [
-   "st16226938d8",
-   "st3285a046cb",
-   "std0b37e1a9e",
-   "st9857d5bc38"
   ]
  },
  {
