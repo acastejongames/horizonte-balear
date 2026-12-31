@@ -75115,5 +75115,457 @@
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/11/26/2758591/todo-listo-para-edicion-historica-dias-trail-ibiza-reunira-cerca-1600-corredores-nacionalidades.html"
   }
+ },
+ {
+  "id": "sta8ac2787f1",
+  "createdAt": "2026-11-30T16:06:43.075Z",
+  "firstPublished": "2026-11-30T15:59:00.000Z",
+  "articles": [
+   {
+    "id": "2c2986f0f386",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/30/2760991/acabo-fiesta-mira-hacia-autonomicas-municipales-agradece-16065-votos-baleares.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Se Acabó La Fiesta ya mira hacia las autonómicas y municipales y agradece sus 16.065 votos en Baleares",
+    "published": "2026-11-30T15:59:00.000Z"
+   },
+   {
+    "id": "76f4a38f155d",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/01/baleares-segunda-comunidad-acabo-fiesta-137027676.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Baleares es la segunda comunidad donde Se Acabó la Fiesta obtuvo más apoyo en las elecciones generales y prepara su desembarco en las municipales y autonómicas de mayo",
+    "published": "2026-12-01T05:00:32.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-01T05:00:32.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-01T06:51:08.978Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Se Acabó la Fiesta logra 16.065 votos en Baleares y prepara su salto a las municipales",
+   "summary": "La formación liderada por Alvise Pérez ha superado sus expectativas en las elecciones generales del 29-N, situándose como la quinta fuerza política en el archipiélago.",
+   "body": [
+    "El partido Se Acabó la Fiesta (SALF) ha obtenido 16.065 votos en las elecciones generales celebradas el pasado 29 de noviembre en Baleares. Según Diario de Mallorca, este resultado sitúa a la comunidad autónoma como la segunda con mayor porcentaje de apoyo para la formación, con un 2,69 %, solo por detrás de Canarias.",
+    "En el Congreso de los Diputados, la candidatura balear fue liderada por el abogado Daniel Rodríguez. Es Diari señala que SALF fue el primer partido sin representación previa en la cámara baja por número de sufragios y se posicionó como la quinta fuerza política en el archipiélago.",
+    "Tras este resultado, la formación ya mira hacia las próximas citas electorales. Según ambos medios, el partido agradece el apoyo recibido y prepara su desembarco en las elecciones autonómicas y municipales previstas para mayo."
+   ]
+  },
+  "ca": {
+   "title": "Se Acabó la Fiesta aconsegueix 16.065 vots a les Illes i prepara el salt a les municipals",
+   "summary": "La formació liderada per Alvise Pérez ha superat les seves expectatives a les generals del 29-N, convertint-se en la cinquena força política de l'arxipèlag.",
+   "body": [
+    "El partit Se Acabó la Fiesta (SALF) ha obtingut 16.065 vots a les eleccions generals celebrades el passat 29 de novembre a les Illes Balears. Segons el Diario de Mallorca, aquest resultat situa la comunitat autònoma com la segona amb un major percentatge de suport per a la formació, amb un 2,69 %, només per darrere de Canàries.",
+    "Al Congrés dels Diputats, la candidatura balear va ser liderada per l'advocat Daniel Rodríguez. Es Diari assenyala que el SALF va ser el primer partit sense representació prèvia a la cambra baixa per nombre de sufragis i es va posicionar com la cinquena força política de l'arxipèlag.",
+    "Després d'aquest resultat, la formació ja mira cap a les properes cites electorals. Segons ambdós mitjans, el partit agraeix el suport rebut i prepara el seu desembarcament a les eleccions autonòmiques i municipals previstes per al mes de maig."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se Acabó la Fiesta obtuvo 16.065 votos en Baleares.",
+    "ca": "Se Acabó la Fiesta va obtenir 16.065 vots a les Illes Balears.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La formación liderada a nivel nacional es Alvise Pérez.",
+    "ca": "La formació liderada a nivell nacional és Alvise Pérez.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La candidatura al Congreso en Baleares la lideró el abogado Daniel Rodríguez.",
+    "ca": "La candidatura al Congrés a les Illes Balears va ser liderada per l'advocat Daniel Rodríguez.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Baleares es la segunda comunidad con mayor apoyo (2,69%), solo por detrás de Canarias.",
+    "ca": "Les Illes Balears són la segona comunitat amb més suport (2,69%), només per darrere de Canàries.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido prepara su participación en las elecciones autonómicas y municipales de mayo.",
+    "ca": "El partit prepara la seva participació a les eleccions autonòmiques i municipals de maig.",
+    "sources": [
+     "menorcainfo",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-01T06:51:08.978Z",
+  "slug": "se-acabo-la-fiesta-logra-16-065-votos-en-baleares-y-prepara-su-salto-787f1",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/50ec8826-38bb-4ddc-9d73-8eeab2e5dfbc_16-9-aspect-ratio_default_0.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/01/baleares-segunda-comunidad-acabo-fiesta-137027676.html"
+  }
+ },
+ {
+  "id": "st4124a9ae5a",
+  "createdAt": "2026-11-30T16:06:43.076Z",
+  "firstPublished": "2026-11-30T13:27:58.000Z",
+  "articles": [
+   {
+    "id": "1f1505b1f894",
+    "url": "https://ib3.org/neus-massanet-primera-senadora-per-formenera-de-la-historia",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Neus Massanet, primera senadora per Formenera de la història",
+    "published": "2026-11-30T13:27:58.000Z"
+   },
+   {
+    "id": "d968879c4155",
+    "url": "https://www.diariodeibiza.es/formentera/2026/12/01/formentera-neus-massanet-senado-elecciones-137027807.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Neus Massanet, senadora electa por Formentera: \"Las necesidades de la isla son las mismas, independientemente de quién gobierne cada institución\"",
+    "published": "2026-12-01T05:00:29.000Z"
+   },
+   {
+    "id": "82925dd849af",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/12/01/2761247/vemos-sera-legislatura-dificil-por-panorama-politico-estatal-puede-condicionar-nuestro-trabajo.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "«Vemos que será una legislatura difícil por el panorama político estatal que puede condicionar nuestro trabajo»",
+    "published": "2026-12-01T02:58:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-01T05:00:29.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-02T04:20:37.008Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "Neus Massanet, primera senadora electa por Formentera",
+   "summary": "Neus Massanet se convierte en la primera senadora propia de Formentera tras una victoria ajustada de 75 votos de diferencia.",
+   "body": [
+    "Neus Massanet, nacida en Menorca en 1984, llegó a Formentera hace veinte años para ejercer como docente en el IES Marc Ferrer. En las últimas elecciones al Senado, la coalición progresista Formentera al Senat (GxF, PSIB‑PSOE y Moviment Sumar) obtuvo la representación de la isla con una diferencia de apenas 75 votos respecto a la segunda fuerza.",
+    "Con esta victoria, Massanet se convierte en la primera senadora elegida por la circunscripción propia de Formentera, un hecho posible gracias a la reciente reforma constitucional que permite la representación directa de la isla en la cámara alta. Según sus propias palabras, las necesidades de Formentera son las mismas independientemente de quién gobierne cada institución."
+   ]
+  },
+  "ca": {
+   "title": "Neus Massanet, primera senadora electa per Formentera",
+   "summary": "Neus Massanet es converteix en la primera senadora pròpia de Formentera després d'una victòria ajustada de 75 vots de diferència.",
+   "body": [
+    "Neus Massanet, nascuda a Menorca el 1984, va arribar a Formentera fa vint anys per treballar com a docent a l'IES Marc Ferrer. En les últimes eleccions al Senat, la coalició progressista Formentera al Senat (GxF, PSIB‑PSOE i Moviment Sumar) va obtenir la representació de l'illa amb una diferència de només 75 vots respecte a la segona força.",
+    "Amb aquesta victòria, Massanet es converteix en la primera senadora elegida per la circumscripció pròpia de Formentera, fet possible gràcies a la recent reforma constitucional que permet la representació directa de l'illa a la cambra alta. Segons les seves pròpies paraules, les necessitats de Formentera són les mateixes independentment de qui governi cada institució."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Neus Massanet, nascida en Menorca en 1984, primera senadora de Formentera",
+    "ca": "Neus Massanet, nascuda a Menorca el 1984, primera senadora de Formentera",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Llegó a Formentera hace 20 años para trabajar como docente",
+    "ca": "Va arribar a Formentera fa vint anys per treballar com a docent",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Victoria ajustada con diferencia de 75 votos",
+    "ca": "Victòria ajustada amb diferència de 75 vots",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Representa a la circunscripción propia de Formentera tras reforma constitucional",
+    "ca": "Representa la circumscripció pròpia de Formentera després de la reforma constitucional",
+    "sources": [
+     "periodicodeibiza",
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-02T04:20:37.008Z",
+  "slug": "neus-massanet-se-convierte-en-la-primera-senadora-de-formentera-9ae5a",
+  "status": "verified",
+  "image": {
+   "url": "https://public.flourish.studio/visualisation/31088237/thumbnail",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/neus-massanet-primera-senadora-per-formenera-de-la-historia"
+  },
+  "writeErrors": 1
+ },
+ {
+  "id": "std0b37e1a9e",
+  "createdAt": "2026-11-29T22:52:18.366Z",
+  "firstPublished": "2026-11-29T19:06:14.000Z",
+  "articles": [
+   {
+    "id": "af588a664970",
+    "url": "https://www.mallorcadiario.com/encuestas-cierre-urnas-29n-2026",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Las encuestas al cierre de urnas dan ganador al Partido Popular",
+    "published": "2026-11-29T19:06:14.000Z"
+   },
+   {
+    "id": "5ca5f85d655d",
+    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/30/2760453/izquierda-moviliza-aupa-mas-derecha.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La izquierda se moviliza y aúpa más a la derecha",
+    "published": "2026-11-30T02:59:02.000Z"
+   },
+   {
+    "id": "1b02aff003c3",
+    "url": "https://www.menorca.info/menorca/local/2026/11/30/2760473/consolida-posicion-contaron-fuerza-tendriamos-calle.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El PP consolida su posición: «No contaron con la fuerza que tendríamos en la calle»",
+    "published": "2026-11-30T02:59:02.000Z"
+   },
+   {
+    "id": "43f021fa32e0",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/30/2760971/hoteleros-mallorca-reclaman-proximo-gobierno-politica-vivienda-decidida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los hoteleros de Mallorca reclaman al próximo Gobierno una política de vivienda «ágil y decidida»",
+    "published": "2026-11-30T15:11:00.000Z"
+   },
+   {
+    "id": "46522112892c",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/11/30/hoteleros-mallorca-felicitan-pp-reclaman-137023789.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Los hoteleros de Mallorca felicitan al PP y reclaman “libertad empresarial”",
+    "published": "2026-11-30T13:53:33.000Z"
+   },
+   {
+    "id": "0e789e96aae5",
+    "url": "https://www.periodicodeibiza.es/noticias/elecciones-29n/2026/11/30/2760869/abascal-contundente-ante-dimision-sanchez-hemos-cumplido-nuestra-mision-sacar-mafia-del-palacio-moncloa.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Abascal, contundente ante la dimisión de Sánchez: «Hemos cumplido con nuestra misión, sacar a la mafia del Palacio de la Moncloa»",
+    "published": "2026-11-30T12:41:55.000Z"
+   },
+   {
+    "id": "e1c6a6d51b14",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2026/11/30/2760775/asi-eva-cardenas-pareja-alberto-nunez-feijoo-madre-empresaria-creadora-del-concepto-zara-home.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Así es Eva Cárdenas, la pareja de Alberto Núñez Feijóo: madre, empresaria y creadora del concepto Zara Home",
+    "published": "2026-11-30T12:25:00.000Z"
+   },
+   {
+    "id": "2e5d44d7bc8f",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/01/vox-instala-casa-pp-137039258.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Vox se instala en casa del PP",
+    "published": "2026-12-01T05:00:47.000Z"
+   },
+   {
+    "id": "fd33ee802d8f",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/01/pp-vox-generales-autonomicas-baleares-mismo-bloque-diferente-equilibrio-137037316.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "PP y Vox, de las elecciones generales a las autonómicas en Baleares: Mismo bloque, otro equilibrio",
+    "published": "2026-12-01T05:00:36.000Z"
+   },
+   {
+    "id": "4773e5972fc5",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/12/01/2761059/asi-movilizo-derecha-menorca-29n-5000-nuevos-votantes-frente-millar-izquierda.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Así se movilizó la derecha en Menorca el 29N: 5.000 nuevos votantes frente al millar de la izquierda",
+    "published": "2026-12-01T02:59:01.000Z"
+   },
+   {
+    "id": "744283482489",
+    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/29/2757389/volveria-ganar-elecciones-palma-del-voto-escrutado.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El PP vuelve a ganar las elecciones en Palma",
+    "published": "2026-11-29T20:50:00.000Z"
+   },
+   {
+    "id": "ec39e0e59588",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/29/2757389/volveria-ganar-elecciones-palma-del-voto-escrutado.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El PP vuelve a ganar las elecciones en Palma",
+    "published": "2026-11-29T20:50:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-01T05:00:47.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-01T06:50:42.951Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "El Partido Popular gana las elecciones en Palma con el 98,65 % del voto escrutado",
+   "summary": "El PP obtuvo la mayoría absoluta en las urnas de Palma, según las encuestas de cierre de urnas. La cifra exacta del voto varía según la fuente.",
+   "body": [
+    "El Partido Popular se proclamó vencedor en las elecciones generales celebradas el 29 de noviembre en Palma, con un 98,65 % del voto escrutado, según la información publicada por Última Hora. En la misma publicación se indica que el partido alcanzó el 34,32 % de los sufragios, aunque perdería 0,17 puntos porcentuales respecto a 2023.",
+    "Sin embargo, Menorca · Es Diari reporta una cifra distinta: el PP habría obtenido el 97,43 % del voto escrutado y el 34,22 % de los sufragios, con una pérdida de 0,27 puntos porcentuales. La diferencia en los porcentajes de voto y de sufragios constituye una contradicción entre las dos fuentes. Además, la Federación Empresarial Hotelera de Mallorca felicitó al PP por su victoria y pidió al nuevo Gobierno estabilidad, seguridad jurídica y simplificación normativa."
+   ]
+  },
+  "ca": {
+   "title": "El Partit Popular guanya les eleccions a Palma amb el 98,65 % del vot escrutat",
+   "summary": "El PP va aconseguir la majoria absoluta a les urnes de Palma, segons les enquestes de tancament. La cifra exacta del vot varia segons la font.",
+   "body": [
+    "El Partit Popular es va proclamar vencedor a les eleccions generals celebrades el 29 de novembre a Palma, amb un 98,65 % del vot escrutat, segons la informació publicada per Última Hora. En la mateixa publicació s’indica que el partit va aconseguir el 34,32 % dels sufragi, tot i que perdria 0,17 punts percentius respecte a 2023.",
+    "No obstant això, Menorca · Es Diari informa d’una cifra diferent: el PP ha obtingut el 97,43 % del vot escrutat i el 34,22 % dels sufragi, amb una pèrdua de 0,27 punts percentius. La diferència en els percentatges de vot i de sufragi constitueix una contradicció entre les dues fonts. A més, la Federació Empresarial Hotelera de Mallorca va felicitar el PP per la seva victòria i va demanar al nou Govern estabilitat, seguretat jurídica i simplificació normativa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "PP obtuvo 98,65 % del voto escrutado según Última Hora",
+    "ca": "PP va obtenir 98,65 % del vot escrutat segons Última Hora",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "PP obtuvo 97,43 % del voto escrutado según Menorca · Es Diari",
+    "ca": "PP va obtenir 97,43 % del vot escrutat segons Menorca · Es Diari",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "PP obtuvo 34,32 % de los sufragios según Última Hora",
+    "ca": "PP va obtenir 34,32 % dels sufragi segons Última Hora",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "PP obtuvo 34,22 % de los sufragios según Menorca · Es Diari",
+    "ca": "PP va obtenir 34,22 % dels sufragi segons Menorca · Es Diari",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [
+   {
+    "es": "PP obtuvo 98,65 % del voto escrutado (F2) vs 97,43 % (F4)",
+    "ca": "PP va obtenir 98,65 % del vot escrutat (F2) vs 97,43 % (F4)",
+    "sources": []
+   }
+  ],
+  "contradiction": true,
+  "updatedAt": "2026-12-01T06:50:42.951Z",
+  "slug": "el-partido-popular-gana-las-elecciones-en-las-islas-baleares-e1a9e",
+  "status": "disputed",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4870073.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/30/2760453/izquierda-moviliza-aupa-mas-derecha.html"
+  }
+ },
+ {
+  "id": "stee689e4817",
+  "createdAt": "2026-11-28T01:55:07.442Z",
+  "firstPublished": "2026-11-27T19:28:14.000Z",
+  "articles": [
+   {
+    "id": "00b2bdba70c5",
+    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/27/2759429/colegio-casa-blanca-denuncia-rampa-para-alumna-movilidad-reducida-solo-instala-por-elecciones.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El colegio Sa Casa Blanca denuncia que la rampa para una alumna con movilidad reducida solo se instala por las elecciones",
+    "published": "2026-11-27T19:28:14.000Z"
+   },
+   {
+    "id": "3aa48f90c71d",
+    "url": "https://www.menorca.info/actualidad/elecciones-29n/2026/11/27/2759429/colegio-casa-blanca-denuncia-rampa-para-alumna-movilidad-reducida-solo-instala-por-elecciones.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El colegio Sa Casa Blanca denuncia que la rampa para una alumna con movilidad reducida solo se instala por las elecciones",
+    "published": "2026-11-27T19:28:14.000Z"
+   },
+   {
+    "id": "8d89e62d30d1",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/01/2761125/colegio-casa-blanca-consigue-objetivo-queda-rampa-para-personas-movilidad-reducida.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El colegio de Sa Casa Blanca consigue su objetivo: se queda la rampa para personas con movilidad reducida",
+    "published": "2026-12-01T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-01T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-01T06:59:04.553Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El colegio Sa Casa Blanca denuncia la instalación de una rampa por motivos electorales",
+   "summary": "El centro educativo Sa Casa Blanca, en Palma, ha señalado que la rampa para una alumna con movilidad reducida se colocó únicamente para facilitar el proceso de votación del próximo domingo.",
+   "body": [
+    "El colegio Sa Casa Blanca, situado en Palma, ha vuelto a reclamar la mejora de la accesibilidad de sus instalaciones tras encontrar una rampa instalada en la entrada del centro el pasado viernes. La comunidad educativa indica que la medida no responde a las demandas de accesibilidad que lleva años trasladando, sino que se realizó con el objetivo de adaptar el edificio para su uso como centro de votación en las próximas elecciones.",
+    "Según los propios representantes del centro, la rampa fue colocada exclusivamente para permitir el acceso de los votantes el domingo, sin que se haya previsto su uso permanente para la alumna con movilidad reducida. La denuncia se produce en un contexto electoral en el que varios colegios de la isla funcionan como colegios electorales."
+   ]
+  },
+  "ca": {
+   "title": "El col·legi Sa Casa Blanca denuncia la instal·lació d’una rampa per motius electorals",
+   "summary": "El centre educatiu Sa Casa Blanca, a Palma, ha assenyalat que la rampa per a una alumna amb mobilitat reduïda es va col·locar únicament per facilitar el procés de votació del proper diumenge.",
+   "body": [
+    "El col·legi Sa Casa Blanca, situat a Palma, ha tornat a reclamar la millora de l'accessibilitat de les seves instal·lacions després d'haver trobat una rampa instal·lada a l'entrada del centre el passat divendres. La comunitat educativa indica que la mesura no respon a les demandes d'accessibilitat que porta anys transmetent, sinó que es va realitzar amb l'objectiu d'adaptar l'edifici per al seu ús com a col·legi de votació en les properes eleccions.",
+    "Segons els representants del centre, la rampa es va col·locar exclusivament per permetre l'accés dels votants el diumenge, sense que s'hagi previst el seu ús permanent per a l'alumna amb mobilitat reduïda. La denúncia es produeix en un context electoral en què diversos col·legis de l'illa funcionen com a col·legis electorals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El colegio Sa Casa Blanca está en Palma y encontró una rampa el viernes",
+    "ca": "El col·legi Sa Casa Blanca està a Palma i va trobar una rampa el divendres",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La rampa se instaló para facilitar el voto en las elecciones del domingo",
+    "ca": "La rampa es va instal·lar per facilitar el vot en les eleccions del diumenge",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-01T06:59:04.553Z",
+  "slug": "el-colegio-sa-casa-blanca-denuncia-la-instalacion-de-una-rampa-por-e4817",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4866647.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/27/2759429/colegio-casa-blanca-denuncia-rampa-para-alumna-movilidad-reducida-solo-instala-por-elecciones.html"
+  }
  }
 ]
