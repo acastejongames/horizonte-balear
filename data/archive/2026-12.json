@@ -1275,5 +1275,95 @@
   "distinctFrom": [
    "st4124a9ae5a"
   ]
+ },
+ {
+  "id": "st828f8487d4",
+  "createdAt": "2026-12-02T04:19:32.436Z",
+  "firstPublished": "2026-12-01T20:30:35.000Z",
+  "articles": [
+   {
+    "id": "b9742b1c1e6b",
+    "url": "https://www.diariodemallorca.es/sociedad/2026/12/01/alvaro-salazar-voro-coronan-tres-137075136.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Álvaro Salazar y Voro se coronan con tres estrellas Michelin",
+    "published": "2026-12-01T20:35:59.000Z"
+   },
+   {
+    "id": "363740a9e12b",
+    "url": "https://www.europapress.es/economia/noticia-restaurante-voro-chef-alvaro-salazar-corona-nuevo-tres-estrellas-michelin-20261201213035.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "El restaurante Voro del chef Álvaro Salazar se corona como nuevo tres estrellas Michelin",
+    "published": "2026-12-01T20:30:35.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-01T20:35:59.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-02T04:22:49.551Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El restaurante Voro de Álvaro Salazar obtiene tres estrellas Michelin",
+   "summary": "El establecimiento de Canyamel se convierte en el primero fuera de la península en lograr la máxima distinción de la guía.",
+   "body": [
+    "El restaurante Voro, dirigido por el chef Álvaro Salazar y situado en Canyamel, ha sido galardonado con tres estrellas Michelin. Según el Diario de Mallorca, este logro supone un hito histórico, ya que es la primera vez que la máxima distinción de la Guía Michelin España recae en un establecimiento ubicado fuera de la península ibérica.",
+    "La gala de presentación de la guía se celebró el 1 de diciembre en Huesca. En este marco, el Diario de Mallorca señala que Mallorca sumará un total de 12 galardones para el año 2027. Además de Voro, se mantienen las estrellas de Andreu Genestra, Dins de Santi Taura, Es Fum, Fusion 19, Maca de Castro, Marc Fosh, Sa Clastra y Zaranda.",
+    "Europa Press añade que otros restaurantes como EMI, Vandelvira y Villa Retiro han sido reconocidos con dos estrellas, mientras que 28 establecimientos, entre ellos Caleña, Nazario Cano y La Sociedad Gastronómika, se estrena con la primera distinción."
+   ]
+  },
+  "ca": {
+   "title": "El restaurant Voro d'Álvaro Salazar obté tres estrelles Michelin",
+   "summary": "L'establiment de Canyamel es converteix en el primer fora de la península a aconseguir la màxima distinció de la guia.",
+   "body": [
+    "El restaurant Voro, dirigit pel xef Álvaro Salazar i situat a Canyamel, ha estat guardonat amb tres estrelles Michelin. Segons el Diario de Mallorca, aquest èxit suposa un fet històric, ja que és la primera vegada que la màxima distinció de la Guia Michelin Espanya recau en un establiment ubicat fora de la península ibèrica.",
+    "La gala de presentació de la guia es va celebrar el 1 de desembre a Osca. En aquest marc, el Diario de Mallorca assenyala que Mallorca sumarà un total de 12 guardons per al 2027. A més de Voro, es mantenen les estrelles d'Andreu Genestra, Dins de Santi Taura, Es Fum, Fusion 19, Maca de Castro, Marc Fosh, Sa Clastra i Zaranda.",
+    "Europa Press afegeix que altres restaurants com EMI, Vandelvira i Villa Retiro han estat reconeguts amb dues estrelles, mentre que 28 establiments, entre ells Caleña, Nazario Cano i La Sociedad Gastronómika, s'estrenen amb la primera distinció."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El restaurante Voro de Álvaro Salazar en Canyamel ha obtenido tres estrellas Michelin.",
+    "ca": "El restaurant Voro d'Álvaro Salazar a Canyamel ha obtingut tres estrelles Michelin.",
+    "sources": [
+     "europapress",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Es la primera vez que un restaurante fuera de la península obtiene tres estrellas según el Diario de Mallorca.",
+    "ca": "És la primera vegada que un restaurant fora de la península obté tres estrelles segons el Diario de Mallorca.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La gala se celebró el 1 de diciembre en Huesca.",
+    "ca": "La gala es va celebrar el 1 de desembre a Osca.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Mallorca sumará 12 galardones para 2027 manteniendo los de otros ocho restaurantes.",
+    "ca": "Mallorca sumarà 12 guardons per al 2027 mantenint els d'altres vuit restaurants.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-02T04:22:49.551Z",
+  "slug": "el-restaurante-voro-de-alvaro-salazar-obtiene-tres-estrellas-michelin-487d4",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/8043f2c6-5e6b-4a87-93c4-1cc018c88761_16-9-aspect-ratio_default_0_x1000y444.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sociedad/2026/12/01/alvaro-salazar-voro-coronan-tres-137075136.html"
+  }
  }
 ]

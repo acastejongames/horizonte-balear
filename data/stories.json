@@ -1,5 +1,890 @@
 [
  {
+  "id": "std4265123cb",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T23:23:09.000Z",
+  "articles": [
+   {
+    "id": "97e0a15a53e9",
+    "url": "https://www.menorca.info/menorca/local/2027/01/01/2774459/menorca-bienvenida-2027-celebraciones-repartidas-por-toda-isla.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca da la bienvenida a 2027 con celebraciones repartidas por toda la Isla",
+    "published": "2026-12-31T23:23:09.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T23:23:09.000Z"
+ },
+ {
+  "id": "stfe03566584",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T23:18:00.000Z",
+  "articles": [
+   {
+    "id": "6964ce749e00",
+    "url": "https://www.ultimahora.es/noticias/sociedad/2027/01/01/2780021/cristina-pedroche-brilla-luz-propia-vestido-para-campanadas-reparte-100000-euros.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Cristina Pedroche brilla «con luz propia» con su vestido para las Campanadas y reparte 100.000 euros",
+    "published": "2026-12-31T23:18:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T23:18:00.000Z"
+ },
+ {
+  "id": "stb7f0b75c17",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T22:25:00.000Z",
+  "articles": [
+   {
+    "id": "f6c586eca1d7",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/31/2780253/alarma-soller-por-incendio-ultima-noche-del-ano.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Alarma en Sóller por un incendio en la última noche del año",
+    "published": "2026-12-31T22:25:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T22:25:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:54:41.614Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Incendio en zona de campo de Sóller provoca alarma el 31 de diciembre",
+   "summary": "Un fuego en un área boscosa y rocosa de Sóller se detectó a las 21.00 horas, durante la última noche del año.",
+   "body": [
+    "Un incendio se ha producido en una zona de campo de Sóller, en la isla de Mallorca, y ha activado las alarmas el jueves 31 de diciembre a las 21.00 horas, según informa el medio Última Hora.",
+    "El fuego se declaró en un área boscosa y rocosa del municipio, mientras los vecinos se preparaban para despedir el 2026 y dar la bienvenida al nuevo año.",
+    "No se han reportado heridos ni daños materiales, y las autoridades locales están a cargo de la situación.",
+    "El incidente se ha registrado como un suceso de la categoría de incendios dentro de la comunidad de Baleares."
+   ]
+  },
+  "ca": {
+   "title": "Incendi a la zona de camp de Sóller provoca alarma el 31 de desembre",
+   "summary": "Un foc a una àrea boscosa i rocosa de Sóller es va detectar a les 21.00 hores, durant l'última nit de l'any.",
+   "body": [
+    "Un incendi s'ha produït a una zona de camp de Sóller, a l'illa de Mallorca, i ha activat les alarmes el dijous 31 de desembre a les 21.00 hores, segons informa el mitjà Última Hora.",
+    "El foc es va declarar en una àrea boscosa i rocosa del municipi, mentre els veïns es preparaven per despedir el 2026 i donar la benvinguda al nou any.",
+    "No s'han reportat ferits ni danys materials, i les autoritats locals estan a càrrec de la situació.",
+    "L'incident s'ha registrat com un esdeveniment de la categoria d'incendis dins de la comunitat de les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Incendio en zona de campo de Sóller a las 21.00 horas del 31 de diciembre",
+    "ca": "Incendi a la zona de camp de Sóller a les 21.00 hores del 31 de desembre",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:41.614Z",
+  "slug": "incendio-en-zona-de-campo-de-soller-provoca-alarma-el-31-de-diciembre-75c17",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4910601.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/sucesos/ultimas/2026/12/31/2780253/alarma-soller-por-incendio-ultima-noche-del-ano.html"
+  }
+ },
+ {
+  "id": "st2e2caa94ba",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T20:52:00.000Z",
+  "articles": [
+   {
+    "id": "f555d7c51f8f",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/31/425337/bisbe-mallorca-sebastia-taltavull-demana-preservar-identitat-mallorquina-llengua-costums-tradicions-patrimoni-historia-religiosa.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "El bisbe de Mallorca, Sebastià Taltavull demana preservar la identitat mallorquina: llengua, costums, tradicions, patrimoni i història religiosa",
+    "published": "2026-12-31T20:52:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:52:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:54:47.486Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El bisbe de Mallorca pide preservar la identidad mallorquina",
+   "summary": "El obispo Sebastià Taltavull ha instado a mantener la lengua, costumbres, tradiciones, patrimonio y historia religiosa de la isla.",
+   "body": [
+    "El bisbe de Mallorca, Sebastià Taltavull, ha instado a la comunidad a preservar la identidad mallorquina, destacando la importancia de la lengua, las costumbres, las tradiciones, el patrimonio y la historia religiosa de la isla.",
+    "El mensaje, difundido el 31 de diciembre de 2026 a las 20:52, subraya la necesidad de proteger estos elementos culturales como parte esencial de la identidad local.",
+    "Taltavull ha señalado que la preservación de estos valores contribuye a la cohesión social y al fortalecimiento de la comunidad mallorquina.",
+    "El obispo concluye llamando a la ciudadanía a valorar y difundir la riqueza cultural de Mallorca para las futuras generaciones."
+   ]
+  },
+  "ca": {
+   "title": "El bisbe de Mallorca demana preservar la identitat mallorquina",
+   "summary": "El bisbe Sebastià Taltavull ha instat a mantenir la llengua, costums, tradicions, patrimoni i història religiosa de l’illa.",
+   "body": [
+    "El bisbe de Mallorca, Sebastià Taltavull, ha instat a la comunitat a preservar la identitat mallorquina, destacant la importància de la llengua, els costums, les tradicions, el patrimoni i la història religiosa de l’illa.",
+    "El missatge, difós el 31 de desembre de 2026 a les 20:52, subratlla la necessitat de protegir aquests elements culturals com a part essencial de la identitat local.",
+    "Taltavull ha assenyalat que la preservació d’aquests valors contribueix a la cohesió social i al reforç de la comunitat mallorquina.",
+    "El bisbe conclou cridant a la ciutadania a valorar i difondre la riquesa cultural de Mallorca per a les futures generacions."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El bisbe Sebastià Taltavull ha instado a preservar la identidad mallorquina",
+    "ca": "El bisbe Sebastià Taltavull ha instat a preservar la identitat mallorquina",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:47.486Z",
+  "slug": "el-bisbe-de-mallorca-pide-preservar-la-identidad-mallorquina-a94ba",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/sfAttachPlugin/267645.webp",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/balears/2026/12/31/425337/bisbe-mallorca-sebastia-taltavull-demana-preservar-identitat-mallorquina-llengua-costums-tradicions-patrimoni-historia-religiosa.html"
+  }
+ },
+ {
+  "id": "stddb29f99d8",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T20:50:35.000Z",
+  "articles": [
+   {
+    "id": "ee4f47ae4751",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780093/mucho-kamikaze-carreteras-ibiza-este-2026.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Mucho 'kamikaze' en las carreteras de Ibiza este 2026",
+    "published": "2026-12-31T20:50:35.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:50:35.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:54:50.378Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Incidentes de conducción temeraria marcan las carreteras de Ibiza en 2026",
+   "summary": "Durante 2026 se registraron numerosos episodios de conducción temeraria en Ibiza, con circulaciones en sentido contrario, adelantamientos sin visibilidad e infracciones a la Guardia Civil.",
+   "body": [
+    "Las carreteras de la isla de Ibiza han sido escenario de múltiples conductas peligrosas a lo largo del año 2026. Según el Periódico de Ibiza y Formentera, se han producido circulaciones en sentido contrario, adelantamientos sin visibilidad, invasiones del carril contrario y fugas de controles de la Guardia Civil.",
+    "Estos hechos se han repetido en distintas vías, destacando la carretera que conduce a Cala Llonga como una de las más afectadas. La publicación advierte que, aunque no se han registrado accidentes graves, la peligrosidad de estas conductas ha puesto en riesgo a los usuarios de la vía."
+   ]
+  },
+  "ca": {
+   "title": "Incidents de conducció temerària marquen les carreteres d'Eivissa el 2026",
+   "summary": "Durant el 2026 es van registrar nombrosos episodis de conducció temerària a Eivissa, amb circulacions en sentit contrari, avançaments sense visibilitat i infraccions a la Guàrdia Civil.",
+   "body": [
+    "Les carreteres de l'illa d'Eivissa han estat escenari de múltiples conductes perilloses al llarg de l'any 2026. Segons el Periódico d'Eivissa i Formentera, s'han produït circulacions en sentit contrari, avançaments sense visibilitat, invasions del carril contrari i fugides de controls de la Guàrdia Civil.",
+    "Aquests fets s'han repetit en diverses vies, destacant la carretera que condueix a Cala Llonga com una de les més afectades. La publicació adverteix que, tot i que no s'han registrat accidents greus, la perillositat d'aquestes conductes ha posat en risc els usuaris de la via."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Se registraron circulaciones en sentido contrario, adelantamientos sin visibilidad, invasiones del carril contrario y fugas de controles de la Guardia Civil en 2026",
+    "ca": "Es van registrar circulacions en sentit contrari, avançaments sense visibilitat, invasions del carril contrari i fugides de controls de la Guàrdia Civil el 2026",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:50.378Z",
+  "slug": "incidentes-de-conduccion-temeraria-marcan-las-carreteras-de-ibiza-en-f99d8",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910077.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780093/mucho-kamikaze-carreteras-ibiza-este-2026.html"
+  }
+ },
+ {
+  "id": "st0604c02402",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T20:50:18.000Z",
+  "articles": [
+   {
+    "id": "42a39eb3e6f3",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780099/ibiza-cierra-2026-grandes-operaciones-contra-narcotrafico.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Ibiza cierra 2026 con grandes operaciones contra el narcotráfico",
+    "published": "2026-12-31T20:50:18.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:50:18.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:00.747Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Ibiza cierra 2026 con intensas operaciones contra el narcotráfico",
+   "summary": "Durante 2026 las fuerzas de seguridad de Ibiza llevaron a cabo varias operaciones que desarticularon estructuras criminales dedicadas al tráfico de drogas.",
+   "body": [
+    "El tráfico de estupefacientes se mantuvo como uno de los principales objetivos de la policía en Ibiza a lo largo de 2026. Las autoridades realizaron importantes intervenciones contra cargamentos y dispositivos de venta al menudeo, logrando desarticular varias organizaciones con presencia en la isla y vínculos internacionales.",
+    "Según el Periódico de Ibiza y Formentera, las investigaciones permitieron desmantelar estructuras asentadas en la isla, algunas con capacidad para introducir grandes cantidades de droga y con conexiones en otros países. Estas operaciones se enmarcan en un año marcado por la lucha contra el narcotráfico a nivel local e internacional."
+   ]
+  },
+  "ca": {
+   "title": "Eivissa tanca el 2026 amb intensives operacions contra el narcotràfic",
+   "summary": "Durant el 2026 les forces de seguretat d'Eivissa van dur a terme diverses operacions que van desarticular estructures criminals dedicades al tràfic de drogues.",
+   "body": [
+    "El tràfic d'estupefaents es va mantenir com un dels principals objectius de la policia a Eivissa al llarg del 2026. Les autoritats van realitzar intervencions importants contra carregaments i dispositius de venda al detall, aconseguint desarticular diverses organitzacions amb presència a l'illa i vincles internacionals.",
+    "Segons el Periódico d'Eivissa i Formentera, les investigacions van permetre desmantellar estructures assentades a l'illa, algunes amb capacitat per introduir grans quantitats de droga i amb connexions en altres països. Aquestes operacions s'emmarquen en un any marcat per la lluita contra el narcotràfic a nivell local i internacional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Las fuerzas de seguridad de Ibiza realizaron varias operaciones contra el narcotráfico en 2026",
+    "ca": "Les forces de seguretat d'Eivissa van dur a terme diverses operacions contra el narcotràfic al 2026",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:00.747Z",
+  "slug": "ibiza-cierra-2026-con-intensas-operaciones-contra-el-narcotrafico-02402",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910093.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780099/ibiza-cierra-2026-grandes-operaciones-contra-narcotrafico.html"
+  }
+ },
+ {
+  "id": "st25d277d9de",
+  "createdAt": "2026-12-31T23:52:39.192Z",
+  "firstPublished": "2026-12-31T20:50:06.000Z",
+  "articles": [
+   {
+    "id": "264306294985",
+    "url": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780101/incendios-dejan-mas-300-intervenciones-bomberos-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Los incendios dejan más de 300 intervenciones de los bomberos de Ibiza",
+    "published": "2026-12-31T20:50:06.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:50:06.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:05.766Z",
+  "islands": [
+   "ibiza",
+   "formentera"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Los bomberos de Ibiza registran 370 intervenciones por incendios en 2026",
+   "summary": "Hasta el 15 de diciembre de 2026, los Bomberos del Consell de Ibiza han atendido 370 incidentes de fuego, un 25 % más que el año anterior.",
+   "body": [
+    "Los servicios de emergencia de Ibiza han superado la prueba de capacidad ante los incendios que se han producido en 2026. Según el balance provisional de los Bomberos del Consell, con datos recopilados hasta el 15 de diciembre, se contabilizan 370 intervenciones por fuego, lo que representa el 33,04 % de los 1.120 servicios atendidos en total.",
+    "Este número supone un incremento del 25 % respecto a las 897 actuaciones registradas en 2025. El Consell advierte, sin embargo, que la comparación no es completamente homogénea debido a posibles variaciones en la metodología de registro."
+   ]
+  },
+  "ca": {
+   "title": "Els bombers d'Eivissa registren 370 intervencions per incendis el 2026",
+   "summary": "Fins al 15 de desembre de 2026, els Bombers del Consell d'Eivissa han atès 370 incidents de foc, un 25 % més que l'any anterior.",
+   "body": [
+    "Els serveis d'emergència d'Eivissa han superat la prova de capacitat davant dels incendis que s'han produït el 2026. Segons el balanç provisional dels Bombers del Consell, amb dades recollides fins al 15 de desembre, es compten 370 intervencions per foc, el que representa el 33,04 % dels 1.120 serveis atesos en total.",
+    "Aquest nombre suposa un increment del 25 % respecte a les 897 actuacions registrades el 2025. El Consell avisa, però, que la comparació no és completament homogènia a causa de possibles variacions en la metodologia de registre."
+   ]
+  },
+  "facts": [
+   {
+    "es": "370 intervencions per foc registrades fins al 15 de desembre de 2026",
+    "ca": "370 intervencions per foc registrades fins al 15 de desembre de 2026",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Representen el 33,04 % dels 1.120 serveis atesos",
+    "ca": "Representen el 33,04 % dels 1.120 serveis atesos",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Increment del 25 % respecte a les 897 actuacions de 2025",
+    "ca": "Increment del 25 % respecte a les 897 actuacions de 2025",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:05.766Z",
+  "slug": "los-bomberos-de-ibiza-registran-370-intervenciones-por-incendios-en-7d9de",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910097.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/cronica-negra/local/2026/12/31/2780101/incendios-dejan-mas-300-intervenciones-bomberos-ibiza.html"
+  }
+ },
+ {
+  "id": "st34a89eefdc",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T20:49:10.000Z",
+  "articles": [
+   {
+    "id": "7cae28c0776c",
+    "url": "https://ib3.org/la-sala-dactes-del-museu-de-menorca-dura-el-nom-duna-dona-vinculada-al-patrimoni",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "La sala d’actes del Museu de Menorca durà el nom d’una dona vinculada al patrimoni",
+    "published": "2026-12-31T20:49:10.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:49:10.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:55:23.384Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El Museo de Menorca nombrará su Sala de Actos en honor a una pionera del patrimonio",
+   "summary": "La Sala de Actos del Museo de Menorca llevará el nombre de una de las cuatro mujeres pioneras en la investigación del patrimonio de la isla.",
+   "body": [
+    "El Museo de Menorca ha decidido que la Sala de Actos llevará el nombre de una de las cuatro mujeres pioneras en la investigación del patrimonio de la isla. Entre las candidatas se citan Maria Lluïsa Serra, Maria Petrus, Margaret Murray y Dorothea Bate. La elección será realizada por la ciudadanía, que podrá votar por la persona que considere más adecuada para honrar el legado de la investigación del patrimonio menorquín. La decisión se tomará en los próximos meses y se anunciará oficialmente en una ceremonia del museo."
+   ]
+  },
+  "ca": {
+   "title": "El Museu de Menorca anomenarà la seva Sala d’Actes en honor d’una pionera del patrimoni",
+   "summary": "La Sala d’Actes del Museu de Menorca portarà el nom d’una de les quatre dones pioneres en la investigació del patrimoni de l’illa.",
+   "body": [
+    "El Museu de Menorca ha decidit que la Sala d’Actes portarà el nom d’una de les quatre dones pioneres en la investigació del patrimoni de l’illa. Entre les candidates es menciona Maria Lluïsa Serra, Maria Petrus, Margaret Murray i Dorothea Bate. La decisió serà realitzada per la ciutadania, que podrà votar per la persona que consideri més adequada per honrar l’hèritatge de la investigació del patrimoni menorquí. La decisió es prendreu en els pròxims mesos i es anunciarà oficialment en una cerimònia del museu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Museo de Menorca nombrará su Sala de Actos en honor a una de las cuatro mujeres pioneras en la investigación del patrimonio de la isla",
+    "ca": "El Museu de Menorca anomenarà la seva Sala d’Actes en honor d’una de les quatre dones pioneres en la investigació del patrimoni de l’illa",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:23.384Z",
+  "slug": "el-museo-de-menorca-nombrara-su-sala-de-actos-en-honor-a-una-pionera-eefdc",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20767396_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/la-sala-dactes-del-museu-de-menorca-dura-el-nom-duna-dona-vinculada-al-patrimoni"
+  }
+ },
+ {
+  "id": "std81bb1772e",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T20:34:42.000Z",
+  "articles": [
+   {
+    "id": "d4a2e5106d11",
+    "url": "https://ib3.org/roba-interior-vermella-per-a-la-nit-de-cap-dany-una-tradicio-amb-origen-historic",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Roba interior vermella per a la nit de Cap d’Any: una tradició amb origen històric",
+    "published": "2026-12-31T20:34:42.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:34:42.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:25.608Z",
+  "hidden": true
+ },
+ {
+  "id": "st5168d9e8d0",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T20:13:00.000Z",
+  "articles": [
+   {
+    "id": "734b6a0b84c8",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/31/2780225/vecino-ibiza-retira-basura-autobus-abandonado-cala-sant-vicent.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Un vecino de Ibiza retira la basura de un autobús abandonado en Cala de Sant Vicent",
+    "published": "2026-12-31T20:13:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:13:00.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:28.603Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Un vecino de Ibiza retira la basura de un autobús abandonado en Cala de Sant Vicent",
+   "summary": "Marc, activista local, finaliza su campaña de limpiezas tras recoger los residuos de un autobús abandonado en Cala de Sant Vicent alrededor de las 17:30 horas.",
+   "body": [
+    "El vecino ibicenco Marc, conocido en Instagram como @marcuoc, documentó la retirada de residuos de un autobús abandonado en la cala de Sant Vicent. Según su publicación, la operación se realizó aproximadamente a las 17:30 horas y culminó con la recogida de la última bolsa de basura del vehículo.",
+    "Con la finalización de esta acción, Marc anunció el cierre de su calendario de limpiezas para el año, comentando entre risas que «porque no me ha dado más tiempo». La iniciativa forma parte de su proyecto personal de conservación del entorno natural de las Islas Baleares."
+   ]
+  },
+  "ca": {
+   "title": "Un veí d'Eivissa retira la brossa d'un autobús abandonat a la Cala de Sant Vicent",
+   "summary": "Marc, activista local, finalitza la seva campanya de neteges després d'escombrar els residus d'un autobús abandonat a la Cala de Sant Vicent al voltant de les 17:30 hores.",
+   "body": [
+    "El veí eivissenc Marc, conegut a Instagram com @marcuoc, va documentar l'escombrament de residus d'un autobús abandonat a la cala de Sant Vicent. Segons la seva publicació, l'operació es va dur a terme aproximadament a les 17:30 hores i va concloure amb la recollida de l'última bossa de brossa del vehicle.",
+    "Amb la finalització d'aquesta acció, Marc va anunciar el tancament del seu calendari de neteges per a l'any, comentant entre rialles que «perquè no m'ha donat més temps». La iniciativa forma part del seu projecte personal de conservació del medi natural de les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Marc, vecino de Ibiza, documenta la retirada de residuos en Instagram (@marcuoc)",
+    "ca": "Marc, veí d'Eivissa, documenta l'escombrament de residus a Instagram (@marcuoc)",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El autobús abandonado estaba en Cala de Sant Vicent",
+    "ca": "L'autobús abandonat estava a la Cala de Sant Vicent",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "La última bolsa se recogió alrededor de las 17:30 horas",
+    "ca": "L'última bossa es va recollir al voltant de les 17:30 hores",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:28.603Z",
+  "slug": "un-vecino-de-ibiza-retira-la-basura-de-un-autobus-abandonado-en-cala-9e8d0",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910563.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/31/2780225/vecino-ibiza-retira-basura-autobus-abandonado-cala-sant-vicent.html"
+  }
+ },
+ {
+  "id": "stbbf551c109",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T19:19:25.000Z",
+  "articles": [
+   {
+    "id": "45d8b3fd1d09",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/31/2780215/mas-pequenos-dan-bienvenida-2027-doce-horas-antes-vara-rey.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Los más pequeños dan la bienvenida a 2027 doce horas antes en Vara de Rey",
+    "published": "2026-12-31T19:19:25.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T19:19:25.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:55.799Z",
+  "islands": [
+   "formentera"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los niños celebran la llegada de 2027 con antelación en el mercado de Vara de Rey",
+   "summary": "Alrededor de 200 personas, entre niños y adultos, asistieron a las precampanadas infantiles en el paseo de Vara de Rey, adelantando la bienvenida al año 2027.",
+   "body": [
+    "El pasado jueves, el mercado gastronómico del paseo de Vara de Rey acogió la iniciativa de precampanadas infantiles organizada por el Ayuntamiento de Vila. La actividad, incluida en la programación navideña municipal, permitió que los niños dieran la bienvenida al año 2027 doce horas antes de la medianoche oficial.",
+    "Según el periódico, el evento reunió a unas 200 personas, entre niños y adultos, que disfrutaron de la atmósfera festiva y de los puestos gastronómicos del mercado. La celebración forma parte de las actividades previstas para cerrar la temporada navideña en la localidad."
+   ]
+  },
+  "ca": {
+   "title": "Els infants celebren l'arribada del 2027 amb anticipació al mercat de Vara de Rey",
+   "summary": "Al voltant de 200 persones, entre infants i adults, van assistir a les precampanades infantils al passeig de Vara de Rey, avançant la benvinguda a l'any 2027.",
+   "body": [
+    "El passat dijous, el mercat gastronòmic del passeig de Vara de Rey va acollir la iniciativa de precampanades infantils organitzada per l'Ajuntament de Vila. L'activitat, inclosa en la programació nadalenca municipal, va permetre que els infants donessin la benvinguda a l'any 2027 dotze hores abans de la mitjanit oficial.",
+    "Segons el diari, l'esdeveniment va reunir unes 200 persones, entre infants i adults, que van gaudir de l'ambient festiu i dels estands gastronòmics del mercat. La celebració forma part de les activitats previstes per tancar la temporada nadalenca al municipi."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Alrededor de 200 personas asistieron al evento",
+    "ca": "Al voltant de 200 persones van assistir a l'esdeveniment",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Los niños dieron la bienvenida a 2027 doce horas antes de la medianoche",
+    "ca": "Els infants van donar la benvinguda al 2027 dotze hores abans de la mitjanit",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El evento tuvo lugar en el mercado gastronómico del paseo de Vara de Rey",
+    "ca": "L'esdeveniment va tenir lloc al mercat gastronòmic del passeig de Vara de Rey",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:55.799Z",
+  "slug": "los-ninos-celebran-la-llegada-de-2027-con-antelacion-en-el-mercado-de-1c109",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910461.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/31/2780215/mas-pequenos-dan-bienvenida-2027-doce-horas-antes-vara-rey.html"
+  }
+ },
+ {
+  "id": "st32243af652",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T18:45:41.000Z",
+  "articles": [
+   {
+    "id": "6192d4d05951",
+    "url": "https://ib3.org/creix-lopcio-de-comprar-el-menjar-fet-per-al-sopar-de-cap-dany",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Creix l’opció de comprar el menjar fet per al sopar de la nit de Cap d’Any",
+    "published": "2026-12-31T18:45:41.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T18:45:41.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:57.339Z",
+  "hidden": true
+ },
+ {
+  "id": "st6fd30e8488",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T18:40:00.000Z",
+  "articles": [
+   {
+    "id": "d0f9397b4cef",
+    "url": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/31/2780207/manuel-queirolo-lleva-preciado-jamon-torneo-navidad-binissalem.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Manuel Queirolo se lleva el preciado jamón en el Torneo de Navidad de Binissalem",
+    "published": "2026-12-31T18:40:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T18:40:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:56:02.679Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Manuel Queirolo gana el jamón del Torneo de Navidad de Binissalem",
+   "summary": "El jugador del Club Reis i Dames de Llevant de Manacor se adjudicó el premio del jamón en la edición 2026 del torneo.",
+   "body": [
+    "El Torneo de Navidad de ajedrez de Binissalem concluyó con una competición muy igualada, con varias opciones al título hasta el último momento. Según Última Hora, Manuel Queirolo, integrante del Club Reis i Dames de Llevant de Manacor, se llevó el preciado jamón, premio que se entrega al vencedor. Con esta victoria, Queirolo revalidó el título que había conquistado el año anterior y, con la edición de 2026, suma tres ocasiones en las que ha recibido este singular premio."
+   ]
+  },
+  "ca": {
+   "title": "Manuel Queirolo guanya el xamón del Torneig de Nadal de Binissalem",
+   "summary": "El jugador del Club Reis i Dames de Llevant de Manacor es va adjudicar el premi del xamón en l’edició 2026 del torneig.",
+   "body": [
+    "El Torneig de Nadal d’escacs de Binissalem va concloure amb una competició molt igualada, amb diverses opcions al títol fins a l’últim moment. Segons Última Hora, Manuel Queirolo, membre del Club Reis i Dames de Llevant de Manacor, es va portar el preuat xamón, premi que es dóna al guanyador. Amb aquesta victòria, Queirolo va revalidar el títol que havia aconseguit l’any anterior i, amb l’edició de 2026, suma tres ocasions en què ha rebut aquest singular premi."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Manuel Queirolo ganó el jamón del Torneo de Navidad de Binissalem 2026",
+    "ca": "Manuel Queirolo va guanyar el xamón del Torneig de Nadal de Binissalem 2026",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:02.679Z",
+  "slug": "manuel-queirolo-gana-el-jamon-del-torneo-de-navidad-de-binissalem-e8488",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4910445.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/deportes/otros-deportes/2026/12/31/2780207/manuel-queirolo-lleva-preciado-jamon-torneo-navidad-binissalem.html"
+  }
+ },
+ {
+  "id": "st80b939a7b2",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T18:20:02.000Z",
+  "articles": [
+   {
+    "id": "f20ee93ff008",
+    "url": "https://www.mallorcadiario.com/fabinho-y-dennis-nominados-a-mejor-jugador-y-mejor-portero-del-mundo",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Fabinho y Dennis, nominados a mejor jugador y mejor portero del mundo",
+    "published": "2026-12-31T18:20:02.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T18:20:02.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:56:05.565Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Fabinho y Dennis nominados a mejor jugador y mejor portero del mundo en los Futsal Planet Awards 2026",
+   "summary": "Los ganadores de la 27ª edición de los Futsal Planet Awards 2026 se anunciarán el 7 de enero. Fabinho y Dennis ya están en la lista de nominados.",
+   "body": [
+    "Los ganadores de la 27ª edición de los Futsal Planet Awards 2026 se darán a conocer el próximo jueves 7 de enero. La entrada que menciona a Fabinho y a Dennis como nominados a mejor jugador y mejor portero del mundo fue publicada primero en Mallorcadiario.com.",
+    "El anuncio se ha hecho en el marco de la celebración de los premios que reconocen a los mejores talentos del futsal a nivel mundial. No se han revelado aún los resultados finales, pero la presencia de los dos jugadores en la lista de nominados ya ha generado expectativa entre los aficionados del deporte."
+   ]
+  },
+  "ca": {
+   "title": "Fabinho i Dennis nomenats a millor jugador i millor porter del món als Futsal Planet Awards 2026",
+   "summary": "Els guanyadors de la 27a edició dels Futsal Planet Awards 2026 es revelaran el 7 de gener. Fabinho i Dennis ja figuren com a nomenats a millor jugador i millor porter.",
+   "body": [
+    "Els guanyadors de la 27a edició dels Futsal Planet Awards 2026 es donaran a conèixer el proper dijous 7 de gener. L'entrada que menciona a Fabinho i a Dennis com a nomenats a millor jugador i millor porter del món va ser publicada primer a Mallorcadiario.com.",
+    "L'anunci es realitza en el marc de la celebració dels premis que reconeixen els millors talents del futsal a nivell mundial. Encara no s'han revelat els resultats finals, però la presència dels dos jugadors a la llista de nomenats ja ha generat expectació entre els aficionats del esport."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los ganadores de la 27ª edición de los Futsal Planet Awards 2026 se anunciarán el 7 de enero.",
+    "ca": "Els guanyadors de la 27a edició dels Futsal Planet Awards 2026 es revelaran el 7 de gener.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "Fabinho y Dennis están nominados a mejor jugador y mejor portero del mundo.",
+    "ca": "Fabinho i Dennis estan nomenats a millor jugador i millor porter del món.",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:05.565Z",
+  "slug": "fabinho-y-dennis-nominados-a-mejor-jugador-y-mejor-portero-del-mundo-9a7b2",
+  "status": "single"
+ },
+ {
+  "id": "st0a8e143948",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T18:18:00.000Z",
+  "articles": [
+   {
+    "id": "5b7289bbf910",
+    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/31/2780205/ofrece-800-euros-ibiza-quien-encuentre-colgante-familiar-oro-gran-valor-sentimental.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Ofrece 800 euros en Ibiza a quien encuentre un colgante familiar de oro con gran valor sentimental",
+    "published": "2026-12-31T18:18:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T18:18:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:56:07.911Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Ofrece 800 euros en Ibiza a quien encuentre un colgante familiar de oro",
+   "summary": "Una diseñadora de joyas pide ayuda para localizar un colgante perdido el 13 de diciembre y ofrece una recompensa de 800 euros.",
+   "body": [
+    "Valeria, diseñadora de joyas que vive en Ibiza desde 2015, ha solicitado la colaboración de la comunidad para localizar un colgante familiar de oro que perdió el pasado domingo 13 de diciembre.",
+    "Según el periódico, el colgante se cayó en la calle alrededor de las 13:00 horas, aunque Valeria no recuerda el momento exacto ni el lugar donde ocurrió el incidente.",
+    "Para agradecer la ayuda, la diseñadora ofrece una recompensa de 800 euros a quien logre recuperar la pieza.",
+    "El colgante tiene un alto valor sentimental para Valeria, aunque no se menciona su valor económico."
+   ]
+  },
+  "ca": {
+   "title": "Ofereix 800 euros a l'Ibiza a qui trobi un colgament familiar d'or",
+   "summary": "Una dissenyadora de joies demana ajuda per localitzar un colgament perdut el 13 de desembre i ofereix una recompensa de 800 euros.",
+   "body": [
+    "Valeria, dissenyadora de joies que viu a l'Ibiza des de 2015, ha demanat la col·laboració de la comunitat per localitzar un colgament familiar d'or que va perdre el passat diumenge 13 de desembre.",
+    "Segons el periòdic, el colgament es va caure a la via al voltant de les 13:00 hores, tot i que Valeria no recorda el moment exacte ni el lloc on va succeir l'incident.",
+    "Per agrair l'ajuda, la dissenyadora ofereix una recompensa de 800 euros a qui logri recuperar la peça.",
+    "El colgament té un alt valor sentimental per a Valeria, tot i que no es menciona el seu valor econòmic."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Colgante de oro perdido el 13 de diciembre",
+    "ca": "Colgament d'or perdut el 13 de desembre",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Recompensa de 800 euros ofrecida por Valeria",
+    "ca": "Recompensa de 800 euros oferida per Valeria",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "Valeria, diseñadora de joyas residente en Ibiza desde 2015",
+    "ca": "Valeria, dissenyadora de joies resident a l'Ibiza des de 2015",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El colgante se cayó alrededor de las 13:00 horas",
+    "ca": "El colgament es va caure al voltant de les 13:00 hores",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:07.911Z",
+  "slug": "ofrece-800-euros-en-ibiza-a-quien-encuentre-un-colgante-familiar-de-43948",
+  "status": "single",
+  "image": {
+   "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910443.webp",
+   "sourceId": "periodicodeibiza",
+   "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/31/2780205/ofrece-800-euros-ibiza-quien-encuentre-colgante-familiar-oro-gran-valor-sentimental.html"
+  }
+ },
+ {
+  "id": "st4a78a39023",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T18:16:38.000Z",
+  "articles": [
+   {
+    "id": "6e3bfce6bcda",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/31/barco-farmacia-llegan-dia-medicamentos-ibiza-133845963.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Del barco a la farmacia: así llegan cada día los medicamentos a Ibiza y Formentera",
+    "published": "2026-12-31T19:00:22.000Z"
+   },
+   {
+    "id": "d9c8550b03ab",
+    "url": "https://ib3.org/sant-antoni-celebra-les-campanades-de-toquio",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Sant Antoni celebra les campanades de Tòquio",
+    "published": "2026-12-31T18:59:22.000Z"
+   },
+   {
+    "id": "5857abe607c8",
+    "url": "https://www.periodicodeibiza.es/pitiusas/aldia/2026/12/31/2780213/sant-antoni-vuelca-las-campanadas-tokio-espectacular-fiesta-fin-ano.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Sant Antoni se vuelca con las campanadas de Tokio en una espectacular fiesta de Fin de Año",
+    "published": "2026-12-31T18:58:00.000Z"
+   },
+   {
+    "id": "ece6c9f1683d",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/31/sant-antoni-ano-nuevo-2027-precampanadas-137962936.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "Sant Antoni recibe 2027 ocho horas antes con una multitudinaria fiesta por el Año Nuevo en Tokio",
+    "published": "2026-12-31T18:16:38.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T19:00:22.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:54:11.222Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Sant Antoni celebra la llegada de 2027 con campanadas sincronizadas con Tokio",
+   "summary": "A las cuatro de la tarde, cientos de personas se congregaron en el Passeig de ses Fonts de Sant Antoni para recibir el Año Nuevo en Tokio, ocho horas antes que en la mayor parte de España.",
+   "body": [
+    "El pasado jueves, mientras en gran parte del territorio español aún quedaban ocho horas para despedir 2026, en Sant Antoni de Ibiza ya se escuchaban las campanadas que marcaban la llegada de 2027 en Tokio. Según el Diario de Ibiza, la celebración tuvo lugar a las 16:00, cuando en la capital japonesa son las 00:00, y el recinto vallado del Passeig de ses Fonts se llenó de cientos de asistentes.",
+    "El ambiente estuvo animado por la música del DJ Vázquez, que puso éxitos de los años 90 y principios de los 2000. El Periódico de Ibiza y Formentera también describe la masiva concurrencia y la coincidencia con la entrada del nuevo año en Japón, mientras que IB3 Notícies indica que la tradición de adelantar las campanadas se repite en varias poblaciones de las Islas Baleares."
+   ]
+  },
+  "ca": {
+   "title": "Sant Antoni celebra l'arribada del 2027 amb les campanades sincronitzades amb Tòquio",
+   "summary": "A les quatre de la tarda, centenars de persones es van reunir al Passeig de ses Fonts de Sant Antoni per rebre l'Any Nou a Tòquio, vuit hores abans que a la resta d'Espanya.",
+   "body": [
+    "El dijous passat, mentre a gran part d'Espanya encara quedaven vuit hores per acomiadar el 2026, a Sant Antoni d'Eivissa ja sonaven les campanades que marcaven l'arribada del 2027 a Tòquio. Segons el Diario de Ibiza, la celebració va tenir lloc a les 16:00, quan a la capital japonesa són les 00:00, i el recinte tancat del Passeig de ses Fonts es va omplir de centenars de assistents.",
+    "L'ambient va estar animat per la música del DJ Vázquez, que va posar èxits dels anys 90 i principis dels 2000. El Periódico de Ibiza i Formentera també descriu la gran concentració i la coincidència amb l'entrada del nou any al Japó, mentre que IB3 Notícies indica que aquesta tradició d'avançar les campanades es repeteix en diverses poblacions de les Illes Balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La celebració es va dur a terme a les 16:00, coincidint amb les campanades de Tòquio",
+    "ca": "La celebració es va dur a terme a les 16:00, coincidint amb les campanades de Tòquio",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza",
+     "ib3"
+    ]
+   },
+   {
+    "es": "Centenars de persones van omplir el Passeig de ses Fonts",
+    "ca": "Centenars de persones van omplir el Passeig de ses Fonts",
+    "sources": [
+     "diariodeibiza",
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El DJ Vázquez va pinxar la música amb èxits dels anys 90 i principis dels 2000",
+    "ca": "El DJ Vázquez va pinxar la música amb èxits dels anys 90 i principis dels 2000",
+    "sources": [
+     "diariodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:11.222Z",
+  "slug": "sant-antoni-celebra-la-llegada-de-2027-con-campanadas-sincronizadas-39023",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/ca347271-436a-4fcd-9e16-1971353e06ea_16-9-aspect-ratio_default_0_x840y521.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/31/barco-farmacia-llegan-dia-medicamentos-ibiza-133845963.html"
+  }
+ },
+ {
   "id": "stdebdb25fc5",
   "createdAt": "2026-12-31T18:12:55.984Z",
   "firstPublished": "2026-12-31T18:11:34.000Z",
@@ -13,8 +898,47 @@
     "published": "2026-12-31T18:11:34.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-31T18:11:34.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T18:11:34.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:56:10.163Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "El grupo Cirko anima las campanadas infantiles en Inca y Maó",
+   "summary": "El Cirko se encargó de la animación de las campanadas infantiles en Inca y Maó, con la celebración iniciada a las 11 de la mañana.",
+   "body": [
+    "El grupo Cirko fue el responsable de la animación de las campanadas infantiles en la localidad de Inca, donde la fiesta comenzó a las 11 de la mañana y la Plaza Espanya se fue llenando poco a poco. Se destacó la presencia de la galeta típica de Inca, los Quelitos, bañados en chocolate, en lugar de la tradicional raïm. En Maó, las campanadas infantiles también se celebraron, aunque se menciona que algo “pasaba” durante el evento."
+   ]
+  },
+  "ca": {
+   "title": "El grup Cirko anima les campanades infantils a Inca i Maó",
+   "summary": "El Cirko es va encarregar d’animar les campanades infantils a Inca i Maó, amb la celebració iniciada a les 11 del matí.",
+   "body": [
+    "El grup Cirko va ser el responsable de l’animació de les campanades infantils a la localitat d’Inca, on la festa va començar a les 11 del matí i la Plaça Espanya es va omplint a poc a poc. Es va destacar la presència de la galeta típica d’Inca, els Quelitos, banyats de xocolata, en lloc de la tradicional raïm. A Maó, les campanades infantils també es van celebrar, tot i que es menciona que “alguna cosa passava” durant l’esdeveniment."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Cirko animó las campanadas infantiles en Inca y Maó",
+    "ca": "El Cirko animà les campanades infantils a Inca i Maó",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:10.163Z",
+  "slug": "el-grupo-cirko-anima-las-campanadas-infantiles-en-inca-y-mao-25fc5",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/DLT20764048_1.webp",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/els-infants-de-les-illes-ja-han-tengut-la-seva-entrada-dany-avui-migdia"
+  }
  },
  {
   "id": "stefb8500ba3",
@@ -30,8 +954,49 @@
     "published": "2026-12-31T17:40:05.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-31T17:40:05.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T17:40:05.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:56:12.875Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El rapero ibicenco Fernandocosta despide 2026 con reflexión personal",
+   "summary": "El artista Fernandocosta publicó en redes sociales un mensaje de despedida del año 2026, agradeciendo las alegrías y reflexionando sobre lo aprendido.",
+   "body": [
+    "El rapero ibicenco Fernandocosta ha compartido en sus redes sociales una reflexión sobre el año 2026, describiéndolo como \"un poco raro\" pero también como una oportunidad de aprendizaje.",
+    "En su publicación, el artista agradece las alegrías recibidas y comparte varias imágenes que han generado numerosos comentarios y \"me gusta\" entre sus seguidores."
+   ]
+  },
+  "ca": {
+   "title": "El rapero ibicenc Fernandocosta acomiat 2026 amb una reflexió personal",
+   "summary": "El artista Fernandocosta ha publicat a les xarxes socials un missatge d'adeu del any 2026, agraint les alegries i reflexionant sobre el que ha après.",
+   "body": [
+    "El rapero ibicenc Fernandocosta ha compartit a les seves xarxes socials una reflexió sobre l'any 2026, descrivint‑lo com \"un poc estrany\" però també com una oportunitat d'aprenentatge.",
+    "En la seva publicació, l'artista agraeix les alegries rebudes i comparteix diverses imatges que han generat nombrosos comentaris i \"m'agrada\" entre els seus seguidors."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El rapero ibicenco Fernandocosta publicó en redes sociales una reflexión de despedida del año 2026.",
+    "ca": "El rapero ibicenc Fernandocosta va publicar a les xarxes socials una reflexió d'adeu de l'any 2026.",
+    "sources": [
+     "noudiari"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:12.875Z",
+  "slug": "el-rapero-ibicenco-fernandocosta-despide-2026-con-reflexion-personal-00ba3",
+  "status": "single",
+  "image": {
+   "url": "https://www.noudiari.es/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-31-a-las-18.42.43-1024x670.png",
+   "sourceId": "noudiari",
+   "articleUrl": "https://www.noudiari.es/noticias-ibiza-formentera-sidebar/el-rapero-ibicenco-fernandocosta-despide-un-2026-un-poco-raro-con-un-mensaje-sobre-vivir-el-momento/"
+  }
  },
  {
   "id": "sta4435acfdb",
@@ -61,53 +1026,70 @@
     "lang": "es",
     "title": "Àngel Pérez y Leonor Font se imponen en la multitudinaria Sant Silvestre Calvianera",
     "published": "2026-12-31T17:34:00.000Z"
+   },
+   {
+    "id": "db0ca8e26788",
+    "url": "https://www.mallorcadiario.com/perez-y-font-reinan-en-una-multitudinaria-sant-silvestre-calvianera",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Pérez y Font reinan en una multitudinaria Sant Silvestre Calvianera",
+    "published": "2026-12-31T19:03:38.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-31T18:08:58.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-31T18:13:52.814Z",
+  "lastArticleAt": "2026-12-31T19:03:38.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-31T23:54:06.702Z",
   "islands": [
    "mallorca"
   ],
   "topic": "deportes",
   "es": {
-   "title": "Ángel Pérez y Leonor Font ganan la XIV Sant Silvestre Calvianera con récord de inscritos",
-   "summary": "Los corredores Ángel Pérez y Leonor Font se impusieron en la edición 2024 de la Sant Silvestre Calvianera, que superó los 2.000 participantes entre la prueba absoluta y las carreras infantiles.",
+   "title": "Àngel Pérez y Leonor Font ganan la XIV Sant Silvestre Calvianera",
+   "summary": "La decimocuarta edición de la carrera despidió el año reuniendo a más de 2.000 participantes en Calvià. Àngel Pérez y Leonor Font lograron la victoria en la categoría absoluta.",
    "body": [
-    "La XIV edición de la Sant Silvestre Calvianera, organizada por Veolia, se celebró el jueves 31 de diciembre en los municipios de Magaluf y Palmanova, en Calvià. Los corredores Ángel Pérez y Leonor Font resultaron vencedores tanto en la prueba absoluta como en la categoría infantil, según los comunicados de los organizadores.",
-    "El evento alcanzó un nuevo récord de participación, con más de 2.000 inscritos entre ambas pruebas, cifra que agotó los dorsales semanas antes de la carrera. El ambiente estuvo marcado por disfraces y un ambiente festivo que acompañó la despedida del año en la zona."
+    "La XIV Veolia Sant Silvestre Calvianera congregó a más de 2.000 inscritos entre la carrera absoluta y las pruebas dirigidas al público infantil, lo que supuso un récord de participación para la prueba deportiva que recorrió las calles de Magaluf y Palmanova. Los dorsales se habían agotado semanas antes del evento.",
+    "En el ámbito deportivo, Àngel Pérez y Leonor Font se proclamaron vencedores de la cita absoluta. La jornada estuvo marcada por un tono festivo y por la presencia de disfraces en la despedida del año en el municipio de Calvià. Según mallorcadiario.com, la prueba absoluta contó con 1.750 corredores y la modalidad infantil sumó 320 inscritos."
    ]
   },
   "ca": {
-   "title": "Àngel Pérez i Leonor Font guanyen la XIV Sant Silvestre Calvianera amb rècord d'inscrits",
-   "summary": "Els corredors Àngel Pérez i Leonor Font s'imposaren a l'edició 2024 de la Sant Silvestre Calvianera, que va superar els 2.000 participants entre la prova absoluta i les curses infantils.",
+   "title": "Àngel Pérez i Leonor Font guanyen la XIV Sant Silvestre Calvianera",
+   "summary": "La catorzena edició de la cursa va acomiadar l'any a Calvià amb més de 2.000 participants. Àngel Pérez i Leonor Font es van imposar en la categoria absoluta.",
    "body": [
-    "La XIV edició de la Sant Silvestre Calvianera, organitzada per Veolia, es va celebrar el dijous 31 de desembre als carrers de Magaluf i Palmanova, a Calvià. Els corredors Àngel Pérez i Leonor Font van resultar vencedors tant a la prova absoluta com a la categoria infantil, segons els comunicats dels organitzadors.",
-    "L'esdeveniment va assolir un nou rècord de participació, amb més de 2.000 inscrits entre ambdues proves, una xifra que va esgotar les dorsals setmanes abans de la cursa. L'ambient va estar marcat per disfresses i una atmosfera festiva que va acompanyar la despedida de l'any a la zona."
+    "La XIV Veolia Sant Silvestre Calvianera va reunir més de 2.000 inscrits entre la cursa absoluta i les proves destinades al públic infantil, xifra que va establir un rècord de participació en aquest esdeveniment esportiu pels carrers de Magaluf i Palmanova. Els dorsals s'havien exhaurit setmanes abans de la competició.",
+    "En el terreny esportiu, Àngel Pérez i Leonor Font es van proclamar guanyadors de la prova absoluta. La jornada va estar marcada per l'ambient festiu i les disfresses durant el comiat de l'any al municipi de Calvià. Segons mallorcadiario.com, la cursa absoluta va comptar amb 1.750 participants i la modalitat infantil en va sumar 320."
    ]
   },
   "facts": [
    {
-    "es": "Ángel Pérez y Leonor Font se impusieron como vencedores",
-    "ca": "Àngel Pérez i Leonor Font s'imposaren com a vencedors",
+    "es": "Àngel Pérez y Leonor Font ganaron la XIV edición de la Sant Silvestre Calvianera.",
+    "ca": "Àngel Pérez i Leonor Font van guanyar la XIV edició de la Sant Silvestre Calvianera.",
     "sources": [
      "ultimahora",
-     "diariodemallorca"
+     "diariodemallorca",
+     "mallorcadiario"
     ]
    },
    {
-    "es": "Más de 2.000 inscritos entre prueba absoluta y carreras infantiles",
-    "ca": "Més de 2.000 inscrits entre prova absoluta i curses infantils",
+    "es": "La prueba reunió a más de 2.000 inscritos, lo que supuso un récord de participación.",
+    "ca": "La prova va reunir més de 2.000 inscrits, la qual cosa va suposar un rècord de participació.",
     "sources": [
      "ultimahora",
-     "diariodemallorca"
+     "diariodemallorca",
+     "mallorcadiario"
+    ]
+   },
+   {
+    "es": "El recorrido discurrió por Magaluf y Palmanova tras agotarse los dorsales semanas antes.",
+    "ca": "El recorregut va transcórrer per Magaluf i Palmanova després d'haver-se exhaurit els dorsals setmanes abans.",
+    "sources": [
+     "ultimahora"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-31T18:13:52.814Z",
+  "updatedAt": "2026-12-31T23:54:06.702Z",
   "slug": "angel-perez-y-leonor-font-ganan-la-xiv-sant-silvestre-calvianera-con-acfdb",
   "status": "verified",
   "image": {
@@ -130,8 +1112,72 @@
     "published": "2026-12-31T17:25:00.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-31T17:25:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T17:25:00.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-31T23:56:16.742Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Un vuelo de Iberia operado por Vueling cruzará el cambio de año entre Bilbao y Palma",
+   "summary": "La tripulación y los pasajeros del último avión en despegar de Bilbao comerán las uvas a bordo, ya que el aterrizaje en Son Sant Joan se producirá justo en la medianoche.",
+   "body": [
+    "El último avión en despegar del aeródromo de Bilbao será un A320 de Iberia, operado por Vueling, con destino a Palma de Mallorca. Según la información publicada por la cuenta de X @SpottingBio, el vuelo IB5721 y VLG3895 está programado para despegar a las 22:50 horas, siempre que no haya demoras.",
+    "El trayecto, si el viento no acelera el vuelo, hará que el cambio de año se produzca mientras la aeronave está a punto de aterrizar o recién ha tomado tierra en el aeropuerto de Son Sant Joan. Por ello, la tripulación y los pasajeros celebrarán la llegada del nuevo año comiendo las uvas a bordo.",
+    "Según los datos de la citada cuenta, el avión despegará con apenas poco más de un tercio de su capacidad ocupada, dejando más de un centenar de asientos vacíos."
+   ]
+  },
+  "ca": {
+   "title": "Un vol d'Iberia operat per Vueling creuarà el canvi d'any entre Bilbao i Palma",
+   "summary": "La tripulació i els passatgers de l'últim avió a despegar de Bilbao es menjaran les uves a bord, ja que l'aterratge a Son Sant Joan es produirà justament a mitjanit.",
+   "body": [
+    "L'últim avió a despegar de l'aeròdrom de Bilbao serà un A320 d'Iberia, operat per Vueling, amb destinació a Palma de Mallorca. Segons la informació publicada pel compte de X @SpottingBio, el vol IB5721 i VLG3895 està programat per despegar a les 22:50 hores, sempre que no hi hagi retards.",
+    "El trajecte, si el vent no accelera el vol, farà que el canvi d'any es produeixi mentre l'aeronau està a punt d'aterrar o acaba de prendre terra a l'aeroport de Son Sant Joan. Per això, la tripulació i els passatgers celebraran l'arribada del nou any menjant les uves a bord.",
+    "Segons les dades del citat compte, l'avió despegarà amb poc més d'un terç de la seva capacitat ocupada, deixant més d'una centena d'asseients buits."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El vuelo es un A320 de Iberia operado por Vueling (IB5721/VLG3895) de Bilbao a Palma.",
+    "ca": "El vol és un A320 d'Iberia operat per Vueling (IB5721/VLG3895) de Bilbao a Palma.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La hora de despegue programada es las 22:50 horas.",
+    "ca": "L'hora de despegue programada és les 22:50 hores.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El avión despegará con poco más de un tercio de su capacidad ocupada.",
+    "ca": "L'avió despegarà amb poc més d'un terç de la seva capacitat ocupada.",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La información sobre la ocupación proviene de la cuenta de X @SpottingBio.",
+    "ca": "La informació sobre l'ocupació prové del compte de X @SpottingBio.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:56:16.742Z",
+  "slug": "un-vuelo-de-iberia-operado-por-vueling-cruzara-el-cambio-de-ano-entre-28737",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4910353.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/31/2780187/cambiar-ano-bordo-avion-curioso-caso-del-vuelo-bilbao-palma.html"
+  }
  },
  {
   "id": "st682e864b19",
@@ -224,10 +1270,26 @@
     "lang": "es",
     "title": "Mark Roper y Noelia Pérez despiden el año con victoria en la Pujada a la Catedral",
     "published": "2026-12-31T17:02:45.000Z"
+   },
+   {
+    "id": "6f4f261d25db",
+    "url": "https://ib3.org/mark-roper-i-noelia-perez-simposen-a-la-pujada-de-la-catedral",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Mark Roper i Noelia Pérez s’imposen a la pujada de la Catedral",
+    "published": "2026-12-31T19:02:47.000Z"
+   },
+   {
+    "id": "0f09adec22ba",
+    "url": "https://www.periodicodeibiza.es/deportes/deporte-ibiza/2026/12/31/2780211/asi-vive-desde-dentro-pujada-catedral-ibiza.html",
+    "sourceId": "periodicodeibiza",
+    "lang": "es",
+    "title": "Así se vive desde dentro la Pujada a la Catedral de Ibiza",
+    "published": "2026-12-31T18:45:00.000Z"
    }
   ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-31T17:55:45.000Z",
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T19:02:47.000Z",
   "model": "groq/openai/gpt-oss-20b",
   "writtenAt": "2026-12-31T18:13:57.719Z",
   "islands": [
@@ -285,7 +1347,11 @@
    "url": "https://i0.wp.com/www.noudiari.es/wp-content/uploads/2026/12/2026-12-31_18-44-54_841-1024x768.jpg?ssl=1",
    "sourceId": "noudiari",
    "articleUrl": "https://www.noudiari.es/local-ibiza/marc-roper-conquista-la-pujada-a-dalt-vila-mas-rapida-y-corta-de-la-historia/"
-  }
+  },
+  "distinctFrom": [
+   "sta69f60a3d7"
+  ],
+  "writeErrors": 1
  },
  {
   "id": "st589f74656c",
@@ -604,96 +1670,10 @@
    "url": "https://ibi.gsstatic.es/sfAttachPlugin/4910261.webp",
    "sourceId": "periodicodeibiza",
    "articleUrl": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/31/2780169/tres-precipitados-uno-ellos-fallecido-esta-temporada-turistica-ibiza.html"
-  }
- },
- {
-  "id": "stc3ecade6dc",
-  "createdAt": "2026-12-31T18:12:55.984Z",
-  "firstPublished": "2026-12-31T16:06:00.000Z",
-  "articles": [
-   {
-    "id": "51c7f8ca769f",
-    "url": "https://www.arabalears.cat/politica/psib-acusa-consellers-vox-d-exhibir-bandera-espanyola-provocar-durant-festa-l-estendard_1_5958143.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "El PSIB acusa els consellers de Vox d’exhibir la bandera espanyola per provocar durant la Festa de l’Estendard",
-    "published": "2026-12-31T16:22:53.000Z"
-   },
-   {
-    "id": "84bead54f9d8",
-    "url": "https://www.ultimahora.es/noticias/palma/2026/12/31/2780163/dos-consellers-vox-reciben-abucheos-festa-estendard-tras-acudir-banderas-espana-1.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Dos consellers de Vox reciben abucheos tras acudir a la Festa de l'Estendard con banderas de España",
-    "published": "2026-12-31T16:06:00.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-31T16:22:53.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-31T18:14:12.280Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Dos consellers de Vox reciben abucheos en la Festa de l'Estendard de Palma",
-   "summary": "David Gil y Toni Gili, consellers del Consell de Mallorca, fueron abucheados al portar banderas de España durante la celebración institucional en la plaza de Cort.",
-   "body": [
-    "El miércoles, la Festa de l'Estendard de Palma se vio interrumpida por la presencia de los consellers de Vox del Consell de Mallorca, David Gil y Toni Gili. Ambos acudieron al acto institucional en la plaza de Cort portando banderas de España, gesto que provocó abucheos, silbidos y gritos del público presente.",
-    "Según el partido socialista (PSIB), los dos representantes habrían exhibido la bandera española sobre sus hombros como una bufanda y luego la ondearon frente a la multitud, con la intención de provocar. La información proviene de fuentes socialistas citadas por Ara Balears."
-   ]
   },
-  "ca": {
-   "title": "Dos consellers de Vox són abuchejats a la Festa de l'Estendard de Palma",
-   "summary": "David Gil i Toni Gili, consellers del Consell de Mallorca, van ser abuchejats en portar banderes d'Espanya durant la celebració institucional a la plaça de Cort.",
-   "body": [
-    "Dimecres, la Festa de l'Estendard de Palma va ser interrompuda per la presència dels consellers de Vox del Consell de Mallorca, David Gil i Toni Gili. Els dos van acudir a l'acte institucional a la plaça de Cort amb banderes d'Espanya, gest que va provocar abuchejos, xiuxiueigs i crits del públic present.",
-    "Segons el partit socialista (PSIB), els dos representants haurien mostrat la bandera espanyola sobre les espatlles com una bufanda i després la van enfilar davant la multitud, amb la intenció de provocar. Aquesta informació prové de fonts socialistes citades per Ara Balears."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Los consellers de Vox involucrados fueron David Gil y Toni Gili",
-    "ca": "Els consellers de Vox involucrats van ser David Gil i Toni Gili",
-    "sources": [
-     "ultimahora",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Ambos portaron banderes de España al acto institucional en la plaza de Cort",
-    "ca": "Ambdós van portar banderes d'Espanya a l'acte institucional a la plaça de Cort",
-    "sources": [
-     "ultimahora",
-     "arabalears"
-    ]
-   },
-   {
-    "es": "Fueron recibidos con abucheos, silbidos y gritos del público",
-    "ca": "Van ser rebuts amb abuchejos, xiuxiueigs i crits del públic",
-    "sources": [
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "El PSIB acusa a los consellers de exhibir la bandera para provocar al público",
-    "ca": "El PSIB acusa els consellers d'exhibir la bandera per provocar al públic",
-    "sources": [
-     "arabalears"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-31T18:14:12.280Z",
-  "slug": "dos-consellers-de-vox-reciben-abucheos-en-la-festa-de-l-estendard-de-de6dc",
-  "status": "verified",
-  "image": {
-   "url": "https://static1.ara.cat/clip/c67dc81b-cda1-48d3-a330-0f8c324221bd_source-aspect-ratio_default_0.png",
-   "sourceId": "arabalears",
-   "articleUrl": "https://www.arabalears.cat/politica/psib-acusa-consellers-vox-d-exhibir-bandera-espanyola-provocar-durant-festa-l-estendard_1_5958143.html"
-  }
+  "distinctFrom": [
+   "st88dc1b8c40"
+  ]
  },
  {
   "id": "std8e109a296",
@@ -707,67 +1687,97 @@
     "lang": "es",
     "title": "Palma entrega las Medallas de Oro de la Ciudad y el título de Hija Adoptiva a Rosa Bueno",
     "published": "2026-12-31T15:20:34.000Z"
+   },
+   {
+    "id": "927a35e32f95",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/31/425335/lliurament-dels-honors-distincions-ciutat-proclamacio-rosa-bueno-com-filla-adoptiva.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Lliurament dels Honors i Distincions de la Ciutat i proclamació de Rosa Bueno com a Filla Adoptiva",
+    "published": "2026-12-31T20:35:00.000Z"
+   },
+   {
+    "id": "3f8b0baf730e",
+    "url": "https://www.mallorcadiario.com/palma-entrega-las-medallas-de-oro-de-la-ciudad-y-el-titulo-postumo-de-hija-adoptiva-a-rosa-bueno",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Palma entrega las Medallas de Oro de la Ciudad y el título póstumo de Hija Adoptiva a Rosa Bueno",
+    "published": "2026-12-31T16:26:44.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-31T15:20:34.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-31T18:16:28.378Z",
+  "lastArticleAt": "2026-12-31T20:35:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:54:39.598Z",
   "islands": [
    "mallorca"
   ],
   "topic": "sociedad",
   "es": {
-   "title": "Palma concede siete Medallas de Oro y nombra Hija Adoptiva a Rosa Bueno",
-   "summary": "El Ayuntamiento de Palma ha entregado las Medallas de Oro de la Ciudad y ha proclamado a Rosa Bueno como Hija Adoptiva en un acto celebrado en el Salón de Plenos.",
+   "title": "Palma entrega las Medallas de Oro de la Ciudad y el título de Hija Adoptiva a Rosa Bueno",
+   "summary": "El Ayuntamiento de Palma celebró a las 13.00 horas la entrega de siete Medallas de Oro y proclamó a Rosa Bueno como Hija Adoptiva de la ciudad.",
    "body": [
-    "El Salón de Plenos del Ajuntament de Palma ha acogido este mediodía la ceremonia de entrega de las distinciones municipales. El acto, que ha comenzado a las 13.00 horas, ha servido para reconocer la trayectoria de diversas personas y entidades.",
-    "Según informa Última Hora, se han concedido un total de siete Medallas de Oro de la Ciudad. Estos galardones premian los méritos y la labor desarrollada por los galardonados a lo largo de sus carreras.",
-    "Además de las medallas, la institución ha otorgado el título de Hija Adoptiva de Palma a Rosa Bueno, quien ha sido la protagonista de la proclamación durante la sesión."
+    "El Salón de Plenos del Ayuntamiento de Palma fue el escenario de la ceremonia a las 13.00 horas, donde se entregaron siete Medallas de Oro a distintas personas y entidades por sus méritos y trayectoria.",
+    "Durante el acto, el alcalde Jaime Martínez proclamó a Rosa Bueno como Hija Adoptiva de Palma. Según la prensa local, el título se otorgó de forma póstuma, aunque la fuente de Última Hora no menciona esta palabra.",
+    "El evento contó con la presencia de representantes de los Castellers de Mallorca, el Rotary Club de Mallorca, la FFIB y otros grupos locales.",
+    "El acto se realizó en el Salón de Plenos, con la participación del alcalde y la comunidad local, sin que se registraran incidentes ni controversias."
    ]
   },
   "ca": {
-   "title": "Palma atorga set Medalles d'Or i nomena Filla Adoptiva Rosa Bueno",
-   "summary": "L'Ajuntament de Palma ha lliurat les Medalles d'Or de la Ciutat i ha proclamat Rosa Bueno com a Filla Adoptiva en un acte al Saló de Plens.",
+   "title": "Palma lliura les Medalles d’Or de la Ciutat i el títol de Filla Adoptiva a Rosa Bueno",
+   "summary": "L'Ajuntament de Palma va celebrar a les 13.00 hores la lliurament de set Medalles d’Or i va proclamar a Rosa Bueno com a Filla Adoptiva de la ciutat.",
    "body": [
-    "El Saló de Plens de l'Ajuntament de Palma ha acollit aquest migdia la cerimònia de lliurament de les distincions municipals. L'acte, que ha començat a les 13.00 hores, ha servit per reconèixer la trajectòria de diverses persones i entitats.",
-    "Segons informa Última Hora, s'han atorgat un total de set Medalles d'Or de la Ciutat. Aquests guardons premien els mèrits i la feina desenvolupada pels guardonats al llarg de les seves carreres.",
-    "A més de les medalles, la institució ha concedit el títol de Filla Adoptiva de Palma a Rosa Bueno, qui ha estat la protagonista de la proclamació durant la sessió."
+    "El Saló de Plens de l'Ajuntament de Palma va ser l'espai de la cerimònia a les 13.00 hores, on es van lliurar set Medalles d’Or a diverses persones i entitats pel seu mèrit i trajectòria.",
+    "Durant l'acte, l'alcalde Jaime Martínez va proclamar a Rosa Bueno com a Filla Adoptiva de Palma. Segons la premsa local, el títol es va concedir de forma postuma, tot i que la font d'Última Hora no menciona aquesta paraula.",
+    "L'esdeveniment va comptar amb la presència de representants dels Castellers de Mallorca, el Rotary Club de Mallorca, la FFIB i altres grups locals.",
+    "La cerimònia es va desenvolupar al Saló de Plens, amb la participació de l'alcalde i la comunitat local, sense que es registressin incidents ni controvèrsies."
    ]
   },
   "facts": [
    {
-    "es": "El acto se celebró a las 13.00 horas en el Salón de Plenos del Ayuntamiento de Palma.",
-    "ca": "L'acte va tenir lloc a les 13.00 hores al Saló de Plens de l'Ajuntament de Palma.",
+    "es": "Seis Medallas de Oro entregadas",
+    "ca": "Set Medalles d’Or lliurades",
     "sources": [
      "ultimahora"
     ]
    },
    {
-    "es": "Se concedieron siete Medallas de Oro de la Ciudad.",
-    "ca": "S'atorgaren set Medalles d'Or de la Ciutat.",
+    "es": "Rosa Bueno proclamada Hija Adoptiva de Palma",
+    "ca": "Rosa Bueno proclamada Filla Adoptiva de Palma",
     "sources": [
-     "ultimahora"
+     "ultimahora",
+     "mallorcadiario"
     ]
    },
    {
-    "es": "Rosa Bueno fue proclamada Hija Adoptiva de Palma.",
-    "ca": "Rosa Bueno va ser proclamada Filla Adoptiva de Palma.",
+    "es": "Acto celebrado a las 13.00 horas en el Salón de Plenos",
+    "ca": "Acte celebrat a les 13.00 hores al Saló de Plens",
     "sources": [
      "ultimahora"
     ]
    }
   ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-31T18:16:28.378Z",
+  "discrepancies": [
+   {
+    "es": "El título se otorgó de forma póstuma",
+    "ca": "El títol es va concedir de forma postuma",
+    "sources": [
+     "mallorcadiario"
+    ]
+   }
+  ],
+  "contradiction": true,
+  "updatedAt": "2026-12-31T23:54:39.598Z",
   "slug": "palma-concede-siete-medallas-de-oro-y-nombra-hija-adoptiva-a-rosa-9a296",
-  "status": "single",
+  "status": "disputed",
   "image": {
    "url": "https://uh.gsstatic.es/sfAttachPlugin/4910209.webp",
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/palma/2026/12/31/2780133/palma-entrega-medallas-oro-ciudad-titulo-hija-adoptiva-rosa-bueno.html"
-  }
+  },
+  "distinctFrom": [
+   "st47d26d81a5"
+  ]
  },
  {
   "id": "std72a606a5c",
@@ -806,10 +1816,59 @@
     "lang": "ca",
     "title": "Tot a punt a Porreres per a les campanades d’IB3",
     "published": "2026-12-31T13:59:44.000Z"
+   },
+   {
+    "id": "ee929218e61c",
+    "url": "https://ib3.org/tot-a-punt-a-porreres-per-a-les-campanades-de-cap-dany-dib3-televisio",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Tot a punt a Porreres per a les campanades de Cap d’Any d’IB3 Televisió",
+    "published": "2026-12-31T20:07:28.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-31T13:59:44.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T20:07:28.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:55:40.471Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "IB3 realizará sus campanadas en Porreres por primera vez",
+   "summary": "El programa de campanadas de IB3 se emitirá desde Porreres, en la Part Forana, con la conducción de Antònia Ferrer y la participación de la Filharmònica Porrerenca.",
+   "body": [
+    "El programa de campanadas de IB3 televisió se celebrará este 31 de diciembre en Porreres, marcando la primera vez que la emisión se realiza en la Part Forana. La presentación estará a cargo de la porrerenca Antònia Ferrer, quien contará con la compañía de los tres Rabassons.",
+    "El espectáculo combinará humor y actuacions musicales, y participará la Filharmònica Porrerenca, que cerrará la transmisión con una interpretació especial."
+   ]
+  },
+  "ca": {
+   "title": "IB3 farà les campanades a Porreres per primera vegada",
+   "summary": "El programa de campanades d'IB3 s'emetrà des de Porreres, a la Part Forana, amb la conducció d'Antònia Ferrer i la participació de la Filharmònica Porrerenca.",
+   "body": [
+    "El programa de campanades d'IB3 televisió es celebrarà aquest 31 de desembre a Porreres, marcant la primera vegada que l'emissió es realitza a la Part Forana. La presentació estarà a càrrec de la porrerenca Antònia Ferrer, que comptarà amb la companyia dels tres Rabassons.",
+    "L'espectacle combinarà humor i actuacions musicals, i hi participarà la Filharmònica Porrerenca, que tancarà la transmissió amb una interpretació especial."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El programa de campanades de IB3 se emitirá desde Porreres, primera vez en la Part Forana, conducido por Antònia Ferrer y acompañada por los tres Rabassons; participará la Filharmònica Porrerenca",
+    "ca": "El programa de campanades d'IB3 es transmetrà des de Porreres, primera vegada a la Part Forana, conduït per Antònia Ferrer i acompanyat pels tres Rabassons; hi participarà la Filharmònica Porrerenca",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:55:40.471Z",
+  "slug": "ib3-realizara-sus-campanadas-en-porreres-por-primera-vez-e748b",
+  "status": "single",
+  "image": {
+   "url": "https://d3u5tmyuxvrrla.cloudfront.net/files_flutter/15577-whatsappimage20261230at204053.jpeg",
+   "sourceId": "ib3",
+   "articleUrl": "https://ib3.org/tot-a-punt-a-porreres-per-a-les-campanades-dib3"
+  }
  },
  {
   "id": "st0535009b40",
@@ -982,7 +2041,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/123d78ca-7cec-490b-ad8e-774787048cc1_16-9-aspect-ratio_default_0.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/31/espalmador-lidera-demanda-amarres-ibiza-formentera-137960065.html"
-  }
+  },
+  "distinctFrom": [
+   "st2fe4a15452"
+  ]
  },
  {
   "id": "st3cfc3dba3d",
@@ -1068,6 +2130,23 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-31T13:20:35.000Z"
+ },
+ {
+  "id": "st7393024002",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T13:18:55.000Z",
+  "articles": [
+   {
+    "id": "fdff25f2e8e7",
+    "url": "https://www.mallorcadiario.com/quironsalud-palmaplanas-y-clinica-rotger-mejores-hospitales-privados-de-baleares-en-2026",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Quirónsalud Palmaplanas y Clínica Rotger, mejores hospitales privados de Baleares en 2026",
+    "published": "2026-12-31T13:18:55.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T13:18:55.000Z"
  },
  {
   "id": "std68ccee587",
@@ -1189,6 +2268,107 @@
   "lastArticleAt": "2026-12-31T12:45:00.000Z"
  },
  {
+  "id": "stc3ecade6dc",
+  "createdAt": "2026-12-31T18:12:55.984Z",
+  "firstPublished": "2026-12-31T12:44:00.000Z",
+  "articles": [
+   {
+    "id": "51c7f8ca769f",
+    "url": "https://www.arabalears.cat/politica/psib-acusa-consellers-vox-d-exhibir-bandera-espanyola-provocar-durant-festa-l-estendard_1_5958143.html",
+    "sourceId": "arabalears",
+    "lang": "ca",
+    "title": "El PSIB acusa els consellers de Vox d’exhibir la bandera espanyola per provocar durant la Festa de l’Estendard",
+    "published": "2026-12-31T16:22:53.000Z"
+   },
+   {
+    "id": "84bead54f9d8",
+    "url": "https://www.ultimahora.es/noticias/palma/2026/12/31/2780163/dos-consellers-vox-reciben-abucheos-festa-estendard-tras-acudir-banderas-espana-1.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Dos consellers de Vox reciben abucheos tras acudir a la Festa de l'Estendard con banderas de España",
+    "published": "2026-12-31T16:06:00.000Z"
+   },
+   {
+    "id": "5e6035d19797",
+    "url": "https://www.diariodemallorca.es/mallorca/2026/12/31/conseller-vox-defendio-franco-ultimo-137958995.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El conseller de Vox que defendió a Franco como el «último cruzado» es abucheado tras ondear la bandera de España en la Festa de l'Estendard de Palma",
+    "published": "2026-12-31T12:47:03.000Z"
+   },
+   {
+    "id": "5da7814fb509",
+    "url": "https://www.dbalears.cat/balears/balears/2026/12/31/425329/dos-representants-vox-intenten-rebentar-festa-estendard-exhibint-banderes-espanyoles-els-ciutadans-els-obliguen-retirar-les.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "Dos representants de Vox intenten rebentar la Festa de l’Estendard exhibint banderes espanyoles… els ciutadans els obliguen a retirar-les",
+    "published": "2026-12-31T12:44:00.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T16:22:53.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-31T23:54:15.821Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Dos consellers de Vox son abucheados por ondear banderas españolas en la Festa de l'Estendard de Palma",
+   "summary": "Durante la celebración de la Festa de l'Estendard en Palma, los consellers de Vox David Gil y Toni Gili fueron objeto de abucheos y silbidos tras exhibir la bandera de España frente al público reunido en la plaza de Cort.",
+   "body": [
+    "El jueves 31 de diciembre, día de la Diada de Mallorca, se celebró la Festa de l'Estendard en la plaza de Cort de Palma. En el acto institucional, los consellers del Consell de Mallorca David Gil y Toni Gili, pertenecientes a Vox, portaron y ondearon la bandera de España frente a la multitud que aguardaba la entrada de la comitiva institucional.",
+    "Según varios medios, el público reaccionó con abucheos, silbidos y gritos, obligando a los representantes a retirar las banderas. La actuación fue calificada como una provocación por el PSIB, que acusó a los consellers de intentar incitar al público. La celebración continuó con la tradicional Colcada, aunque el incidente generó un breve momento de tensión."
+   ]
+  },
+  "ca": {
+   "title": "Dos consellers de Vox són aplaudits per ondejar banderes espanyoles a la Festa de l'Estendard de Palma",
+   "summary": "Durant la Festa de l'Estendard a Palma, els consellers de Vox David Gil i Toni Gili van ser aplaudits i silbats després d'exhibir la bandera d'Espanya davant la multitud reunida a la plaça de Cort.",
+   "body": [
+    "El dijous 31 de desembre, dia de la Diada de Mallorca, es va celebrar la Festa de l'Estendard a la plaça de Cort de Palma. En el moment institucional, els consellers del Consell de Mallorca David Gil i Toni Gili, de Vox, van portar i onejar la bandera d'Espanya davant la gent que esperava la comitiva institucional.",
+    "Segons diversos mitjans, el públic va reaccionar amb aplaudits, silbats i crits, obligant els representants a retirar les banderes. El PSIB va qualificar l'actuació com una provocació i va acusar els consellers d'intentar incitar al públic. La festa va continuar amb la tradicional Colcada, tot i que l'incident va generar un breu moment de tensió."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los consellers de Vox involucrados fueron David Gil y Toni Gili",
+    "ca": "Els consellers de Vox implicats van ser David Gil i Toni Gili",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El incidente tuvo lugar el 31 de diciembre de 2026 en la plaza de Cort, Palma",
+    "ca": "L'incident va tenir lloc el 31 de desembre de 2026 a la plaça de Cort, Palma",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El público respondió con abucheos, silbidos y gritos, obligando a retirar las banderas",
+    "ca": "El públic va respondre amb aplaudits, silbats i crits, obligant a retirar les banderes",
+    "sources": [
+     "dbalears",
+     "diariodemallorca",
+     "arabalears",
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:15.821Z",
+  "slug": "dos-consellers-de-vox-reciben-abucheos-en-la-festa-de-l-estendard-de-de6dc",
+  "status": "verified",
+  "image": {
+   "url": "https://static1.ara.cat/clip/c67dc81b-cda1-48d3-a330-0f8c324221bd_source-aspect-ratio_default_0.png",
+   "sourceId": "arabalears",
+   "articleUrl": "https://www.arabalears.cat/politica/psib-acusa-consellers-vox-d-exhibir-bandera-espanyola-provocar-durant-festa-l-estendard_1_5958143.html"
+  }
+ },
+ {
   "id": "st3a0c653630",
   "createdAt": "2026-12-31T18:12:55.985Z",
   "firstPublished": "2026-12-31T12:44:00.000Z",
@@ -1269,7 +2449,9 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/ce686e59-10b2-4b80-8967-79c3cf20d242_16-9-aspect-ratio_default_0_x512y227.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/31/conseller-vox-defendio-franco-ultimo-137958995.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "stc3ecade6dc"
  },
  {
   "id": "std70d19e3ac",
@@ -1427,7 +2609,12 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/dd6c9d79-3983-48ec-8489-8417c52d4287_16-9-aspect-ratio_default_0_x268y122.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/detenidos-tres-narcos-robar-bicicleta-137958905.html"
-  }
+  },
+  "distinctFrom": [
+   "st5ec8e84811",
+   "stdd5e53a378",
+   "st412dca3210"
+  ]
  },
  {
   "id": "stfcadf4221e",
@@ -1589,34 +2776,46 @@
     "lang": "es",
     "title": "Dos ladrones asaltan una casa en Can Pastilla y agreden al morador",
     "published": "2026-12-31T12:11:19.000Z"
+   },
+   {
+    "id": "aeaaa039c66c",
+    "url": "https://www.mallorcadiario.com/carcel-para-dos-ladrones-sorprendidos-en-pleno-robo-en-una-casa-en-can-pastilla",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Cárcel para dos ladrones sorprendidos en pleno robo en una casa en Can Pastilla",
+    "published": "2026-12-31T17:22:13.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-31T13:39:52.000Z",
-  "model": "groq/openai/gpt-oss-20b",
-  "writtenAt": "2026-12-31T18:13:29.207Z",
+  "lastArticleAt": "2026-12-31T17:22:13.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-31T23:52:45.479Z",
   "islands": [
    "mallorca"
   ],
-  "topic": "sociedad",
+  "topic": "sucesos",
   "es": {
-   "title": "Dos hombres detenidos por robo y agresión en una vivienda de Can Pastilla",
-   "summary": "Dos hombres, ambos argelinos, fueron detenidos por la Policía Nacional en una vivienda de Can Pastilla, Palma, tras un robo y una agresión a un morador. El juez ordenó su ingreso en prisión.",
+   "title": "Un juez envía a prisión a dos hombres por robar y agredir en Can Pastilla",
+   "summary": "La Policía Nacional ha detenido a dos individuos que asaltaron una vivienda en Palma y golpearon a un morador que los sorprendió.",
    "body": [
-    "Dos hombres fueron detenidos por la Policía Nacional en una vivienda de Can Pastilla, en Palma, tras un robo y una agresión a uno de los moradores. El testigo recibió un fuerte golpe en la cabeza con un objeto contundente, pero no sufrió lesiones graves porque llevaba puesto un casco de motorista. Los sospechosos, ambos argelinos, fueron acusados de un delito de robo con violencia en casa habitada. Según los medios, el juez de Palma ordenó su ingreso en prisión tras la disposición judicial. La Policía Nacional informó que los ladrones fueron sorprendidos cuando intentaban abandonar la vivienda, y que el morador los detuvo antes de que pudieran continuar con el robo. El caso se ha registrado como un incidente de sucesos en la isla de Mallorca."
+    "La Policía Nacional ha detenido a dos hombres acusados de un delito de robo con violencia en casa habitada en el barrio de Can Pastilla, en Palma. Según informa Diario de Mallorca, los sospechosos, ambos de nacionalidad argelina, fueron sorprendidos por uno de los moradores cuando se disponían a abandonar la vivienda.",
+    "Tras ser descubiertos, los ladrones agredieron a la víctima con un objeto contundente, propinándole un fuerte golpe en la cabeza. No obstante, el morador no sufrió lesiones graves gracias a que llevaba puesto un casco de motorista, según detalla el mismo medio.",
+    "El juzgado de Palma ha ordenado el ingreso en prisión de ambos detenidos tras pasar a disposición judicial. Según mallorcadiario.com, el morador no tuvo tiempo de avisar a sus familiares, que también se encontraban en el interior de la vivienda, y decidió perseguir a los ladrones."
    ]
   },
   "ca": {
-   "title": "Dos homes detinguts per robatori i agressió a una llar de Can Pastilla",
-   "summary": "Dos homes, tots dos argelins, van ser detinguts per la Policia Nacional a una llar de Can Pastilla, Palma, després d’un robatori i una agressió a un morador. El jutge va ordenar el seu ingress i presó.",
+   "title": "Un jutge envia a presó dos homes per robar i agredir a Can Pastilla",
+   "summary": "La Policia Nacional ha detingut dos individus que van assaltar un habitatge a Palma i van colpejar un veí que els va sorprendre.",
    "body": [
-    "Dos homes van ser detinguts per la Policia Nacional a una llar de Can Pastilla, a Palma, després d’un robatori i d’una agressió a un morador. El testimoni va rebre un fort cop a la cap amb un objecte contundent, però no va patir lesions greus perquè portava un casc de motard. Els sospitosos, tots dos argelins, van ser acusats d’un delicte de robatori amb violència en casa habitada. Segons els mitjans, el jutge de Palma va ordenar el seu ingress i presó després de la disposició judicial. La Policia Nacional va informar que els lladres van ser sorprenguts quan intentaven abandonar la llar, i que el morador els va detenir abans que poguessin continuar amb el robatori. El cas s’ha registrat com un incident de succés a l’illa de Mallorca."
+    "La Policia Nacional ha detingut dos homes acusats d'un delicte de robatori amb violència en casa habitada al barri de Can Pastilla, a Palma. Segons informa el Diari de Mallorca, els sospitosos, tots dos de nacionalitat argelina, van ser sorpresos per un dels veïns quan es disposaven a abandonar l'habitatge.",
+    "Un cop descoberts, els lladres van agredir la víctima amb un objecte contundent, propinant-li un fort cop al cap. No obstant això, el veí no va patir lesions greus gràcies a que portava posat un casc de motorista, segons detalla el mateix mitjà.",
+    "Un jutjat de Palma ha ordenat l'ingrés a presó d'ambdós detinguts després de passar a disposició judicial. Segons mallorcadiario.com, el veí no va tenir temps d'avisar els seus familiars, que també es trobaven a l'interior de la llar, i va decidir perseguir els lladres."
    ]
   },
   "facts": [
    {
-    "es": "Dos hombres argelinos fueron detenidos por la Policía Nacional en una vivienda de Can Pastilla, Palma, tras un robo y una agresión a un morador.",
-    "ca": "Dos homes argelins van ser detinguts per la Policia Nacional a una llar de Can Pastilla, Palma, després d’un robatori i d’una agressió a un morador.",
+    "es": "Dos hombres fueron detenidos por la Policía Nacional por un robo con violencia en Can Pastilla.",
+    "ca": "Dos homes van ser detinguts per la Policia Nacional per un robatori amb violència a Can Pastilla.",
     "sources": [
      "diariodemallorca",
      "europapress",
@@ -1624,17 +2823,24 @@
     ]
    },
    {
-    "es": "El morador recibió un fuerte golpe en la cabeza con un objeto contundente, pero no sufrió lesiones graves porque llevaba puesto un casco de motorista.",
-    "ca": "El morador va rebre un fort cop a la cap amb un objecte contundent, però no va patir lesions greus perquè portava un casc de motard.",
+    "es": "Los sospechosos son de nacionalidad argelina.",
+    "ca": "Els sospitosos són de nacionalitat argelina.",
     "sources": [
-     "diariodemallorca",
-     "ultimahora"
+     "diariodemallorca"
     ]
    },
    {
-    "es": "El juez de Palma ordenó el ingreso en prisión de los sospechosos tras la disposición judicial.",
-    "ca": "El jutge de Palma va ordenar el seu ingress i presó després de la disposició judicial.",
+    "es": "La víctima recibió un golpe en la cabeza con un objeto contundente pero no sufrió lesiones graves por llevar un casco.",
+    "ca": "La víctima va rebre un cop al cap amb un objecte contundent però no va patir lesions greus per portar un casc.",
     "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Ambos detenidos han ingresado en prisión por orden judicial.",
+    "ca": "Ambdós detinguts han ingressat a presó per ordre judicial.",
+    "sources": [
+     "diariodemallorca",
      "europapress",
      "ultimahora"
     ]
@@ -1642,14 +2848,18 @@
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-31T18:13:29.207Z",
+  "updatedAt": "2026-12-31T23:52:45.479Z",
   "slug": "dos-hombres-detenidos-por-robo-y-agresion-en-una-vivienda-de-can-84811",
   "status": "verified",
   "image": {
    "url": "https://estaticos-cdn.prensaiberica.es/clip/079146bf-4e36-4885-abd7-4b1093b902ab_16-9-aspect-ratio_default_0_x760y356.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/ladrones-asaltan-casa-can-pastilla-137958705.html"
-  }
+  },
+  "distinctFrom": [
+   "stdd5e53a378",
+   "st428784c26c"
+  ]
  },
  {
   "id": "stbd75563781",
@@ -1684,88 +2894,6 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-31T11:58:00.000Z"
- },
- {
-  "id": "st4493b66b2f",
-  "createdAt": "2026-12-31T18:12:55.985Z",
-  "firstPublished": "2026-12-31T11:45:12.000Z",
-  "articles": [
-   {
-    "id": "c4d691d348ed",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/31/2780111/herido-motorista-tras-ser-arrollado-por-coche-rotonda-del-poligono-son-castello.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Herido un motorista tras ser arrollado por un coche en una rotonda del Polígono de Son Castelló",
-    "published": "2026-12-31T14:01:00.000Z"
-   },
-   {
-    "id": "48171c5fc29c",
-    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/coche-arrolla-motorista-rotonda-acceso-137958046.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Un coche arrolla a un motorista en la rotonda de acceso a Gran Vía Asima",
-    "published": "2026-12-31T11:45:12.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-31T14:01:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-31T18:14:17.315Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "sociedad",
-  "es": {
-   "title": "Un coche arrolla a un motorista en la rotonda de Gran Vía Asima",
-   "summary": "La Policía Local de Palma intervino este lunes en un accidente en la rotonda de Gran Vía Asima, donde un coche colisionó con una motocicleta y dejó al conductor lesionado.",
-   "body": [
-    "La Policía Local de Palma atendió un accidente ocurrido el lunes en la rotonda de acceso a Gran Vía Asima, situada entre la Gran Vía Asima y el Camí Vell de Bunyola. Según el Diario de Mallorca, el choque se produjo cuando un coche arrolló a un motorista que circulaba por la rotonda.",
-    "Según Última Hora, el motorista sufrió policontusiones y una posible cervicalgia, por lo que fue trasladado a una clínica privada para recibir asistencia médica. Ambas fuentes coinciden en que la intervención policial fue necesaria y que el accidente tuvo lugar en la misma zona de la rotonda."
-   ]
-  },
-  "ca": {
-   "title": "Un cotxe atropella un motorista a la rotonda de Gran Vía Asima",
-   "summary": "La Policia Local de Palma ha intervenit aquest dilluns en un accident a la rotonda de Gran Vía Asima, on un cotxe ha col·lidit amb una motocicleta deixant el conductor ferit.",
-   "body": [
-    "La Policia Local de Palma ha atès un accident que va ocórrer dilluns a la rotonda d'accés a Gran Vía Asima, situada entre la Gran Vía Asima i el Camí Vell de Bunyola. Segons el Diario de Mallorca, la col·lisió es va produir quan un cotxe va atropellar un motorista que circulava per la rotonda.",
-    "Segons Última Hora, el motorista va patir policontusions i una possible cervicalgia, per la qual cosa va ser traslladat a una clínica privada per rebre assistència mèdica. Les dues fonts coincideixen que la intervenció policial va ser necessària i que l'accident va tenir lloc a la mateixa zona de la rotonda."
-   ]
-  },
-  "facts": [
-   {
-    "es": "Accident a la rotonda de Gran Vía Asima entre Gran Vía Asima i Camí Vell de Bunyola",
-    "ca": "Accident a la rotonda de Gran Vía Asima entre Gran Vía Asima i Camí Vell de Bunyola",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Intervenció de la Policía Local de Palma",
-    "ca": "Intervenció de la Policia Local de Palma",
-    "sources": [
-     "diariodemallorca",
-     "ultimahora"
-    ]
-   },
-   {
-    "es": "Motorista lesionat con policontusiones y posible cervicalgia, trasladado a clínica privada",
-    "ca": "Motorista lesionat amb policontusions i possible cervicalgia, traslladat a clínica privada",
-    "sources": [
-     "ultimahora"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-31T18:14:17.315Z",
-  "slug": "un-coche-arrolla-a-un-motorista-en-la-rotonda-de-gran-via-asima-66b2f",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/5567376d-d31d-4fc4-b69e-806c438260b5_16-9-aspect-ratio_default_0_x600y266.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/coche-arrolla-motorista-rotonda-acceso-137958046.html"
-  }
  },
  {
   "id": "st1f0208ea8f",
@@ -1840,7 +2968,10 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/078d1f1b-f1c0-4a25-8766-d51486f3a921_16-9-aspect-ratio_default_0_x480y213.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/mallorca/2026/12/31/taltavull-reivindica-acogida-migrantes-pide-137957097.html"
-  }
+  },
+  "distinctFrom": [
+   "st10ae33d41e"
+  ]
  },
  {
   "id": "stee02585d72",
@@ -1949,7 +3080,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/c61c213a-a3f2-42e9-a637-33a8a6315334_16-9-aspect-ratio_default_0_x1163y676.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/prision-joven-siete-robos-viviendas-137957742.html"
-  }
+  },
+  "distinctFrom": [
+   "st0ff7ffaab3",
+   "sta754805939"
+  ]
  },
  {
   "id": "st98940aab50",
@@ -2029,7 +3164,11 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/bc865df4-7ca5-4785-9319-1241b6c29e59_16-9-aspect-ratio_default_0_x714y267.jpg",
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/detenido-partir-craneo-pedradas-hombre-137957152.html"
-  }
+  },
+  "distinctFrom": [
+   "stb2fd6fdcac",
+   "sta754805939"
+  ]
  },
  {
   "id": "st0ff7ffaab3",
@@ -2140,7 +3279,12 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/0a90f25b-b1fd-4789-95fb-5933116f2696_16-9-aspect-ratio_default_0_x677y224.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/31/ibiza-detenido-atraco-panaderia-sucesos-137957395.html"
-  }
+  },
+  "distinctFrom": [
+   "stef66dc6495",
+   "st01a8fd3907",
+   "stb2fd6fdcac"
+  ]
  },
  {
   "id": "st9b731fd394",
@@ -2158,6 +3302,109 @@
   ],
   "needsWrite": true,
   "lastArticleAt": "2026-12-31T11:18:04.000Z"
+ },
+ {
+  "id": "st4493b66b2f",
+  "createdAt": "2026-12-31T18:12:55.985Z",
+  "firstPublished": "2026-12-31T11:07:27.000Z",
+  "articles": [
+   {
+    "id": "c4d691d348ed",
+    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/31/2780111/herido-motorista-tras-ser-arrollado-por-coche-rotonda-del-poligono-son-castello.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Herido un motorista tras ser arrollado por un coche en una rotonda del Polígono de Son Castelló",
+    "published": "2026-12-31T14:01:00.000Z"
+   },
+   {
+    "id": "48171c5fc29c",
+    "url": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/coche-arrolla-motorista-rotonda-acceso-137958046.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un coche arrolla a un motorista en la rotonda de acceso a Gran Vía Asima",
+    "published": "2026-12-31T11:45:12.000Z"
+   },
+   {
+    "id": "ac7846dd8bb7",
+    "url": "https://www.europapress.es/illes-balears/noticia-coche-arrolla-motorista-rotonda-acceso-gran-via-asima-20261231121126.html",
+    "sourceId": "europapress",
+    "lang": "es",
+    "title": "Un coche arrolla a un motorista en la rotonda de acceso a Gran Vía Asima",
+    "published": "2026-12-31T11:11:26.000Z"
+   },
+   {
+    "id": "c7ac1508c2bb",
+    "url": "https://www.mallorcadiario.com/conductora-arrolla-motorista-ceda-paso-palma",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Una conductora se salta un ceda el paso y arrolla a un motorista en Palma",
+    "published": "2026-12-31T11:07:27.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T14:01:00.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-31T23:53:56.832Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sucesos",
+  "es": {
+   "title": "Un coche arrolla a un motorista en una rotonda del polígono de Son Castelló en Palma",
+   "summary": "Un motorista ha resultado herido tras ser embestido por un turismo en una rotonda entre la Gran Vía Asima y el Camí Vell de Bunyola. La Policía Local señala que la conductora del vehículo no respetó la prioridad de paso.",
+   "body": [
+    "La Policía Local de Palma intervino en un accidente de tráfico ocurrido en la rotonda que conecta la Gran Vía Asima con el Camí Vell de Bunyola, en el polígono de Son Castelló. El siniestro se produjo cuando un turismo accedió a la glorieta sin ceder el paso e impactó contra un motorista. Según Diario de Mallorca, el suceso tuvo lugar el pasado lunes.",
+    "Los agentes atribuyen la responsabilidad del incidente a la conductora del coche por saltarse la preferencia en la entrada a la rotonda. De acuerdo con Última Hora, el motorista sufrió policontusiones y una posible cervicalgia, por lo que requirió traslado a una clínica privada para recibir atención sanitaria."
+   ]
+  },
+  "ca": {
+   "title": "Un cotxe envesteix un motorista a una rotonda del polígon de Son Castelló a Palma",
+   "summary": "Un motorista ha resultat ferit després de ser envestit per un turisme a una rotonda entre la Gran Via Asima i el Camí Vell de Bunyola. La Policia Local assenyala que la conductora del vehicle no va respectar la prioritat de pas.",
+   "body": [
+    "La Policia Local de Palma va actuar en un accident de trànsit ocorregut a la rotonda que connecta la Gran Via Asima amb el Camí Vell de Bunyola, al polígon de Son Castelló. El sinistre va succeir quan un turisme va entrar a la glorieta sense cedir el pas i va xocar contra un motorista. Segons Diario de Mallorca, els fets van tenir lloc dilluns passat.",
+    "Els agents responsabilitzen la conductora del cotxe per no haver respectat la preferència en incorporar-se a la rotonda. D'acord amb Última Hora, el motorista va patir policontusions i una possible cervicàlgia, motiu pel qual va ser evacuat a una clínica privada per rebre assistència mèdica."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El accidente se produjo en la rotonda entre la Gran Vía Asima y el Camí Vell de Bunyola tras no respetarse la prioridad de paso.",
+    "ca": "L'accident va ocórrer a la rotonda entre la Gran Via Asima i el Camí Vell de Bunyola després de no respectar-se la prioritat de pas.",
+    "sources": [
+     "mallorcadiario",
+     "europapress",
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La Policía Local atribuye la responsabilidad a la conductora del turismo.",
+    "ca": "La Policia Local atribueix la responsabilitat a la conductora del turisme.",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El motorista sufrió policontusiones y posible cervicalgia y fue trasladado a una clínica privada.",
+    "ca": "El motorista va patir policontusions i una possible cervicàlgia i va ser traslladat a una clínica privada.",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:53:56.832Z",
+  "slug": "un-coche-arrolla-a-un-motorista-en-la-rotonda-de-gran-via-asima-66b2f",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/5567376d-d31d-4fc4-b69e-806c438260b5_16-9-aspect-ratio_default_0_x600y266.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/sucesos/sucesos-mallorca/2026/12/31/coche-arrolla-motorista-rotonda-acceso-137958046.html"
+  },
+  "distinctFrom": [
+   "st412dca3210"
+  ]
  },
  {
   "id": "st6dd55685f8",
@@ -2237,7 +3484,9 @@
    "url": "https://img.europapress.es/fotoweb/fotonoticia_20261231121126_800.jpg",
    "sourceId": "europapress",
    "articleUrl": "https://www.europapress.es/illes-balears/noticia-coche-arrolla-motorista-rotonda-acceso-gran-via-asima-20261231121126.html"
-  }
+  },
+  "hidden": true,
+  "mergedInto": "st4493b66b2f"
  },
  {
   "id": "stc760e93d76",
@@ -2363,7 +3612,10 @@
    "url": "https://static1.ara.cat/clip/d0b437af-0d43-4af8-9aab-95ec5cb0c608_source-aspect-ratio_default_0.jpg",
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/cultura/historia/identifiquen-sis-noves-victimes-guerra-civil-repressio-franquista-formentera-mallorca_1_5957835.html"
-  }
+  },
+  "distinctFrom": [
+   "st7ef833530e"
+  ]
  },
  {
   "id": "st2a0d8ef388",
@@ -2956,10 +4208,18 @@
     "lang": "es",
     "title": "Vicent Roig quiere volver a ser alcalde de Sant Josep y anuncia su candidatura: \"Lo mejor está por llegar\"",
     "published": "2026-12-31T08:11:00.000Z"
+   },
+   {
+    "id": "65527c690a49",
+    "url": "https://ib3.org/vicent-roig-es-presentara-a-la-reeleccio-com-a-batle-de-sant-josep",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Vicent Roig es presentarà a la reelecció com a batle de Sant Josep",
+    "published": "2026-12-31T18:59:50.000Z"
    }
   ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-31T09:17:00.000Z",
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T18:59:50.000Z",
   "model": "groq/openai/gpt-oss-120b",
   "writtenAt": "2026-12-31T10:44:44.526Z",
   "islands": [
@@ -3001,7 +4261,8 @@
    "url": "https://estaticos-cdn.prensaiberica.es/clip/54931f04-5a3b-49ed-901c-bce4d8a05059_16-9-aspect-ratio_default_0_x548y530.jpg",
    "sourceId": "diariodeibiza",
    "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/31/ibiza-vicent-roig-alcalde-dvl-137952890.html"
-  }
+  },
+  "writeErrors": 1
  },
  {
   "id": "st6febfd4844",
@@ -4222,6 +5483,142 @@
   "lastArticleAt": "2026-12-31T02:59:01.000Z"
  },
  {
+  "id": "st938549e428",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "c663c0ee2d12",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778619/menorca-isla-donde-vivir-convertido-lujo-alquileres-por-nubes-vivienda-inaccesible.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca, una isla donde vivir se ha convertido en un lujo: alquileres por las nubes y vivienda inaccesible",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "stf85a56e6ad",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "3a1b2561e3e4",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778569/menorca-registro-2026-nueva-temporada-turistica-record-visitantes-gasto.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca registró en 2026 una nueva temporada turística de récord en visitantes y gasto",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "st80b5f76a3f",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "a66cbeed8e42",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778563/ano-menorca-giro-derecha-abrio-nuevo-escenario-politico-cara-2027.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El año en que Menorca giró a la derecha y abrió un nuevo escenario político de cara a 2027",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "stc128a8def8",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "4476c3c380ec",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778539/menorca-afronta-regularizacion-mas-2000-inmigrantes-medio-tenso-debate-politico.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca afronta la regularización de más de 2.000 inmigrantes en medio de un tenso debate político",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "st020bb4d569",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ce2e5a05dd99",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778533/poblacion-extranjera-impulsa-crecimiento-menorca-gana-residentes-envejece.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La población extranjera impulsa el crecimiento de Menorca, que gana residentes y envejece",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "st7385f00399",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "734bebc09d46",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2778031/diez-noticias-mas-leidas-2026-menorca-info.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Las diez noticias más leídas de 2026 en menorca.info",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "sta6a769d530",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "4e9fe9c83eca",
+    "url": "https://www.menorca.info/actualidad/dudas-respuestas/2026/12/31/2776619/juan-manuel-garcia-experto-comunicacion-verbal-cuando-quiero-saber-gusto-persona-que-estoy-hablando-truco-esta-boca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Juan Manuel García, experto en comunicación no verbal: «Cuando quiero saber si le gusto a la persona con la que estoy hablando el truco está en la boca»",
+    "published": "2026-12-31T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:01.000Z"
+ },
+ {
+  "id": "st09cde165bd",
+  "createdAt": "2026-12-31T23:52:39.193Z",
+  "firstPublished": "2026-12-31T02:59:00.000Z",
+  "articles": [
+   {
+    "id": "5f2dcb97e0b9",
+    "url": "https://www.menorca.info/menorca/local/2026/12/31/2779757/mercadona-implantara-cos-primera-tienda-9.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Es Cós será la primera 'tienda del futuro' de Mercadona en Menorca: todo lo que cambiará en el súper",
+    "published": "2026-12-31T02:59:00.000Z"
+   }
+  ],
+  "needsWrite": true,
+  "lastArticleAt": "2026-12-31T02:59:00.000Z"
+ },
+ {
   "id": "st8cb6c9ffb2",
   "createdAt": "2026-12-31T03:00:33.725Z",
   "firstPublished": "2026-12-31T02:58:02.000Z",
@@ -4549,6 +5946,14 @@
     "lang": "es",
     "title": "Prohens pone la vivienda y la migración entre los principales retos de un 2027 en el que espera revalidar el Govern",
     "published": "2026-12-30T20:44:49.000Z"
+   },
+   {
+    "id": "bcbfbbacda6b",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/30/2779781/prohens-pide-seguir-gobernando-2027-para-consolidar-proyecto-politico.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Prohens pide seguir gobernando en 2027 para consolidar su proyecto político",
+    "published": "2026-12-30T20:47:00.000Z"
    }
   ],
   "needsWrite": false,
@@ -7164,59 +8569,84 @@
     "lang": "es",
     "title": "El Mallorca ultima el fichaje del extremo Omar Ouhdadi",
     "published": "2026-12-30T15:10:54.000Z"
+   },
+   {
+    "id": "0a8272706685",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/31/mallorca-despide-ano-2026-anunciando-137966310.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Mallorca despide el año 2026 anunciando el fichaje de Omar Ouhdadi",
+    "published": "2026-12-31T20:40:54.000Z"
+   },
+   {
+    "id": "ffc1ca7922f0",
+    "url": "https://www.mallorcadiario.com/el-mallorca-cierra-2026-con-el-fichaje-del-extremo-marroqui-omar-ouhdadi",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Mallorca cierra 2026 con el fichaje del extremo marroquí Omar Ouhdadi",
+    "published": "2026-12-31T19:16:33.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-30T15:12:00.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-30T16:36:47.906Z",
+  "lastArticleAt": "2026-12-31T20:40:54.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-31T23:53:59.868Z",
   "islands": [
    "mallorca"
   ],
   "topic": "deportes",
   "es": {
-   "title": "El Real Mallorca ficha al extremo Omar Ouhdadi",
-   "summary": "El club balear anuncia la llegada del delantero marroquí Omar Ouhdadi procedente del Alcorcón como su primer fichaje del mercado invernal.",
+   "title": "El Mallorca cierra el fichaje de Omar Ouhdadi para el mercado de invierno",
+   "summary": "El club bermellón ha confirmado la incorporación del extremo marroquí, que llega procedente del Alcorcón.",
    "body": [
-    "El Real Mallorca ha confirmado que Omar Ouhdadi, extremo izquierdo de 26 años y 1,85 m de altura, será su primer fichaje del mercado de invierno que abre el 1 de enero. El jugador, nacido en Uarzazat (Marruecos) en el año 2000, militaba en la AD Alcorcón, equipo de Primera Federación, antes de su traspaso a Son Moix.",
-    "Según informó el periodista Mateo Moretto a través de sus redes sociales, Ouhdadi firmará un contrato de tres temporadas y media, con vigencia hasta junio de 2030, una vez que el Mallorca abone la cláusula de rescisión, que se sitúa en 450 000 euros."
+    "El Real Mallorca ha ultimado su primer fichaje para el mercado de invierno, que se abrirá el próximo 1 de enero. Se trata de Omar Ouhdadi, extremo izquierdo de 26 años y 1,85 metros de altura, nacido en Uarzazat (Marruecos) en el año 2000. Actualmente milita en la AD Alcorcón, equipo que compite en la Primera Federación.",
+    "Según ha informado el periodista Mateo Moretto a través de sus redes sociales, el futbolista firmará un contrato por tres temporadas y media, hasta junio de 2030. La operación se concretará en cuanto el club abone la cláusula de rescisión, que, según apuntó el periodista Ángel García, está cifrada en 450.000 euros.",
+    "Con este fichaje, Ouhdadi se convierte en el cuarto futbolista de Marruecos en la historia del club, tras Zaki Badou, Hassan Fadil y Hassan Nader, según recoge mallorcadiario.com."
    ]
   },
   "ca": {
-   "title": "El Real Mallorca fitxa l'extrem Omar Ouhdadi",
-   "summary": "El club balear anuncia l'arribada del davanter marroquí Omar Ouhdadi procedent de l'Alcorcón com a primer fitxatge del mercat d'hivern.",
+   "title": "El Mallorca tanca la fitxa d'Omar Ouhdadi per al mercat d'hivern",
+   "summary": "El club bermelló ha confirmat la incorporació de l'extrem marroquí, que arriba procedent de l'Alcorcón.",
    "body": [
-    "El Real Mallorca ha confirmat que Omar Ouhdadi, extrem esquerre de 26 anys i 1,85 m d'alçada, serà el seu primer fitxatge del mercat d'hivern que s'obre el 1 de gener. El jugador, nascut a Uarzazat (Marroc) l'any 2000, jugava a l'AD Alcorcón, equip de Primera Federació, abans del seu traspàs a Son Moix.",
-    "Segons va informar el periodista Mateo Moretto a través de les seves xarxes socials, Ouhdadi signarà un contracte de tres temporades i mig, amb vigència fins al juny de 2030, una vegada que el Mallorca pagui la clàusula de rescissió, que s'estableix en 450 000 euros."
+    "El Real Mallorca ha ultimat la seva primera fitxa per al mercat d'hivern, que s'obrirà el proper 1 de gener. Es tracta d'Omar Ouhdadi, extrem esquerre de 26 anys i 1,85 metres d'alçada, nascut a Uarzazat (Marroc) l'any 2000. Actualment milita a la AD Alcorcón, equip que competeix a la Primera Federació.",
+    "Segons ha informat el periodista Mateo Moretto a través de les seves xarxes socials, el futbolista signarà un contracte per a tres temporades i mitja, fins al juny de 2030. L'operació es concretarà en quant el club aboni la clàusula de rescisió, que, segons va assenyalar el periodista Ángel García, està xifrada en 450.000 euros.",
+    "Amb aquesta fitxa, Ouhdadi es converteix en el quart futbolista de Marroc a la història del club, després de Zaki Badou, Hassan Fadil i Hassan Nader, segons recull mallorcadiario.com."
    ]
   },
   "facts": [
    {
-    "es": "Omar Ouhdadi, extrem izquierdo de 26 años, 1,85 m, procedente del Alcorcón",
-    "ca": "Omar Ouhdadi, extrem esquerre de 26 anys, 1,85 m, procedent de l'Alcorcón",
+    "es": "Omar Ouhdadi firmará un contrato por tres temporadas y media, hasta junio de 2030.",
+    "ca": "Omar Ouhdadi signarà un contracte per a tres temporades i mitja, fins al juny de 2030.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "La cláusula de rescisión está cifrada en 450.000 euros.",
+    "ca": "La clàusula de rescisió està xifrada en 450.000 euros.",
+    "sources": [
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El jugador procede de la AD Alcorcón, de Primera Federación.",
+    "ca": "El jugador procedeix de la AD Alcorcón, de Primera Federació.",
     "sources": [
      "diariodemallorca",
      "ultimahora"
     ]
    },
    {
-    "es": "Contrato de tres temporadas y media hasta junio de 2030",
-    "ca": "Contracte de tres temporades i mig fins al juny de 2030",
+    "es": "Es el cuarto futbolista marroquí en la historia del club.",
+    "ca": "És el quart futbolista marroquí a la història del club.",
     "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Cláusula de rescisión fijada en 450.000 euros",
-    "ca": "Clàusula de rescissió fixada en 450.000 euros",
-    "sources": [
-     "diariodemallorca"
+     "mallorcadiario"
     ]
    }
   ],
   "discrepancies": [],
   "contradiction": false,
-  "updatedAt": "2026-12-30T16:36:47.906Z",
+  "updatedAt": "2026-12-31T23:53:59.868Z",
   "slug": "el-real-mallorca-ficha-al-extremo-omar-ouhdadi-bf1ac",
   "status": "verified",
   "image": {
@@ -9579,59 +11009,71 @@
     "published": "2026-12-31T09:26:00.000Z"
    }
   ],
-  "needsWrite": true,
+  "needsWrite": false,
   "lastArticleAt": "2026-12-31T09:26:00.000Z",
   "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-30T22:29:23.648Z",
+  "writtenAt": "2026-12-31T23:54:30.357Z",
   "islands": [
    "mallorca"
   ],
   "topic": "cultura",
   "es": {
-   "title": "Fallece a los 80 años Jaume Fuster Alzina, cofundador de la revista Cap Vermell",
-   "summary": "Jaume Fuster Alzina, escritor, poeta y uno de los impulsores de la revista cultural Cap Vermell, murió a los 80 años, dejando un vacío en la vida cultural de Capdepera.",
+   "title": "Fallece a los 80 años Jaume Fuster Alzina, referente cultural de Capdepera",
+   "summary": "Jaume Fuster Alzina, escritor, poeta, dramaturgo y filólogo, murió a los 80 años, dejando un importante legado en la cultura de Capdepera y en la revista Cap Vermell.",
    "body": [
-    "Jaume Fuster Alzina, nacido en 1946, falleció el 30 de diciembre de 2026 a los 80 años. Fue escritor, poeta, glosador, dramaturgo y pintor, según Última Hora, y también filólogo, cantor y defensor de la lengua y la memoria del municipio, según Diario de Mallorca.",
-    "Fundó la revista Cap Vermell en 1980 y mantuvo una colaboración constante con ella hasta sus últimos días, según ambas fuentes. La comunidad de Capdepera ha expresado su luto y reconocimiento a su trayectoria cultural."
+    "Jaume Fuster Alzina, nacido en 1946, fue una figura destacada de la cultura gabellina. Según Última Hora, falleció a los 80 años, aunque la fecha exacta no se indica; el medio indica que la noticia se publicó el 30 de diciembre de 2026. Diario de Mallorca también confirma su fallecimiento, describiéndolo como filólogo, escritor, poeta, dramaturgo y cantor, y señala que fue uno de los fundadores de la revista Cap Vermell, creada en 1980.",
+    "Ara Balears y dBalears informan que la muerte ocurrió en Capdepera, pero difieren en la fecha: Ara Balears indica que el fallecimiento tuvo lugar el 31 de diciembre de 2026, mientras que dBalears lo sitúa el 30 de diciembre de 2026. Todas las fuentes coinciden en su vinculación con la revista Cap Vermell y su larga trayectoria al servicio de la cultura, la lengua y la memoria del municipio."
    ]
   },
   "ca": {
-   "title": "Mor a 80 anys Jaume Fuster Alzina, cofundador de la revista Cap Vermell",
-   "summary": "Jaume Fuster Alzina, escriptor, poeta i un dels impulsors de la revista cultural Cap Vermell, ha mort a 80 anys, deixant un buit en la vida cultural de Capdepera.",
+   "title": "Mor a 80 anys Jaume Fuster Alzina, referent cultural de Capdepera",
+   "summary": "Jaume Fuster Alzina, escriptor, poeta, dramaturg i filòleg, ha mort a 80 anys, deixant un llegat important a la cultura de Capdepera i a la revista Cap Vermell.",
    "body": [
-    "Jaume Fuster Alzina, nascut el 1946, ha mort el 30 de desembre de 2026 als 80 anys. Era escriptor, poeta, glosador, dramaturg i pintor, segons Última Hora, i també filòleg, cantant i defensor de la llengua i la memòria del municipi, segons el Diario de Mallorca.",
-    "Va fundar la revista Cap Vermell el 1980 i va mantenir una col·laboració constant amb ella fins als seus últims dies, segons ambdues fonts. La comunitat de Capdepera ha expressat el seu dol i reconeixement a la seva trajectòria cultural."
+    "Jaume Fuster Alzina, nascut el 1946, va ser una figura destacada de la cultura gabellina. Segons Última Hora, ha mort a 80 anys, tot i que la data exacta no s’especifica; el mitjà indica que la notícia es va publicar el 30 de desembre de 2026. Diario de Mallorca també confirma el seu defunció, descrivint-lo com a filòleg, escriptor, poeta, dramaturg i cantador, i assenyala que va ser un dels fundadors de la revista Cap Vermell, creada el 1980.",
+    "Ara Balears i dBalears informen que la mort va ocórrer a Capdepera, però difereixen en la data: Ara Balears indica que el defunció va tenir lloc el 31 de desembre de 2026, mentre que dBalears la situa el 30 de desembre de 2026. Totes les fonts coincideixen en la seva vinculació amb la revista Cap Vermell i la seva llarga trajectòria al servei de la cultura, la llengua i la memòria del municipi."
    ]
   },
   "facts": [
    {
-    "es": "Jaume Fuster Alzina nació en 1946 y falleció a los 80 años el 30‑12‑2026",
-    "ca": "Jaume Fuster Alzina va néixer el 1946 i va morir als 80 anys el 30‑12‑2026",
+    "es": "Jaume Fuster Alzina nació en 1946 y tenía 80 años al fallecer",
+    "ca": "Jaume Fuster Alzina va néixer el 1946 i tenia 80 anys al morir",
     "sources": [
      "ultimahora",
      "diariodemallorca"
     ]
    },
    {
-    "es": "Fue cofundador de la revista Cap Vermell en 1980 y colaboró con ella hasta su muerte",
-    "ca": "Va ser cofundador de la revista Cap Vermell el 1980 i va col·laborar amb ella fins a la seva mort",
+    "es": "Fue cofundador de la revista Cap Vermell, creada en 1980",
+    "ca": "Va ser cofundador de la revista Cap Vermell, creada el 1980",
     "sources": [
      "ultimahora",
-     "diariodemallorca"
+     "diariodemallorca",
+     "arabalears",
+     "dbalears"
     ]
    },
    {
-    "es": "Se le reconoce como escritor, poeta, dramaturgo y pintor; también como filólogo y cantor",
-    "ca": "Se'l reconeix com a escriptor, poeta, dramaturg i pintor; també com a filòleg i cantant",
+    "es": "Su fallecimiento se produjo en Capdepera",
+    "ca": "La seva mort va ocórrer a Capdepera",
+    "sources": [
+     "diariodemallorca",
+     "arabalears",
+     "dbalears"
+    ]
+   },
+   {
+    "es": "Fecha de fallecimiento: 30 de diciembre de 2026 (según F1 y dBalears) o 31 de diciembre de 2026 (según Ara Balears)",
+    "ca": "Data de defunció: 30 de desembre de 2026 (segons F1 i dBalears) o 31 de desembre de 2026 (segons Ara Balears)",
     "sources": [
      "ultimahora",
-     "diariodemallorca"
+     "arabalears",
+     "dbalears"
     ]
    }
   ],
   "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-30T22:29:23.648Z",
+  "contradiction": true,
+  "updatedAt": "2026-12-31T23:54:30.357Z",
   "slug": "fallece-a-los-80-anos-jaume-fuster-alzina-cofundador-de-la-revista-fa066",
   "status": "verified",
   "image": {
@@ -9728,10 +11170,18 @@
     "lang": "es",
     "title": "El Consell asumirá la gestión directa de la carretera de Manacor a partir del 1 de enero",
     "published": "2026-12-30T10:05:46.000Z"
+   },
+   {
+    "id": "0efffc4dfd9b",
+    "url": "https://www.mallorcadiario.com/un-rescate-que-beneficia-al-contribuyente",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "Carretera de Manacor: un rescate que beneficia al contribuyente",
+    "published": "2026-12-30T23:00:26.000Z"
    }
   ],
   "needsWrite": false,
-  "lastArticleAt": "2026-12-30T20:30:19.000Z",
+  "lastArticleAt": "2026-12-30T23:00:26.000Z",
   "model": "groq/openai/gpt-oss-20b",
   "writtenAt": "2026-12-30T22:27:06.411Z",
   "islands": [
@@ -11370,10 +12820,81 @@
     "lang": "es",
     "title": "Nochevieja en Palma: todo lo que tienes que saber de las Campanadas en Cort",
     "published": "2026-12-30T03:48:00.000Z"
+   },
+   {
+    "id": "1cd4c9eaa608",
+    "url": "https://www.ultimahora.es/noticias/palma/2027/01/01/2780191/palma-despide-2026.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Palma despide 2026",
+    "published": "2026-12-31T23:27:00.000Z"
+   },
+   {
+    "id": "8817ea6247b4",
+    "url": "https://ib3.org/tot-a-punt-a-la-placa-de-cort-de-palma-per-donar-la-benvinguda-al-2027",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "Tot a punt a la plaça de Cort de Palma per donar la benvinguda al 2027",
+    "published": "2026-12-31T20:08:42.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-30T03:48:00.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T23:27:00.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:54:35.257Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Nochevieja en Palma: celebración en la plaza de Cort con música y campanadas hasta las 02:00",
+   "summary": "El Ayuntamiento de Palma organiza la fiesta de Nochevieja en la plaza de Cort, con música de DJ y campanadas de medianoche, mientras que la cadena IB3 no retransmitirá las campanadas pero mostrará la celebración en directo.",
+   "body": [
+    "El Ayuntamiento de Palma ha anunciado que la Nochevieja se celebrará en la plaza de Cort, con música de DJ y las campanadas de medianoche, y la fiesta se extenderá hasta las 02:00 horas. Esta actividad forma parte de un programa navideño que incluye unas 300 actividades distribuidas por distintos espacios de la ciudad, con inicio el viernes 20 de noviembre con la inauguración del Belén de Cort.",
+    "Por su parte, la cadena IB3 Televisió ha informado que, por primera vez, no retransmitirá las campanadas desde la plaza de Cort, aunque sí estará presente para mostrar cómo se vive la noche en la ciudad. La decisión de la cadena no afecta a la celebración local, que seguirá con sus actividades y la presencia de la comunidad."
+   ]
+  },
+  "ca": {
+   "title": "Nochevieja a Palma: celebració a la plaça de Cort amb música i campanades fins a les 02:00",
+   "summary": "L'Ajuntament de Palma organitza la festa de Nochevieja a la plaça de Cort, amb música de DJ i campanades de mitjanit, mentre que la cadena IB3 no retransmitirà les campanades però mostrarà la celebració en directe.",
+   "body": [
+    "L'Ajuntament de Palma ha anunciat que la Nochevieja es celebrarà a la plaça de Cort, amb música de DJ i les campanades de mitjanit, i la festa s'estendrà fins a les 02:00 hores. Aquesta activitat forma part d'un programa nadalenc que inclou unes 300 activitats distribuïdes per diferents espais de la ciutat, amb inici el divendres 20 de novembre amb la inauguració del Belén de Cort.",
+    "Per la seva banda, la cadena IB3 Televisió ha informat que, per primera vegada, no retransmitirà les campanades des de la plaça de Cort, tot i que estarà present per mostrar com es viu la nit a la ciutat. La decisió de la cadena no afecta a la celebració local, que continuarà amb les seves activitats i la presència de la comunitat."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Nochevieja se celebrará en la plaza de Cort, con música de DJ y campanadas de medianoche, hasta las 02:00 horas",
+    "ca": "La Nochevieja es celebrarà a la plaça de Cort, amb música de DJ i campanades de mitjanit, fins a les 02:00 hores",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "El programa navideño incluye unas 300 actividades distribuidas por distintos espacios de la ciudad, iniciando el 20 de noviembre con la inauguración del Belén de Cort",
+    "ca": "El programa nadalenc inclou unes 300 activitats distribuïdes per diferents espais de la ciutat, iniciant el 20 de novembre amb la inauguració del Belén de Cort",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "IB3 Televisió no retransmitirá las campanadas desde la plaza de Cort, pero mostrará la celebración en directo",
+    "ca": "IB3 Televisió no retransmitirà les campanades des de la plaça de Cort, però mostrarà la celebració en directe",
+    "sources": [
+     "ib3"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:35.257Z",
+  "slug": "nochevieja-en-palma-celebracion-en-la-plaza-de-cort-con-musica-y-4bd9f",
+  "status": "verified",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4855503.avif",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/xaloc/dudas-respuestas/2026/12/30/2753383/nochevieja-palma-asi-seran-campanadas-cort.html"
+  }
  },
  {
   "id": "st2767322f19",
@@ -18398,10 +19919,66 @@
     "lang": "es",
     "title": "Paralizan el cobro de un multazo urbanístico de casi 200.000 euros para evitar que la dueña pierda su vivienda en Ibiza",
     "published": "2026-12-29T02:58:01.000Z"
+   },
+   {
+    "id": "ce776c58f7bc",
+    "url": "https://www.diariodeibiza.es/ibiza/2026/12/31/multazo-alquiler-turistico-ilegal-ibiza-136587888.html",
+    "sourceId": "diariodeibiza",
+    "lang": "es",
+    "title": "La paradoja de un multazo de 200.000 euros por alquiler turístico ilegal en Ibiza: los sancionados alegan dificultades y la Justicia les exige aún más dinero",
+    "published": "2026-12-31T22:59:01.000Z"
    }
   ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-29T02:58:01.000Z"
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-31T22:59:01.000Z",
+  "model": "groq/openai/gpt-oss-20b",
+  "writtenAt": "2026-12-31T23:54:36.966Z",
+  "islands": [
+   "ibiza"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "El Tribunal Superior de Baleares suspende la ejecución de una multa de 177.525,99 € en Ibiza",
+   "summary": "El TSJIB ha estimado parcialmente el recurso de una propietaria y ha suspendido las actuaciones de apremio posteriores al embargo de su vivienda.",
+   "body": [
+    "El Tribunal Superior de Justicia de Baleares (TSJIB) ha aceptado parcialmente el recurso presentado por una propietaria que se encontraba bajo una sanción urbanística de 177.525,99 € impuesta por el Ayuntamiento de Santa Eulària. La sanción se originó por el uso de la vivienda como alquiler vacacional, una actividad no permitida por las Normas Subsidiarias municipales.",
+    "La Sala de lo Contencioso‑Administrativo ha decidido suspender las actuaciones de apremio posteriores al embargo del inmueble, con el fin de evitar que la afectada pierda su vivienda antes de que exista una resolución definitiva sobre la legalidad de la multa. La medida no afecta al importe de la sanción, que sigue siendo exigible una vez concluido el proceso."
+   ]
+  },
+  "ca": {
+   "title": "El TSJ de les Balears suspèn l’execució d’una multat de 177.525,99 € a Ibiza",
+   "summary": "El TSJ ha estimat parcialment l’apel·lació d’una propietària i ha suspès les accions d’apremi posterior a l’embargament de la seva llar.",
+   "body": [
+    "El Tribunal Superior de Justícia de les Balears (TSJ) ha acceptat parcialment l’apel·lació presentada per una propietària que es trobava sota una sanció urbanística de 177.525,99 € imposada per l’Ajuntament de Santa Eulària. La sanció es va generar per l’ús de la llar com a lloguer vacacional, una activitat no autoritzada per les Normes Subsidiàries municipals.",
+    "La Sala de lo Contencioso‑Administratiu ha decidit suspènir les accions d’apremi posteriors a l’embargament de l’immoble, amb l’objectiu d’evitar que la afectada perdi la seva llar abans d’aver una resolució definitiva sobre la legalitat de la multa. La mesura no afecta a l’import de la sanció, que continua sent exigible un cop conclòs el procediment."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Sanción urbanística de 177.525,99 € impuesta por el Ayuntamiento de Santa Eulària por alquiler vacacional",
+    "ca": "Multat urbanística de 177.525,99 € imposada per l’Ajuntament de Santa Eulària per lloguer vacacional",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   },
+   {
+    "es": "El TSJIB suspendió las actuaciones de apremio posteriores al embargo del inmueble",
+    "ca": "El TSJ suspèn les accions d’apremi posteriors a l’embargament de l’immoble",
+    "sources": [
+     "periodicodeibiza"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-31T23:54:36.966Z",
+  "slug": "el-tribunal-superior-de-baleares-suspende-la-ejecucion-de-una-multa-2ddf7",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/40dec900-4b62-4727-b851-3fe5dc8d57fc_16-9-aspect-ratio_default_0_x1293y385.jpg",
+   "sourceId": "diariodeibiza",
+   "articleUrl": "https://www.diariodeibiza.es/ibiza/2026/12/31/multazo-alquiler-turistico-ilegal-ibiza-136587888.html"
+  }
  },
  {
   "id": "st3e7ee15cbf",
@@ -18623,24 +20200,6 @@
   "distinctFrom": [
    "stb05d7eb1a4"
   ]
- },
- {
-  "id": "st4ffd19fbd9",
-  "createdAt": "2026-12-28T20:46:17.343Z",
-  "firstPublished": "2026-12-28T20:38:18.000Z",
-  "articles": [
-   {
-    "id": "6dc494e0d48a",
-    "url": "https://www.arabalears.cat/societat/nomes-1-234-euros-pirotecnia-colla-correfoc-sant-sebastia-torna-patir-retallades-cort_1_5955620.html",
-    "sourceId": "arabalears",
-    "lang": "ca",
-    "title": "Només 1.234 euros de pirotècnia per colla: el correfoc de Sant Sebastià torna a patir les retallades de Cort",
-    "published": "2026-12-28T20:38:18.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T20:38:18.000Z",
-  "writeErrors": 1
  },
  {
   "id": "stb712eefe9d",
@@ -20414,24 +21973,6 @@
   }
  },
  {
-  "id": "stc57afa3848",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T15:54:50.000Z",
-  "articles": [
-   {
-    "id": "5bdc4d7f0d5d",
-    "url": "https://www.diariodeibiza.es/ibiza/2026/12/28/navidad-golpe-esprint-canasta-pichi-137877009.html",
-    "sourceId": "diariodeibiza",
-    "lang": "es",
-    "title": "Una Navidad a golpe de esprint, canasta y 'pichi' en Sant Antoni",
-    "published": "2026-12-28T15:54:50.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T15:54:50.000Z",
-  "writeErrors": 1
- },
- {
   "id": "stb319199f95",
   "createdAt": "2026-12-28T20:46:17.344Z",
   "firstPublished": "2026-12-28T15:54:00.000Z",
@@ -20584,23 +22125,6 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/28/2778275/mallorca-vuelve-trabajo-mirada-puesta-gijon-cita-especial-aficion.html"
   }
- },
- {
-  "id": "st08781c32ca",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T15:37:00.000Z",
-  "articles": [
-   {
-    "id": "1e3f0f81f879",
-    "url": "https://www.ultimahora.es/sucesos/ultimas/2026/12/28/2778255/septuagenario-ebrio-agresivo-hiere-agente-cala-comtessa-intentaba-detenerle-por-violentar-dos-mujeres.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Un septuagenario ebrio y agresivo hiere a un agente en Cala Comtessa que intentaba detenerle por violentar a dos mujeres",
-    "published": "2026-12-28T15:37:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T15:37:00.000Z"
  },
  {
   "id": "st0678092ff5",
@@ -20799,57 +22323,6 @@
   }
  },
  {
-  "id": "st62bd66fdbb",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T14:44:53.000Z",
-  "articles": [
-   {
-    "id": "2fcbdd8a2446",
-    "url": "https://ib3.org/continua-la-investigacio-per-identificar-la-dona-atropellada-a-lautopista-de-llucmajor",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Continua la investigació per identificar la dona atropellada a l’autopista de Llucmajor",
-    "published": "2026-12-28T14:44:53.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T14:44:53.000Z"
- },
- {
-  "id": "st00530296fd",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T14:24:25.000Z",
-  "articles": [
-   {
-    "id": "b4f596fd055a",
-    "url": "https://ib3.org/un-aparell-electric-possible-causa-de-lincendi-dun-habitatge-a-ciutadella",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Un aparell elèctric, possible causa de l’incendi d’un habitatge a Ciutadella",
-    "published": "2026-12-28T14:24:25.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T14:24:25.000Z"
- },
- {
-  "id": "stb2b1fb87c7",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:59:10.000Z",
-  "articles": [
-   {
-    "id": "4479002d1ff0",
-    "url": "https://ib3.org/la-tos-i-la-grip-convidats-especials-a-les-reunions-de-nadal",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "La tos i la grip, convidats especials a les reunions de Nadal",
-    "published": "2026-12-28T13:59:10.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:59:10.000Z"
- },
- {
   "id": "ste6e12c5347",
   "createdAt": "2026-12-28T20:46:17.344Z",
   "firstPublished": "2026-12-28T13:58:00.000Z",
@@ -20944,23 +22417,6 @@
    "st557bada20c",
    "st0259d9c447"
   ]
- },
- {
-  "id": "st265c65f44a",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:57:51.000Z",
-  "articles": [
-   {
-    "id": "c0075887fab1",
-    "url": "https://ib3.org/salut-augmenta-les-consultes-de-peu-diabetic",
-    "sourceId": "ib3",
-    "lang": "ca",
-    "title": "Salut augmenta les consultes de peu diabètic",
-    "published": "2026-12-28T13:57:51.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:57:51.000Z"
  },
  {
   "id": "ste8b7f5f3e8",
@@ -21130,57 +22586,6 @@
   ]
  },
  {
-  "id": "stca4e45fe7e",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:42:41.000Z",
-  "articles": [
-   {
-    "id": "50f0593e10e5",
-    "url": "https://www.ultimahora.es/deportes/baloncesto/2026/12/28/2778175/azulmarino-quiere-acabar-ano-son-moix-otra-alegria.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "El Azulmarino quiere acabar el año situándose como líder",
-    "published": "2026-12-28T13:42:41.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:42:41.000Z"
- },
- {
-  "id": "stc611ee39ff",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:42:00.000Z",
-  "articles": [
-   {
-    "id": "8c1a5efc98ac",
-    "url": "https://www.periodicodeibiza.es/pitiusas/ibiza/2026/12/28/2778173/conmocion-ibiza-gran-hotel-por-muerte-amat-sans-durante-anos-amat-sido-parte-nuestra-historia-persona-muy-querida.html",
-    "sourceId": "periodicodeibiza",
-    "lang": "es",
-    "title": "Conmoción en Ibiza Gran Hotel y Casino de Ibiza por la muerte de Amat de Sans: «Durante 27 años, Amat ha sido parte de nuestra historia y una persona muy querida»",
-    "published": "2026-12-28T13:42:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:42:00.000Z"
- },
- {
-  "id": "st0bfff21811",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:34:00.000Z",
-  "articles": [
-   {
-    "id": "d1dded43e794",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/28/2778179/cubanos-mallorca-tras-ataque-estadounidense-tenemos-nudo-estomago-por-pueda-pasar.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Cubanos en Mallorca, tras el ataque estadounidense: «Tenemos un nudo en el estómago por lo que pueda pasar»",
-    "published": "2026-12-28T13:34:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:34:00.000Z"
- },
- {
   "id": "stb2fd6fdcac",
   "createdAt": "2026-12-28T20:46:17.344Z",
   "firstPublished": "2026-12-28T13:30:17.000Z",
@@ -21348,23 +22753,6 @@
    "stf64f45d337",
    "sta937f37651"
   ]
- },
- {
-  "id": "stea484c0f84",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T13:24:15.000Z",
-  "articles": [
-   {
-    "id": "bf95bc39483a",
-    "url": "https://www.diariodemallorca.es/mallorca/2026/12/28/le-senne-acusa-partidos-acudiran-137879431.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Le Senne acusa a los partidos que no acudirán a las consultas con el Rey de \"despreciar la legalidad\"",
-    "published": "2026-12-28T13:24:15.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T13:24:15.000Z"
  },
  {
   "id": "stefa61d6d47",
@@ -21544,23 +22932,6 @@
    "sourceId": "menorcainfo",
    "articleUrl": "https://www.menorca.info/menorca/local/2026/12/28/2778343/aviso-oposicion-alaior-piscina-hipotecara-capacidad-inversion-del-ayuntamiento.html"
   }
- },
- {
-  "id": "stea4f927b5d",
-  "createdAt": "2026-12-28T20:46:17.344Z",
-  "firstPublished": "2026-12-28T12:54:00.000Z",
-  "articles": [
-   {
-    "id": "0e9716565c36",
-    "url": "https://www.ultimahora.es/noticias/local/2026/12/28/2778131/expertos-senalan-baleares-como-mas-beneficiada-por-sistema-financiacion.html",
-    "sourceId": "ultimahora",
-    "lang": "es",
-    "title": "Expertos señalan a Baleares como la más beneficiada por el sistema de financiación",
-    "published": "2026-12-28T12:54:00.000Z"
-   }
-  ],
-  "needsWrite": true,
-  "lastArticleAt": "2026-12-28T12:54:00.000Z"
  },
  {
   "id": "st97d6415aee",
@@ -42374,26 +43745,6 @@
    "sourceId": "arabalears",
    "articleUrl": "https://www.arabalears.cat/societat/petita-empresa-mapa-lloguer-turistic-legal-mallorca-consell-necessita-combatre-l-oferta-il-legal_1_5952387.html"
   }
- },
- {
-  "id": "st80b8bd8f5a",
-  "createdAt": "2026-12-24T21:28:17.512Z",
-  "firstPublished": "2026-12-24T17:00:37.000Z",
-  "articles": [
-   {
-    "id": "ec9965371500",
-    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/24/vedat-muriqi-acuerda-isla-momento-137778963.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Vedat Muriqi se acuerda de la isla tras un momento complicado en Turquía: \"En el Real Mallorca también fallé\"",
-    "published": "2026-12-24T17:00:37.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-24T17:00:37.000Z",
-  "model": "groq/openai/gpt-oss-120b",
-  "writtenAt": "2026-12-24T21:30:27.792Z",
-  "hidden": true
  },
  {
   "id": "stc466aa8e0d",
@@ -140175,96 +141526,6 @@
    "stec21e9c980"
   ],
   "writeErrors": 1
- },
- {
-  "id": "st828f8487d4",
-  "createdAt": "2026-12-02T04:19:32.436Z",
-  "firstPublished": "2026-12-01T20:30:35.000Z",
-  "articles": [
-   {
-    "id": "b9742b1c1e6b",
-    "url": "https://www.diariodemallorca.es/sociedad/2026/12/01/alvaro-salazar-voro-coronan-tres-137075136.html",
-    "sourceId": "diariodemallorca",
-    "lang": "es",
-    "title": "Álvaro Salazar y Voro se coronan con tres estrellas Michelin",
-    "published": "2026-12-01T20:35:59.000Z"
-   },
-   {
-    "id": "363740a9e12b",
-    "url": "https://www.europapress.es/economia/noticia-restaurante-voro-chef-alvaro-salazar-corona-nuevo-tres-estrellas-michelin-20261201213035.html",
-    "sourceId": "europapress",
-    "lang": "es",
-    "title": "El restaurante Voro del chef Álvaro Salazar se corona como nuevo tres estrellas Michelin",
-    "published": "2026-12-01T20:30:35.000Z"
-   }
-  ],
-  "needsWrite": false,
-  "lastArticleAt": "2026-12-01T20:35:59.000Z",
-  "model": "groq/qwen/qwen3.8-27b",
-  "writtenAt": "2026-12-02T04:22:49.551Z",
-  "islands": [
-   "mallorca"
-  ],
-  "topic": "cultura",
-  "es": {
-   "title": "El restaurante Voro de Álvaro Salazar obtiene tres estrellas Michelin",
-   "summary": "El establecimiento de Canyamel se convierte en el primero fuera de la península en lograr la máxima distinción de la guía.",
-   "body": [
-    "El restaurante Voro, dirigido por el chef Álvaro Salazar y situado en Canyamel, ha sido galardonado con tres estrellas Michelin. Según el Diario de Mallorca, este logro supone un hito histórico, ya que es la primera vez que la máxima distinción de la Guía Michelin España recae en un establecimiento ubicado fuera de la península ibérica.",
-    "La gala de presentación de la guía se celebró el 1 de diciembre en Huesca. En este marco, el Diario de Mallorca señala que Mallorca sumará un total de 12 galardones para el año 2027. Además de Voro, se mantienen las estrellas de Andreu Genestra, Dins de Santi Taura, Es Fum, Fusion 19, Maca de Castro, Marc Fosh, Sa Clastra y Zaranda.",
-    "Europa Press añade que otros restaurantes como EMI, Vandelvira y Villa Retiro han sido reconocidos con dos estrellas, mientras que 28 establecimientos, entre ellos Caleña, Nazario Cano y La Sociedad Gastronómika, se estrena con la primera distinción."
-   ]
-  },
-  "ca": {
-   "title": "El restaurant Voro d'Álvaro Salazar obté tres estrelles Michelin",
-   "summary": "L'establiment de Canyamel es converteix en el primer fora de la península a aconseguir la màxima distinció de la guia.",
-   "body": [
-    "El restaurant Voro, dirigit pel xef Álvaro Salazar i situat a Canyamel, ha estat guardonat amb tres estrelles Michelin. Segons el Diario de Mallorca, aquest èxit suposa un fet històric, ja que és la primera vegada que la màxima distinció de la Guia Michelin Espanya recau en un establiment ubicat fora de la península ibèrica.",
-    "La gala de presentació de la guia es va celebrar el 1 de desembre a Osca. En aquest marc, el Diario de Mallorca assenyala que Mallorca sumarà un total de 12 guardons per al 2027. A més de Voro, es mantenen les estrelles d'Andreu Genestra, Dins de Santi Taura, Es Fum, Fusion 19, Maca de Castro, Marc Fosh, Sa Clastra i Zaranda.",
-    "Europa Press afegeix que altres restaurants com EMI, Vandelvira i Villa Retiro han estat reconeguts amb dues estrelles, mentre que 28 establiments, entre ells Caleña, Nazario Cano i La Sociedad Gastronómika, s'estrenen amb la primera distinció."
-   ]
-  },
-  "facts": [
-   {
-    "es": "El restaurante Voro de Álvaro Salazar en Canyamel ha obtenido tres estrellas Michelin.",
-    "ca": "El restaurant Voro d'Álvaro Salazar a Canyamel ha obtingut tres estrelles Michelin.",
-    "sources": [
-     "europapress",
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Es la primera vez que un restaurante fuera de la península obtiene tres estrellas según el Diario de Mallorca.",
-    "ca": "És la primera vegada que un restaurant fora de la península obté tres estrelles segons el Diario de Mallorca.",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "La gala se celebró el 1 de diciembre en Huesca.",
-    "ca": "La gala es va celebrar el 1 de desembre a Osca.",
-    "sources": [
-     "diariodemallorca"
-    ]
-   },
-   {
-    "es": "Mallorca sumará 12 galardones para 2027 manteniendo los de otros ocho restaurantes.",
-    "ca": "Mallorca sumarà 12 guardons per al 2027 mantenint els d'altres vuit restaurants.",
-    "sources": [
-     "diariodemallorca"
-    ]
-   }
-  ],
-  "discrepancies": [],
-  "contradiction": false,
-  "updatedAt": "2026-12-02T04:22:49.551Z",
-  "slug": "el-restaurante-voro-de-alvaro-salazar-obtiene-tres-estrellas-michelin-487d4",
-  "status": "verified",
-  "image": {
-   "url": "https://estaticos-cdn.prensaiberica.es/clip/8043f2c6-5e6b-4a87-93c4-1cc018c88761_16-9-aspect-ratio_default_0_x1000y444.jpg",
-   "sourceId": "diariodemallorca",
-   "articleUrl": "https://www.diariodemallorca.es/sociedad/2026/12/01/alvaro-salazar-voro-coronan-tres-137075136.html"
-  }
  },
  {
   "id": "st645c5f2d09",
