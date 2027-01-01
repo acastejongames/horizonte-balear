@@ -75567,5 +75567,88 @@
    "sourceId": "ultimahora",
    "articleUrl": "https://www.ultimahora.es/noticias/elecciones-29n/2026/11/27/2759429/colegio-casa-blanca-denuncia-rampa-para-alumna-movilidad-reducida-solo-instala-por-elecciones.html"
   }
+ },
+ {
+  "id": "ste643091a75",
+  "createdAt": "2026-11-26T15:45:53.140Z",
+  "firstPublished": "2026-11-26T15:08:42.000Z",
+  "articles": [
+   {
+    "id": "a4406d58591e",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/11/26/2758337/andy-kohlberg-alfonso-diaz-visitan-wydad-casablanca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Andy Kohlberg y Alfonso Díaz visitan al Wydad de Casablanca",
+    "published": "2026-11-26T15:30:00.000Z"
+   },
+   {
+    "id": "090e1aaea9ed",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/26/mallorca-visita-wydad-casablanca-marruecos-136886311.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "El Mallorca visita al Wydad de Casablanca en Marruecos",
+    "published": "2026-11-26T15:08:42.000Z"
+   },
+   {
+    "id": "8d21f982859e",
+    "url": "https://www.ultimahora.es/deportes/futbol/2026/12/02/2761857/memorias-africa-2.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Memorias de África",
+    "published": "2026-12-02T03:48:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-02T03:48:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-26T15:48:14.973Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El presidente del Mallorca, Andy Kohlberg, visita al Wydad de Casablanca",
+   "summary": "Una delegación del RCD Mallorca, encabezada por su presidente Andy Kohlberg y el CEO Alfonso Díaz, realizó una visita institucional al club marroquí Wydad de Casablanca.",
+   "body": [
+    "El RCD Mallorca envió una comitiva a Marruecos para conocer las instalaciones del Wydad Athletic Club de Casablanca, uno de los equipos más laureados del fútbol marroquí. La visita tuvo lugar el miércoles y estuvo liderada por el presidente del club, Andy Kohlberg, y por su director ejecutivo, Alfonso Díaz.",
+    "Según el Diario de Mallorca, entre los acompañantes también se encontraban Annika Kohlberg, Imad Bounouch y otros asesores deportivos. Última Hora menciona que la delegación estuvo acompañada por la leyenda del Mallorca Zaki Badou. Ambas fuentes coinciden en que el objetivo fue institucional y se produjo antes del próximo partido del Mallorca contra el CD Castellón."
+   ]
+  },
+  "ca": {
+   "title": "El president del Mallorca, Andy Kohlberg, visita el Wydad de Casablanca",
+   "summary": "Una delegació del RCD Mallorca, liderada pel president Andy Kohlberg i el CEO Alfonso Díaz, va fer una visita institucional al club marroquí Wydad de Casablanca.",
+   "body": [
+    "El RCD Mallorca va enviar una comitiva a Marroc per conèixer les instal·lacions del Wydad Athletic Club de Casablanca, un dels equips més laureats del futbol marroquí. La visita es va dur a terme el dimecres i va estar encapçalada pel president del club, Andy Kohlberg, i pel seu director executiu, Alfonso Díaz.",
+    "Segons el Diario de Mallorca, entre els acompanyants també hi havia Annika Kohlberg, Imad Bounouch i altres assessors esportius. Última Hora indica que la delegació estava acompanyada per la llegenda del Mallorca Zaki Badou. Ambdues fonts coincideixen que l’objectiu era institucional i que la visita es va produir abans del proper partit del Mallorca contra el CD Castelló."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El presidente del RCD Mallorca, Andy Kohlberg, y el CEO Alfonso Díaz realizaron una visita institucional al Wydad de Casablanca.",
+    "ca": "El president del RCD Mallorca, Andy Kohlberg, i el CEO Alfonso Díaz van fer una visita institucional al Wydad de Casablanca.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "La comitiva incluyó a Annika Kohlberg e Imad Bounouch según Diario de Mallorca y a Zaki Badou según Última Hora.",
+    "ca": "La comitiva incloïa Annika Kohlberg i Imad Bounouch segons el Diario de Mallorca i Zaki Badou segons Última Hora.",
+    "sources": [
+     "diariodemallorca",
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-26T15:48:14.973Z",
+  "slug": "el-presidente-del-mallorca-andy-kohlberg-visita-al-wydad-de-casablanca-91a75",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/7ba156b8-7e80-4e7f-9f5b-3911081a9783_16-9-aspect-ratio_default_0_x734y519.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/26/mallorca-visita-wydad-casablanca-marruecos-136886311.html"
+  }
  }
 ]
