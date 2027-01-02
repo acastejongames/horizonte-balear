@@ -2871,5 +2871,129 @@
    "st044c5300cd",
    "st16226938d8"
   ]
+ },
+ {
+  "id": "st75186c9324",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-02T22:51:10.000Z",
+  "articles": [
+   {
+    "id": "3762ac6971b6",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/03/toni-lato-eliminacion-mallorca-copa-137122999.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Toni Lato, tras la eliminación del Mallorca en la Copa: «No hemos estado a la altura»",
+    "published": "2026-12-02T23:55:09.000Z"
+   },
+   {
+    "id": "19b2f00748bf",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/03/luis-garcia-eliminacion-mallorca-copa-137122378.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Luis García, tras la eliminación del Mallorca en la Copa: «Toda mi vida he sido luchador»",
+    "published": "2026-12-02T23:30:22.000Z"
+   },
+   {
+    "id": "87099d60d5ee",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/03/2762813/luis-garcia-tras-eliminacion-del-mallorca-estoy-jodido.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Luis García, tras la eliminación del Mallorca: «Estoy jodido»",
+    "published": "2026-12-02T23:26:43.000Z"
+   },
+   {
+    "id": "556d1c8b59c0",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/03/2762805/final-luis-garcia.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "El final de Luis García",
+    "published": "2026-12-02T23:22:48.000Z"
+   },
+   {
+    "id": "7b21ce5b3f75",
+    "url": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/03/espantoso-mallorca-despide-copa-rey-137121663.html",
+    "sourceId": "diariodemallorca",
+    "lang": "es",
+    "title": "Un espantoso Mallorca se despide de la Copa del Rey en los penaltis",
+    "published": "2026-12-02T23:05:16.000Z"
+   },
+   {
+    "id": "dcf5a9d9b639",
+    "url": "https://www.ultimahora.es/deportes/real-mallorca/2026/12/02/2762753/cronica-rayo-majadahonda-real-mallorca.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Siniestro total en el Cerro del Espino",
+    "published": "2026-12-02T22:56:00.000Z"
+   },
+   {
+    "id": "b5d3bfcb3a26",
+    "url": "https://www.mallorcadiario.com/futbol-rayo-majadahonda-mallorca-copa-del-rey-2026",
+    "sourceId": "mallorcadiario",
+    "lang": "es",
+    "title": "El Mallorca se atraganta con la Copa y es eliminado por el Rayo Majadahonda en los penaltis",
+    "published": "2026-12-02T22:51:10.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-02T23:55:09.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:17:17.794Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Mallorca cae en los penaltis ante el Rayo Majadahonda y queda eliminado de la Copa del Rey",
+   "summary": "El Real Mallorca, dirigido por Luis García Fernández, perdió 1-1 (4-3) en la tanda de penaltis contra el Rayo Majadahonda en el Cerro del Espino, quedando fuera del torneo.",
+   "body": [
+    "El Real Mallorca, bajo la dirección técnica de Luis García Fernández, se despidió de la Copa del Rey tras caer en la segunda ronda contra el Rayo Majadahonda. El encuentro, disputado en el Cerro del Espino, terminó empatado 1-1 tras la prórroga y se decidió en la tanda de penaltis, donde el equipo balear perdió 4-3.",
+    "Según los informes de Mallorcadiario.com y Diario de Mallorca, las paradas del portero Toni Fuidias y un disparo fallado de Zito Luvumbo fueron decisivos en la tanda. El resultado oficial fue 1-1 en tiempo reglamentario y 4-3 a favor del Rayo en los penaltis, sellando la eliminación del Mallorca del torneo."
+   ]
+  },
+  "ca": {
+   "title": "El Mallorca cau en els penals davant del Rayo Majadahonda i queda eliminat de la Copa del Rei",
+   "summary": "El Real Mallorca, dirigit per Luis García Fernández, va perdre 1-1 (4-3) a la tanda de penals contra el Rayo Majadahonda al Cerro del Espino, quedant fora del torneig.",
+   "body": [
+    "El Real Mallorca, sota la direcció tècnica de Luis García Fernández, es va acomiadar de la Copa del Rei després de caure a la segona ronda davant del Rayo Majadahonda. El partit, jugat al Cerro del Espino, va acabar empatat 1-1 després de la pròrroga i es va decidir a la tanda de penals, on l'equip balear va perdre 4-3.",
+    "Segons els informes de Mallorcadiario.com i Diario de Mallorca, les aturades del porter Toni Fuidias i un xut fallat de Zito Luvumbo van ser decisives a la tanda. El resultat oficial va ser 1-1 en temps reglamentari i 4-3 a favor del Rayo a la tanda de penals, sellant l'eliminació del Mallorca del torneig."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Real Mallorca, dirigido por Luis García Fernández, perdió 1-1 (4-3) en penaltis contra el Rayo Majadahonda",
+    "ca": "El Real Mallorca, dirigit per Luis García Fernández, va perdre 1-1 (4-3) en penals contra el Rayo Majadahonda",
+    "sources": [
+     "mallorcadiario",
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "El partido se jugó en el Cerro del Espino",
+    "ca": "El partit es va jugar al Cerro del Espino",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   },
+   {
+    "es": "Toni Fuidias realizó atajadas clave en la tanda de penaltis",
+    "ca": "Toni Fuidias va realitzar aturades clau a la tanda de penals",
+    "sources": [
+     "ultimahora",
+     "diariodemallorca"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:17:17.794Z",
+  "slug": "el-mallorca-cae-en-los-penaltis-ante-el-rayo-majadahonda-y-queda-c9324",
+  "status": "verified",
+  "image": {
+   "url": "https://estaticos-cdn.prensaiberica.es/clip/7824dba5-d205-4bf5-b24f-f1c80992ef27_16-9-aspect-ratio_default_0_x475y302.jpg",
+   "sourceId": "diariodemallorca",
+   "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/03/toni-lato-eliminacion-mallorca-copa-137122999.html"
+  }
  }
 ]
