@@ -75650,5 +75650,93 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/11/26/mallorca-visita-wydad-casablanca-marruecos-136886311.html"
   }
+ },
+ {
+  "id": "st548fb1f5d4",
+  "createdAt": "2026-11-27T09:00:35.323Z",
+  "firstPublished": "2026-11-27T03:48:01.000Z",
+  "articles": [
+   {
+    "id": "ce8205aea36e",
+    "url": "https://www.ultimahora.es/noticias/local/2026/11/27/2758617/asesora-vox-parlament-ejerce-abogada-pese-hay-dudas-incompatibilidad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La asesora de Vox en el Parlament ejerce de abogada pese a que hay dudas de incompatibilidad",
+    "published": "2026-11-27T03:48:01.000Z"
+   },
+   {
+    "id": "c5306ed64117",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/03/2762417/asesora-vox-parlament-baja-como-abogada-ejercicio-tras-meses-incompatibilidad.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La asesora de Vox en el Parlament se da de baja como abogada en ejercicio tras meses de incompatibilidad",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "e48717db1801",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/03/2762417/asesora-vox-parlament-baja-como-abogada-ejercicio-tras-meses-incompatibilidad.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La asesora de Vox en el Parlament se da de baja como abogada en ejercicio tras meses de incompatibilidad",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-11-27T09:04:28.356Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "politica",
+  "es": {
+   "title": "La asesora de Vox en el Parlament balear ejerce como abogada pese a dudas de incompatibilidad",
+   "summary": "Melina Merki, asesora parlamentaria de Vox y vicepresidenta de la formación en Baleares, sigue trabajando como abogada aunque su cargo presenta posibles incompatibilidades según la normativa de empleados públicos.",
+   "body": [
+    "La asesora parlamentaria de Vox y vicepresidenta de la formación en Baleares, Melina Merki, continúa ejerciendo como abogada a pesar de que su puesto en el Parlament balear genera dudas sobre su compatibilidad con la actividad profesional. Según el artículo, el cargo de Merki es de personal eventual al servicio del Parlament y está sujeto al mismo régimen de incompatibilidades que los empleados públicos.",
+    "Para poder ejercer la abogacía mientras ocupa el cargo, la normativa exige la autorización expresa de la Mesa del Parlament, autorización que, según indica el medio, no consta en el registro público. Además, Merki figura en la lista de Vox al Congreso como número tres, lo que refuerza la atención sobre su situación."
+   ]
+  },
+  "ca": {
+   "title": "L'assessora de Vox al Parlament balear exerceix com a advocada malgrat dubtes d'incompatibilitat",
+   "summary": "Melina Merki, assessora parlamentària de Vox i vicepresidenta de la formació a les Balears, continua treballant com a advocada tot i que el seu càrrec presenta possibles incompatibilitats segons la normativa d'empleats públics.",
+   "body": [
+    "L'assessora parlamentària de Vox i vicepresidenta de la formació a les Balears, Melina Merki, continua exercint com a advocada malgrat que el seu lloc al Parlament balear genera dubtes sobre la seva compatibilitat amb l'activitat professional. Segons l'article, el càrrec de Merki és de personal eventual al servei del Parlament i està subjecte al mateix règim d'incompatibilitats que els empleats públics.",
+    "Per poder exercir l'advocacia mentre ocupa el càrrec, la normativa exigeix l'autorització expressa de la Mesa del Parlament, autorització que, segons indica el mitjà, no consta al registre públic. A més, Merki figura a la llista de Vox al Congrés com a número tres, cosa que intensifica l'atenció sobre la seva situació."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Melina Merki es asesora parlamentaria de Vox y vicepresidenta de la formación en Baleares",
+    "ca": "Melina Merki és assessora parlamentària de Vox i vicepresidenta de la formació a les Balears",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Ejercía como abogada pese a dudas de incompatibilidad según el régimen de empleados públicos",
+    "ca": "Exerceix com a advocada malgrat dubtes d'incompatibilitat segons el règim d'empleats públics",
+    "sources": [
+     "ultimahora"
+    ]
+   },
+   {
+    "es": "Para ejercer debería contar con autorización expresa de la Mesa del Parlament, que no consta",
+    "ca": "Per exercir hauria de comptar amb autorització expressa de la Mesa del Parlament, que no consta",
+    "sources": [
+     "ultimahora"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-11-27T09:04:28.356Z",
+  "slug": "la-asesora-de-vox-en-el-parlament-balear-ejerce-como-abogada-pese-a-1f5d4",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4865197.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/11/27/2758617/asesora-vox-parlament-ejerce-abogada-pese-hay-dudas-incompatibilidad.html"
+  }
  }
 ]

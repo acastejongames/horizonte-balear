@@ -2995,5 +2995,1666 @@
    "sourceId": "diariodemallorca",
    "articleUrl": "https://www.diariodemallorca.es/rcd-mallorca/2026/12/03/toni-lato-eliminacion-mallorca-copa-137122999.html"
   }
+ },
+ {
+  "id": "st669f92a2e0",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T03:05:01.000Z",
+  "articles": [
+   {
+    "id": "c5527729cd1a",
+    "url": "https://www.dbalears.cat/balears/habitatge/2026/12/03/424549/parlament-demana-limitar-compra-habitatges-per-part-residents.html",
+    "sourceId": "dbalears",
+    "lang": "ca",
+    "title": "El Parlament demana limitar la compra d'habitatges per part de no residents",
+    "published": "2026-12-03T03:05:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T03:05:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-03T04:17:55.300Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "El Parlament balear aprueba una moción para limitar la compra de vivienda por no residentes",
+   "summary": "La cámara autonómica ha votado a favor de restringir la adquisición de inmuebles por parte de personas que no residen en las islas.",
+   "body": [
+    "El Parlament de les Illes Balears ha aprobado este martes, 1 de diciembre, una iniciativa para limitar la compra de viviendas por parte de no residentes. La medida busca regular el acceso al mercado inmobiliario para priorizar a la población local.",
+    "Según la información publicada por dBalears, la votación se celebró durante la sesión plenaria de la semana. El texto aprobado establece las bases para restringir las transacciones de propiedades a quienes no tengan su residencia habitual en el archipiélago."
+   ]
+  },
+  "ca": {
+   "title": "El Parlament balear aprova una moció per limitar la compra d'habitatges per part de no residents",
+   "summary": "La cambra autonòmica ha votat a favor de restringir l'adquisició d'immobles per part de persones que no resideixen a les illes.",
+   "body": [
+    "El Parlament de les Illes Balears ha aprovat aquest dimarts, 1 de desembre, una iniciativa per limitar la compra d'habitatges per part de no residents. La mesura busca regular l'accés al mercat immobiliari per prioritzar la població local.",
+    "Segons la informació publicada per dBalears, la votació es va celebrar durant la sessió plenària de la setmana. El text aprovat estableix les bases per restringir les transaccions de propietats a qui no tingui la seva residència habitual a l'arxipèlag."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Parlament aprobó la medida el martes, 1 de diciembre.",
+    "ca": "El Parlament va aprovar la mesura el dimarts, 1 de desembre.",
+    "sources": [
+     "dbalears"
+    ]
+   },
+   {
+    "es": "La iniciativa limita la compra de viviendas por parte de no residentes.",
+    "ca": "L'iniciativa limita la compra d'habitatges per part de no residents.",
+    "sources": [
+     "dbalears"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:17:55.300Z",
+  "slug": "el-parlament-balear-aprueba-una-mocion-para-limitar-la-compra-de-2a2e0",
+  "status": "single",
+  "image": {
+   "url": "https://db.gsstatic.es/autor/social/maria-ceballos/605.jpg",
+   "sourceId": "dbalears",
+   "articleUrl": "https://www.dbalears.cat/balears/habitatge/2026/12/03/424549/parlament-demana-limitar-compra-habitatges-per-part-residents.html"
+  }
+ },
+ {
+  "id": "st295cc70287",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "0e3e7d44f814",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/03/2762661/audiencia-condena-jinete-indemnizar-por-coz-dio-caballo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "La Audiencia condena a un jinete a indemnizar por una coz que dio su caballo",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "b63cc4a50cd4",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/03/2762661/audiencia-condena-jinete-indemnizar-por-coz-dio-caballo.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Audiencia condena a un jinete a indemnizar por una coz que dio su caballo",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:18:07.668Z",
+  "islands": [
+   "mallorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "La Audiencia Provincial condena a un jinete a indemnizar por lesión en certamen de doma",
+   "summary": "La Audiencia Provincial confirma la condena a un jinete por la lesión que su yegua provocó a otra competidora en un certamen de doma en Mallorca, con una indemnización de 9.131 euros.",
+   "body": [
+    "La Audiencia Provincial ha confirmado la sentencia contra un jinete cuya yegua golpeó a una competidora durante un certamen de doma celebrado en Mallorca. El impacto provocó una fractura de peroné en la afectada y le dejó secuelas de artrosis.",
+    "El tribunal ha fijado la indemnización en 9.131 euros a favor de la competidora lesionada, tal y como se indica en ambas fuentes consultadas."
+   ]
+  },
+  "ca": {
+   "title": "L'Audiència Provincial condemna un jinete a indemnitzar per lesió en concurs de doma",
+   "summary": "L'Audiència Provincial confirma la condemna a un jinete per la lesió que la seva ija va provocar a una altra competidora en un concurs de doma a Mallorca, amb una indemnització de 9.131 euros.",
+   "body": [
+    "L'Audiència Provincial ha confirmat la sentència contra un jinete la ija del qual va colpejar una competidora durant un concurs de doma celebrat a Mallorca. L'impacte va causar una fractura de peró i va deixar l'afectada amb artrosi com a sequela.",
+    "El tribunal ha establert una indemnització de 9.131 euros a favor de la competidora lesionada, tal com indiquen les dues fonts consultades."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Indemnización de 9.131 euros a la competidora lesionada",
+    "ca": "Indemnització de 9.131 euros a la competidora lesionada",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Fractura de peroné y artrosis como secuelas",
+    "ca": "Fractura de peró i artrosi com a seqüeles",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Sentencia confirmada por la Audiencia Provincial",
+    "ca": "Sentència confirmada per l'Audiència Provincial",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:18:07.668Z",
+  "slug": "la-audiencia-provincial-condena-a-un-jinete-a-indemnizar-por-lesion-70287",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4874193.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/03/2762661/audiencia-condena-jinete-indemnizar-por-coz-dio-caballo.html"
+  }
+ },
+ {
+  "id": "st6fb9797d06",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "1a3f1c519e63",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/03/2762635/plasticos-mar-balear-superan-veces-media-del-mediterraneo.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Los plásticos en el Mar Balear superan 30 veces la media del Mediterráneo",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "84ee5cbe2a4b",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/03/2762635/plasticos-mar-balear-superan-veces-media-del-mediterraneo.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Los plásticos en el Mar Balear superan 30 veces la media del Mediterráneo",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:18:21.103Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Los plásticos en el mar balear superan 30 veces la media mediterránea",
+   "summary": "Según la Fundació Rezero, la concentración de plásticos en el mar de Baleares es hasta 30 veces mayor que la media del Mediterráneo y las playas acumulan entre el 80 y el 85 % de estos residuos en verano.",
+   "body": [
+    "Las últimas mediciones realizadas por la Fundació Rezero revelan que las concentraciones de microplásticos en el medio marino de las Islas Baleares alcanzan niveles hasta treinta veces superiores a la media del mar Mediterráneo. Este dato sitúa a la zona como una de las más contaminadas de la cuenca.",
+    "El estudio también indica que, durante la temporada estival, entre el 80 % y el 85 % de los residuos encontrados en las playas de las islas son de plástico, lo que evidencia una fuerte acumulación de este material en los entornos costeros baleares."
+   ]
+  },
+  "ca": {
+   "title": "Els plàstics al mar balear superen 30 vegades la mitjana del Mediterrani",
+   "summary": "Segons la Fundació Rezero, la concentració de plàstics al mar de les Balears és fins a 30 vegades superior a la mitjana del Mediterrani i les platges acumulen entre el 80 i el 85 % d’aquests residus a l’estiu.",
+   "body": [
+    "Les últimes mesures realitzades per la Fundació Rezero mostren que les concentracions de microplàstics al medi marí de les Illes Balears arriben a nivells fins a trenta vegades superiors a la mitjana del mar Mediterrani. Aquestes xifres situen la zona com una de les més contaminades de la conca.",
+    "L’estudi també indica que, durant la temporada estival, entre el 80 % i el 85 % dels residus trobats a les platges de les illes són de plàstic, la qual cosa evidencia una forta acumulació d’aquest material en els entorns costaners balears."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Concentraciones de plásticos hasta 30 veces superiores a la media del Mediterráneo",
+    "ca": "Concentracions de plàstics fins a 30 vegades superiors a la mitjana del Mediterrani",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Entre 80‑85 % de los residuos de playa son plásticos en verano",
+    "ca": "Entre el 80‑85 % dels residus de platja són plàstics a l’estiu",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:18:21.103Z",
+  "slug": "los-plasticos-en-el-mar-balear-superan-30-veces-la-media-mediterranea-97d06",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4874103.avif",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/03/2762635/plasticos-mar-balear-superan-veces-media-del-mediterraneo.html"
+  }
+ },
+ {
+  "id": "st4d44933c62",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "62fd4d8b818e",
+    "url": "https://www.ultimahora.es/noticias/local/2026/12/03/2762603/balears-bate-2026-por-cuarto-ano-consecutivo-record-pateras.html",
+    "sourceId": "ultimahora",
+    "lang": "es",
+    "title": "Baleares bate en 2026, por cuarto año consecutivo, su récord de pateras",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "fc331d61f862",
+    "url": "https://www.menorca.info/balears/noticias/2026/12/03/2762603/balears-bate-2026-por-cuarto-ano-consecutivo-record-pateras.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Baleares bate en 2026, por cuarto año consecutivo, su récord de pateras",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-03T04:18:23.562Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Baleares supera en 2026 su récord de llegadas en patera por cuarto año consecutivo",
+   "summary": "El Ministerio del Interior cifra en 7.403 las entradas irregulares por vía marítima hasta el 30 de noviembre, una cifra que ya supera la del año anterior.",
+   "body": [
+    "Baleares está a punto de cerrar 2026 con un nuevo récord de llegadas en patera desde Argelia, superando la marca por cuarto año consecutivo. Según el informe quincenal de migraciones del Ministerio del Interior, hasta el 30 de noviembre se habían registrado 7.403 entradas irregulares por vía marítima en las islas.",
+    "Esta cifra ya supera el total acumulado en todo el año 2025, que fue de 7.321 migrantes. A estos datos hay que sumar las 92 llegadas registradas en los dos primeros días de diciembre, lo que hace prever que el número final aumente en las próximas semanas."
+   ]
+  },
+  "ca": {
+   "title": "Baleares supera el 2026 el seu rècord d'arribades en pateres per quart any consecutiu",
+   "summary": "El Ministeri de l'Interior xifra en 7.403 les entrades irregulars per via marítima fins al 30 de novembre, una xifra que ja supera la de l'any anterior.",
+   "body": [
+    "Baleares està a punt de tancar el 2026 amb un nou rècord d'arribades en pateres des d'Argèlia, superant la marca per quart any consecutiu. Segons l'informe quincenal de migracions del Ministeri de l'Interior, fins al 30 de novembre s'havien registrat 7.403 entrades irregulars per via marítima a les illes.",
+    "Aquesta xifra ja supera el total acumulat durant tot l'any 2025, que va ser de 7.321 migrants. A aquests dades hi ha d'afegir les 92 arribades registrades en els dos primers dies de desembre, la qual cosa fa preveure que el nombre final augmenti en les properes setmanes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Hasta el 30 de noviembre de 2026, 7.403 personas entraron de forma irregular por vía marítima.",
+    "ca": "Fins al 30 de novembre de 2026, 7.403 persones van entrar de forma irregular per via marítima.",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El total de migrantes en 2025 fue de 7.321.",
+    "ca": "El total de migrants el 2025 va ser de 7.321.",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Se registraron 92 llegadas adicionales en los dos primeros días de diciembre.",
+    "ca": "Es van registrar 92 arribades addicionals en els dos primers dies de desembre.",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Es el cuarto año consecutivo que se bate el récord de llegadas desde Argelia.",
+    "ca": "És el quart any consecutiu que es bat el rècord d'arribades des d'Argèlia.",
+    "sources": [
+     "ultimahora",
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:18:23.562Z",
+  "slug": "baleares-supera-en-2026-su-record-de-llegadas-en-patera-por-cuarto-33c62",
+  "status": "single",
+  "image": {
+   "url": "https://uh.gsstatic.es/sfAttachPlugin/4874071.webp",
+   "sourceId": "ultimahora",
+   "articleUrl": "https://www.ultimahora.es/noticias/local/2026/12/03/2762603/balears-bate-2026-por-cuarto-ano-consecutivo-record-pateras.html"
+  }
+ },
+ {
+  "id": "ste18dbd96e5",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "ee814384336b",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762751/anpe-erige-como-primer-sindicato-educativo-menorca-jornada-electoral-caotica.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "ANPE se erige como primer sindicato educativo de Menorca en una jornada electoral caótica",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-03T04:19:24.482Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "ANPE se convierte en el principal sindicato educativo de Menorca tras unas elecciones caóticas",
+   "summary": "El sindicato independiente ANPE ha desplazado al STEI como primera fuerza sindical en la isla, en unas elecciones marcadas por la caída del sistema informático de la Conselleria de Educación.",
+   "body": [
+    "El sindicato independiente ANPE se ha erigido como la principal organización sindical del ámbito educativo en Menorca, sustituyendo al STEI, que tradicionalmente había liderado la junta de personal docente no universitario. Este cambio de liderazgo se ha producido tras la celebración de las elecciones sindicales, que según Es Diari, se desarrollaron con numerosas dificultades técnicas.",
+    "Las incidencias durante el proceso electoral se debieron a la caída del sistema informático diseñado por la Conselleria de Educación. Esta avería provocó una jornada caótica para los trabajadores del sector, que han visto alterado el desarrollo habitual de la votación. La información sobre el resultado y las incidencias técnicas procede exclusivamente de la fuente consultada, Es Diari."
+   ]
+  },
+  "ca": {
+   "title": "L'ANPE esdevé el principal sindicat educatiu de Menorca després d'unes eleccions caòtiques",
+   "summary": "El sindicat independent ANPE ha desplaçat el STEI com a primera força sindical a l'illa, en unes eleccions marcades per la caiguda del sistema informàtic de la Conselleria d'Educació.",
+   "body": [
+    "El sindicat independent ANPE s'ha erigit com la principal organització sindical de l'àmbit educatiu a Menorca, substituint el STEI, que tradicionalment havia liderat la junta de personal docent no universitari. Aquest canvi de lideratge s'ha produït després de la celebració de les eleccions sindicals, que segons Es Diari, es van desenvolupar amb nombroses dificultats tècniques.",
+    "Les incidències durant el procés electoral es van deure a la caiguda del sistema informàtic dissenyat per la Conselleria d'Educació. Aquesta avaria va provocar una jornada caòtica per als treballadors del sector, que han vist alterat el desenvolupament habitual de la votació. La informació sobre el resultat i les incidències tècniques prové exclusivament de la font consultada, Es Diari."
+   ]
+  },
+  "facts": [
+   {
+    "es": "ANPE se ha convertido en el principal sindicato educativo en Menorca.",
+    "ca": "L'ANPE s'ha convertit en el principal sindicat educatiu a Menorca.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El STEI tradicionalmente lideraba la junta de personal docente no universitario.",
+    "ca": "El STEI tradicionalment liderava la junta de personal docent no universitari.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Las elecciones se celebraron con dificultades técnicas por la caída del sistema informático de la Conselleria de Educación.",
+    "ca": "Les eleccions es van celebrar amb dificultats tècniques per la caiguda del sistema informàtic de la Conselleria d'Educació.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:19:24.482Z",
+  "slug": "anpe-se-convierte-en-el-principal-sindicato-educativo-de-menorca-tras-d96e5",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874363.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762751/anpe-erige-como-primer-sindicato-educativo-menorca-jornada-electoral-caotica.html"
+  }
+ },
+ {
+  "id": "st392260a59a",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "03e1100a8289",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762723/conselleria-educacion-destaca-inversiones-castell.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "La Conselleria de Educación destaca sus inversiones en Es Castell",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:19:35.010Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "educacion",
+  "es": {
+   "title": "El conseller de Educación visita Es Castell para impulsar la nueva FP",
+   "summary": "El conseller Antoni Vera recorrió Es Castell, inspeccionando el CEIP Àngel Ruiz i Pablo y el antiguo cuartel Conde Cifuentes, futuro centro de Formación Profesional.",
+   "body": [
+    "El conseller de Educación del Govern balear, Antoni Vera, se desplazó este miércoles a Es Castell, donde realizó una visita al CEIP Àngel Ruiz i Pablo y a la escoleta municipal. Además, inspeccionó los edificios anexos del antiguo cuartel Conde Cifuentes, que albergará el nuevo centro de Formación Profesional de la población.",
+    "Según la Conselleria de Educación, estas visitas forman parte de la estrategia de inversión en infraestructuras educativas en Menorca, con el objetivo de mejorar la oferta formativa y modernizar los equipamientos escolares."
+   ]
+  },
+  "ca": {
+   "title": "El conseller d'Educació visita Es Castell per impulsar la nova FP",
+   "summary": "El conseller Antoni Vera va recórrer Es Castell, inspeccionant el CEIP Àngel Ruiz i Pablo i l'antic quarter Conde Cifuentes, futur centre de Formació Professional.",
+   "body": [
+    "El conseller d'Educació del Govern balear, Antoni Vera, es va desplaçar aquest dimecres a Es Castell, on va visitar el CEIP Àngel Ruiz i Pablo i l'escoleta municipal. També va inspeccionar els edificis annexos de l'antic quarter Conde Cifuentes, on s'ubicarà el nou centre de Formació Professional de la població.",
+    "Segons la Conselleria d'Educació, aquestes visites formen part de l'estratègia d'inversió en infraestructures educatives a Menorca, amb l'objectiu de millorar l'oferta formativa i modernitzar les instal·lacions escolars."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El conseller de Educación del Govern balear, Antoni Vera, visitó Es Castell el 3 de diciembre de 2026",
+    "ca": "El conseller d'Educació del Govern balear, Antoni Vera, va visitar Es Castell el 3 de desembre de 2026",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Recorrió el CEIP Àngel Ruiz i Pablo y la escoleta municipal",
+    "ca": "Va recórrer el CEIP Àngel Ruiz i Pablo i l'escoleta municipal",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Inspeccionó los edificios anexos del antiguo cuartel Conde Cifuentes, futuro centro de Formación Profesional",
+    "ca": "Va inspeccionar els edificis annexos de l'antic quarter Conde Cifuentes, futur centre de Formació Professional",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:19:35.010Z",
+  "slug": "el-conseller-de-educacion-visita-es-castell-para-impulsar-la-nueva-fp-0a59a",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874329.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762723/conselleria-educacion-destaca-inversiones-castell.html"
+  },
+  "distinctFrom": [
+   "st7ba5d785af"
+  ]
+ },
+ {
+  "id": "st4e612229ca",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "401f5c723fcc",
+    "url": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/03/2762711/hallazgo-zapato-casi-enterrado-zona-obras-reforma-carretera-general.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Que el hallazgo de un zapato casi enterrado en la zona de obras de la reforma de la carretera general…",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:20:35.894Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Se descubre un zapato casi enterrado en la zona de obras de la carretera general de Rafal Rubí",
+   "summary": "En la zona de obras de la reforma de la carretera general de Rafal Rubí se ha hallado un zapato que permite estimar que los trabajos comenzaron en mayo de 2014, hace más de doce años.",
+   "body": [
+    "El hallazgo de un zapato casi enterrado en la zona de obras de la reforma de la carretera general, en el punto de Rafal Rubí, ha llamado la atención de los responsables de la obra. Según el informe, el calzado permite situar el inicio de los trabajos en mayo de 2014, lo que implica que han transcurrido más de doce años desde entonces.",
+    "Se ha descartado que el zapato sea de época talayótica, aunque su estado de conservación hace que la pieza parezca muy antigua. La presencia del calzado no altera el desarrollo de la obra, pero sirve como referencia cronológica para los trabajos de rehabilitación de la vía."
+   ]
+  },
+  "ca": {
+   "title": "Es descobreix una sabata quasi enterrada a la zona d’obres de la carretera general de Rafal Rubí",
+   "summary": "A la zona d’obres de la reforma de la carretera general de Rafal Rubí s’ha trobat una sabata que permet estimar que les obres van començar al maig de 2014, fa més de dotze anys.",
+   "body": [
+    "El descobriment d’una sabata quasi enterrada a la zona d’obres de la reforma de la carretera general, al punt de Rafal Rubí, ha cridat l’atenció dels responsables de l’obra. Segons l’informe, el calçat permet situar l’inici de les obres al maig de 2014, la qual cosa implica que han transcorregut més de dotze anys des d’aleshores.",
+    "S’ha descartat que la sabata sigui talayotica, encara que el seu estat de conservació fa que la peça sembli molt antiga. La presència del calçat no altera el desenvolupament de l’obra, però serveix com a referència cronològica per a les tasques de rehabilitació de la via."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los trabajos de la reforma de la carretera general comenzaron en mayo de 2014, hace más de doce años",
+    "ca": "Les obres de la reforma de la carretera general van començar al maig de 2014, fa més de dotze anys",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El zapato encontrado no es talayótico",
+    "ca": "La sabata trobada no és talayotica",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:20:35.894Z",
+  "slug": "se-descubre-un-zapato-casi-enterrado-en-la-zona-de-obras-de-la-229ca",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874283.avif",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/opinion/sorprende-sorprende/2026/12/03/2762711/hallazgo-zapato-casi-enterrado-zona-obras-reforma-carretera-general.html"
+  }
+ },
+ {
+  "id": "sta4af1618d7",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "830684492c87",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762693/sant-lluis-eje-central-del-hockey-base-balear.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Sant Lluís, eje central del hockey base balear",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-03T04:20:38.951Z",
+  "islands": [
+   "menorca",
+   "baleares"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "El Menorca Hockey Club organiza el Hockey Day en Sant Lluís con la participación de clubes de Mallorca",
+   "summary": "El Anexo de Ses Canaletes ha acogido una jornada de hockey base que ha reunido a jugadores de Menorca y Mallorca.",
+   "body": [
+    "El Menorca Hockey Club ha celebrado una nueva edición del Hockey Day en Sant Lluís, un evento centrado en la promoción del hockey base en las Islas Baleares. La cita deportiva tuvo lugar el pasado fin de semana en las instalaciones del Anexo de Ses Canaletes.",
+    "Según informa Es Diari, el Valldemossa Hockey y el Mallorca Hockery participaron en la jornada, mostrando su interés por asistir a esta iniciativa. La organización ha destacado que la actividad estaba pensada específicamente para los jugadores más jóvenes.",
+    "Durante la jornada se disputaron varios partidos que ofrecieron a los asistentes la oportunidad de competir y entablar relaciones con otros jugadores de su misma edad, fomentando así el intercambio deportivo entre las islas."
+   ]
+  },
+  "ca": {
+   "title": "El Menorca Hockey Club organitza el Hockey Day a Sant Lluís amb la participació de clubs de Mallorca",
+   "summary": "L'Anexo de Ses Canaletes ha acollit una jornada d'hockey base que ha reunit jugadors de Menorca i Mallorca.",
+   "body": [
+    "El Menorca Hockey Club ha celebrat una nova edició del Hockey Day a Sant Lluís, un esdeveniment centrat en la promoció de l'hockey base a les Illes Balears. La trobada esportiva ha tingut lloc el passat cap de setmana a les instal·lacions de l'Anexo de Ses Canaletes.",
+    "Segons informa Es Diari, el Valldemossa Hockey i el Mallorca Hockery han participat en la jornada, mostrant el seu interès a assistir a aquesta iniciativa. L'organització ha destacat que l'activitat estava pensada específicament per als jugadors més joves.",
+    "Durant la jornada s'han disputat diversos partits que han ofert als assistents l'oportunitat de competir i entaular relacions amb altres jugadors de la seva mateixa edat, fomentant així l'intercanvi esportiu entre les illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El evento se celebró en el Anexo de Ses Canaletes en Sant Lluís.",
+    "ca": "L'esdeveniment es va celebrar a l'Anexo de Ses Canaletes a Sant Lluís.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El Menorca Hockey Club fue el organizador de la jornada.",
+    "ca": "El Menorca Hockey Club va ser l'organitzador de la jornada.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El Valldemossa Hockey y el Mallorca Hockery participaron en el evento.",
+    "ca": "El Valldemossa Hockey i el Mallorca Hockery van participar a l'esdeveniment.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La jornada estaba dirigida a jugadores de hockey base (los más pequeños).",
+    "ca": "La jornada estava dirigida a jugadors d'hockey base (els més petits).",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:20:38.951Z",
+  "slug": "el-menorca-hockey-club-organiza-el-hockey-day-en-sant-lluis-con-la-618d7",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874257.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762693/sant-lluis-eje-central-del-hockey-base-balear.html"
+  }
+ },
+ {
+  "id": "stc4d0a72006",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "480158fbcc7a",
+    "url": "https://www.menorca.info/deportes/futbol/2026/12/03/2762691/revolucion-total-estoril-del-menorquin-xavi-sintes.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Revolución total en el Estoril del menorquín Xavi Sintes",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "gemini/gemini-flash-latest",
+  "writtenAt": "2026-12-03T04:23:39.882Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "La delicada situación deportiva del Estoril en el que milita el menorquín Xavi Sintes",
+   "summary": "El equipo del futbolista menorquín Xavi Sintes afronta un momento deportivo crítico en la competición liguera. El conjunto portugués encara las próximas fechas sin haber logrado una victoria desde el pasado mes de marzo.",
+   "body": [
+    "El Grupo Desportivo Estoril Praia, club de fútbol en el que juega el menorquín Xavi Sintes, atraviesa una compleja dinámica deportiva al situarse en una posición muy comprometida en la clasificación.",
+    "La plantilla afronta el cambio de año con el riesgo de mantenerse como colista de la tabla tras no haber sumado ningún triunfo liguero desde marzo."
+   ]
+  },
+  "ca": {
+   "title": "La delicada situació esportiva de l'Estoril del menorquí Xavi Sintes",
+   "summary": "L'equip del futbolista menorquí Xavi Sintes viu un moment esportiu crític en la competició de lliga. El conjunt portuguès afronta les pròximes dates sense haver aconseguit cap victòria des del mes de març passat.",
+   "body": [
+    "El Grupo Desportivo Estoril Praia, club de futbol on milita el menorquí Xavi Sintes, travessa una dinàmica esportiva complexa en trobar-se en una posició molt compromesa a la classificació.",
+    "La plantilla afronta el canvi d'any amb el risc de mantenir-se com a cuera de la taula després de no haver sumat cap triomf a la lliga des del passat mes de març."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El menorquín Xavi Sintes juega en el Estoril Praia.",
+    "ca": "El menorquí Xavi Sintes juga a l'Estoril Praia.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El equipo no gana un partido de Liga desde marzo y corre riesgo de seguir como colista.",
+    "ca": "L'equip no guanya un partit de Lliga des del març i té risc de continuar com a cuer.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:39.882Z",
+  "slug": "la-delicada-situacion-deportiva-del-estoril-en-el-que-milita-el-72006",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874255.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/futbol/2026/12/03/2762691/revolucion-total-estoril-del-menorquin-xavi-sintes.html"
+  }
+ },
+ {
+  "id": "st8b656ce278",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "238c104c33ce",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762685/cultura-deporte-area-del-consell-mas-ayudas-reparte-mitad-son-nominativas.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Cultura y Deporte es el área del Consell que más ayudas reparte y la mitad son nominativas",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "3703ee50848d",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762683/consell-despedira-mandato-mas-millones-subvenciones-suben-desde-2023.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Consell despide su mandato con más de 21 millones en subvenciones: estas son las más importantes",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:44.153Z",
+  "islands": [
+   "baleares"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La Conselleria de Cultura, Educación, Juventud y Deportes reparte 8,69 millones de euros en ayudas",
+   "summary": "Según Es Diari, la Conselleria dirigida por Joan Pons Torres asigna 8.694.918 euros en ayudas, casi la mitad mediante concurso y la otra mitad nominativas.",
+   "body": [
+    "La Conselleria de Cultura, Educación, Juventud y Deportes, encabezada por el conseller Joan Pons Torres, es la que más fondos reparte en ayudas en las Islas Baleares, con un total de 8.694.918 euros.",
+    "De esa cuantía, 4.313.042 euros se conceden mediante concursos y 4.381.876 euros se otorgan de forma nominativa, según los datos publicados por Es Diari el 3 de diciembre de 2026."
+   ]
+  },
+  "ca": {
+   "title": "La Conselleria de Cultura, Educació, Joventut i Esports reparteix 8,69 milions d'euros d'ajudes",
+   "summary": "Segons Es Diari, la Conselleria dirigida per Joan Pons Torres assigna 8.694.918 euros en ajudes, gairebé la meitat per concurs i l'altra meitat nominatives.",
+   "body": [
+    "La Conselleria de Cultura, Educació, Joventut i Esports, encapçalada pel conseller Joan Pons Torres, és la que més fons reparteix en ajudes a les Illes Balears, amb un total de 8.694.918 euros.",
+    "D'aquesta quantitat, 4.313.042 euros es concedeixen mitjançant concursos i 4.381.876 euros es concedeixen de forma nominativa, segons les dades publicades per Es Diari el 3 de desembre de 2026."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La Conselleria reparteix 8.694.918 euros en ajudes",
+    "ca": "La Conselleria reparteix 8.694.918 euros d'ajudes",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "4.313.042 euros són per concurs",
+    "ca": "4.313.042 euros són per concurs",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "4.381.876 euros són nominatives",
+    "ca": "4.381.876 euros són nominatives",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El conseller és Joan Pons Torres",
+    "ca": "El conseller és Joan Pons Torres",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:44.153Z",
+  "slug": "la-conselleria-de-cultura-educacion-juventud-y-deportes-reparte-8-69-ce278",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874237.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762685/cultura-deporte-area-del-consell-mas-ayudas-reparte-mitad-son-nominativas.html"
+  }
+ },
+ {
+  "id": "stb2a4458e5f",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "a7fcb756fd92",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/12/03/2762675/practicas-rescate-acuatico-para-bomberos-del-consell-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Prácticas de rescate acuático para los bomberos del Consell de Menorca",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:46.509Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "sociedad",
+  "es": {
+   "title": "Los bomberos del Consell de Menorca realizan prácticas de rescate acuático en la Platja Gran",
+   "summary": "Los bomberos del Servicio de Prevención, Extinción de Incendios y Rescates del Consell han llevado a cabo ejercicios de rescate acuático en la Platja Gran de Ciutadella durante los últimos días.",
+   "body": [
+    "Los bomberos del Servicio de Prevención, Extinción de Incendios y Rescates del Consell de Menorca han organizado una serie de prácticas de rescate acuático en la Platja Gran, situada en el municipio de Ciutadella. Las maniobras, realizadas en los últimos días, están destinadas a mejorar la capacidad de respuesta ante emergencias en el mar.",
+    "Según el informe publicado por Es Diari, los ejercicios incluyeron simulaciones de rescate de bañistas en apuros, maniobras de recuperación de objetos y coordinación con otros servicios de emergencia. El objetivo es reforzar la preparación del personal y garantizar una actuación eficaz en situaciones reales."
+   ]
+  },
+  "ca": {
+   "title": "Els bombers del Consell de Menorca fan pràctiques de rescat aquàtic a la Platja Gran",
+   "summary": "Els bombers del Servei de Prevenció, Extinció d'Incendis i Rescat del Consell han dut a terme exercicis de rescat aquàtic a la Platja Gran de Ciutadella durant els últims dies.",
+   "body": [
+    "Els bombers del Servei de Prevenció, Extinció d'Incendis i Rescat del Consell de Menorca han organitzat una sèrie de pràctiques de rescat aquàtic a la Platja Gran, situada al municipi de Ciutadella. Les maniobres, realitzades en els últims dies, tenen com a finalitat millorar la capacitat de resposta davant d'emergències al mar.",
+    "Segons l'informe publicat per Es Diari, els exercicis van incloure simulacions de rescat de banyistes en perill, maniobres de recuperació d'objectes i coordinació amb altres serveis d'emergència. L'objectiu és reforçar la preparació del personal i garantir una actuació eficaç en situacions reals."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los bomberos del Consell de Menorca realizaron prácticas de rescate acuático en la Platja Gran de Ciutadella",
+    "ca": "Els bombers del Consell de Menorca van fer pràctiques de rescat aquàtic a la Platja Gran de Ciutadella",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:46.509Z",
+  "slug": "los-bomberos-del-consell-de-menorca-realizan-practicas-de-rescate-58e5f",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874209.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/12/03/2762675/practicas-rescate-acuatico-para-bomberos-del-consell-menorca.html"
+  }
+ },
+ {
+  "id": "ste1a964351b",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "4e81805782bc",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762669/pont-bova-ingenieria-del-siglo-xviii-vuelve-escena.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Pont de sa Bova, ingeniería del siglo XVIII en todo su esplendor",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:48.825Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "El puente de Sa Bova reabre tras su rehabilitación",
+   "summary": "El puente histórico de Sa Bova, en el Camí d’en Kane de Menorca, vuelve a estar operativo tras la finalización de su recuperación a mediados de octubre.",
+   "body": [
+    "El puente de Sa Bova, construido en el siglo XVIII, ha sido rehabilitado y volvió a estar operativo oficialmente el miércoles 3 de diciembre, según informó el Diari de Menorca. En la ceremonia de inauguración asistieron el presidente del Consell, Adolfo Vilafranca, el conseller de Cultura y Patrimonio, Joan Pons Torres, y el alcalde de Ferreries, Pedro Pons, municipio donde se ubica la obra.",
+    "La obra de recuperación, que culminó a mediados de octubre, incluyó trabajos de consolidación estructural y restauración de los elementos arquitectónicos originales, con el objetivo de preservar el patrimonio cultural de la isla."
+   ]
+  },
+  "ca": {
+   "title": "El pont de Sa Bova reobre després de la seva rehabilitació",
+   "summary": "El pont històric de Sa Bova, al Camí d’en Kane de Menorca, torna a estar operatiu després de la finalització de la seva recuperació a mitjan octubre.",
+   "body": [
+    "El pont de Sa Bova, construït al segle XVIII, ha estat rehabilitat i va tornar a estar operatiu oficialment el dimecres 3 de desembre, segons informa el Diari de Menorca. A la cerimònia d’inauguració van assistir el president del Consell, Adolfo Vilafranca, el conseller de Cultura i Patrimoni, Joan Pons Torres, i l’alcalde de Ferreries, Pedro Pons, municipi on es troba l’obra.",
+    "L’obra de recuperació, que va culminar a mitjan octubre, va incloure treballs de consolidació estructural i restauració dels elements arquitectònics originals, amb l’objectiu de preservar el patrimoni cultural de l’illa."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El puente de Sa Bova, del siglo XVIII, se rehabilitó y volvió a estar operativo oficialmente el 3 de diciembre de 2026",
+    "ca": "El pont de Sa Bova, del segle XVIII, es va rehabilitar i va tornar a estar operatiu oficialment el 3 de desembre de 2026",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:48.825Z",
+  "slug": "el-puente-de-sa-bova-reabre-tras-su-rehabilitacion-4351b",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874211.avif",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762669/pont-bova-ingenieria-del-siglo-xviii-vuelve-escena.html"
+  }
+ },
+ {
+  "id": "stc0003e3ba5",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "fdb45510238e",
+    "url": "https://www.menorca.info/menorca/sucesos/2026/12/03/2762665/reclaman-200000-por-reforma-estructural-sinia-costabella.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Vecinos de Sínia Costabella reclaman 200.000 euros al seguro: una fuga de agua revela un peligro estructural",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:51.464Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "tribunales",
+  "es": {
+   "title": "Un tribunal de Menorca examina la responsabilidad de una fuga de agua en Sa Sinia Costabella",
+   "summary": "El juzgado de primera instancia de Mahón ha abierto un proceso para determinar quién debe asumir los costes de la reforma estructural de un complejo residencial tras una fuga de agua detectada hace cuatro años.",
+   "body": [
+    "Una fuga de agua detectada hace cuatro años bajo una de las casas adosadas de la promoción situada en la zona más elevada de Sa Sinia Costabella, en la calle Febrer i Cardona de Mahón, ha llevado ayer al Tribunal de Primera Instancia a debatir la responsabilidad del elevado coste que supondrá la necesaria reforma estructural del complejo.",
+    "Los vecinos de la zona reclaman al seguro la cantidad de 200.000 euros para cubrir las obras, argumentando que el problema estructural se originó por la filtración y que el seguro debe responder de los daños ocasionados. El juzgado deberá decidir si el seguro es responsable del gasto estimado."
+   ]
+  },
+  "ca": {
+   "title": "Un tribunal de Menorca examina la responsabilitat d'una fuita d'aigua a Sa Sinia Costabella",
+   "summary": "El jutjat de primera instància de Maó ha iniciat un procés per determinar qui ha d'assumir els costos de la reforma estructural d'un complex residencial després d'una fuita d'aigua detectada fa quatre anys.",
+   "body": [
+    "Una fuita d'aigua detectada fa quatre anys sota una de les cases adossades de la promoció situada a la zona més elevada de Sa Sinia Costabella, al carrer Febrer i Cardona de Maó, ha portat ahir al Tribunal de Primera Instància a debatre la responsabilitat de l'elevat cost que suposarà la necessària reforma estructural del complex.",
+    "Els veïns de la zona reclamen a l'assegurança la quantitat de 200.000 euros per cobrir les obres, argumentant que el problema estructural es va originar per la filtració i que l'assegurança ha de respondre dels danys ocasionats. El jutjat haurà de decidir si l'assegurança és responsable de la despesa estimada."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Los vecinos reclaman 200.000 euros al seguro para la reforma estructural",
+    "ca": "Els veïns reclamen 200.000 euros a l'assegurança per a la reforma estructural",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La fuga de agua se detectó hace cuatro años bajo una casa adosada en Sa Sinia Costabella",
+    "ca": "La fuita d'aigua es va detectar fa quatre anys sota una casa adossada a Sa Sinia Costabella",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:51.464Z",
+  "slug": "un-tribunal-de-menorca-examina-la-responsabilidad-de-una-fuga-de-agua-e3ba5",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874203.avif",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/sucesos/2026/12/03/2762665/reclaman-200000-por-reforma-estructural-sinia-costabella.html"
+  }
+ },
+ {
+  "id": "st8101a293bc",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "a2ccc9f18d3a",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762647/paro-sube-menorca-tras-anos-bajadas-por-efecto-regularizacion.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El paro sube en Menorca tras años de bajadas por efecto de la regularización de inmigrantes",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:53.726Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "economia",
+  "es": {
+   "title": "El paro en Menorca aumenta un 10,1% en noviembre respecto a 2025",
+   "summary": "Menorca registra el mayor repunte del desempleo en la isla, con un incremento del 10,1% en noviembre frente al mismo periodo del año anterior.",
+   "body": [
+    "Menorca ha cerrado el mes de noviembre con un 10,1 por ciento más de paro que en 2025 a estas alturas del año, según datos publicados por Es Diari. Este aumento representa el peor repunte registrado en la isla en mucho tiempo.",
+    "En el contexto balear, el incremento medio del desempleo es del 11,2 por ciento, situando a Menorca como la isla con el menor crecimiento del paro dentro del archipiélago."
+   ]
+  },
+  "ca": {
+   "title": "El desocupació a Menorca puja un 10,1% al novembre respecte a 2025",
+   "summary": "Menorca registra el major augment del desocupació a l'illa, amb un increment del 10,1% al novembre respecte al mateix període de l'any anterior.",
+   "body": [
+    "Menorca ha tancat el mes de novembre amb un 10,1 per cent més de desocupació que el 2025 a aquestes hores de l'any, segons dades publicades per Es Diari. Aquest augment representa el pitjor repunte registrat a l'illa en molt de temps.",
+    "En el context balear, l'increment mitjà del desocupació és del 11,2 per cent, situant Menorca com l'illa amb el menor creixement del desocupació dins de l'arxipèlag."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El paro en Menorca aumentó un 10,1% en noviembre respecto a 2025",
+    "ca": "El desocupació a Menorca va pujar un 10,1% al novembre respecte a 2025",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El increment mitjà del archipiélago es del 11,2%",
+    "ca": "L'increment mitjà de l'arxipèlag és del 11,2%",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:53.726Z",
+  "slug": "el-paro-en-menorca-aumenta-un-10-1-en-noviembre-respecto-a-2025-293bc",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874111.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762647/paro-sube-menorca-tras-anos-bajadas-por-efecto-regularizacion.html"
+  }
+ },
+ {
+  "id": "stdcceb86041",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "415ba9f5b094",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/03/2762619/menorquines-mas-criticos-balears-oferta-cultural.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Los menorquines, los más críticos de Balears con la oferta cultural",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:23:56.602Z",
+  "islands": [
+   "menorca",
+   "baleares"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Los menorquines critican más que el resto del archipiélago la oferta cultural",
+   "summary": "Según una encuesta de Estudios de Opinión Pública de les Illes Balears, los menorquines otorgan la peor valoración al reparto de la oferta cultural entre islas.",
+   "body": [
+    "Los resultados de la encuesta sobre hábitos culturales, presentada este miércoles en Palma, sitúan a Menorca como la isla que peor valora el reparto de la oferta cultural en el archipiélago. La puntuación media del archipiélago es de 5,02 puntos, mientras que en Menorca desciende a 4,24 puntos.",
+    "En cuanto a la valoración global de la oferta cultural existente en les Illes Balears, la encuesta muestra una media de 5,94 puntos. Estos datos reflejan una percepción más crítica por parte de los menorquines respecto a la distribución y calidad de la oferta cultural en comparación con el resto de islas."
+   ]
+  },
+  "ca": {
+   "title": "Els menorquins critiquen més que la resta de l'arxipèlag l'oferta cultural",
+   "summary": "Segons una enquesta d'Estudis d'Opinió Pública de les Illes Balears, els menorquins donen la pitjor valoració al repartiment de l'oferta cultural entre illes.",
+   "body": [
+    "Els resultats de l'enquesta sobre hàbits culturals, presentada aquest dimecres a Palma, situen Menorca com l'illa que pitjor valora el repartiment de l'oferta cultural a l'arxipèlag. La puntuació mitjana de l'arxipèlag és de 5,02 punts, mentre que a Menorca baixa a 4,24 punts.",
+    "Pel que fa a la valoració global de l'oferta cultural existent a les Illes Balears, l'enquesta mostra una mitjana de 5,94 punts. Aquests dades reflecteixen una percepció més crítica per part dels menorquins respecte a la distribució i qualitat de l'oferta cultural en comparació amb la resta d'illes."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Puntuación media del archipiélago: 5,02 puntos",
+    "ca": "Puntuació mitjana de l'arxipèlag: 5,02 punts",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Puntuación en Menorca: 4,24 puntos",
+    "ca": "Puntuació a Menorca: 4,24 punts",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Valoración media de la oferta cultural en Baleares: 5,94 puntos",
+    "ca": "Valoració mitjana de l'oferta cultural a les Illes Balears: 5,94 punts",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:23:56.602Z",
+  "slug": "los-menorquines-critican-mas-que-el-resto-del-archipielago-la-oferta-86041",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874101.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/cultura/2026/12/03/2762619/menorquines-mas-criticos-balears-oferta-cultural.html"
+  }
+ },
+ {
+  "id": "st13e0d71be7",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "2cae1be67e20",
+    "url": "https://www.menorca.info/menorca/cultura/2026/12/03/2762611/broche-cuatro-decadas-arte-galeria-kroma-mao.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El broche a cuatro décadas de arte en la galería Kroma de Maó",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:24:07.626Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "La galería Kroma de Maó cierra tras casi 40 años de actividad",
+   "summary": "La galería Kroma, situada en la calle Anuncivay de Maó, inaugura su última exposición «Quaranta anys junts» y cerrará sus puertas el 31 de diciembre.",
+   "body": [
+    "Hoy comienza el principio del final de una historia de casi cuatro décadas: la de la galería Kroma, ubicada en la calle Anuncivay de Maó. Esta tarde se celebra la inauguración de la exposición final titulada «Quaranta anys junts», en la que participan muchos de los artistas que han formado parte de la familia apadrinada por Sebastià Moll.",
+    "La muestra permanecerá abierta al público hasta el 31 de diciembre, día en que el negocio bajará definitivamente la persiana, poniendo fin a una trayectoria que ha marcado la vida cultural de Menorca."
+   ]
+  },
+  "ca": {
+   "title": "La galeria Kroma de Maó tanca després de gairebé 40 anys d’activitat",
+   "summary": "La galeria Kroma, situada al carrer Anuncivay de Maó, inaugura la seva última exposició «Quaranta anys junts» i tancarà les seves portes el 31 de desembre.",
+   "body": [
+    "Avui comença el principi del final d’una història de gairebé quatre dècades: la de la galeria Kroma, ubicada al carrer Anuncivay de Maó. Aquesta tarda es celebra la inauguració de l’exposició final titulada «Quaranta anys junts», en la qual participen molts dels artistes que han format part de la família apadrinada per Sebastià Moll.",
+    "L’exposició romandrà oberta al públic fins al 31 de desembre, dia en què el negoci baixarà definitivament la persiana, posant fi a una trajectòria que ha marcat la vida cultural de Menorca."
+   ]
+  },
+  "facts": [
+   {
+    "es": "La galeria Kroma está situada en la calle Anuncivay de Maó",
+    "ca": "La galeria Kroma està situada al carrer Anuncivay de Maó",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Inaugura la exposición final «Quaranta anys junts»",
+    "ca": "Inaugura l’exposició final «Quaranta anys junts»",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La exposición permanecerá abierta hasta el 31 de diciembre, fecha en que cerrará definitivamente",
+    "ca": "L’exposició romandrà oberta fins al 31 de desembre, data en què tancarà definitivament",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:07.626Z",
+  "slug": "la-galeria-kroma-de-mao-cierra-tras-casi-40-anos-de-actividad-71be7",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874077.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/cultura/2026/12/03/2762611/broche-cuatro-decadas-arte-galeria-kroma-mao.html"
+  }
+ },
+ {
+  "id": "st5930e6f613",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "3da6539de6e2",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762607/hay-proyecto-para-demoler-casa-okupa-pintor-torrent-ciutadella.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Ya hay proyecto para demoler la casa okupa de ‘Pintor Torrent’ en Ciutadella",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:24:17.964Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "vivienda",
+  "es": {
+   "title": "El Ayuntamiento de Ciutadella aprueba proyecto para demoler casa okupa colindante al colegio Pintor Torrent",
+   "summary": "El consistorio de Ciutadella ha autorizado la demolición de la vivienda ocupada junto al colegio Pintor Torrent, desalojada en septiembre, y está a la espera de contratar los trabajos.",
+   "body": [
+    "El Ayuntamiento de Ciutadella ha aprobado el proyecto de demolición de la casa situada al lado del colegio Pintor Torrent. La vivienda fue desalojada de okupas en septiembre pasado, lo que había generado conflictos en el barrio.",
+    "Según la información del ayuntamiento, el siguiente paso es la contratación de la empresa que ejecutará la obra, con el objetivo de eliminar definitivamente el foco de problemas para la zona."
+   ]
+  },
+  "ca": {
+   "title": "L'Ajuntament de Ciutadella aprova el projecte per a demolar la casa okupada al costat del col·legi Pintor Torrent",
+   "summary": "L'Ajuntament de Ciutadella ha autoritzat la demolició de l'habitatge ocupat al costat del col·legi Pintor Torrent, desallotjat al setembre, i espera contractar les obres.",
+   "body": [
+    "L'Ajuntament de Ciutadella ha aprovat el projecte de demolició de la casa situada al costat del col·legi Pintor Torrent. L'habitatge va ser desallotjat d'okupes al setembre passat, fet que havia generat conflictes al barri.",
+    "Segons l'ajuntament, el proper pas és contractar l'empresa que durà a terme les obres, amb l'objectiu d'eliminar definitivament el focus de problemes per a la zona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El Ayuntamiento de Ciutadella aprobó el proyecto de demolición de la casa colindante al colegio Pintor Torrent",
+    "ca": "L'Ajuntament de Ciutadella va aprovar el projecte de demolició de la casa al costat del col·legi Pintor Torrent",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La casa fue desalojada de okupas en septiembre",
+    "ca": "L'habitatge va ser desallotjat d'okupes al setembre",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:17.964Z",
+  "slug": "el-ayuntamiento-de-ciutadella-aprueba-proyecto-para-demoler-casa-6f613",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874073.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762607/hay-proyecto-para-demoler-casa-okupa-pintor-torrent-ciutadella.html"
+  }
+ },
+ {
+  "id": "sta3f1b3d528",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "e06f5909cca2",
+    "url": "https://www.menorca.info/menorca/vivir-menorca/2026/12/03/2762599/mes-cent-anys-magia-lusio-del-reis-mao.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Més de cent anys de màgia i il·lusió del Reis a Maó",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/qwen/qwen3.8-27b",
+  "writtenAt": "2026-12-03T04:24:21.315Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "Presentan en Maó un libro sobre más de un siglo de ilusión de Reyes",
+   "summary": "El volumen 'Maó i la il·lusió dels Reis' se presenta esta noche en el Claustre del Carme. La obra, editada por Gràfiques Menorca, cuenta con el apoyo institucional del Consell y el Ayuntamiento.",
+   "body": [
+    "El libro 'Maó i la il·lusió dels Reis. Més de cent anys de màgia' se presenta hoy a las 20:00 horas en la sala de audiencias del Claustre del Carme, en Maó. La publicación recoge más de un siglo de historia vinculada a la ilusión de la llegada de los Reyes Magos en la ciudad.",
+    "La obra está firmada por Jeroni Comellas Cardona, Glòria Mercadal Marquès y Víctor Pons Arnau. Según la información disponible, el libro ha sido impreso en los talleres de Gràfiques Menorca.",
+    "El proyecto cuenta con la colaboración del Consell Insular de Menorca y del Ayuntamiento de Maó, que respaldan esta iniciativa cultural dedicada a la memoria local."
+   ]
+  },
+  "ca": {
+   "title": "Presenten a Maó un llibre sobre més d'un segle d'il·lusió dels Reis",
+   "summary": "El volum 'Maó i la il·lusió dels Reis' es presenta avui al Claustre del Carme. L'obra, editada per Gràfiques Menorca, compta amb el suport institucional del Consell i l'Ajuntament.",
+   "body": [
+    "El llibre 'Maó i la il·lusió dels Reis. Més de cent anys de màgia' es presenta avui a les 20 hores a la sala d'audiències del Claustre del Carme, a Maó. La publicació recull més d'un segle d'història vinculada a la il·lusió de l'arribada dels Reis Mags a la ciutat.",
+    "L'obra està signada per Jeroni Comellas Cardona, Glòria Mercadal Marquès i Víctor Pons Arnau. Segons la informació disponible, el llibre s'ha imprès als obradors de Gràfiques Menorca.",
+    "El projecte compta amb la col·laboració del Consell Insular de Menorca i de l'Ajuntament de Maó, que donen suport a aquesta iniciativa cultural dedicada a la memòria local."
+   ]
+  },
+  "facts": [
+   {
+    "es": "El libro se titula 'Maó i la il·lusió dels Reis. Més de cent anys de màgia'.",
+    "ca": "El llibre s'anomena 'Maó i la il·lusió dels Reis. Més de cent anys de màgia'.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Los autores son Jeroni Comellas Cardona, Glòria Mercadal Marquès y Víctor Pons Arnau.",
+    "ca": "Els autors són Jeroni Comellas Cardona, Glòria Mercadal Marquès i Víctor Pons Arnau.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La presentación será hoy a las 20:00 en la sala de audiencias del Claustre del Carme, en Maó.",
+    "ca": "La presentació serà avui a les 20 hores a la sala d'audiències del Claustre del Carme, a Maó.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El libro ha sido impreso por Gràfiques Menorca.",
+    "ca": "El llibre s'ha imprès a Gràfiques Menorca.",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Cuenta con la colaboración del Consell Insular y del Ayuntamiento de Maó.",
+    "ca": "Compta amb la col·laboració del Consell Insular i de l'Ajuntament de Maó.",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:21.315Z",
+  "slug": "presentan-en-mao-un-libro-sobre-mas-de-un-siglo-de-ilusion-de-reyes-3d528",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874063.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/vivir-menorca/2026/12/03/2762599/mes-cent-anys-magia-lusio-del-reis-mao.html"
+  }
+ },
+ {
+  "id": "stefdfa96d42",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "780969095050",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762573/inicia-consolidacion-del-acantilado-costa-ronda-para-evitar-desprendimientos.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Se inicia la consolidación del acantilado de la Costa de Ronda para evitar desprendimientos",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:24:31.097Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "medioambiente",
+  "es": {
+   "title": "Se inicia la consolidación del acantilado de la Costa de Ronda en Menorca",
+   "summary": "Operarios de Inaccés comenzaron ayer la obra para reforzar el acantilado de la Costa de Ronda, tras el cierre de un carril de tráfico hace un mes por riesgo de desprendimientos.",
+   "body": [
+    "Los trabajadores de la empresa Inaccés iniciaron ayer la intervención destinada a consolidar la zona del acantilado en la Costa de Ronda, en el municipio de Maó. La medida responde a la amenaza de desprendimientos que había obligado al cierre de un carril de la carretera hace ya un mes.",
+    "Con la obra se pretende estabilizar la ladera y evitar futuros deslizamientos que puedan poner en peligro la seguridad vial y el entorno natural de la zona."
+   ]
+  },
+  "ca": {
+   "title": "S'inicia la consolidació del penya-segat de la Costa de Ronda a Menorca",
+   "summary": "Operaris d'Inaccés van començar ahir l'obra per reforçar el penya-segat de la Costa de Ronda, després del tancament d'un carril de trànsit fa un mes per risc de despreniments.",
+   "body": [
+    "Els treballadors de l'empresa Inaccés van iniciar ahir la intervenció destinada a consolidar la zona del penya-segat a la Costa de Ronda, al municipi de Maó. La mesura respon a l'amenaça de despreniments que havia obligat al tancament d'un carril de la carretera fa ja un mes.",
+    "Amb l'obra es pretén estabilitzar la riba i evitar futurs despreniments que puguin posar en perill la seguretat vial i el medi natural de la zona."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Operarios de Inaccés iniciaron la consolidación del acantilado en la Costa de Ronda, Maó",
+    "ca": "Operaris d'Inaccés van iniciar la consolidació del penya-segat a la Costa de Ronda, Maó",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:31.097Z",
+  "slug": "se-inicia-la-consolidacion-del-acantilado-de-la-costa-de-ronda-en-96d42",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4873969.avif",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762573/inicia-consolidacion-del-acantilado-costa-ronda-para-evitar-desprendimientos.html"
+  }
+ },
+ {
+  "id": "stff8ff2f5b6",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "b7cbe3b98313",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762541/hungria-paso-previo-europa-del-judoka-juan-segura.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "El Open de Hungría, el paso previo al Campeonato de Europa del judoka Juan Segura",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:24:41.263Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Juan Segura, el menorquín, competirá en el Open de Hungría antes del Europeo de Estonia 2027",
+   "summary": "El judoka menorquín Juan Segura, tras una temporada 2026 con varios podios, se prepara para disputar el Open de Hungría como paso previo al Campeonato de Europa que se celebrará en Estonia en 2027.",
+   "body": [
+    "Juan Segura, atleta de judo originario de Menorca, ha anunciado su participación en el Open de Hungría, uno de los torneos más duros y prestigiosos del calendario internacional. La decisión llega después de una temporada 2026 histórica, en la que obtuvo el bronce en la Supercopa de España, el séptimo puesto en el Mundial, la plata en el Europeo y el bronce nacional en Lugo, donde tuvo que retirarse antes de la final por molestias en la rodilla.",
+    "Segura ha descartado la opción de competir en Copas de Europa de menor participación, que suelen registrar escasa inscripción en su categoría de más de 100 kilos, para medirse contra los rives más fuertes en Hungría. El objetivo es afinar su preparación de cara al Campeonato de Europa que se celebrará en Estonia en 2027."
+   ]
+  },
+  "ca": {
+   "title": "Juan Segura, el menorquín, competirà a l'Open d'Hongria abans de l'Euro de l'Estònia 2027",
+   "summary": "El judoka menorquín Juan Segura, després d'una temporada 2026 amb diversos podis, es prepara per disputar l'Open d'Hongria com a pas previ al Campionat d'Europa que se celebrarà a l'Estònia el 2027.",
+   "body": [
+    "Juan Segura, atleta de judo originari de Menorca, ha anunciat la seva participació a l'Open d'Hongria, un dels tornejos més exigents i prestigiosos del calendari internacional. La decisió arriba després d'una temporada 2026 històrica, en la qual va obtenir el bronze a la Supercopa d'Espanya, el setè lloc al Mundial, la plata a l'Euro i el bronze nacional a Lugo, on va haver de retirar-se abans de la final per molèsties a l'artell.",
+    "Segura ha descartat la possibilitat de competir a les Copes d'Europa de menor participació, que solen registrar escassa inscripció a la seva categoria de més de 100 kg, per enfrontar-se als rivals més forts a Hongria. L'objectiu és afinar la seva preparació d'entrada al Campionat d'Europa que se celebrarà a l'Estònia el 2027."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Juan Segura competirá en el Open de Hungría antes del Europeo de Estonia 2027",
+    "ca": "Juan Segura competirà a l'Open d'Hongria abans de l'Euro de l'Estònia 2027",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Temporada 2026: bronce Supercopa España, séptimo Mundial, plata Europa, bronce nacional en Lugo (retirado por rodilla)",
+    "ca": "Temporada 2026: bronze Supercopa Espanya, setè Mundial, plata Europa, bronze nacional a Lugo (retirat per molèsties a l'artell)",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:41.263Z",
+  "slug": "juan-segura-el-menorquin-competira-en-el-open-de-hungria-antes-del-2f5b6",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4873923.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762541/hungria-paso-previo-europa-del-judoka-juan-segura.html"
+  }
+ },
+ {
+  "id": "st4309fb5441",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "9ca7f6b11fcc",
+    "url": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762537/bernat-anglada-novato-aventajado-hyrox.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Bernat Anglada, un novato aventajado en el Hyrox",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:24:57.304Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Bernat Anglada destaca en la primera edición de la Hybrid Island Race 2026",
+   "summary": "El atleta menorquín Bernat Anglada logró su mejor marca personal, 58:24, en la Hybrid Island Race celebrada en la plaza de Es Born de Ciutadella.",
+   "body": [
+    "El corredor de Ciutadella, Bernat Anglada, se ha consolidado como uno de los talentos emergentes de las Illes Balears en la disciplina híbrida, tras su actuación en la primera edición de la Hybrid Island Race 2026. El evento tuvo lugar en la plaza de Es Born de Ciutadella y reunió a participantes de distintas islas.",
+    "Según el propio Anglada, la carrera le permitió superar su objetivo anterior de completar la prueba en menos de una hora, logrando un tiempo de 58 minutos y 24 segundos, su mejor marca hasta la fecha. La hazaña se produce apenas dos semanas después de que el atleta anunciara haber alcanzado ese objetivo."
+   ]
+  },
+  "ca": {
+   "title": "Bernat Anglada destaca a la primera edició de la Hybrid Island Race 2026",
+   "summary": "L’atleta menorquí Bernat Anglada va aconseguir la seva millor marca personal, 58:24, a la Hybrid Island Race celebrada a la plaça d’Es Born de Ciutadella.",
+   "body": [
+    "El corredor de Ciutadella, Bernat Anglada, s’ha consolidat com un dels talents emergents de les Illes Balears en la disciplina híbrida, després de la seva actuació a la primera edició de la Hybrid Island Race 2026. L’esdeveniment es va celebrar a la plaça d’Es Born de Ciutadella i va reunir participants de diverses illes.",
+    "Segons l’ mateix Anglada, la cursa li va permetre superar l’objectiu anterior de completar la prova en menys d’una hora, assolint un temps de 58 minuts i 24 segons, la seva millor marca fins ara. La proesa es produeix només dues setmanes després d’haver anunciat que havia assolit aquest objectiu."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Bernat Anglada, atleta de Ciutadella, va participar en la Hybrid Island Race 2026 a la plaça d'Es Born",
+    "ca": "Bernat Anglada, atleta de Ciutadella, va participar a la Hybrid Island Race 2026 a la plaça d'Es Born",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Va marcar 58:24, la seva millor actuació fins al moment",
+    "ca": "Va marcar 58:24, la seva millor actuació fins al moment",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:24:57.305Z",
+  "slug": "bernat-anglada-destaca-en-la-primera-edicion-de-la-hybrid-island-race-b5441",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4873913.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/polideportivo/2026/12/03/2762537/bernat-anglada-novato-aventajado-hyrox.html"
+  }
+ },
+ {
+  "id": "st6799fa570a",
+  "createdAt": "2026-12-03T04:15:04.869Z",
+  "firstPublished": "2026-12-03T02:59:01.000Z",
+  "articles": [
+   {
+    "id": "7a1217b3197d",
+    "url": "https://www.menorca.info/deportes/baloncesto/2026/12/03/2762509/nikola-mirotic-sobre-menorquin-lluis-arbalejo-gran-merito-conseguido-valencia.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Nikola Mirotic sobre el menorquín Lluís Arbalejo: «Es de gran mérito lo que ha conseguido con el Valencia»",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:25:06.301Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "deportes",
+  "es": {
+   "title": "Nikola Mirotic presentado como nuevo fichaje del Valencia Basket",
+   "summary": "El exjugador del Real Madrid y FC Barcelona, Nikola Mirotic, debutó como nuevo refuerzo del Valencia Basket en la Sala Jardín del Roig Arena, acompañado por el director deportivo menorquín Lluís Arbalejo.",
+   "body": [
+    "Nikola Mirotic, uno de los aleros‑pívot más destacados de la última década en Europa, fue presentado oficialmente como nuevo jugador del Valencia Basket para la temporada 2026‑27. La presentación tuvo lugar en la Sala Jardín del Roig Arena, donde el deportista mostró su ambición para la nueva etapa en el club valenciano.",
+    "En el acto también estuvo presente Lluís Arbalejo, director deportivo del Valencia Basket y originario de Menorca, quien acompañó a Mirotic durante la puesta de largo y comentó el mérito del fichaje."
+   ]
+  },
+  "ca": {
+   "title": "Nikola Mirotic presentat com a nou fitxatge del València Basket",
+   "summary": "L'exjugador del Real Madrid i del FC Barcelona, Nikola Mirotic, va debutar com a nou reforç del València Basket a la Sala Jardí del Roig Arena, acompanyat pel director esportiu menorquí Lluís Arbalejo.",
+   "body": [
+    "Nikola Mirotic, un dels aler‑pívot més destacats de la darrera dècada a Europa, va ser presentat oficialment com a nou jugador del València Basket per a la temporada 2026‑27. La presentació es va dur a terme a la Sala Jardí del Roig Arena, on l'esportista va manifestar la seva ambició per a la nova etapa al club valencià.",
+    "En el mateix acte també va estar present Lluís Arbalejo, director esportiu del València Basket i originari de Menorca, que va acompanyar Mirotic durant la posada en marxa i va comentar el mèrit del fitxatge."
+   ]
+  },
+  "facts": [
+   {
+    "es": "Nikola Mirotic fichó por Valencia Basket para la temporada 2026‑27",
+    "ca": "Nikola Mirotic va fitxar pel València Basket per a la temporada 2026‑27",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "La presentación tuvo lugar en la Sala Jardín del Roig Arena",
+    "ca": "La presentació es va dur a terme a la Sala Jardí del Roig Arena",
+    "sources": [
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "Lluís Arbalejo, director deportivo del Valencia Basket, es originario de Menorca",
+    "ca": "Lluís Arbalejo, director esportiu del València Basket, és originari de Menorca",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:25:06.301Z",
+  "slug": "nikola-mirotic-presentado-como-nuevo-fichaje-del-valencia-basket-a570a",
+  "status": "single",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4873861.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/deportes/baloncesto/2026/12/03/2762509/nikola-mirotic-sobre-menorquin-lluis-arbalejo-gran-merito-conseguido-valencia.html"
+  }
+ },
+ {
+  "id": "st645c5f2d09",
+  "createdAt": "2026-12-02T04:19:32.436Z",
+  "firstPublished": "2026-12-01T20:21:20.000Z",
+  "articles": [
+   {
+    "id": "a72854a16358",
+    "url": "https://ib3.org/jose-maria-borras-primera-estrella-michelin-de-menorca",
+    "sourceId": "ib3",
+    "lang": "ca",
+    "title": "José María Borrás, primera estrella Michelin de la història a Menorca",
+    "published": "2026-12-01T20:21:20.000Z"
+   },
+   {
+    "id": "585d0cd50fc3",
+    "url": "https://www.menorca.info/opinion/editorial/2026/12/03/2762745/jose-maria-borras-estrella-ilumina-gastronomia-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "José María Borrás: una estrella que ilumina la gastronomía de Menorca",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "b15f6a13106c",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762735/jose-maria-borras-queria-conseguir-estrella-fuera-primera-menorca.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "José María Borrás: «Quería conseguir una Estrella Michelin y que fuera la primera de Menorca»",
+    "published": "2026-12-03T02:59:01.000Z"
+   },
+   {
+    "id": "2ce161781176",
+    "url": "https://www.menorca.info/menorca/local/2026/12/03/2762733/menorca-olimpo-gastronomia-estrella-michelin-trabajo-sido-titanico.html",
+    "sourceId": "menorcainfo",
+    "lang": "es",
+    "title": "Menorca, en el olimpo de la gastronomía con su Estrella Michelin: «El trabajo ha sido titánico»",
+    "published": "2026-12-03T02:59:01.000Z"
+   }
+  ],
+  "needsWrite": false,
+  "lastArticleAt": "2026-12-03T02:59:01.000Z",
+  "model": "groq/openai/gpt-oss-120b",
+  "writtenAt": "2026-12-03T04:17:29.602Z",
+  "islands": [
+   "menorca"
+  ],
+  "topic": "cultura",
+  "es": {
+   "title": "José María Borrás obtiene la primera estrella Michelin en Menorca",
+   "summary": "El chef menorquín José María Borrás ha sido galardonado con la primera estrella Michelin de la historia de la isla, por su restaurante Aquiara en Ciutadella.",
+   "body": [
+    "El chef menorquín José María Borrás ha recibido la primera estrella Michelin concedida a Menorca. El reconocimiento se ha otorgado al restaurante Aquiara, ubicado en el hotel Morvedra Nou de Ciutadella, donde Borrás reinterpretó la tradición culinaria insular con una visión contemporánea.",
+    "Según el medio Es Diari, la estrella se logra tras la experiencia del chef en el restaurante de agroturismo Santa Marian, y se considera un hito que sitúa la gastronomía de la isla en el mapa internacional."
+   ]
+  },
+  "ca": {
+   "title": "José María Borrás rep la primera estrella Michelin a Menorca",
+   "summary": "El xef menorquí José María Borrás ha estat guardonat amb la primera estrella Michelin de la història de l'illa, pel seu restaurant Aquiara a Ciutadella.",
+   "body": [
+    "El xef menorquí José María Borrás ha rebut la primera estrella Michelin concedida a Menorca. El reconeixement s’ha atorgat al restaurant Aquiara, situat a l’hotel Morvedra Nou de Ciutadella, on Borrás reinterpreta la tradició culinària insular amb una mirada contemporània.",
+    "Segons Es Diari, l’estrella s’ha obtingut després del pas del xef pel restaurant d’agroturisme Santa Marian, i es considera un punt d’inflexió que situa la gastronomia de l’illa al mapa internacional."
+   ]
+  },
+  "facts": [
+   {
+    "es": "José María Borrás ha recibido la primera estrella Michelin de Menorca",
+    "ca": "José María Borrás ha rebut la primera estrella Michelin de Menorca",
+    "sources": [
+     "ib3",
+     "menorcainfo"
+    ]
+   },
+   {
+    "es": "El restaurante premiado es Aquiara, en el hotel Morvedra Nou de Ciutadella",
+    "ca": "El restaurant premiat és Aquiara, a l’hotel Morvedra Nou de Ciutadella",
+    "sources": [
+     "ib3"
+    ]
+   },
+   {
+    "es": "Borrás trabajó previamente en el restaurante del agroturismo Santa Marian",
+    "ca": "Borrás va treballar prèviament al restaurant d’agroturisme Santa Marian",
+    "sources": [
+     "menorcainfo"
+    ]
+   }
+  ],
+  "discrepancies": [],
+  "contradiction": false,
+  "updatedAt": "2026-12-03T04:17:29.602Z",
+  "slug": "jose-maria-borras-obtiene-la-primera-estrella-michelin-en-menorca-f2d09",
+  "status": "verified",
+  "image": {
+   "url": "https://men.gsstatic.es/sfAttachPlugin/4874333.webp",
+   "sourceId": "menorcainfo",
+   "articleUrl": "https://www.menorca.info/menorca/local/2026/12/03/2762735/jose-maria-borras-queria-conseguir-estrella-fuera-primera-menorca.html"
+  }
  }
 ]
